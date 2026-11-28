@@ -137,7 +137,7 @@ async function diagCabinet() {
   log('\n=== 3) Кабінет box.magbaby.ua ===');
   log('  секрети: MAGBABY_LOGIN ' + (LOGIN ? 'є (' + LOGIN.length + ' симв., ' + (/@/.test(LOGIN) ? 'схоже на e-mail' : /^\+?\d[\d\s()-]+$/.test(LOGIN) ? 'схоже на телефон' : 'інший формат') + ')' : 'НЕМАЄ') + ', MAGBABY_PASSWORD ' + (PASS ? 'є' : 'НЕМАЄ'));
   let page = null;
-  for (const p of ['/', '/login', '/user/login', '/account/login', '/auth/login', '/customer/account/login', '/index.php?route=account/login', '/cabinet', '/admin']) {
+  for (const p of ['/client/product/list/', '/client/', '/client/login/', '/client/auth/']) {
     try {
       const r = await req(BASE + p);
       log('  GET ' + p + ' → ' + r.status + ' «' + title(r.text()) + '» ' + r.type + (isLoginPage(r.text()) ? ' [є поле пароля]' : ''));
@@ -164,7 +164,7 @@ async function diagCabinet() {
   log('  вхід: поле логіна ' + (uSet ? 'знайдено' : 'НЕ знайдено') + ', поле пароля ' + (pSet ? 'знайдено' : 'НЕ знайдено'));
   const r = await req(f.action, { method: 'POST', body: body.toString(), headers: { 'Content-Type': 'application/x-www-form-urlencoded', Referer: page.url, Origin: BASE } });
   const ht = r.text();
-  const ok = !/name=["']auth_password["']/i.test(ht);
+  const ok = !isLoginPage(ht);
   log('  POST → ' + r.status + ' ' + maskUrl(r.url) + ' «' + title(ht) + '» → ' + (ok ? 'ВХІД УСПІШНИЙ (схоже)' : 'вхід НЕ вдався'));
   if (!ok) { const err = (ht.match(/class=["'][^"']*(error|alert|danger|invalid)[^"']*["'][^>]*>([\s\S]{0,300}?)</i) || [])[2]; if (err) log('  повідомлення: ' + err.replace(/\s+/g, ' ').trim()); return; }
   log('  куки сесії: ' + Object.keys(jar).join(', '));
@@ -172,18 +172,18 @@ async function diagCabinet() {
   const vueH = ht;
   const paths = {}; (vueH.match(/["'`](\/[a-z0-9_\-]+\/[a-z0-9_\-\/]*)["'`]/gi) || []).forEach(x => { const p = x.slice(1, -1); if (!/\.(js|css|png|jpg|svg|gif|woff2?)$/i.test(p)) paths[p] = 1; });
   log('  шляхи в коді сторінки після входу: ' + Object.keys(paths).slice(0, 150).join(' '));
-  for (const p of ['/shop/', '/products/', '/client/', '/my/', '/orders/', '/order/', '/admin/shop/products/', '/admin/products/', '/products/list/', '/shop/catalog/', '/desktop/?tab=products', '/storage/', '/storage/balance/', '/price/', '/pricelist/', '/export/', '/api/v2/', '/onebox-id/']) {
+  for (const p of ['/client/', '/client/product/', '/client/product/list/?export=xls', '/client/product/list/?export=csv', '/client/product/export/', '/client/price/', '/client/storage/', '/client/order/']) {
     try { const q = await req(BASE + p); const tq = q.text(); log('  GET ' + p + ' → ' + q.status + ' «' + title(tq) + '» ' + (tq.length / 1024).toFixed(0) + ' КБ' + (/auth_password/.test(tq) ? ' [форма входу]' : '') + ' ' + tq.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 300)); } catch (e) { log('  GET ' + p + ' помилка ' + e.message); }
   }
 
 
   // карта кабінету: головна після входу + сторінки з ключовими словами
-  const KEY = /(export|price|прайс|ціни|цены|stock|склад|залиш|остат|катал|catalog|product|товар|xml|csv|xls|yml|feed|фід|фид|api|download|завантаж|скачат|drop|дроп|order|замовл|кабінет|кабинет|account|profile)/i;
-  const visited = {}; const queue = [r.url];
+  const KEY = /(client|export|price|прайс|ціни|цены|stock|склад|залиш|остат|катал|catalog|product|товар|xml|csv|xls|yml|feed|фід|фид|api|download|завантаж|скачат|drop|дроп|order|замовл|кабінет|кабинет|account|profile)/i;
+  const visited = {}; const queue = [r.url, BASE + '/client/product/list/'];
   const allLinks = {};
-  for (let n = 0; queue.length && n < 25; n++) {
+  for (let n = 0; queue.length && n < 30; n++) {
     const u = queue.shift(); if (visited[u]) continue; visited[u] = 1;
-    let p; try { p = n === 0 ? r : await req(u); } catch (e) { log('  ' + maskUrl(u) + ' помилка ' + e.message); continue; }
+    let p; try { p = n === 0 ? r : await req(u); if (n === 1) { const t1 = p.text(); log('\n  [list] текст сторінки (без скриптів, 4000 симв.): ' + t1.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 4000)); const sc = {}; (t1.match(/<script\b[^>]*src=["']([^"']+)/gi) || []).forEach(x => sc[x.replace(/.*src=["']/, '')] = 1); log('  [list] скрипти: ' + Object.keys(sc).join(' ')); const inl = (t1.match(/<script\b(?![^>]*src)[^>]*>([\s\S]*?)<\/script>/gi) || []).map(x => x.replace(/\s+/g, ' ')).filter(x => /ajax|url|api|product|price|export/i.test(x)); log('  [list] інлайн-скрипти: ' + inl.join(' || ').slice(0, 5000)); } } catch (e) { log('  ' + maskUrl(u) + ' помилка ' + e.message); continue; }
     const t = p.text();
     const isFile = /(xml|csv|excel|spreadsheet|octet|json)/i.test(p.type) || /attachment/i.test(p.disp);
     log('\n  --- ' + maskUrl(u) + ' → ' + p.status + ' ' + p.type + (p.disp ? ' ' + p.disp : '') + ' «' + title(t) + '» ' + (p.buf.length / 1024).toFixed(0) + ' КБ');
@@ -211,10 +211,8 @@ async function diagCabinet() {
 
 (async () => {
   log('Діагностика MagBaby ' + new Date().toISOString());
-  try { await diagApiJs(); } catch (e) {}
-  try { await diagExports(); } catch (e) {}
   try { await diagCabinet(); } catch (e) { log('cabinet: ' + e.stack); }
   save();
-  try { await diagFeeds(); } catch (e) { log('feeds: ' + e.stack); }
+  if (process.env.MB_DIAG_FEED === '1') { try { await diagFeeds(); } catch (e) { log('feeds: ' + e.stack); } }
   save();
 })();
