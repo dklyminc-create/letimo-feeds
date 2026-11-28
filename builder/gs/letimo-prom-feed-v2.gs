@@ -2856,15 +2856,16 @@ let MB_AV_ = null; // наявність з фіду MagBaby: g:id → g:availab
 // беремо останню успішну копію з кешу (до 6 год). Якщо й її немає — помилка: фід маркетплейсу НЕ віддається
 // з неправильними цінами (майданчик лишається на попередній правильній версії).
 const MB_MIN_ITEMS = 5000;
+let MB_BUY_ = {}; // 29.11.2026: закупка з кабінету (артикул сайту → грн) — для захисту від мінуса
 let MB_QTY_ = null; // 29.11.2026: кількість з кабінету box.magbaby.ua (артикул сайту → шт), див. builder/mb-cabinet.js
 function p1ByArt_() {
   if (P1_BY_ART_) return P1_BY_ART_;
   // 29.11.2026: на GitHub Actions РРЦ і кількість дає builder/mb-cabinet.js (_data/mb-stock.json → MB_STOCK_), фід тут не качаємо.
   if (typeof MB_STOCK_ !== 'undefined') {
     if (!MB_STOCK_ || !MB_STOCK_.items) throw new Error('Немає даних MagBaby (_data/mb-stock.json) — фід маркетплейсу не сформовано, щоб не віддати неправильні ціни');
-    const map = {}, q = {};
-    Object.keys(MB_STOCK_.items).forEach(function (k) { const v = MB_STOCK_.items[k]; if (v[0] > 0) map[k] = v[0]; q[k] = v[1]; });
-    P1_BY_ART_ = map; MB_QTY_ = q; return map;
+    const map = {}, q = {}, c = {};
+    Object.keys(MB_STOCK_.items).forEach(function (k) { const v = MB_STOCK_.items[k]; if (v[0] > 0) map[k] = v[0]; q[k] = v[1]; if (v[2] > 0) c[k] = v[2]; });
+    P1_BY_ART_ = map; MB_QTY_ = q; MB_BUY_ = c; return map;
   }
   const url = PropertiesService.getScriptProperties().getProperty('MB_FEED_URL');
   if (!url) throw new Error('Немає MB_FEED_URL у властивостях скрипту');
@@ -2905,7 +2906,7 @@ function kastaPriceGuard_(xml) {
   xml.replace(/<offer\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g, function (all, oid, body) {
     const art = idArt[oid] || '';
     const pr = Number((body.match(/<price>([\d.]+)<\/price>/) || [])[1]);
-    if (p1[art] > 0 && pr > 0) { checked++; const exp = mbMp_(mbPrice_(art, p1[art]), MP_MARKUP.kasta); /* 29.11.2026: MagBaby на Kasta = РРЦ +20% */ if (pr !== exp) { bad++; if (ex.length < 5) ex.push(art + ': ' + pr + ' замість ' + exp); } }
+    if (p1[art] > 0 && pr > 0) { checked++; const exp = mbFinal_(art, p1[art], MP_MARKUP.kasta); /* 29.11.2026: MagBaby на Kasta = РРЦ +20% */ if (pr !== exp) { bad++; if (ex.length < 5) ex.push(art + ': ' + pr + ' замість ' + exp); } }
     return all;
   });
   if (checked < 1000 || bad > checked * 0.01) throw new Error('Kasta: ціни не відповідають правилу «MagBaby = РРЦ +20%» (перевірено ' + checked + ', помилок ' + bad + ': ' + ex.join('; ') + ') — фід не опубліковано');
@@ -2925,6 +2926,14 @@ function mbPrice_(art, sitePrice) {
 const MB_MP_UP_ = 20; // % до РРЦ на Kasta і Rozetka
 function mbMp_(p, pct) { return p > 0 && (pct === MP_MARKUP.kasta || pct === MP_MARKUP.rozetka) ? Math.round(p * (1 + MB_MP_UP_ / 100)) : p; }
 function mbCom_(p, pct) { return mbMp_(p, pct); } // сумісність зі старими викликами
+// 29.11.2026 (Дмитро: «щоб я не пішов у мінус»): ціна MagBaby на маркетплейсі не нижче закупка ÷ (1 − комісія майданчика),
+// тобто після комісії (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15 %) лишається щонайменше закупівельна ціна з кабінету.
+function mbFinal_(art, sitePrice, pct) {
+  const p = mbMp_(mbPrice_(art, sitePrice), pct);
+  const buy = MB_BUY_[String(art || '').trim()];
+  if (buy > 0 && pct < 100) { const floor = Math.ceil(buy / (1 - pct / 100)); if (p < floor) return floor; }
+  return p;
+}
 function mpPrice_(art, name, sitePrice, pct) {
   if (tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
   if (DR_EST_[String(art || '').trim()] && parseFloat(sitePrice) > 0) return Math.round(parseFloat(sitePrice) * (1 + pct / 100)); // 16.11.2026 рішення Дмитра: нові позиції ДоРечі — сайт ×2, маркетплейси ×2 + комісія
@@ -2933,7 +2942,7 @@ function mpPrice_(art, name, sitePrice, pct) {
   if (drIsArt_(art)) return Math.round(parseFloat(sitePrice)); // 01.11.2026 рішення Дмитра: ДоРечі на всіх сайтах = дроп-ціна ×2 (ціна сайту), без надбавки на комісію
   if (/^(TV|TALVI)-/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // 04.11.2026: і Talvi-дроп — ціна сайту (дроп ×2), як на інших маркетплейсах // Talvi 18.10.2026: ціна сайту (як у взуття)
 if (/^4820000\d{6}$/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // Timi Tex 22.10.2026: ціна сайту на всіх маркетплейсах (рішення Дмитра)
-  { const a0 = String(art || '').trim(); if (p1ByArt_()[a0] > 0) return mbMp_(mbPrice_(a0, sitePrice), pct); } // 29.11.2026: MagBaby = РРЦ (Prom, Епіцентр) / РРЦ +20% (Kasta, Rozetka)
+  { const a0 = String(art || '').trim(); if (p1ByArt_()[a0] > 0) return mbFinal_(a0, sitePrice, pct); } // 29.11.2026: MagBaby = РРЦ (Prom, Епіцентр) / РРЦ +20% (Kasta, Rozetka)
   let p1 = p1ByArt_()[String(art || '').trim()];
   if (!(p1 > 0)) p1 = promBase_(name, sitePrice);
   return p1 > 0 ? Math.round(p1 * (1 + pct / 100)) : null;
@@ -2948,7 +2957,7 @@ function mpPrices_(xml, pct, stats) {
     if (!sp) return all;
     const fromFeed = p1ByArt_()[art] > 0;
     let np = mpPrice_(art, nm, sp, pct);
-    if (/<vendor>(?:<!\[CDATA\[)?\s*MagBaby/.test(body)) np = mbMp_(mbPrice_(art, sp), pct); // 29.11.2026: MagBaby = РРЦ / РРЦ +20%
+    if (/<vendor>(?:<!\[CDATA\[)?\s*MagBaby/.test(body)) np = mbFinal_(art, sp, pct); // 29.11.2026: MagBaby = РРЦ / РРЦ +20%, не нижче беззбиткової
     // 31.10.2026: MagBaby, якого немає у фіді MagBaby (немає ціни 1), — дешевше 500 грн іде з повною комісією від ціни сайту (раніше йшов по ціні сайту без комісії)
     if (!np && /<vendor>\s*MagBaby\s*<\/vendor>/.test(body) && parseFloat(sp) < TOY_CHEAP_LT) np = Math.round(parseFloat(sp) * (1 + pct / 100));
     if (stats) { stats.total++; if (fromFeed) stats.feed++; else if (np) stats.table++; else stats.none.push(art + ' ' + nm.slice(0, 40)); }

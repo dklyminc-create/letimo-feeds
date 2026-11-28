@@ -10,7 +10,7 @@
  *  • зіставлення: артикул сайту LETIMO (vendorCode = ID товару MagBaby на Prom) = offer id у 15.xml,
  *    а <vendorCode> у 15.xml = артикул кабінету.
  *
- * Результат: _data/mb-stock.json { t, stats, items: { "<артикул сайту>": [РРЦ, кількість] } } — його читає builder/run.js.
+ * Результат: _data/mb-stock.json { v: 2, t, stats, items: { "<артикул сайту>": [РРЦ, кількість, закупка з кабінету] } } — його читає builder/run.js.
  * Товар, якого немає в кабінеті, = 0 шт (правило 15.11.2026: чого немає в постачальника — того немає в наявності).
  *
  * Запобіжник: якщо товарів з РРЦ менше MB_MIN_ITEMS, або в кабінеті менше MB_MIN_CAB артикулів,
@@ -87,7 +87,7 @@ async function login() {
 /* ---------- кабінет: артикул → кількість ---------- */
 async function readCabinet() {
   await login();
-  const cab = {}; let empty = 0, pages = 0, relogin = 0;
+  const cab = {}, cabPr = {}; let empty = 0, pages = 0, relogin = 0;
   for (let p = 0; p < 400; p++) {
     let t = (await reqRetry(BASE + '/client/product/list/?avail=-1&page=' + p)).text;
     if (isLogin(t)) { if (++relogin > 2) throw new Error('кабінет розлогінює під час читання'); await login(); p--; continue; }
@@ -98,12 +98,14 @@ async function readCabinet() {
       const art = strip((tr.match(/data-keycol="articul">([\s\S]*?)<\/td>/) || [])[1] || '');
       if (!art) return; // рядок-модель без артикула
       const q = parseFloat(strip((tr.match(/itemprop="availability">([\s\S]*?)<\/div>/) || [])[1] || ''));
+      const pr = parseFloat((tr.match(/js-productpricereal-\d+">([\d.]+)/) || [])[1] || '0');
       if (!(art in cab)) added++;
       cab[art] = isNaN(q) ? 0 : Math.max(0, Math.floor(q));
+      if (pr > 0) cabPr[art] = pr;
     });
     if (!added) { if (++empty >= 2) break; } else empty = 0;
   }
-  return { cab, pages };
+  return { cab, cabPr, pages };
 }
 
 /* ---------- РРЦ ---------- */
@@ -152,7 +154,7 @@ function baselineOn() {
 }
 
 (async () => {
-  if (prev && prev.t && Date.now() - Date.parse(prev.t) < MB_REUSE_MIN * 60000) {
+  if (prev && prev.v === 2 && prev.t && Date.now() - Date.parse(prev.t) < MB_REUSE_MIN * 60000) {
     log('MagBaby: mb-stock.json свіжий (' + prev.t + ') — кабінет не перечитую');
     return;
   }
@@ -174,7 +176,7 @@ function baselineOn() {
     const q = o && o.art && (o.art in cab) ? cab[o.art] : 0;
     if (o && o.art && (o.art in cab)) mapped++;
     if (q > 0) inStock++;
-    if (rrp > 0) items[id] = [Math.round(rrp * 100) / 100, q];
+    if (rrp > 0) items[id] = [Math.round(rrp * 100) / 100, q, o && o.art && cabR.cabPr[o.art] > 0 ? cabR.cabPr[o.art] : 0];
   });
   const nItems = Object.keys(items).length, nCab = Object.keys(cab).length;
   const base = baselineOn();
@@ -188,7 +190,7 @@ function baselineOn() {
   if (offList.length > MB_MAX_OFF) return alert('за раз знялося б з наявності ' + offList.length + ' товарів MagBaby (більше ' + MB_MAX_OFF + ')');
 
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
-  fs.writeFileSync(OUT, JSON.stringify({ t: new Date().toISOString(), stats, items }));
+  fs.writeFileSync(OUT, JSON.stringify({ v: 2, t: new Date().toISOString(), stats, items }));
   try { fs.unlinkSync(ALERT); } catch (e) {}
   output('alert', '0');
   log('MagBaby: mb-stock.json оновлено — ' + nItems + ' товарів, у наявності ' + inStock);
