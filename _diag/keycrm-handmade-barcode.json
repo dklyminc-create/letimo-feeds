@@ -1,0 +1,45 @@
+{
+ "at": "2026-11-28T20:26:38.773Z",
+ "before": [
+  {
+   "id": 507,
+   "sku": "LETIMO-096",
+   "barcode": null,
+   "price": 1700,
+   "purchased_price": 1000,
+   "qty": 1
+  },
+  {
+   "id": 508,
+   "sku": "LETIMO-097",
+   "barcode": null,
+   "price": 1800,
+   "purchased_price": 1100,
+   "qty": 1
+  }
+ ],
+ "update": {
+  "status": 202,
+  "body": {
+   "status": true
+  }
+ },
+ "after": [
+  {
+   "id": 507,
+   "sku": "LETIMO-096",
+   "barcode": null,
+   "price": 1700,
+   "purchased_price": 1000,
+   "qty": 1
+  },
+  {
+   "id": 508,
+   "sku": "LETIMO-097",
+   "barcode": null,
+   "price": 1800,
+   "purchased_price": 1100,
+   "qty": 1
+  }
+ ]
+}
