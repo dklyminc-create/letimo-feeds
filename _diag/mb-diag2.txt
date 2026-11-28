@@ -1,15 +1,36 @@
-Діагностика 2 2026-11-28T22:29:20.753Z
+Діагностика 2 2026-11-28T22:35:46.843Z
 вхід OK
-згадки export/xls у сторінці: translate['translate_export_to'] = 'Экспорт в';
-
-avail=-1: сторінок 142, артикулів 5727, з ціною 5727, значення «Наличие»: {"0":2695,"1":251,"2":277,"3":250,"4":307,"5":268,"6":250,"7":261,"8":276,"9":210,"10":203,"11":166,"12":189,"13":151,"14":135}, 105 с
-
-avail=0: сторінок 55, артикулів 1408, з ціною 1408, значення «Наличие»: {"0":2646}, 39 с
-
-avail=1: сторінок 89, артикулів 4167, з ціною 4167, значення «Наличие»: {"1":263,"2":284,"3":263,"4":322,"5":269,"6":253,"7":265,"8":275,"9":205,"10":203,"11":161,"12":187,"13":145,"14":133,"16":115}, 62 с
-
-MB_FEED_URL (curl): 200 1519250 за 77 с 
-  товарів 6812, з g:price 6812, g:availability {"out of stock":2208,"in stock":4372,"preorder":232}
-  теги: g:id,g:title,g:description,g:link,g:ads_redirect,g:image_link,g:additional_image_link,g:availability,g:price,g:product_type,g:brand,g:identifier_exists,g:condition,g:color,g:product_detail,g:attribute_name,g:attribute_value
-  приклад: <g:id>75156751</g:id><g:title>Церковна хустка "Ніжність"</g:title><g:link>https://magbaby.com.ua/ua/p75156751-tserkovna-hustka-nizhnist.html?source=merchant_center</g:link><g:ads_redirect>https://magbaby.com.ua/ua/p75156751-tserkovna-hustka-nizhnist.html?source=merchant_center</g:ads_redirect><g:image_link>https://images.prom.ua/sSxKMSmSTj-a8J1kguBNxEu2LzswBBNnpF3h3KgIEag=/5241677910_tserkovna-hustka-nizhnist.jpg</g:image_link><g:additional_image_link>https://images.prom.ua/EjIWg_OsCIfUb7OlcCAt03AVz019Dsq5Nk8664gPi1s=/5241677912_tserkovna-hustka-nizhnist.jpg</g:additional_image_link><g:additional_image_link>https://images.prom.ua/Y7iDfUJzKSOF5P5u3S1YSfY13LN9cVzFGidSPN8qD-Q=/5241677914_tserkovna-hustka-nizhnist.jpg</g:additional_image_link><g:additional_image_link>https://images.prom.ua/DO5vRdaOdGCn2ANrzCjyrDMOvdppn0ALokmVIuoP2tE=/5241677915_tserkovna-hustka-nizhnist.jpg</g:additional_image_link><g:availability>out of stock</g:availability><g:price>680.00 UAH</g:price><g:product_type>обладнання та товари для надання послуг &gt; релігійні і езотеричні товари &gt; крижми і аксесуари для хрещення</g:product_type><g:brand>MagBaby</g:brand><g:identifier_exists>no</g:identifier_exists><g:condition>new</g:condition><g:color>Білий</g:color><g:product_detail><g:attribute_name>Склад</g:attribute_name><g:attribute_value>Фатин</g:attribute_value></g:product_detail><g:product_detail><g:attribute_name>Стать</g:attribute_name><g:attribute_value>Жіночий</g:attribute_value></g:product_detail><
-  теги кількості: 0
+кабінет: артикулів 5727
+15.xml: 5821, MB_FEED: 6812, сайт (prom.xml MagBaby): 5195
+15.xml offer id є у MB_FEED g:id: 4036
+сайт vendorCode: у MB_FEED 4230; є у 15.xml як offer id 4735; далі є в кабінеті 4661
+каб/MB_FEED %: 64%×1364, 56%×468, 60%×448, 67%×243, 49%×163, 75%×110, 37%×104, 34%×99, 27%×79, 39%×73, 68%×71, 63%×70, 52%×51, 45%×50, 24%×42
+приклади:
+  335968075→130211 каб 34 q3 / MBfeed 190 in stock / 15xml 190 | Подушка для новонароджених "Ведмежі вушка"
+  613761677→130267 каб 34 q0 / MBfeed 190 preorder / 15xml 190 | Подушка для новорожденных "Классик", Такса
+  613764695→130269 каб 34 q5 / MBfeed 190 in stock / 15xml 190 | Подушка для новонароджених "Класик", Ананас
+  613765288→130270 каб 34 q2 / MBfeed 190 in stock / 15xml 190 | Подушка для новонароджених "Класик", Зайчики
+  613765854→130272 каб 34 q5 / MBfeed 190 in stock / 15xml 190 | Подушка для новонароджених "Класик", Кольоров
+  613767599→130271 каб 34 q5 / MBfeed 190 in stock / 15xml 190 | Подушка для новонароджених "Класик", Райські 
+  731285088→105942 каб 236.8 q0 / MBfeed 395 preorder / 15xml 395 | Пінетки бавовняні, Білі 0-6 міс.
+  731285617→105944 каб 236.8 q0 / MBfeed 395 out of stock / 15xml 395 | Пінетки бавовняні, рожеві 0-6 міс.
+  731285618→105945 каб 236.8 q15 / MBfeed 395 in stock / 15xml 395 | Пінетки бавовняні, рожеві 6-12 міс.
+  731286805→105940 каб 141.6 q25 / MBfeed 395 in stock / 15xml 395 | Пінетки бавовняні, фіолетові 0-6 міс.
+  761679201→105924 каб 106.2 q57 / MBfeed 395 in stock / 15xml 395 | Пінетки бавовняні, Бірюзові в горох 0-6 міс.
+  992750652→105946 каб 236.8 q20 / MBfeed 395 in stock / 15xml 395 | Пінетки бавовняні, сірі 0-6 міс.
+  1040832766→106941 каб 491.15 q0 / MBfeed 690 preorder / 15xml 690 | Муфта рукавиці для коляски, Чорні
+  1040896864→106909 каб 442 q0 / MBfeed 590 out of stock / 15xml 590 | Пінетки-чобітки, Сірі на чорному флісі 6-12 м
+  1040909002→102010 каб 26.4 q67 / MBfeed 390 in stock / 15xml 390 | Шапка "Grant", Хакі 42-46 (6-12 міс.)
+  1040909123→102013 каб 26.4 q12 / MBfeed 390 in stock / 15xml 390 | Шапка "Grant", Марсала 42-46 (6-12 міс.)
+  1065642069→110175 каб 1140.7 q8 / MBfeed 1790 in stock / 15xml 1790 | Демісезонний велюровий конверт-ковдра "Tim", 
+  1076013176→105536 каб 499.8 q2 / MBfeed 785 in stock / 15xml 785 | Велюровий чоловічок "Tim", Молочний 62 (0-3 м
+  1076013177→105537 каб 499.8 q0 / MBfeed 785 in stock / 15xml 785 | Велюровий чоловічок "Tim", Молочний 68 (3-6 м
+  1076013178→105538 каб 499.8 q4 / MBfeed 785 in stock / 15xml 785 | Велюровий чоловічок "Tim", Молочний 74 (6-9 м
+  1076013179→105539 каб 499.8 q1 / MBfeed 785 in stock / 15xml 785 | Велюровий чоловічок "Tim", Молочний 80 (9-12 
+  1076015105→102826 каб 236.8 q52 / MBfeed 395 in stock / 15xml 395 | Велюрова шапка Tim, Молочна 34-38 (0-3 міс.)
+  1196414453→104118 каб 236.8 q43 / MBfeed 395 in stock / 15xml 395 | Пінетки бавовняні, Чорні 0-6 міс.
+  1196414454→104119 каб 236.8 q71 / MBfeed 395 in stock / 15xml 395 | Пінетки бавовняні, Чорні 6-12 міс.
+  1196814203→106035 каб 442.85 q0 / MBfeed 695 preorder / 15xml 695 | Чоловічок з шапочкою "Liam", Світло-молочний 
+кабінет без відповідника на сайті: 1066 (у наявності 571); приклади: 100054 Снуд із лапши "Ronny", Персико q0 в15xml:так | 100057 Снуд із лапши "Ronny", Білий q0 в15xml:так | 100062 Шапка з лапши "Ronny", Біла 42 q0 в15xml:так | 100113 Євро пелюшка на липучках з шап q0 в15xml:так | 100156 Євро пелюшка на липучках з шап q0 в15xml:так | 100181 Безрозмірна пелюшка на блискав q12 в15xml:так | 100184 Безрозмірна пелюшка на липучка q5 в15xml:так | 100185 Безрозмірна пелюшка на липучка q8 в15xml:так | 100187 Безрозмірна пелюшка на липучка q0 в15xml:так | 100226 Євро пелюшка на блискавці з ша q0 в15xml:так
+сайт без відповідника в кабінеті: 534 (на сайті в наявності 80); приклади: 268439627 Безрозмірна пелюшка на блискавці з  [MBfeed in stock] | 1040896500 Пінетки-чобітки, чорні 0-6 міс. [MBfeed in stock] | 1040896501 Пінетки-чобітки, чорні 6-12 міс. [MBfeed preorder] | 1040896863 Пінетки-чобітки, сірі на чорному фл [MBfeed in stock] | 1040909003 Шапка "Grant", хакі 46-50 (1-2 роки [MBfeed out of stock] | 1365176629 Штани "Triple", рожеві 92 (2 роки) [MBfeed out of stock] | 1365176631 Штани "Triple", рожеві 104 (4 роки) [MBfeed out of stock] | 1365176632 Штани "Triple", рожеві 110 (5 років [MBfeed out of stock] | 1376924731 Панама "Classik", Гірчична 50-54 (с [MBfeed out of stock] | 1421921246 Боді-майка "Cory", гірчичний 74 (6- [MBfeed out of stock]
+наявність кабінет vs MB_FEED: збіг 3453, кабінет є/фід нема 0, кабінет нема/фід є 249
