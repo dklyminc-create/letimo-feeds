@@ -1438,12 +1438,8 @@ function tvBarcode_(xml) {
     return o.replace('</offer>', '<barcode>' + bc + '</barcode>\n</offer>');
   });
 }
-const PROM_OVERRIDES = {
-  'HA828-3-PINK': { pics: [
-    'https://images.prom.ua/7798560198_w640_h640_detskie-zimnie-botinki.jpg',
-    'https://images.prom.ua/7798560200_w640_h640_detskie-zimnie-botinki.jpg',
-    'https://images.prom.ua/7798560235_w640_h640_detskie-zimnie-botinki.jpg'] }
-};
+// 28.11.2026: ручні фото HA828-3 Pink прибрано — Дмитро замінив фото на сайті, Prom бере їх із сайту
+const PROM_OVERRIDES = {};
 
 function convertOffer_(attrs, body) {
   const cat = (body.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
