@@ -1,0 +1,185 @@
+{
+ "at": "2026-11-28T20:05:53.891Z",
+ "before": [],
+ "import": {
+  "status": "OK",
+  "response": {
+   "log": [
+    {
+     "article": "LETIMO-096",
+     "info": [
+      {
+       "code": 0,
+       "message": "Товар добавлен"
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-01.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-02.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-03.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-04.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-05.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-06.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-07.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/milk-08.jpg' успешно загружено."
+      },
+      {
+       "code": 28,
+       "message": "Галерея \"images\" очищена от старых изображений"
+      }
+     ]
+    },
+    {
+     "article": "LETIMO-097",
+     "info": [
+      {
+       "code": 0,
+       "message": "Товар добавлен"
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-01.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-02.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-03.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-04.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-05.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-06.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-07.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-08.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-09.jpg' успешно загружено."
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://dklyminc-create.github.io/letimo-feeds/img/handmade/pink-10.jpg' успешно загружено."
+      },
+      {
+       "code": 28,
+       "message": "Галерея \"images\" очищена от старых изображений"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "after": [
+  {
+   "article": "LETIMO-096",
+   "title": {
+    "ua": "Кардиган LETIMO Handmade плюшевий з молочними квітами, ручна робота, какао, 74–80 (6–12 міс)"
+   },
+   "price": 1700,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "brand": {
+    "id": 189,
+    "value": {
+     "ua": "LETIMO"
+    }
+   },
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "rozmir": {
+    "id": 191,
+    "value": {
+     "ua": "74–80"
+    }
+   },
+   "color": {
+    "id": 101,
+    "value": {
+     "ua": "Какао"
+    }
+   },
+   "images": 8,
+   "link": "https://letimo.com.ua/kardyhan-letimo-handmade-pliushevyi-z-molochnymy-kvitamy-ruchna-robota-kakao-74-80-6-12-mis/"
+  },
+  {
+   "article": "LETIMO-097",
+   "title": {
+    "ua": "Кардиган LETIMO Handmade плюшевий з рожевими квітами, ручна робота, какао, 92–104 (1,5–4 роки)"
+   },
+   "price": 1800,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "brand": {
+    "id": 189,
+    "value": {
+     "ua": "LETIMO"
+    }
+   },
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "rozmir": {
+    "id": 195,
+    "value": {
+     "ua": "92–104"
+    }
+   },
+   "color": {
+    "id": 101,
+    "value": {
+     "ua": "Какао"
+    }
+   },
+   "images": 10,
+   "link": "https://letimo.com.ua/kardyhan-letimo-handmade-pliushevyi-z-rozhevymy-kvitamy-ruchna-robota-kakao-92-104-15-4-roky/"
+  }
+ ]
+}
