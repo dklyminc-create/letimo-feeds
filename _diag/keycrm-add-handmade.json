@@ -1,17 +1,285 @@
 {
- "at": "2026-11-28T20:09:27.904Z",
+ "at": "2026-11-28T20:11:09.076Z",
  "products": [
   {
    "sku": "LETIMO-096",
-   "status": 201,
-   "id": 455
+   "skipped": true
   },
   {
    "sku": "LETIMO-097",
-   "status": 201,
-   "id": 456
+   "skipped": true
   }
  ],
- "stock": null,
- "warehouses": []
+ "stock": {
+  "status": 202,
+  "body": {
+   "status": true
+  }
+ },
+ "sample": [
+  {
+   "id": 1,
+   "sku": "DR-1842-F",
+   "price": 3400,
+   "quantity": 1,
+   "purchased_price": 0,
+   "reserve": 0,
+   "warehouse": [
+    {
+     "id": 1,
+     "name": "Бутик LETIMO (Роксолани, 3)",
+     "quantity": 1,
+     "reserve": 0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "sku": "DR-2086",
+   "price": 3290,
+   "quantity": 1,
+   "purchased_price": 0,
+   "reserve": 0,
+   "warehouse": [
+    {
+     "id": 1,
+     "name": "Бутик LETIMO (Роксолани, 3)",
+     "quantity": 1,
+     "reserve": 0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "sku": "DR-2085",
+   "price": 3290,
+   "quantity": 1,
+   "purchased_price": 0,
+   "reserve": 0,
+   "warehouse": [
+    {
+     "id": 1,
+     "name": "Бутик LETIMO (Роксолани, 3)",
+     "quantity": 1,
+     "reserve": 0
+    }
+   ]
+  }
+ ],
+ "warehouseId": 1,
+ "stockCheck": {
+  "status": 200,
+  "body": {
+   "current_page": 1,
+   "data": [
+    {
+     "id": 1,
+     "sku": "DR-1842-F",
+     "price": 3400,
+     "quantity": 1,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 2,
+     "sku": "DR-2086",
+     "price": 3290,
+     "quantity": 1,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 3,
+     "sku": "DR-2085",
+     "price": 3290,
+     "quantity": 1,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 4,
+     "sku": "DR-2084",
+     "price": 3290,
+     "quantity": 2,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 5,
+     "sku": "DR-2083",
+     "price": 3290,
+     "quantity": 2,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 6,
+     "sku": "DR-2076-92",
+     "price": 3060,
+     "quantity": 0,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 7,
+     "sku": "DR-2076-86",
+     "price": 3060,
+     "quantity": 1,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 8,
+     "sku": "DR-2076-74",
+     "price": 3060,
+     "quantity": 2,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 9,
+     "sku": "DR-1891-92",
+     "price": 3060,
+     "quantity": 0,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 10,
+     "sku": "DR-1891-86",
+     "price": 3060,
+     "quantity": 1,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 11,
+     "sku": "DR-1891-80",
+     "price": 3060,
+     "quantity": 0,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 12,
+     "sku": "I3603R-A-BLACK-28",
+     "price": 1850,
+     "quantity": 2,
+     "purchased_price": 0,
+     "reserve": 1
+    },
+    {
+     "id": 13,
+     "sku": "I3603R-A-BLACK-27",
+     "price": 1850,
+     "quantity": 2,
+     "purchased_price": 0,
+     "reserve": 1
+    },
+    {
+     "id": 14,
+     "sku": "I3603R-A-BLACK-26",
+     "price": 1850,
+     "quantity": 4,
+     "purchased_price": 0,
+     "reserve": 0
+    },
+    {
+     "id": 15,
+     "sku": "I3603R-A-BLACK-25",
+     "price": 1850,
+     "quantity": 4,
+     "purchased_price": 0,
+     "reserve": 0
+    }
+   ],
+   "first_page_url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=1",
+   "from": 1,
+   "last_page": 31,
+   "last_page_url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=31",
+   "links": [
+    {
+     "url": null,
+     "label": "&laquo; Previous",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=1",
+     "label": "1",
+     "active": true
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=2",
+     "label": "2",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=3",
+     "label": "3",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=4",
+     "label": "4",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=5",
+     "label": "5",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=6",
+     "label": "6",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=7",
+     "label": "7",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=8",
+     "label": "8",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=9",
+     "label": "9",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=10",
+     "label": "10",
+     "active": false
+    },
+    {
+     "url": null,
+     "label": "...",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=30",
+     "label": "30",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=31",
+     "label": "31",
+     "active": false
+    },
+    {
+     "url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=2",
+     "label": "Next &raquo;",
+     "active": false
+    }
+   ],
+   "next_page_url": "https://openapi.keycrm.app/v1/offers/stocks?filter%5Bsku%5D=LETIMO-096%2CLETIMO-097&include=warehouse&page=2",
+   "path": "https://openapi.keycrm.app/v1/offers/stocks",
+   "per_page": 15,
+   "prev_page_url": null,
+   "to": 15,
+   "total": 454
+  }
+ }
 }
