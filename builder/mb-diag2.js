@@ -12,7 +12,7 @@ const jar = {};
 async function req(url, opt = {}, hops = 0) {
   const h = Object.assign({ 'User-Agent': 'Mozilla/5.0 Chrome/124', 'Accept-Language': 'uk' }, opt.headers || {});
   if (Object.keys(jar).length) h.Cookie = Object.keys(jar).map(k => k + '=' + jar[k]).join('; ');
-  const res = await fetch(url, { method: opt.method || 'GET', headers: h, body: opt.body, redirect: 'manual', signal: AbortSignal.timeout(120000) });
+  const res = await fetch(url, { method: opt.method || 'GET', headers: h, body: opt.body, redirect: 'manual', signal: AbortSignal.timeout(180000) });
   (res.headers.getSetCookie ? res.headers.getSetCookie() : []).forEach(c => { const m = c.match(/^([^=;\s]+)=([^;]*)/); if (m) jar[m[1]] = m[2]; });
   if (res.status >= 300 && res.status < 400 && res.headers.get('location') && hops < 8) return req(new URL(res.headers.get('location'), url).href, {}, hops + 1);
   return { status: res.status, text: await res.text() };
@@ -30,43 +30,41 @@ function done() { fs.mkdirSync(path.dirname(OUT), { recursive: true }); fs.write
   if (/type=["']password["']/i.test(lg.text) && !/Выход/.test(lg.text)) { log('вхід не вдався'); return done(); }
   log('вхід OK');
   const p0 = (await req(BASE + '/client/product/list/')).text;
-  const r0 = rows(p0);
-  log('рядків на стор. 0: ' + r0.length);
-  r0.slice(0, 4).forEach((r, i) => log('\n--- сирий рядок ' + i + ' ---\n' + r.raw.replace(/\s+/g, ' ').slice(0, 3000)));
-  const pg = {}; (p0.match(/[?&]page=(\d+)/g) || []).forEach(x => { pg[+x.replace(/\D/g, '')] = 1; });
-  log('\nпосилання сторінок: ' + Object.keys(pg).join(',') + '; блок пагінації: ' + strip((p0.match(/<[^>]+class=["'][^"']*pag[^"']*["'][\s\S]{0,1500}/i) || [''])[0]).slice(0, 400));
-  log('avail radios: ' + (p0.match(/<input[^>]*name=["']avail["'][^>]*>/gi) || []).join(' '));
-  for (const q of ['onpage=500', 'perpage=500', 'limit=500', 'pagesize=500', 'count=500']) {
-    const t = (await req(BASE + '/client/product/list/?' + q)).text; log('?' + q + ' → рядків ' + rows(t).length);
+
+  const exp = {}; (p0.match(/[^\n]{0,120}(export|експорт|экспорт|xls|csv)[^\n]{0,160}/gi) || []).forEach(x => { exp[x.replace(/\s+/g, ' ').trim().slice(0, 260)] = 1; });
+  log('згадки export/xls у сторінці: ' + Object.keys(exp).slice(0, 25).join('\n   '));
+  for (const av of ['-1', '0', '1']) {
+    const items = {}; let pages = 0, emptyRun = 0; const vals = {}; const t0 = Date.now();
+    for (let p = 0; p < 1000; p++) {
+      const t = (await req(BASE + '/client/product/list/?avail=' + av + '&page=' + p)).text;
+      pages++; let added = 0;
+      rows(t).forEach(r => {
+        const art = strip((r.raw.match(/data-keycol="articul">([\s\S]*?)<\/td>/) || [])[1] || '');
+        const a = strip((r.raw.match(/itemprop="availability">([\s\S]*?)<\/div>/) || [])[1] || '');
+        const pr = parseFloat(((r.raw.match(/js-productpricereal-\d+">([\d.]+)/) || [])[1]) || 'NaN');
+        vals[a] = (vals[a] || 0) + 1;
+        if (!art) return; if (!items[art]) added++; items[art] = { a, pr };
+      });
+      if (!added) { if (++emptyRun >= 2) break; } else emptyRun = 0;
+    }
+    const arts = Object.keys(items);
+    log('\navail=' + av + ': сторінок ' + pages + ', артикулів ' + arts.length + ', з ціною ' + arts.filter(k => items[k].pr > 0).length + ', значення «Наличие»: ' + JSON.stringify(Object.keys(vals).sort((x, y) => vals[y] - vals[x]).slice(0, 15).reduce((o, k) => (o[k] = vals[k], o), {})) + ', ' + Math.round((Date.now() - t0) / 1000) + ' с');
   }
-  const items = {}; let models = 0, pages = 0, emptyRun = 0; const t0 = Date.now();
-  for (let p = 0; p < 1000; p++) {
-    const t = (await req(BASE + '/client/product/list/?page=' + p)).text;
-    const rs = rows(t); pages++;
-    let added = 0;
-    rs.forEach(r => {
-      const c = r.cells.map(strip);
-      if (c.length < 5) return;
-      const art = c[0]; const price = parseFloat((c[3] || '').replace(/[^\d.]/g, '')); const qty = parseFloat((c[4] || '').replace(/[^\d.\-]/g, ''));
-      if (!art) { models++; return; }
-      if (!items[art]) added++;
-      items[art] = { n: c[2], p: price, q: qty };
-    });
-    if (!added) { if (++emptyRun >= 2) break; } else emptyRun = 0;
-  }
-  const arts = Object.keys(items);
-  log('\nсторінок: ' + pages + ', артикулів: ' + arts.length + ', рядків-моделей: ' + models + ', час ' + Math.round((Date.now() - t0) / 1000) + ' с');
-  const q = arts.map(a => items[a].q);
-  log('кількість >0: ' + q.filter(x => x > 0).length + ', =0: ' + q.filter(x => x === 0).length + ', <0: ' + q.filter(x => x < 0).length + ', NaN: ' + q.filter(x => isNaN(x)).length);
-  log('приклади: ' + arts.slice(0, 15).map(a => a + '=' + items[a].p + '/' + items[a].q).join(' '));
-  for (const f of ['15', '2']) {
-    const x = (await req(BASE + '/media/export/' + f + '.xml')).text; const pub = {};
-    (x.match(/<offer\b[\s\S]*?<\/offer>/g) || []).forEach(o => { const vc = (o.match(/<vendorCode>\s*([^<]+)/) || [])[1]; const pr = (o.match(/<price>\s*([\d.]+)/) || [])[1]; if (vc && pr) pub[vc.trim()] = +pr; });
-    let m = 0, eq = 0; const ratio = {}; const ex = [];
-    arts.forEach(a => { if (!pub[a]) return; m++; const r = Math.round(items[a].p / pub[a] * 100); ratio[r] = (ratio[r] || 0) + 1; if (r === 100) eq++; else if (ex.length < 20) ex.push(a + ' каб ' + items[a].p + ' / публ ' + pub[a] + ' ' + items[a].n.slice(0, 40)); });
-    log('\n' + f + '.xml: збіг артикулів ' + m + ' з ' + Object.keys(pub).length + '; ціна кабінету = публічній: ' + eq);
-    log('  розподіл каб/публ %: ' + Object.keys(ratio).sort((a, b) => ratio[b] - ratio[a]).slice(0, 15).map(k => k + '%×' + ratio[k]).join(', '));
-    log('  розбіжності (приклади): ' + ex.join(' | '));
+  // MB_FEED_URL через curl, як у збирачі
+  const FEED = String(process.env.MB_FEED_URL || '').replace(/[\r\n\t ]/g, '');
+  if (FEED) {
+    const { spawnSync } = require('child_process'); const t0 = Date.now();
+    const r = spawnSync('curl', ['-sS', '-L', '--compressed', '--max-time', '900', '-o', '/tmp/mb.xml', '-w', '%{http_code} %{size_download}', FEED], { encoding: 'utf8' });
+    log('\nMB_FEED_URL (curl): ' + r.stdout + ' за ' + Math.round((Date.now() - t0) / 1000) + ' с ' + (r.stderr || '').trim().slice(0, 200));
+    try {
+      const x = fs.readFileSync('/tmp/mb.xml', 'utf8'); const it = x.split('<item>').slice(1);
+      const av = {}; let pr = 0; const tags = {};
+      it.forEach(s => { const a = ((s.match(/<g:availability>(?:<!\[CDATA\[)?\s*([^<\]]+)/) || [])[1] || '').trim(); av[a] = (av[a] || 0) + 1; if (/<g:price>/.test(s)) pr++; });
+      (it[0] || '').replace(/<([a-zA-Z_:]+)[\s>]/g, (m, t) => { tags[t] = 1; return m; });
+      log('  товарів ' + it.length + ', з g:price ' + pr + ', g:availability ' + JSON.stringify(av) + '\n  теги: ' + Object.keys(tags).join(','));
+      log('  приклад: ' + (it[0] || '').replace(/<g:description>[\s\S]*?<\/g:description>/, '').replace(/\s+/g, ' ').slice(0, 1500));
+      const qn = (x.match(/<g:quantity>|<quantity>|stock_quantity/g) || []).length; log('  теги кількості: ' + qn);
+    } catch (e) { log('  ' + e.message); }
   }
   done();
 })().catch(e => { log('помилка ' + e.stack); done(); });
