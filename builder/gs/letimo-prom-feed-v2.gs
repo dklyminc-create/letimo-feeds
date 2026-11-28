@@ -2926,12 +2926,13 @@ function mbPrice_(art, sitePrice) {
 const MB_MP_UP_ = 20; // % до РРЦ на Kasta і Rozetka
 function mbMp_(p, pct) { return p > 0 && (pct === MP_MARKUP.kasta || pct === MP_MARKUP.rozetka) ? Math.round(p * (1 + MB_MP_UP_ / 100)) : p; }
 function mbCom_(p, pct) { return mbMp_(p, pct); } // сумісність зі старими викликами
-// 29.11.2026 (Дмитро: «щоб я не пішов у мінус»): ціна MagBaby на маркетплейсі не нижче закупка ÷ (1 − комісія майданчика),
-// тобто після комісії (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15 %) лишається щонайменше закупівельна ціна з кабінету.
+// 29.11.2026 (Дмитро: «щоб я не пішов у мінус», «не менше 50 грн»): ціна MagBaby на маркетплейсі не нижче (закупка + 50) ÷ (1 − комісія),
+// тобто після комісії (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15 %) лишається закупка з кабінету + щонайменше MB_MIN_PROFIT_ грн.
+const MB_MIN_PROFIT_ = 50;
 function mbFinal_(art, sitePrice, pct) {
   const p = mbMp_(mbPrice_(art, sitePrice), pct);
   const buy = MB_BUY_[String(art || '').trim()];
-  if (buy > 0 && pct < 100) { const floor = Math.ceil(buy / (1 - pct / 100)); if (p < floor) return floor; }
+  if (buy > 0 && pct < 100) { const floor = Math.ceil((buy + MB_MIN_PROFIT_) / (1 - pct / 100)); if (p < floor) return floor; }
   return p;
 }
 function mpPrice_(art, name, sitePrice, pct) {
