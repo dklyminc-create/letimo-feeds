@@ -1,0 +1,31 @@
+name: MagBaby — діагностика кабінету і фіду
+# 29.11.2026: лише читання. Перевіряє MB_FEED_URL, 15.xml і вхід у box.magbaby.ua (секрети MAGBABY_LOGIN / MAGBABY_PASSWORD).
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_diag/mb-diag.run']
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Діагностика
+        env:
+          MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
+          MAGBABY_LOGIN: ${{ secrets.MAGBABY_LOGIN }}
+          MAGBABY_PASSWORD: ${{ secrets.MAGBABY_PASSWORD }}
+        run: node builder/mb-diag.js
+      - name: Зберегти
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/mb-diag.txt
+          git commit -m "diag: magbaby $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
