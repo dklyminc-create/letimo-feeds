@@ -32,7 +32,7 @@ function takeCookies(res) {
 async function req(url, opt = {}, hops = 0) {
   const h = Object.assign({ 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', 'Accept-Language': 'uk,ru;q=0.8' }, opt.headers || {});
   if (Object.keys(jar).length) h.Cookie = cookieHdr();
-  const res = await fetch(url, { method: opt.method || 'GET', headers: h, body: opt.body, redirect: 'manual', signal: AbortSignal.timeout(120000) });
+  const res = await fetch(url, { method: opt.method || 'GET', headers: h, body: opt.body, redirect: 'manual', signal: AbortSignal.timeout(opt.timeout || 120000) });
   takeCookies(res);
   if (res.status >= 300 && res.status < 400 && res.headers.get('location') && hops < 8) {
     const next = new URL(res.headers.get('location'), url).href;
@@ -68,10 +68,38 @@ async function diagFeeds() {
   if (!FEED) log('  секрет MB_FEED_URL порожній');
   else {
     log('  адреса:', maskUrl(FEED));
-    try { const r = await req(FEED); log('  HTTP', r.status, r.type); feedStats('MB_FEED_URL', r.text()); } catch (e) { log('  помилка:', e.message); }
+    try { const t0 = Date.now(); const r = await req(FEED, { timeout: 600000 }); log('  час', Math.round((Date.now() - t0) / 1000) + ' с'); log('  HTTP', r.status, r.type); feedStats('MB_FEED_URL', r.text()); } catch (e) { log('  помилка:', e.message); }
   }
   log('\n=== 2) Публічний 15.xml (для Prom) ===');
   try { const r = await req(BASE + '/media/export/15.xml'); log('  HTTP', r.status, r.type); feedStats('15.xml', r.text()); } catch (e) { log('  помилка:', e.message); }
+}
+
+
+async function diagExports() {
+  log('\n=== 2б) Публічні вивантаження /media/export/N.xml ===');
+  for (let n = 1; n <= 40; n++) {
+    try {
+      const r = await req(BASE + '/media/export/' + n + '.xml', { timeout: 60000 });
+      if (r.status !== 200 || r.buf.length < 500) continue;
+      const t = r.text();
+      const items = t.split(/<item>|<offer\b/).length - 1;
+      const first = (t.match(/<item>[\s\S]*?<\/item>/) || t.match(/<offer\b[\s\S]*?<\/offer>/) || [''])[0];
+      const tags = {}; (first.match(/<([a-zA-Z_:]+)[\s>]/g) || []).forEach(x => { tags[x.slice(1, -1)] = 1; });
+      const params = {}; (t.slice(0, 400000).match(/<param name="([^"]+)"/g) || []).forEach(x => { params[x.slice(13, -1)] = 1; });
+      log('  ' + n + '.xml: ' + (r.buf.length / 1048576).toFixed(1) + ' МБ, товарів ' + items + ', теги: ' + Object.keys(tags).join(',') + '; param: ' + Object.keys(params).slice(0, 25).join(','));
+      if (/quantity|stock|остат|залиш|кільк|колич/i.test(Object.keys(tags).join(',') + Object.keys(params).join(','))) feedStats(n + '.xml', t);
+    } catch (e) {}
+  }
+}
+async function diagApiJs() {
+  log('\n=== 2в) /contents/shop/api/api.js ===');
+  try {
+    const r = await req(BASE + '/contents/shop/api/api.js');
+    const t = r.text(); log('  HTTP ' + r.status + ', ' + t.length + ' симв.');
+    const u = {}; (t.match(/["'`][^"'`\s]*(api|ajax|\/shop\/|basket|product|price|stock)[^"'`\s]*["'`]/gi) || []).forEach(x => { u[x.slice(1, -1)] = 1; });
+    log('  рядки з api/product/price/stock: ' + Object.keys(u).slice(0, 80).join(' , '));
+    log('  початок: ' + t.slice(0, 1500).replace(/\s+/g, ' '));
+  } catch (e) { log('  помилка ' + e.message); }
 }
 
 /* ---------- 3) кабінет ---------- */
@@ -130,16 +158,24 @@ async function diagCabinet() {
   f.inputs.forEach(i => {
     if (i.type === 'password' && !pSet) { body.set(i.name, PASS); pSet = true; }
     else if (!uSet && /(login|email|e-mail|mail|user|phone|tel|username)/i.test(i.name) && !/(remember|password)/i.test(i.name) && i.type !== 'checkbox' && i.type !== 'hidden') { body.set(i.name, LOGIN); uSet = true; }
-    else if (i.type === 'hidden' || (i.type === 'checkbox' && /remember/i.test(i.name))) body.set(i.name, i.value || '1');
+    else if (i.type === 'hidden' || (i.type === 'checkbox' && /remember/i.test(i.name)) || (i.type === 'submit' && /log|auth|enter|вход|ok/i.test(i.name))) body.set(i.name, i.value || '1');
   });
   if (!uSet) { const t = f.inputs.find(i => (i.type === 'text' || i.type === 'email' || i.type === 'tel')); if (t) { body.set(t.name, LOGIN); uSet = true; } }
   log('  вхід: поле логіна ' + (uSet ? 'знайдено' : 'НЕ знайдено') + ', поле пароля ' + (pSet ? 'знайдено' : 'НЕ знайдено'));
   const r = await req(f.action, { method: 'POST', body: body.toString(), headers: { 'Content-Type': 'application/x-www-form-urlencoded', Referer: page.url, Origin: BASE } });
   const ht = r.text();
-  const ok = !isLoginPage(ht) || /logout|вихід|выход|вийти|выйти/i.test(ht);
+  const ok = !/name=["']auth_password["']/i.test(ht);
   log('  POST → ' + r.status + ' ' + maskUrl(r.url) + ' «' + title(ht) + '» → ' + (ok ? 'ВХІД УСПІШНИЙ (схоже)' : 'вхід НЕ вдався'));
   if (!ok) { const err = (ht.match(/class=["'][^"']*(error|alert|danger|invalid)[^"']*["'][^>]*>([\s\S]{0,300}?)</i) || [])[2]; if (err) log('  повідомлення: ' + err.replace(/\s+/g, ' ').trim()); return; }
   log('  куки сесії: ' + Object.keys(jar).join(', '));
+
+  const vueH = ht;
+  const paths = {}; (vueH.match(/["'`](\/[a-z0-9_\-]+\/[a-z0-9_\-\/]*)["'`]/gi) || []).forEach(x => { const p = x.slice(1, -1); if (!/\.(js|css|png|jpg|svg|gif|woff2?)$/i.test(p)) paths[p] = 1; });
+  log('  шляхи в коді сторінки після входу: ' + Object.keys(paths).slice(0, 150).join(' '));
+  for (const p of ['/shop/', '/products/', '/client/', '/my/', '/orders/', '/order/', '/admin/shop/products/', '/admin/products/', '/products/list/', '/shop/catalog/', '/desktop/?tab=products', '/storage/', '/storage/balance/', '/price/', '/pricelist/', '/export/', '/api/v2/', '/onebox-id/']) {
+    try { const q = await req(BASE + p); const tq = q.text(); log('  GET ' + p + ' → ' + q.status + ' «' + title(tq) + '» ' + (tq.length / 1024).toFixed(0) + ' КБ' + (/auth_password/.test(tq) ? ' [форма входу]' : '') + ' ' + tq.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 300)); } catch (e) { log('  GET ' + p + ' помилка ' + e.message); }
+  }
+
 
   // карта кабінету: головна після входу + сторінки з ключовими словами
   const KEY = /(export|price|прайс|ціни|цены|stock|склад|залиш|остат|катал|catalog|product|товар|xml|csv|xls|yml|feed|фід|фид|api|download|завантаж|скачат|drop|дроп|order|замовл|кабінет|кабинет|account|profile)/i;
@@ -175,7 +211,10 @@ async function diagCabinet() {
 
 (async () => {
   log('Діагностика MagBaby ' + new Date().toISOString());
-  try { await diagFeeds(); } catch (e) { log('feeds: ' + e.stack); }
+  try { await diagApiJs(); } catch (e) {}
+  try { await diagExports(); } catch (e) {}
   try { await diagCabinet(); } catch (e) { log('cabinet: ' + e.stack); }
+  save();
+  try { await diagFeeds(); } catch (e) { log('feeds: ' + e.stack); }
   save();
 })();
