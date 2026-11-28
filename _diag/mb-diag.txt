@@ -1,10 +1,29 @@
-Діагностика MagBaby 2026-11-28T22:11:57.304Z
-=== 1) MB_FEED_URL ===
-  адреса: https://magbaby.com.ua/google_merchant_center.xml ?hash_tag=…&product_ids=&label_ids=&group_ids=&export_lang=uk
-  помилка: The operation was aborted due to timeout
+Діагностика MagBaby 2026-11-28T22:15:28.021Z
 
-=== 2) Публічний 15.xml (для Prom) ===
-  HTTP 200 text/xml; charset=utf-8
+=== 2в) /contents/shop/api/api.js ===
+  HTTP 200, 2518 симв.
+  рядки з api/product/price/stock: /api/product/search/ , /api/product/shop/add/ , /api/user/search/ , /api/user/add/
+  початок: function shop_product_search(query, categoryID, callback, params, $listID) { params = JSON.stringify(params); $j.ajax({ url: '/api/product/search/', type: 'POST', data: { query: query, categoryid: categoryID, productlistid: $listID, params: params }, dataType : "json", success: function (json) { if (json.status == 'success') { callback(json); } else { messagePush('Error result', 'error','showName'); } }, error: function () { messagePush('Error call API product search', 'error','showName'); } }); } function shop_product_add(parameters, callback) { $j.ajax({ url: '/api/product/shop/add/', type: 'POST', data: parameters, dataType : "json", success: function (json) { if (json.status == 'success') { callback(json.result); } else { messagePush(json.errors, 'error','showName'); } }, error: function () { messagePush('Error call API product add', 'error','showName'); } }); } function shop_user_search(query, callback, companyOnly) { $j.ajax({ url: '/api/user/search/', type: 'POST', data: { query: query, companyonly: companyOnly }, dataType : "json", su
+
+=== 2б) Публічні вивантаження /media/export/N.xml ===
+  2.xml: 3.1 МБ, товарів 2192, теги: offer,price,external_id,currencyId,categoryId,picture,delivery,name,description,barcode,param; param: Тип пелюшки,Стать,Матеріал виготовлення,Непромокаєма,Колір,Візерунки і принти,Кількість в наборі,Размер,Тип пеленки,Пол,Материал изготовления,Непромокаемая,Цвет,Узоры и принты,Количество в наборе,Материал,Тип ткани 1,Виды пеленок-коконов,Сезон,Состав,Состояние,Тип ткани,Вид утеплителя,Вид изделия,Склад
+  розмір 2.3 МБ; товарів (item/offer): 2192
+  теги першого товару: offer, price, external_id, currencyId, categoryId, picture, delivery, name, description, barcode, param
+  available= {"true":1303,"false":475}
+  <price>: 2190 шт; приклади: 565 | 565 | 565 | 565 | 565 | 565; >0: 2190, =0: 0
+  <vendorCode>: 1790 шт; приклади: 134361 | 134362 | 134363 | 134364 | 134365 | 134366; >0: 1790, =0: 0
+  <barcode>: 2192 шт; приклади: 4820000421423 | 4820000409469 | 4820000409476 | 4820000421430 | 4820000409681 | 4820000409698; >0: 2192, =0: 0
+  приклад товару (обрізано):
+<offer id="2911711854" available=""><price>565</price><external_id>2911711854</external_id><currencyId>UAH</currencyId><categoryId>4892173</categoryId><picture>https://box.magbaby.ua/media/shop//ff/74/ff74353ea9d1257fa69d688c569fac71.jpg</picture><delivery>true</delivery><name><![CDATA[Євро пелюшка на блискавці з шапочкою Honey, Вершкова]]></name><description>…</description><barcode>4820000421423</barcode><param name="Тип пелюшки">Пелюшка для сповивання</param><param name="Стать">Унісекс</param><param name="Матеріал виготовлення">Трикотаж</param><param name="Непромокаєма">Ні</param><param name="Колір">Різні кольори</param><param name="Візерунки і принти">Без візерунків і принтів</param><param name="Кількість в наборі">1</param><param name="Размер">Выберите размер</param></offer>
+  12.xml: 1.9 МБ, товарів 545, теги: offer,categoryId,stock_quantity,price,vendor,name,description,p,span,ul,li,currencyId,article,param,picture; param: Розмір,Матеріал,Вікові обмеження,Колір,Стать,Склад,Ідентифікатор розмірної сітки
+  розмір 1.5 МБ; товарів (item/offer): 545
+  теги першого товару: offer, categoryId, stock_quantity, price, vendor, name, description, p, span, ul, li, currencyId, article, param, picture
+  available= {"true":500,"false":45}
+  <stock_quantity>: 545 шт; приклади: 41 | 16 | 24 | 0 | 44 | 23; >0: 431, =0: 109
+  <price>: 545 шт; приклади: 565 | 565 | 565 | 565 | 565 | 565; >0: 545, =0: 0
+  приклад товару (обрізано):
+<offer id="40946" available="true"><categoryId>4646640</categoryId><stock_quantity>41</stock_quantity><price>565</price><vendor>MagBaby</vendor><name>Євро пелюшка на блискавці з шапочкою "Honey", Вершкова 0-3 міс. (4820000409469)</name><description>…</description><currencyId>UAH</currencyId><article>134361</article><param name="Розмір" paramid="58417" valueid="1142255">62</param><param name="Матеріал" paramid="58407" valueid="166327">Бавовна</param><param name="Вікові обмеження" paramid="151000" valueid="1416448, 1416456, 1416464, 1416472">Від народження, 1 місяць, 2 місяці, 3 місяці</param><param name="Колір" paramid="58422" valueid="3494059">Пудровий</param><picture>https://box.magbaby.ua/media/shop//ff/74/ff74353ea9d1257fa69d688c569fac71.jpg</picture></offer>
+  15.xml: 7.7 МБ, товарів 5821, теги: offer,price,external_id,vendorCode,currencyId,categoryId,picture,delivery,vendor,name,description,p,barcode,customart,param; param: Цвет,Количество в упаковке,Материал,Колір,Матеріал,Кількість в упаковці,Тип тканини,Кофта,Пол,Сезон,Состав,Состояние,Тип ткани,Штаны,Размер детской одежды,Фасон рукава,Склад,Стать,Стан,Штани,Размер,Тип ткани 1,Материал наперника/чехла,Наволочка,Наполнитель
   розмір 6.2 МБ; товарів (item/offer): 5821
   теги першого товару: offer, price, external_id, vendorCode, currencyId, categoryId, picture, delivery, vendor, name, description, p, barcode, customart, param
   available= {"true":4356,"false":1465}
@@ -13,6 +32,7 @@
   <barcode>: 5821 шт; приклади: 4821711033363 | 4821711033387 | 4821711033639 | 4820000351454 | 4821711081531 | 4821711302704; >0: 5821, =0: 0
   приклад товару (обрізано):
 <offer id="2396552913" available="true"><price>645</price><external_id>2396552913</external_id><vendorCode>103336</vendorCode><currencyId>UAH</currencyId><categoryId>568</categoryId><picture>https://box.magbaby.ua/media/shop//f3/db/f3dba4dbdbbb6d4bd62f08511c6f0e87.jpg</picture><delivery>true</delivery><vendor><![CDATA[MagBaby]]></vendor><name><![CDATA[Накидка для годування з сумочкою чохлом, Квіти на зеленому]]></name><description>…</description><barcode>4821711033363</barcode><customart>-magbaby-103336-</customart><param name="Цвет">Зелёный</param><param name="Количество в упаковке">1</param><param name="Материал">Хлопок</param><param name="Колір">Зелений</param><param name="Матеріал">Хлопок</param><param name="Кількість в упаковці">1</param><param name="Колір">Зелёный</param><param name="Тип тканини">Бавовна</param></offer>
+  17.xml: 0.0 МБ, товарів 0, теги: ; param: 
 
 === 3) Кабінет box.magbaby.ua ===
   секрети: MAGBABY_LOGIN є (12 симв., схоже на телефон), MAGBABY_PASSWORD є
@@ -29,13 +49,19 @@
   форма #1: POST https://box.magbaby.ua/desktop/ поля: login_or_email:text, remindcode:text, goremindpassword:submit
   ознаки платформи: vue
   вхід: поле логіна знайдено, поле пароля знайдено
-  POST → 200 https://box.magbaby.ua/desktop/ «OneBox» → ВХІД УСПІШНИЙ (схоже)
-  куки сесії: PHPSESSID, utilsauthtoken, packageloadermodekey
+  POST → 200 https://box.magbaby.ua/desktop/ «OneBox» → вхід НЕ вдався
+  повідомлення: Доступ запрещен!
+=== 1) MB_FEED_URL ===
+  адреса: https://magbaby.com.ua/google_merchant_center.xml ?hash_tag=…&product_ids=&label_ids=&group_ids=&export_lang=uk
+  помилка: terminated
 
-  --- https://box.magbaby.ua/desktop/ → 200 text/html; charset=utf-8 «OneBox» 111 КБ
-  форма #0: POST https://box.magbaby.ua/desktop/ поля: auth_login:text, auth_password:password, logok:submit
-  форма #1: POST https://box.magbaby.ua/desktop/ поля: login_or_email:text, remindcode:text, goremindpassword:submit
-  API/ajax у коді сторінки: /contents/shop/api/api.js?20261128071424
-
-  === усі посилання кабінету (1) ===
-  https://box.magbaby.ua/onebox-id/auth/start/ ?returnurl=/desktop/  — Войти через OneBox ID
+=== 2) Публічний 15.xml (для Prom) ===
+  HTTP 200 text/xml; charset=utf-8
+  розмір 6.2 МБ; товарів (item/offer): 5821
+  теги першого товару: offer, price, external_id, vendorCode, currencyId, categoryId, picture, delivery, vendor, name, description, p, barcode, customart, param
+  available= {"true":4356,"false":1465}
+  <price>: 5821 шт; приклади: 645 | 695 | 695 | 1890 | 345 | 190; >0: 5821, =0: 0
+  <vendorCode>: 5821 шт; приклади: 103336 | 103338 | 103363 | 101798 | 108153 | 130270; >0: 5821, =0: 0
+  <barcode>: 5821 шт; приклади: 4821711033363 | 4821711033387 | 4821711033639 | 4820000351454 | 4821711081531 | 4821711302704; >0: 5821, =0: 0
+  приклад товару (обрізано):
+<offer id="2396552913" available="true"><price>645</price><external_id>2396552913</external_id><vendorCode>103336</vendorCode><currencyId>UAH</currencyId><categoryId>568</categoryId><picture>https://box.magbaby.ua/media/shop//f3/db/f3dba4dbdbbb6d4bd62f08511c6f0e87.jpg</picture><delivery>true</delivery><vendor><![CDATA[MagBaby]]></vendor><name><![CDATA[Накидка для годування з сумочкою чохлом, Квіти на зеленому]]></name><description>…</description><barcode>4821711033363</barcode><customart>-magbaby-103336-</customart><param name="Цвет">Зелёный</param><param name="Количество в упаковке">1</param><param name="Материал">Хлопок</param><param name="Колір">Зелений</param><param name="Матеріал">Хлопок</param><param name="Кількість в упаковці">1</param><param name="Колір">Зелёный</param><param name="Тип тканини">Бавовна</param></offer>
