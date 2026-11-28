@@ -21,11 +21,11 @@ jobs:
           MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
           MAGBABY_LOGIN: ${{ secrets.MAGBABY_LOGIN }}
           MAGBABY_PASSWORD: ${{ secrets.MAGBABY_PASSWORD }}
-        run: node builder/mb-diag2.js
+        run: MB_DRY=1 MB_REUSE_MIN=0 node builder/mb-cabinet.js | tee _diag/mb-cabinet-dry.log
       - name: Зберегти
         run: |
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
-          git add _diag/mb-diag2.txt
+          git add _diag/mb-cabinet-dry.log _diag/mb-stock.json; [ -f _diag/mb-alert.txt ] && git add _diag/mb-alert.txt
           git commit -m "diag: magbaby $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')" || exit 0
           for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
