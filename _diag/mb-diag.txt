@@ -1,67 +1,399 @@
-Діагностика MagBaby 2026-11-28T22:15:28.021Z
-
-=== 2в) /contents/shop/api/api.js ===
-  HTTP 200, 2518 симв.
-  рядки з api/product/price/stock: /api/product/search/ , /api/product/shop/add/ , /api/user/search/ , /api/user/add/
-  початок: function shop_product_search(query, categoryID, callback, params, $listID) { params = JSON.stringify(params); $j.ajax({ url: '/api/product/search/', type: 'POST', data: { query: query, categoryid: categoryID, productlistid: $listID, params: params }, dataType : "json", success: function (json) { if (json.status == 'success') { callback(json); } else { messagePush('Error result', 'error','showName'); } }, error: function () { messagePush('Error call API product search', 'error','showName'); } }); } function shop_product_add(parameters, callback) { $j.ajax({ url: '/api/product/shop/add/', type: 'POST', data: parameters, dataType : "json", success: function (json) { if (json.status == 'success') { callback(json.result); } else { messagePush(json.errors, 'error','showName'); } }, error: function () { messagePush('Error call API product add', 'error','showName'); } }); } function shop_user_search(query, callback, companyOnly) { $j.ajax({ url: '/api/user/search/', type: 'POST', data: { query: query, companyonly: companyOnly }, dataType : "json", su
-
-=== 2б) Публічні вивантаження /media/export/N.xml ===
-  2.xml: 3.1 МБ, товарів 2192, теги: offer,price,external_id,currencyId,categoryId,picture,delivery,name,description,barcode,param; param: Тип пелюшки,Стать,Матеріал виготовлення,Непромокаєма,Колір,Візерунки і принти,Кількість в наборі,Размер,Тип пеленки,Пол,Материал изготовления,Непромокаемая,Цвет,Узоры и принты,Количество в наборе,Материал,Тип ткани 1,Виды пеленок-коконов,Сезон,Состав,Состояние,Тип ткани,Вид утеплителя,Вид изделия,Склад
-  розмір 2.3 МБ; товарів (item/offer): 2192
-  теги першого товару: offer, price, external_id, currencyId, categoryId, picture, delivery, name, description, barcode, param
-  available= {"true":1303,"false":475}
-  <price>: 2190 шт; приклади: 565 | 565 | 565 | 565 | 565 | 565; >0: 2190, =0: 0
-  <vendorCode>: 1790 шт; приклади: 134361 | 134362 | 134363 | 134364 | 134365 | 134366; >0: 1790, =0: 0
-  <barcode>: 2192 шт; приклади: 4820000421423 | 4820000409469 | 4820000409476 | 4820000421430 | 4820000409681 | 4820000409698; >0: 2192, =0: 0
-  приклад товару (обрізано):
-<offer id="2911711854" available=""><price>565</price><external_id>2911711854</external_id><currencyId>UAH</currencyId><categoryId>4892173</categoryId><picture>https://box.magbaby.ua/media/shop//ff/74/ff74353ea9d1257fa69d688c569fac71.jpg</picture><delivery>true</delivery><name><![CDATA[Євро пелюшка на блискавці з шапочкою Honey, Вершкова]]></name><description>…</description><barcode>4820000421423</barcode><param name="Тип пелюшки">Пелюшка для сповивання</param><param name="Стать">Унісекс</param><param name="Матеріал виготовлення">Трикотаж</param><param name="Непромокаєма">Ні</param><param name="Колір">Різні кольори</param><param name="Візерунки і принти">Без візерунків і принтів</param><param name="Кількість в наборі">1</param><param name="Размер">Выберите размер</param></offer>
-  12.xml: 1.9 МБ, товарів 545, теги: offer,categoryId,stock_quantity,price,vendor,name,description,p,span,ul,li,currencyId,article,param,picture; param: Розмір,Матеріал,Вікові обмеження,Колір,Стать,Склад,Ідентифікатор розмірної сітки
-  розмір 1.5 МБ; товарів (item/offer): 545
-  теги першого товару: offer, categoryId, stock_quantity, price, vendor, name, description, p, span, ul, li, currencyId, article, param, picture
-  available= {"true":500,"false":45}
-  <stock_quantity>: 545 шт; приклади: 41 | 16 | 24 | 0 | 44 | 23; >0: 431, =0: 109
-  <price>: 545 шт; приклади: 565 | 565 | 565 | 565 | 565 | 565; >0: 545, =0: 0
-  приклад товару (обрізано):
-<offer id="40946" available="true"><categoryId>4646640</categoryId><stock_quantity>41</stock_quantity><price>565</price><vendor>MagBaby</vendor><name>Євро пелюшка на блискавці з шапочкою "Honey", Вершкова 0-3 міс. (4820000409469)</name><description>…</description><currencyId>UAH</currencyId><article>134361</article><param name="Розмір" paramid="58417" valueid="1142255">62</param><param name="Матеріал" paramid="58407" valueid="166327">Бавовна</param><param name="Вікові обмеження" paramid="151000" valueid="1416448, 1416456, 1416464, 1416472">Від народження, 1 місяць, 2 місяці, 3 місяці</param><param name="Колір" paramid="58422" valueid="3494059">Пудровий</param><picture>https://box.magbaby.ua/media/shop//ff/74/ff74353ea9d1257fa69d688c569fac71.jpg</picture></offer>
-  15.xml: 7.7 МБ, товарів 5821, теги: offer,price,external_id,vendorCode,currencyId,categoryId,picture,delivery,vendor,name,description,p,barcode,customart,param; param: Цвет,Количество в упаковке,Материал,Колір,Матеріал,Кількість в упаковці,Тип тканини,Кофта,Пол,Сезон,Состав,Состояние,Тип ткани,Штаны,Размер детской одежды,Фасон рукава,Склад,Стать,Стан,Штани,Размер,Тип ткани 1,Материал наперника/чехла,Наволочка,Наполнитель
-  розмір 6.2 МБ; товарів (item/offer): 5821
-  теги першого товару: offer, price, external_id, vendorCode, currencyId, categoryId, picture, delivery, vendor, name, description, p, barcode, customart, param
-  available= {"true":4356,"false":1465}
-  <price>: 5821 шт; приклади: 645 | 695 | 695 | 1890 | 345 | 190; >0: 5821, =0: 0
-  <vendorCode>: 5821 шт; приклади: 103336 | 103338 | 103363 | 101798 | 108153 | 130270; >0: 5821, =0: 0
-  <barcode>: 5821 шт; приклади: 4821711033363 | 4821711033387 | 4821711033639 | 4820000351454 | 4821711081531 | 4821711302704; >0: 5821, =0: 0
-  приклад товару (обрізано):
-<offer id="2396552913" available="true"><price>645</price><external_id>2396552913</external_id><vendorCode>103336</vendorCode><currencyId>UAH</currencyId><categoryId>568</categoryId><picture>https://box.magbaby.ua/media/shop//f3/db/f3dba4dbdbbb6d4bd62f08511c6f0e87.jpg</picture><delivery>true</delivery><vendor><![CDATA[MagBaby]]></vendor><name><![CDATA[Накидка для годування з сумочкою чохлом, Квіти на зеленому]]></name><description>…</description><barcode>4821711033363</barcode><customart>-magbaby-103336-</customart><param name="Цвет">Зелёный</param><param name="Количество в упаковке">1</param><param name="Материал">Хлопок</param><param name="Колір">Зелений</param><param name="Матеріал">Хлопок</param><param name="Кількість в упаковці">1</param><param name="Колір">Зелёный</param><param name="Тип тканини">Бавовна</param></offer>
-  17.xml: 0.0 МБ, товарів 0, теги: ; param: 
+Діагностика MagBaby 2026-11-28T22:23:19.802Z
 
 === 3) Кабінет box.magbaby.ua ===
   секрети: MAGBABY_LOGIN є (12 симв., схоже на телефон), MAGBABY_PASSWORD є
-  GET / → 200 «OneBox» text/html; charset=utf-8 [є поле пароля]
-  GET /login → 404 «OneBox» text/html; charset=utf-8
-  GET /user/login → 404 «OneBox» text/html; charset=utf-8
-  GET /account/login → 404 «OneBox» text/html; charset=utf-8
-  GET /auth/login → 404 «OneBox» text/html; charset=utf-8
-  GET /customer/account/login → 404 «OneBox» text/html; charset=utf-8
-  GET /index.php?route=account/login → 403 «403 Forbidden» text/html; charset=utf-8
-  GET /cabinet → 404 «OneBox» text/html; charset=utf-8
-  GET /admin → 404 «OneBox» text/html; charset=utf-8
-  форма #0: POST https://box.magbaby.ua/desktop/ поля: auth_login:text, auth_password:password, logok:submit
-  форма #1: POST https://box.magbaby.ua/desktop/ поля: login_or_email:text, remindcode:text, goremindpassword:submit
+  GET /client/product/list/ → 200 «Авторизация» text/html; charset=utf-8 [є поле пароля]
+  GET /client/ → 200 «Авторизация» text/html; charset=utf-8 [є поле пароля]
+  GET /client/login/ → 200 «Авторизация» text/html; charset=utf-8 [є поле пароля]
+  GET /client/auth/ → 404 «OneBox» text/html; charset=utf-8
+  форма #0: POST https://box.magbaby.ua/client/product/list/ поля: login:text, password:password, ok:submit
+  форма #1: POST https://box.magbaby.ua/client/product/list/ поля: login_or_email:text, remindcode:text, remindpassword:submit
   ознаки платформи: vue
   вхід: поле логіна знайдено, поле пароля знайдено
-  POST → 200 https://box.magbaby.ua/desktop/ «OneBox» → вхід НЕ вдався
-  повідомлення: Доступ запрещен!
-=== 1) MB_FEED_URL ===
-  адреса: https://magbaby.com.ua/google_merchant_center.xml ?hash_tag=…&product_ids=&label_ids=&group_ids=&export_lang=uk
-  помилка: terminated
+  POST → 200 https://box.magbaby.ua/client/ «Кабинет клиента» → ВХІД УСПІШНИЙ (схоже)
+  куки сесії: PHPSESSID, utilsauthtoken, packageloadermodekey
+  шляхи в коді сторінки після входу: /client/ /client/mybonus/ /client/myorders/order/ /client/basket/ /client/product/list/ /client/login/ /client/setting/
+  GET /client/ → 200 «Кабинет клиента» 280 КБ Кабинет клиента [] +380668338155; +380935623456; +380977040222 magbabyopt@gmail.com Мой профиль Баланс Заказ Корзина 0 Продукты Выход Мои настройки Климович Валентина Миколаївна (дроп, https://letimo.com.ua/), Ваш профиль ФИО: ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/) Без кате
+  GET /client/product/ → 404 «OneBox» 82 КБ OneBox 404 Страница не найдена &lsaquo; Вернуться на Desktop [data-mobileapp="true"] .os-header { display: none !important; } [data-mobileapp="true"] > textarea { display: none; } /* set container full height in mobile app */ [data-mobileapp="true"] .page-overflow { height: 100% !important; } .with-
+  GET /client/product/list/?export=xls → 200 «Продукты» 516 КБ Продукты [] +380668338155; +380935623456; +380977040222 magbabyopt@gmail.com Мой профиль Баланс Заказ Корзина 0 Продукты Выход Мои настройки Кабинет клиента Продукты Продукты Фильтровать Посуд Аксесуари Для пустушок Прорізувачі Термометри для води Слинявчики Рукавиці Головні убори Демісезонні набори
+  GET /client/product/list/?export=csv → 200 «Продукты» 509 КБ Продукты [] +380668338155; +380935623456; +380977040222 magbabyopt@gmail.com Мой профиль Баланс Заказ Корзина 0 Продукты Выход Мои настройки Кабинет клиента Продукты Продукты Фильтровать Посуд Аксесуари Для пустушок Прорізувачі Термометри для води Слинявчики Рукавиці Головні убори Демісезонні набори
+  GET /client/product/export/ → 404 «OneBox» 82 КБ OneBox 404 Страница не найдена &lsaquo; Вернуться на Desktop [data-mobileapp="true"] .os-header { display: none !important; } [data-mobileapp="true"] > textarea { display: none; } /* set container full height in mobile app */ [data-mobileapp="true"] .page-overflow { height: 100% !important; } .with-
+  GET /client/price/ → 404 «OneBox» 82 КБ OneBox 404 Страница не найдена &lsaquo; Вернуться на Desktop [data-mobileapp="true"] .os-header { display: none !important; } [data-mobileapp="true"] > textarea { display: none; } /* set container full height in mobile app */ [data-mobileapp="true"] .page-overflow { height: 100% !important; } .with-
+  GET /client/storage/ → 404 «OneBox» 82 КБ OneBox 404 Страница не найдена &lsaquo; Вернуться на Desktop [data-mobileapp="true"] .os-header { display: none !important; } [data-mobileapp="true"] > textarea { display: none; } /* set container full height in mobile app */ [data-mobileapp="true"] .page-overflow { height: 100% !important; } .with-
+  GET /client/order/ → 404 «OneBox» 82 КБ OneBox 404 Страница не найдена &lsaquo; Вернуться на Desktop [data-mobileapp="true"] .os-header { display: none !important; } [data-mobileapp="true"] > textarea { display: none; } /* set container full height in mobile app */ [data-mobileapp="true"] .page-overflow { height: 100% !important; } .with-
 
-=== 2) Публічний 15.xml (для Prom) ===
-  HTTP 200 text/xml; charset=utf-8
-  розмір 6.2 МБ; товарів (item/offer): 5821
-  теги першого товару: offer, price, external_id, vendorCode, currencyId, categoryId, picture, delivery, vendor, name, description, p, barcode, customart, param
-  available= {"true":4356,"false":1465}
-  <price>: 5821 шт; приклади: 645 | 695 | 695 | 1890 | 345 | 190; >0: 5821, =0: 0
-  <vendorCode>: 5821 шт; приклади: 103336 | 103338 | 103363 | 101798 | 108153 | 130270; >0: 5821, =0: 0
-  <barcode>: 5821 шт; приклади: 4821711033363 | 4821711033387 | 4821711033639 | 4820000351454 | 4821711081531 | 4821711302704; >0: 5821, =0: 0
-  приклад товару (обрізано):
-<offer id="2396552913" available="true"><price>645</price><external_id>2396552913</external_id><vendorCode>103336</vendorCode><currencyId>UAH</currencyId><categoryId>568</categoryId><picture>https://box.magbaby.ua/media/shop//f3/db/f3dba4dbdbbb6d4bd62f08511c6f0e87.jpg</picture><delivery>true</delivery><vendor><![CDATA[MagBaby]]></vendor><name><![CDATA[Накидка для годування з сумочкою чохлом, Квіти на зеленому]]></name><description>…</description><barcode>4821711033363</barcode><customart>-magbaby-103336-</customart><param name="Цвет">Зелёный</param><param name="Количество в упаковке">1</param><param name="Материал">Хлопок</param><param name="Колір">Зелений</param><param name="Матеріал">Хлопок</param><param name="Кількість в упаковці">1</param><param name="Колір">Зелёный</param><param name="Тип тканини">Бавовна</param></offer>
+  --- https://box.magbaby.ua/client/ → 200 text/html; charset=utf-8 «Кабинет клиента» 297 КБ
+  таблиця #0 (6 рядків): ФИО: | ФОП Климович Валентина Миколаївна (дроп, ⏎ Без категории Бланс: | 0&nbsp;грн. ⏎ Телефон: | ***
+  форма #0: POST https://box.magbaby.ua/client/ поля: 80_custom_Instagram:text, 80_custom_Adresmagazina:textarea, 80_user_urls:textarea, ok:hidden
+  форма #1: POST https://box.magbaby.ua/client/ поля: 81_custom_DannieoFOPFIOINN:textarea, 81_custom_Pasport:textarea, ok:hidden
+
+  [list] текст сторінки (без скриптів, 4000 симв.): Продукты [] +380668338155; +380935623456; +380977040222 magbabyopt@gmail.com Мой профиль Баланс Заказ Корзина 0 Продукты Выход Мои настройки Кабинет клиента Продукты Продукты Фильтровать Посуд Аксесуари Для пустушок Прорізувачі Термометри для води Слинявчики Рукавиці Головні убори Демісезонні набори і шапки Для малюків Зимові головні убори Літні головні убори Пов'язки для дівчаток Дітям 1-6 років Базовий гардероб Кофти Гольфи Лонги Світшоти Худі Сорочки Шорти Штани та лосини Майки Трусики Верхній одяг Грязепруфи Напівкомбінезони Вітровки Жилетки Комбінезони Куртки Піжами Футболки Сукні Для мам Сумки в пологовий Для годування Муфти Рушники Халати Немовлятам 0-12 місяців Базовий одяг Дитячі костюми Костюми Боді Пісочники Чоловічки (сліпи) Трусики, блумери Утеплені чоловічки та ромпери Демісезонні комбінезони Зимові комбінезони Комплекти Конверти Пелюшки Пінетки Демі пінетки Зимові сапожки Літні пінетки Спальники, европелюшки Пелюшки на блискавці Пелюшки на липучках Утеплені чоловічки Хрестини та виписка Царапки Штани, повзуни Ромпера Текстиль Пледи Подушки Тренувальні трусики Шкарпетки та колготки Только в наличии Только не в наличии Все продукты Артикул Наименование Цена Наличие Количество Купить Комплект з крижмою "Olivia", Білий 2304 грн. 0 - + В корзину В корзине 700065 Комплект з крижмою "Olivia", Білий 74 (6-9 міс) 2304 грн. 0 - + В корзину В корзине 700064 Комплект з крижмою "Olivia", Білий 68 (3-6 міс) 2304 грн. 0 - + В корзину В корзине 700063 Комплект з крижмою "Olivia", Білий 62 (0-3 міс) 2304 грн. 0 - + В корзину В корзине 700062 Комплект з крижмою "Olivia", Білий 56 (0-1 міс) 2304 грн. 0 - + В корзину В корзине Комплект з крижмою "Eric", Молочний 1782 грн. 0 - + В корзину В корзине 700061 Комплект з крижмою "Eric", Молочний 74 (6-9 міс) 1782 грн. 0 - + В корзину В корзине 700060 Комплект з крижмою "Eric", Молочний 68 (3-6 міс) 1782 грн. 0 - + В корзину В корзине 700059 Комплект з крижмою "Eric", Молочний 62 (0-3 міс) 1782 грн. 0 - + В корзину В корзине 700058 Комплект з крижмою "Eric", Молочний 56 (0-1 міс) 1782 грн. 0 - + В корзину В корзине Зимовий комбінезон "Arlo", Графітовий 4256.95 грн. 0 - + В корзину В корзине Зимовий комбінезон "Arlo", Морський 4256.95 грн. 0 - + В корзину В корзине Зимовий комбінезон "Arlo", Рожевий 4256.95 грн. 0 - + В корзину В корзине Зимовий комбінезон "Arlo", Молочний 4256.95 грн. 0 - + В корзину В корзине 700073 Уцінка. Комбінезон "Nikola", Пудровий 74 (6-9 міс.) 1649.70 грн. 0 - + В корзину В корзине Уцінка. Пісочник "Mood", Milk 193.05 грн. 0 - + В корзину В корзине 700072 Уцінка. Пісочник "Mood", Milk 86 (12-18 міс.) 193.05 грн. 0 - + В корзину В корзине 700071 Уцінка. Пуховий комбінезон-конверт "Zuma", Рожевий 1477.80 грн. 0 - + В корзину В корзине Уцінка. Комбінезон "Nikola", Пудровий 1649.70 грн. 0 - + В корзину В корзине 700070 Уцінка. Комбінезон "Nikola", Пудровий 68 (3-6 міс.) 1649.70 грн. 0 - + В корзину В корзине Уцінка. Комбінезон "Nikola", Морський 1522.80 грн. 0 - + В корзину В корзине 700069 Уцінка. Комбінезон "Nikola", Морський 62 (0-3 міс.) 1522.80 грн. 0 - + В корзину В корзине Уцінка. Комбінезон "Marco", Графітовий 1566.60 грн. 0 - + В корзину В корзине 700068 Уцінка. Комбінезон "Marco", Графітовий 74 (6-9 міс.) 1566.60 грн. 0 - + В корзину В корзине Уцінка. Зимовий комбінезон "Amir", Темний таш 1776.60 грн. 0 - + В корзину В корзине 700067 Уцінка. Зимовий комбінезон "Amir", Темний таш 62 (0-3 міс.) 1776.60 грн. 0 - + В корзину В корзине Уцінка. Зимова куртка-парка "Remo", Молочна 3039.40 грн. 0 - + В корзину В корзине 700066 Уцінка. Зимова куртка-парка "Remo", Молочна 104 (3-4 роки) 3039.40 грн. 0 - + В корзину В корзине 700057 Уцінка. Тарілка-міска на присосці "Simply", коричнева 147 грн. 0 - + В корзину В корзине 700056 Уцінка. Тарілка секційна на присосці "Simply", Рожева 207.20 грн. 0 - + В корзину В корзине 700055 Уцінка. Тарілка-міска на присосці "Simply", Рожева 147 грн. 0 - + В корзину В корзине 700054 Уцінка. Стакан "Simply", Сірий 102.20 грн. 0 - + В кор
+  [list] скрипти: /_js/min/all_bundle.js?20261128071424 /_js/module/autocomplete/autocomplete.js?20261128071424 /_js/module/contact/contact.js?20261128071424 /_js/module/contact/contactForm.js?20261128071424 /_js/module/contact/contactPultStatus.js?20261128071424 /_js/module/editor/mce_editor.js?20261128071424 /_js/module/issue/calendar.js?20261128071424 /_js/module/issue/calendarIssue.js?20261128071424 /_js/module/issue/calendarIssueAdd.js?20261128071424 /_js/module/issue/issue.js?20261128071424 /_js/module/issue/issueAdd.js?20261128071424 /_js/module/issue/issueAddWithForm.js?20261128071424 /_js/module/issue/issueForm.js?20261128071424 /_js/module/issue/orderProductList.js?20261128071424 /_js/module/issue/universalBlock/universalBlock.js?20261128071424 /_js/module/popup.js?20261128071424 /_js/module/utils.js?20261128071424 /_js/module/init.js?20261128071424 /apps/report/_js/old_script.js?20261128071424 /_js/photoswipe/photoswipe.umd.min.js?20261128071424 /_js/photoswipe/photoswipe-lightbox.umd.min.js?20261128071424 /_js/photoswipe/photoSwipeInit.js?20261128071424 /apps/box-client/contents/admin/client_page/client_page_tpl.js?20261128071424 /apps/box-client/contents/admin/boxclient/block-boxclient/box_client_block_product_list.js?20261128071424 /contents/shop/admin/settings/selectwindow/selectwindow.js?20261128071424 /apps/box-client/contents/admin/boxclient/lib/slick/slick.min.js?20261128071424 /_js/scrollbar/jquery.scrollbar.min.js?20261128071424 /apps/box-client/contents/admin/boxclient/client_page/box_client_page_tpl.js?20261128071424 /_js/jquery.ui.touch-punch.min.js?20261128071424 /_js/select2/select2.min.js?20261128071424 /_js/jquery.uniform.min.js?20261128071424 /_js/jquery.ui.timepicker.addon.js?20261128071424 /_js/jquery.textcomplete.js?20261128071424 /_js/jquery.autosize.js?20261128071424
+  [list] інлайн-скрипти: <script type="text/javascript"> var translate = {}; translate['translate_profile_error_mail'] = 'некорректный адрес электронной почты'; translate['translate_profile_error_mail_exists'] = 'Такой адрес электронной почты уже существует'; translate['translate_already_registered_phone'] = 'Такой номер телефона уже зарегистрирован'; translate['translate_expand_product_name'] = 'Свернуть/развернуть названия продуктов'; translate['translate_sohraneno'] = 'Сохранено'; translate['translate_obyazatelnoe_pole'] = 'Обязательное поле'; translate['translate_yes'] = 'Да'; translate['translate_no'] = 'Нет'; translate['translate_zagruzka'] = 'загрузка'; translate['translate_oshibka'] = 'Ошибка'; translate['translate_upload'] = 'Загрузить'; translate['translate_company'] = 'Компания'; translate['translate_uspekh'] = 'Успех'; translate['translate_izmeneniya_sohraneni'] = 'Изменения сохранены'; translate['translate_box_message_error'] = 'Произошла ошибка'; translate['translate_soedenenie_s_serverom_poteryano'] = 'Соединение с сервером потеряно'; translate['translate_export_to'] = 'Экспорт в'; translate['translate_exchange_all_column'] = 'все колонки'; translate['translate_change_column'] = 'видимые колонки'; translate['translate_vi_tochno_khotite_udalit'] = 'Вы точно хотите удалить'; translate['translate_consfirm_close_add_form'] = 'Вы уже начали заполнять форму, вы уверены что хотите закрыть окно?'; translate['translate_reset'] = 'Сбросить'; translate['translate_globals_search'] = 'Глобальный поиск'; translate['translate_skopirovat_v_bufer_obmena'] = 'Скопировать в буфер обмена'; translate['translate_empty_notifications'] = 'Нет уведомлений'; translate['translate_edit'] = 'Редактировать'; translate['translate_otvestvenniy'] = 'Ответственный'; translate['translate_soobshchenie_udaleno'] = 'Сообщение удалено'; translate['translate_vu_uvereny_4to_hotite_sms_clienty'] = 'Вы уверены, что хотите отправить sms клиенту?'; translate['translate_vu_uvereny_4to_hotite_email_clienty'] = 'Вы уверены, что хотите отправить email клиенту?'; translate['translate_vozmozhno_izmeneniya_ne_sohranitsia'] = 'Возможно, внесенные изменения не сохраняться.'; translate['translate_vi_uverenu_comment_message'] = 'Вы уверены что хотите отправить комментарий клиенту? Отменить операцию будет невозможно.'; translate['translate_vi_uverenu__4to_hotite_udalit_fayl'] = 'Вы уверены, что хотите удалить прикрепленный файл?'; translate['translate_vi_dejstvitelno_hotite_udalit_soobszenie'] = 'Вы действительно хотите удалить сообщение?'; translate['translate_time'] = 'Время'; translate['translate_chas'] = 'Час'; translate['translate_minuta'] = 'Минута'; translate['translate_segodnya'] = 'Сегодня'; translate['translate_sekunda'] = 'Секунда'; translate['translate_close'] = 'Закрыть'; translate['translate_primenit'] = 'Применить'; translate['translate_cancel'] = 'Отмена'; translate['translate_from'] = 'От'; translate['translate_to'] = 'до'; translate['translate_sunday_short'] = 'Вс'; translate['translate_monday_short'] = 'Пн'; translate['translate_tuesday_short'] = 'Вт'; translate['translate_wednesday_short'] = 'Ср'; translate['translate_thursday_short'] = 'Чт'; translate['translate_friday_short'] = 'Пт'; translate['translate_saturday_short'] = 'Сб'; translate['translate_yanvar'] = 'Январь'; translate['translate_fevral'] = 'Февраль'; translate['translate_mart'] = 'Март'; translate['translate_aprel'] = 'Апрель'; translate['translate_may'] = 'Май'; translate['translate_iyuny'] = 'Июнь'; translate['translate_iyuly'] = 'Июль'; translate['translate_avgust'] = 'Август'; translate['translate_sentyabr'] = 'Сентябрь'; translate['translate_oktyabr'] = 'Октябрь'; translate['translate_noyabr'] = 'Ноябрь'; translate['translate_dekabr'] = 'Декабрь'; translate['translate_week_label'] = 'Нед'; translate['translate_post'] = 'Должность'; translate['translate_min'] = 'мин'; translate['translate_chas_min'] = 'час'; translate['translate_add_issue'] = 'Добавить задачу'; translate['translate_500_error'] = 'Произошла непредвиденная ошибка с кодом 500'; translate['translate_protsess_konfidentsialnaya_i_dostupna_tolko_avtoru_i_nablyudatelyam'] = 'Процесс конфиденциальный и доступен только автору и наблюдателям'; translate['translate_nelzya_delat_odinakoviy_docherniy_protsess_dlya_dvukh_roditelskikh'] = 'Нельзя делать одинаковый дочерний процесс для двух родительских'; translate['translate_etap_opredelen_kak_startoviy_po_umolchaniyu_dlya_etogo_protsessa'] = 'Этап определен как стартовый по умолчанию для этого процесса'; translate['translate_vi_tochno_khotite_zamenit_deystviya_tekushchego_etapa_polnostyu'] = 'Вы точно хотите заменить действия текущего этапа полностью'; translate['translate_promo_strakhovikh_mogut_rabotat_tolko_s_produktami_cheka'] = 'Промо страховых могут работать только с продуктами чека'; translate['translate_vi_tochno_hotite_zamenit_tekushchiy_interfeys_polnostyu'] = 'Вы точно хотите заменить текущий интерфейс полностью'; translate['translate_vi_uvereni_chto_khotite_udalit_vibrann
+
+  --- https://box.magbaby.ua/client/product/list/ → 200 text/html; charset=utf-8 «Продукты» 528 КБ
+  таблиця #0 (51 рядків): Артикул |  | Наименование | Цена | Наличие | Количество | Купить ⏎  |  | Комплект з крижмою "Olivia", Білий | 2304 грн. | 0 | - + | В корзину В корзине ⏎ 700065 |  | Комплект з крижмою "Olivia", Білий 74 (6 | 2304 грн. | 0 | - + | В корзину В корзине
+  форма #0: GET https://box.magbaby.ua/client/product/list/ поля: filtercategoryid[]:select, filternameproduct:text, articul:text, avail:radio, avail:radio, avail:radio, currency:hidden
+  API/ajax у коді сторінки: /ajax/get/client-products/getfilters/ajax/, /admin/client/products/json/autocomplite/ajax/, /ajax/client-basket/, /ajax/update/product/unit/
+
+  --- https://box.magbaby.ua/client/mybonus/ → 200 text/html; charset=utf-8 «Мои бонусы» 280 КБ
+  таблиця #0 (13 рядків): 23.11.2026, понедельник, 12:37 | 68.00 | 338921 | оплата 16/11 ⏎ 17.11.2026, 10:57 | -7.00 | 338921 | Оплата за заказ ⏎ 17.11.2026, 10:57 | -68.00 | 338921 | Оплата за заказ
+  форма #0: GET https://box.magbaby.ua/client/mybonus/ поля: bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+
+  --- https://box.magbaby.ua/client/myorders/order/ → 200 text/html; charset=utf-8 «Заказ» 332 КБ
+  таблиця #0 (19 рядків): Дата создания | # | Фио получателя | Итого | Накладная доставки | Комментарий к отправке | Статус ⏎ 2026-11-28 22:58:59 | 346097 | ФОП Климович Валентина Миколаївна (дроп, | 393.00 грн. |  |  | Новый (ЛК) ⏎ 2026-11-24 14:33:47 | 342894 | Климович Валентина | 19,018.80 грн. | 20451598305606 | вложи брелок, страхуем на минималку | Провести оплату
+  форма #0: GET https://box.magbaby.ua/client/myorders/order/ поля: filterorderidall:hidden, filtername:text, filternumber:text, filterdatefrom:text, filterdateto:text, filtercustomorderfiopoluchatelya_78:text, filterhideclose:checkbox
+  форма #1: POST https://box.magbaby.ua/client/myorders/order/ поля: orderchangeids:hidden, statuschangeid:hidden, cabinetclientrefname:hidden, orderstatuschange:submit
+  форма #2: POST https://box.magbaby.ua/client/myorders/order/ поля: 
+  API/ajax у коді сторінки: /ajax/get/client-orders-nextstatus/, /customobject/field/get/values/ajax/
+
+  --- https://box.magbaby.ua/client/basket/ → 200 text/html; charset=utf-8 «Моя корзина» 312 КБ
+  форма #0: POST https://box.magbaby.ua/client/basket/ поля: file:file, load:submit
+  API/ajax у коді сторінки: /admin/shop/users/ajax/info/, /ajax/client/basket/delivery/, /shop/novapostha/get/offices/ajax/, /ajax/client/basket/, /ajax/update/product/unit/, /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /customobject/field/get/values/ajax/
+
+  --- https://box.magbaby.ua/client/setting/ → 200 text/html; charset=utf-8 «Мои настройки» 276 КБ
+  форма #0: POST https://box.magbaby.ua/client/setting/ поля: email:text, oldpassword:password, password:password, phone:text, bdate:text, urls:textarea, custom_Instagram:text, custom_Adresmagazina:textarea, custom_Sayt:text, custom_DannieoFOPFIOINN:textarea, custom_Pasport:textarea, custom_Fayli:file, custom_Postoyanniyadres:text, zakon:checkbox, ok:submit
+
+  --- https://box.magbaby.ua/client/myorders/order/ ?dateclosed=0000-00-00 00:00:00 → 200 text/html; charset=utf-8 «Заказ» 332 КБ
+  таблиця #0 (19 рядків): Дата создания | # | Фио получателя | Итого | Накладная доставки | Комментарий к отправке | Статус ⏎ 2026-11-28 22:58:59 | 346097 | ФОП Климович Валентина Миколаївна (дроп, | 393.00 грн. |  |  | Новый (ЛК) ⏎ 2026-11-24 14:33:47 | 342894 | Климович Валентина | 19,018.80 грн. | 20451598305606 | вложи брелок, страхуем на минималку | Провести оплату
+  форма #0: GET https://box.magbaby.ua/client/myorders/order/ ?dateclosed=0000-00-00 00:00:00 поля: filterorderidall:hidden, filtername:text, filternumber:text, filterdatefrom:text, filterdateto:text, filtercustomorderfiopoluchatelya_78:text, filterhideclose:checkbox
+  форма #1: POST https://box.magbaby.ua/client/myorders/order/ ?dateclosed=0000-00-00 00:00:00 поля: orderchangeids:hidden, statuschangeid:hidden, cabinetclientrefname:hidden, orderstatuschange:submit
+  форма #2: POST https://box.magbaby.ua/client/myorders/order/ ?dateclosed=0000-00-00 00:00:00 поля: 
+  API/ajax у коді сторінки: /ajax/get/client-orders-nextstatus/, /customobject/field/get/values/ajax/
+
+  --- https://box.magbaby.ua/client/product/list/ ?page=0 → 200 text/html; charset=utf-8 «Продукты» 528 КБ
+  таблиця #0 (51 рядків): Артикул |  | Наименование | Цена | Наличие | Количество | Купить ⏎  |  | Комплект з крижмою "Olivia", Білий | 2304 грн. | 0 | - + | В корзину В корзине ⏎ 700065 |  | Комплект з крижмою "Olivia", Білий 74 (6 | 2304 грн. | 0 | - + | В корзину В корзине
+  форма #0: GET https://box.magbaby.ua/client/product/list/ ?page=0 поля: filtercategoryid[]:select, filternameproduct:text, articul:text, avail:radio, avail:radio, avail:radio, currency:hidden
+  API/ajax у коді сторінки: /ajax/get/client-products/getfilters/ajax/, /admin/client/products/json/autocomplite/ajax/, /ajax/client-basket/, /ajax/update/product/unit/
+
+  --- https://box.magbaby.ua/client/product/list/ ?page=1 → 200 text/html; charset=utf-8 «Продукты» 531 КБ
+  таблиця #0 (51 рядків): Артикул |  | Наименование | Цена | Наличие | Количество | Купить ⏎  |  | Колготки "Base", Ягідні | 183 грн. | 0 | - + | В корзину В корзине ⏎  |  | Зимовий напівкомбінезон "Neri", Сірий | 1713 грн. | 0 | - + | В корзину В корзине
+  форма #0: GET https://box.magbaby.ua/client/product/list/ ?page=1 поля: filtercategoryid[]:select, filternameproduct:text, articul:text, avail:radio, avail:radio, avail:radio, currency:hidden
+  API/ajax у коді сторінки: /ajax/get/client-products/getfilters/ajax/, /admin/client/products/json/autocomplite/ajax/, /ajax/client-basket/, /ajax/update/product/unit/
+
+  --- https://box.magbaby.ua/client/product/list/ ?page=2 → 200 text/html; charset=utf-8 «Продукты» 534 КБ
+  таблиця #0 (51 рядків): Артикул |  | Наименование | Цена | Наличие | Количество | Купить ⏎  |  | Шкарпетки "Base", Молочні | 146 грн. | 0 | - + | В корзину В корзине ⏎ 134364 |  | Євро пелюшка на блискавці з шапочкою "Ho | 359.55 грн. | 0 | - + | В корзину В корзине
+  форма #0: GET https://box.magbaby.ua/client/product/list/ ?page=2 поля: filtercategoryid[]:select, filternameproduct:text, articul:text, avail:radio, avail:radio, avail:radio, currency:hidden
+  API/ajax у коді сторінки: /ajax/get/client-products/getfilters/ajax/, /admin/client/products/json/autocomplite/ajax/, /ajax/client-basket/, /ajax/update/product/unit/
+
+  --- https://box.magbaby.ua/client/product/list/ ?page=3 → 200 text/html; charset=utf-8 «Продукты» 531 КБ
+  таблиця #0 (51 рядків): Артикул |  | Наименование | Цена | Наличие | Количество | Купить ⏎  |  | Льняна панама "Classik", Коричневый | 221 грн. | 0 | - + | В корзину В корзине ⏎ 112606 |  | Штани на флісі "Brave", Чорні 104 (3-4 р | 218.40 грн. | 0 | - + | В корзину В корзине
+  форма #0: GET https://box.magbaby.ua/client/product/list/ ?page=3 поля: filtercategoryid[]:select, filternameproduct:text, articul:text, avail:radio, avail:radio, avail:radio, currency:hidden
+  API/ajax у коді сторінки: /ajax/get/client-products/getfilters/ajax/, /admin/client/products/json/autocomplite/ajax/, /ajax/client-basket/, /ajax/update/product/unit/
+
+  --- https://box.magbaby.ua/client/product/list/ ?page=4 → 200 text/html; charset=utf-8 «Продукты» 533 КБ
+  таблиця #0 (51 рядків): Артикул |  | Наименование | Цена | Наличие | Количество | Купить ⏎  |  | Майка "Averi", Біла | 183 грн. | 0 | - + | В корзину В корзине ⏎  |  | Велосипедки "Nora", Пильна троянда | 221 грн. | 0 | - + | В корзину В корзине
+  форма #0: GET https://box.magbaby.ua/client/product/list/ ?page=4 поля: filtercategoryid[]:select, filternameproduct:text, articul:text, avail:radio, avail:radio, avail:radio, currency:hidden
+  API/ajax у коді сторінки: /ajax/get/client-products/getfilters/ajax/, /admin/client/products/json/autocomplite/ajax/, /media/thumb/0d/2a/0d2aafe6bd229e09feed928177ab5a38.ipthumb100xprop.jpg, /ajax/client-basket/, /ajax/update/product/unit/
+
+  --- https://box.magbaby.ua/client/order/338921/ → 200 text/html; charset=utf-8 «Заказ #338921 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 399 КБ
+  таблиця #0 (4 рядків): 23.11.2026, понедельник, 12:37 | 68.00 | 338921 | оплата 16/11 ⏎ 17.11.2026, 10:57 | -7.00 | 338921 | Оплата за заказ ⏎ 17.11.2026, 10:57 | -68.00 | 338921 | Оплата за заказ
+  таблиця #1 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 40756 |  | Рукавиці "Mitten", Чорні 6-12 міс. | 134280 | 513.00 | 1.000 | 513.00 ⏎ Итого: | 513.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/338921/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/49c0d7cc15f459c441384951a562bd95.pdf/64eb481766ea794ceadf1148b241ab7b/, /admin/shop/file/download-public/bf5074c53559eaf9ddc9393e0c0d5181.pdf/26eeb420bac719de8c444ce699741e4c/
+
+  --- https://box.magbaby.ua/client/order/330684/ → 200 text/html; charset=utf-8 «Заказ #330684 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 398 КБ
+  таблиця #0 (1 рядків): 11.11.2026, 11:36 | 438.00 | 330684 | 103020 1 шт. - 438.00 грн.
+  таблиця #1 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 32438 |  | В'язана шапка на трикотажі "Neo", Бежева | 103020 | 438.00 | 1.000 | 438.00 ⏎ Итого: | 438.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/330684/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/974743b8eabb19cca495c921acfc146b.pdf/ac27e660671a183a381a03a7af2d4f2c/, /admin/shop/file/download-public/680ff537a2ad777d68480e42fcd912fb.pdf/e0ea6bff83f31397f8ebf52f99f2ec52/
+
+  --- https://box.magbaby.ua/client/order/330983/ → 200 text/html; charset=utf-8 «Заказ #330983 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 399 КБ
+  таблиця #0 (1 рядків): 04.11.2026, 22:01 | 7.00 | 330983 | оплата за заказ
+  таблиця #1 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 37902 |  | В'язана шапка "Piptic", Сірий меланж 46- | 132385 | 431.00 | 1.000 | 431.00 ⏎ Итого: | 431.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/330983/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/a81295d4bafe4a6613e9e22b4f9e4365.pdf/94c20afa7a715dc92f2b8b0bcef8dbf7/, /admin/shop/file/download-public/1f14d393f0368523e2430ceced3fe865.pdf/bcd9b682556dd04c80c4a2fcde741448/
+
+  --- https://box.magbaby.ua/client/order/331656/ → 200 text/html; charset=utf-8 «Заказ #331656 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 404 КБ
+  таблиця #0 (3 рядків): 04.11.2026, 21:35 | 116.00 | 331656 | Оплата заказа ⏎ 04.11.2026, 21:35 | -7.00 | 331656 | Оплата за заказ ⏎ 04.11.2026, 21:35 | -109.00 | 331656 | Оплата за заказ
+  таблиця #1 (6 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 33721 |  | Набір шапочка з пінетками "Gretel", Моло | 110611 | 68.00 | 1.000 | 68.00 ⏎ 40000 |  | Царапки "Trudy", Світло-молочні | 133579 | 48.00 | 1.000 | 48.00
+  форма #0: POST https://box.magbaby.ua/client/order/331656/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/c4e1adc1ba0c1e1ab419343ec28ee779.png/f4900bcc9ce83ffad26764c86059f9b6/, /admin/shop/file/download-public/f0791de7011641d1bd36b605cfce369a.pdf/1dcaf8be9495a1d86f5738794e615d0f/
+
+  --- https://box.magbaby.ua/client/order/323292/ → 200 text/html; charset=utf-8 «Заказ #323292 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 395 КБ
+  таблиця #0 (1 рядків): 31.10.2026, 21:29 | -183.00 | 323292 | оплата за заказ
+  таблиця #1 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 33358 |  | Флісові рукавички "Diego", Коричневі 3 | 101350 | 183.00 | 1.000 | 183.00 ⏎ Итого: | 183.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/323292/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/325067/ → 200 text/html; charset=utf-8 «Заказ #325067 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 398 КБ
+  таблиця #0 (2 рядків): 27.10.2026, 10:56 | 183.00 | 325067 | 133428 1 шт. - 183.00 грн. ⏎ 26.10.2026, 15:05 | -183.00 | 325067 | оплата за заказ
+  таблиця #1 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 39856 |  | Майка "Averi", Чорна 110 (4-5 роки) | 133428 | 183.00 | 1.000 | 183.00 ⏎ Итого: | 183.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/325067/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /novaposhta/search/address/ajax/, /ukrposhta/search/address/ajax/, /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/326671/ → 200 text/html; charset=utf-8 «Заказ #326671 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 395 КБ
+  таблиця #0 (1 рядків): 26.10.2026, 14:56 | 183.00 | 326671 | оплата за заказ
+  таблиця #1 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 33368 |  | Флісові рукавички "Diego", Слонова кістк | 101360 | 183.00 | 1.000 | 183.00 ⏎ Итого: | 183.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/326671/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/346097/ → 200 text/html; charset=utf-8 «Заказ #346097 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 398 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 35182 |  | Шапка "Pooh", Графітова 38-42 (0-6 міс.) | 104404 | 393.00 | 1.000 | 393.00 ⏎ Итого: | 393.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/346097/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /novaposhta/search/address/ajax/, /ukrposhta/search/address/ajax/, /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/11f79c575434cfc5da95a768be52146b.pdf/92cead5c7e20dc04b7b85e25d1ecce7b/
+
+  --- https://box.magbaby.ua/client/order/342894/ → 200 text/html; charset=utf-8 «Заказ #342894 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 430 КБ
+  таблиця #0 (14 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 36058 |  | Зимовий комбінезон "Oliver", Сакура 104  | 105054 | 1,812.00 | 1.000 | 1812.00 ⏎ 36059 |  | Зимовий комбінезон "Oliver", Сакура 110  | 105055 | 1,812.00 | 1.000 | 1812.00
+  форма #0: POST https://box.magbaby.ua/client/order/342894/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /novaposhta/search/address/ajax/, /ukrposhta/search/address/ajax/, /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/331279/ → 200 text/html; charset=utf-8 «Заказ #331279 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 397 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 40904 |  | Велюрові лосини на флісі "Louise", Бежев | 134325 | 435.00 | 1.000 | 435.00 ⏎ Итого: | 435.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/331279/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/41cbf98e225fb5bc11a250c1c83e869b.png/d24d8f067a2e7b48570e16aeda25135c/, /admin/shop/file/download-public/ec7f1364247501c83f04bfec7f1cf88a.pdf/24d54a079e025efcb3bae7ecee92ff0f/
+
+  --- https://box.magbaby.ua/client/order/330797/ → 200 text/html; charset=utf-8 «Заказ #330797 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 394 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 35975 |  | Євро пелюшка на липучках з шапочкою "Pur | 100342 | 408.00 | 1.000 | 408.00 ⏎ Итого: | 408.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/330797/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/329018/ → 200 text/html; charset=utf-8 «Заказ #329018 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 400 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 33378 |  | Флісові рукавички "Diego", Сірі 2 | 101370 | 183.00 | 1.000 | 183.00 ⏎ Итого: | 183.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/329018/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/, /admin/shop/file/download-public/556dab17f916e6b168f0523186120d78.png/8e6205c1e3c9b05c63fd9f8e42ccc410/, /admin/shop/file/download-public/99365929b0264787eac070ddc8cf9a78.pdf/ba5b3c388d73d8dfadbf5c9c9d09be82/, /admin/shop/file/download-public/2e7f70970b670d42d08020c70fc92685.pdf/090be63182ed6773683764da39a59bda/
+
+  --- https://box.magbaby.ua/client/order/326442/ → 200 text/html; charset=utf-8 «Заказ #326442 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 394 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 34085 |  | Шапка "Аляска", Молочна 38-42 (0-6 міс.) | 122160 | 275.00 | 1.000 | 275.00 ⏎ Итого: | 275.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/326442/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/325835/ → 200 text/html; charset=utf-8 «Заказ #325835 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 394 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 41913 |  | Комбінезон дощовик "Stormy", жовтий 92 ( | 134987 | 1,038.00 | 1.000 | 1038.00 ⏎ Итого: | 1,038.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/325835/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/325419/ → 200 text/html; charset=utf-8 «Заказ #325419 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 394 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 39856 |  | Майка "Averi", Чорна 110 (4-5 роки) | 133428 | 183.00 | 1.000 | 183.00 ⏎ Итого: | 183.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/325419/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/323442/ → 200 text/html; charset=utf-8 «Заказ #323442 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 394 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 33721 |  | Набір шапочка з пінетками "Gretel", Моло | 110611 | 68.00 | 1.000 | 68.00 ⏎ Итого: | 68.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/323442/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/320958/ → 200 text/html; charset=utf-8 «Заказ #320958 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 394 КБ
+  таблиця #0 (5 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 33368 |  | Флісові рукавички "Diego", Слонова кістк | 101360 | 183.00 | 1.000 | 183.00 ⏎ Итого: | 183.00 грн.
+  форма #0: POST https://box.magbaby.ua/client/order/320958/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  --- https://box.magbaby.ua/client/order/316302/ → 200 text/html; charset=utf-8 «Заказ #316302 - ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.ua/)» 397 КБ
+  таблиця #0 (6 рядків): код | Изображение | Наименование | Артикул | Цена продажи | Количество | Стоимость ⏎ 24542 |  | Флісовий чоловічок "Bear", Сірий меланж  | 120629 | 667.00 | 1.000 | 667.00 ⏎ 37122 |  | Флісовий чоловічок "James", Сакура 74 (6 | 112477 | 633.00 | 1.000 | 633.00
+  форма #0: POST https://box.magbaby.ua/client/order/316302/ поля: order_clientname:text, order_clientphone:text, order_clientaddress:text, customorder_summaTTN:text, order_deliveryid:select, order_paymentid:select, order_deliverynote:text, order_comments:textarea, ok:hidden, customorder_tekst48:text, ok:hidden, order_cdate:text, order_statusid:select, order_managerid:select, order_balance:text, ok:hidden, bonusecategory:select, bonusdirection:select, bonusedatefrom:text, bonusedateto:text, comment:text
+  API/ajax у коді сторінки: /admin/issue/searchajax/select2/, /admin/shop/users/ajax/autocomplete/select2/, /admin/products/json/autocomtlite/ajax/, /admin/issue/searchajax/multi-issue/select2/, /customobject/field/get/values/ajax/, /admin/block/order/product/search/ajax/, /ajax/order/product/add/, /admin/block/order/product/update/ajax/, /ajax/order/product/delete/
+
+  === усі посилання кабінету (213) ===
+  https://box.magbaby.ua/client/  — 
+  https://box.magbaby.ua/client/mybonus/  — Баланс
+  https://box.magbaby.ua/client/myorders/order/  — Заказ
+  https://box.magbaby.ua/client/basket/  — Корзина 0
+  https://box.magbaby.ua/client/product/list/  — Продукты
+  https://box.magbaby.ua/client/setting/  — Мои настройки
+  https://box.magbaby.ua/client/myorders/order/ ?dateclosed=0000-00-00 00:00:00  — Заказ: 2
+  https://box.magbaby.ua/media/shop/8a/f4/8af4125beefac40179307cfaf65ece42.jpg  — 
+  https://box.magbaby.ua/media/shop/34/46/3446070c9a40e58138ed79f1973299e0.jpg  — 
+  https://box.magbaby.ua/media/shop/68/8f/688f4b2c5cee760510451d55fee3ddaa.jpg  — 
+  https://box.magbaby.ua/media/shop/08/ab/08ab83cb78a1f94458d43c133a496b93.jpg  — 
+  https://box.magbaby.ua/media/shop/dd/b0/ddb07e357d81a469e03374d3e32c6b18.jpg  — 
+  https://box.magbaby.ua/media/shop/99/a2/99a2c15239488e2bac5acf886bb861c2.jpg  — 
+  https://box.magbaby.ua/media/shop/b9/47/b9477cf2ce4cee5200a5d7b5cc5ea38e.jpg  — 
+  https://box.magbaby.ua/media/shop/4b/93/4b93139948ed9d6ebc7db4f67ce580a3.jpg  — 
+  https://box.magbaby.ua/media/shop/ef/50/ef50dbd3a79ee8758acc2f0807c3de51.jpg  — 
+  https://box.magbaby.ua/media/shop/10/d8/10d83ac00f36ce1520ccefaf1071f452.jpg  — 
+  https://box.magbaby.ua/media/shop/b6/48/b6489f68607ec8ad1bbb4e64c5088e36.png  — 
+  https://box.magbaby.ua/media/shop/7d/70/7d701f109cd4bd3108c190293109871d.png  — 
+  https://box.magbaby.ua/media/shop/d0/d0/d0d0188d0b1e549767024a24c618f20d.png  — 
+  https://box.magbaby.ua/media/shop/9a/08/9a08ffa4a8973ab064b9d9157f1746b1.png  — 
+  https://box.magbaby.ua/media/shop/d5/48/d548ab72556a0a5ab818ef7abf2e7443.jpg  — 
+  https://box.magbaby.ua/media/shop/11/6d/116d21b086843da409b2649e170e0b1c.jpg  — 
+  https://box.magbaby.ua/client/product/list/ ?page=0  — 1
+  https://box.magbaby.ua/client/product/list/ ?page=1  — 2
+  https://box.magbaby.ua/client/product/list/ ?page=2  — 3
+  https://box.magbaby.ua/client/product/list/ ?page=3  — 4
+  https://box.magbaby.ua/client/product/list/ ?page=4  — 5
+  https://box.magbaby.ua/client/order/338921/  — 338921
+  https://box.magbaby.ua/client/order/330684/  — 330684
+  https://box.magbaby.ua/client/order/330983/  — 330983
+  https://box.magbaby.ua/client/order/331656/  — 331656
+  https://box.magbaby.ua/client/order/323292/  — 323292
+  https://box.magbaby.ua/client/order/325067/  — 325067
+  https://box.magbaby.ua/client/order/326671/  — 326671
+  https://box.magbaby.ua/client/order/346097/  — 346097
+  https://box.magbaby.ua/client/order/342894/  — 342894
+  https://box.magbaby.ua/client/order/331279/  — 331279
+  https://box.magbaby.ua/client/order/330797/  — 330797
+  https://box.magbaby.ua/client/order/329018/  — 329018
+  https://box.magbaby.ua/client/order/326442/  — 326442
+  https://box.magbaby.ua/client/order/325835/  — 325835
+  https://box.magbaby.ua/client/order/325419/  — 325419
+  https://box.magbaby.ua/client/order/323442/  — 323442
+  https://box.magbaby.ua/client/order/320958/  — 320958
+  https://box.magbaby.ua/client/order/316302/  — 316302
+  https://box.magbaby.ua/media/shop/00/85/008544565ec9b3bdf64676d886f33999.png  — 
+  https://box.magbaby.ua/media/shop/40/d6/40d6a5785a729eb0b37556ebd83545da.jpg  — 
+  https://box.magbaby.ua/media/shop/63/68/636839eea3a5fe90341362078dceabbf.jpg  — 
+  https://box.magbaby.ua/media/shop/7d/90/7d90b5b16b07470d5b6c25ed8efab632.png  — 
+  https://box.magbaby.ua/media/shop/01/4a/014a974929ef9ab23fb9f48a541bb38c.png  — 
+  https://box.magbaby.ua/media/shop/7c/b8/7cb8e909624ddc743fa183a44c12ea3e.png  — 
+  https://box.magbaby.ua/media/shop/c8/ff/c8ff16f0169ddb4210f40a7b796fa911.png  — 
+  https://box.magbaby.ua/media/shop/eb/bc/ebbc958641724b06a49aa32f6823fc3c.png  — 
+  https://box.magbaby.ua/media/shop/38/7f/387f490fe11d7caeb16882f6d8e3ec3b.jpg  — 
+  https://box.magbaby.ua/media/shop/d0/03/d0031987aeb7bc3dc555d83688a29f56.jpg  — 
+  https://box.magbaby.ua/media/shop/92/06/920666df68c1060681d1a77d7627d665.jpg  — 
+  https://box.magbaby.ua/media/shop/0b/a2/0ba223545a4dc9ee1bd174d1ea025b90.jpg  — 
+  https://box.magbaby.ua/media/shop/d2/ab/d2abb7120044f7396295e611a21133a5.jpg  — 
+  https://box.magbaby.ua/media/shop/f0/fc/f0fcf10f554fee4ba58bf7b278bdf78e.jpg  — 
+  https://box.magbaby.ua/media/shop/73/8c/738c92f6c1f1b95f493eb5c3df512f62.jpg  — 
+  https://box.magbaby.ua/media/shop/3f/a9/3fa9a4b1593d35d5c786ad82739141f6.jpg  — 
+  https://box.magbaby.ua/media/shop/b3/c1/b3c1e7decf3e8bec366c2b08342edc15.png  — 
+  https://box.magbaby.ua/media/shop/15/c1/15c121ad69df23852f7c98e4c03b71e7.png  — 
+  https://box.magbaby.ua/media/shop/8d/7e/8d7ea29590f14b86117246ddf3d921cf.jpg  — 
+  https://box.magbaby.ua/media/shop/b3/2a/b32a9b61e43a8fc3debcf89ea05d307e.jpg  — 
+  https://box.magbaby.ua/media/shop/42/e4/42e45c1b6279071899cb115baa702887.jpg  — 
+  https://box.magbaby.ua/media/shop/3f/d8/3fd870597097b74a367104908255a65e.png  — 
+  https://box.magbaby.ua/media/shop/6d/db/6ddb54fc9107d0622b6ec0627364ba88.jpg  — 
+  https://box.magbaby.ua/media/shop/b7/76/b77654a35b679e041ef382997fd738db.jpg  — 
+  https://box.magbaby.ua/media/shop/dd/27/dd27148359cfd6c36651de04e457cf76.jpg  — 
+  https://box.magbaby.ua/media/shop/90/9b/909bf0d0f0505380f53cab8e5ddc863c.png  — 
+  https://box.magbaby.ua/media/shop/4b/0d/4b0db3e1e787826f1908057d891dbaf9.png  — 
+  https://box.magbaby.ua/media/shop/b1/55/b15558f2a9da8ba26737e6ed9c2387fb.jpg  — 
+  https://box.magbaby.ua/media/shop/2e/54/2e54fcdf387caf9de8866cbb47bc79a1.jpg  — 
+  https://box.magbaby.ua/media/shop/be/fe/befed002142ce2cdb04305cd4c43abfa.jpg  — 
+  https://box.magbaby.ua/media/shop/72/ef/72ef740218fe8e85eb5ca6d1cb0ea1ec.jpg  — 
+  https://box.magbaby.ua/media/shop/7d/1b/7d1bd6242de2e8b032c3383afaa46849.jpg  — 
+  https://box.magbaby.ua/media/shop/f3/2d/f32d05f120090b81e05133a6a8d2dcb0.png  — 
+  https://box.magbaby.ua/media/shop/99/69/996932904b587c62d9b7af70fda9ed3c.jpg  — 
+  https://box.magbaby.ua/media/shop/9d/79/9d79800efbefb2bb484dac3fa98d026b.jpg  — 
+  https://box.magbaby.ua/media/shop/54/ad/54adf5958055aa8cc25118a49424854a.jpg  — 
+  https://box.magbaby.ua/media/shop/56/4a/564a26be4436dd769ff2d6d2528dab18.jpg  — 
+  https://box.magbaby.ua/media/shop/b3/97/b3972c48bc194aad6e2b2b9e9e9f0a01.jpg  — 
+  https://box.magbaby.ua/media/shop/d3/a4/d3a492e455d67141ac01db12f1852e66.jpg  — 
+  https://box.magbaby.ua/media/shop/bc/0f/bc0f4da6beb90f73184393a99c6cf596.jpg  — 
+  https://box.magbaby.ua/media/shop/52/21/52210b9e2421ff2772f3e8e8b9bc6bc2.jpg  — 
+  https://box.magbaby.ua/media/shop/2c/5b/2c5b86cccdd174e42f1db74590ca2847.jpg  — 
+  https://box.magbaby.ua/media/shop/e7/93/e7931212fd272961e22b7c7fbead2d7c.jpg  — 
+  https://box.magbaby.ua/media/shop/6f/0b/6f0b5e70bf298d5e9b9be084466750fc.png  — 
+  https://box.magbaby.ua/media/shop/53/31/533162d03f6ef586696b268a03f5f179.jpg  — 
+  https://box.magbaby.ua/media/shop/b3/93/b393ba3e0ca37366398e7094eb512e62.jpg  — 
+  https://box.magbaby.ua/media/shop/32/c1/32c11be93de84130655711d8f783029d.jpg  — 
+  https://box.magbaby.ua/media/shop/2a/42/2a42cc90dafcdf4c2357e44e080c30b6.jpg  — 
+  https://box.magbaby.ua/media/shop/52/37/523756b058fd15cc987cac565174c7ab.jpg  — 
+  https://box.magbaby.ua/media/shop/d3/dc/d3dc8c1db354c93e51e544f11123b28c.jpg  — 
+  https://box.magbaby.ua/media/shop/6f/92/6f92c2f26093a22a96bbb0d8447ebbb6.jpg  — 
+  https://box.magbaby.ua/media/shop/fa/4d/fa4d276fffdfbbe71ff8ebc4123edaea.jpg  — 
+  https://box.magbaby.ua/media/shop/72/4f/724f0f9baabad47d6316c7d72b018257.jpg  — 
+  https://box.magbaby.ua/media/shop/eb/f5/ebf50a6f11613014daf320cd83d5da6b.jpg  — 
+  https://box.magbaby.ua/media/shop/4f/f4/4ff43b436af98191b443f9b0e83710a3.jpg  — 
+  https://box.magbaby.ua/media/shop//47/bc/47bcf37a90a107f174160f50152f7837.jpg  — 
+  https://box.magbaby.ua/media/shop//0f/93/0f93b15c23f5aee32d7eeb63fac0aed7.jpg  — 
+  https://box.magbaby.ua/media/shop//e8/d9/e8d9b9e326b54b73e3c4280472aca2a6.jpg  — 
+  https://box.magbaby.ua/media/shop//5d/8c/5d8c41a9b0a556196a18c2a5a4f902e2.jpg  — 
+  https://box.magbaby.ua/media/shop//8b/b8/8bb8db379c04dde88d2da0587cf9d50b.jpg  — 
+  https://box.magbaby.ua/media/shop/01/2b/012b806e4d979526d73f8a5ce05811e4.jpg  — 
+  https://box.magbaby.ua/media/shop/4f/25/4f25e817aefb5516f7cb7e61842047d5.jpg  — 
+  https://box.magbaby.ua/media/shop/7e/83/7e83373b067add1d1333c6cc30a5284d.jpg  — 
+  https://box.magbaby.ua/media/shop/71/44/714471d6527a1c233d136e20db446448.jpg  — 
+  https://box.magbaby.ua/media/shop/b5/8d/b58d8da52dc7d4f3b0a259cdf1c8d8f7.jpg  — 
+  https://box.magbaby.ua/media/shop/fd/1d/fd1d73a0e9c6476e6051c4b0d598334e.jpg  — 
+  https://box.magbaby.ua/media/shop/3f/f9/3ff9827cd049500cba9ed5f26896e22b.jpg  — 
+  https://box.magbaby.ua/media/shop/90/bc/90bc9d5fb9e40444c96d5dbbbd7b2b61.jpg  — 
+  https://box.magbaby.ua/media/shop/0e/b4/0eb43781cd472baf8dd90e02f1349667.jpg  — 
+  https://box.magbaby.ua/media/shop/d8/68/d86865d0a0bf14952d945ed1cc24cc19.jpg  — 
+  https://box.magbaby.ua/media/shop/95/a8/95a827a5a300d7f24b29bbf60ee6a329.jpg  — 
+  https://box.magbaby.ua/media/shop/29/98/29981a05b491b8d36c177caac9d52788.jpg  — 
+  https://box.magbaby.ua/media/shop/8d/94/8d94add204b1d548c1e36f845b256590.jpg  — 
+  https://box.magbaby.ua/media/shop/71/ef/71ef96b012471ff5ec6b54d651faef7b.jpg  — 
+  https://box.magbaby.ua/media/shop/b2/51/b25185ab4a74e5b495722f5574e2eab3.jpg  — 
+  https://box.magbaby.ua/media/shop/fc/2c/fc2cddf390366cc13f3d416ec852d0bc.jpg  — 
+  https://box.magbaby.ua/media/shop/4e/de/4ede6171e84ac19ab29113f4e87d9bee.jpg  — 
+  https://box.magbaby.ua/media/shop/2f/b6/2fb698bf325128f59a42be7b1d3a3e05.jpg  — 
+  https://box.magbaby.ua/media/shop/02/c9/02c9eb5a668a93ef0632e5ac46dad899.jpg  — 
+  https://box.magbaby.ua/media/shop/69/60/6960dc7ac27e3d87db0ae7b7b77c92c3.jpg  — 
+  https://box.magbaby.ua/media/shop/10/95/10959201c3b6b2eb491ac8de9893772f.jpg  — 
+  https://box.magbaby.ua/media/shop/f0/97/f097eba30e5cd486e18b59f0320b2794.jpg  — 
+  https://box.magbaby.ua/media/shop/8b/5b/8b5b56a1d787d1da77fe313c19f249ea.jpg  — 
+  https://box.magbaby.ua/media/shop/cb/3a/cb3a8dd22e2e3aa96ba0bb81b6eba45c.png  — 
+  https://box.magbaby.ua/media/shop/e2/b0/e2b09283d36ca54a9185da98a827fe0f.jpg  — 
+  https://box.magbaby.ua/media/shop/c5/97/c597e1ea9ba3a562a0366f6cb3bf1a21.jpg  — 
+  https://box.magbaby.ua/media/shop/1b/4c/1b4c1064d92f08ed9bddf1863d1e5d04.jpg  — 
+  https://box.magbaby.ua/media/shop/3e/b5/3eb566de9728ac8b811cd914036d9d24.jpg  — 
+  https://box.magbaby.ua/media/shop/0c/03/0c03a06c09afa2938bcfd9b0b94426fe.jpg  — 
+  https://box.magbaby.ua/media/shop/3d/5d/3d5d6c9e832adb641cdd575f9838ee4f.jpg  — 
+  https://box.magbaby.ua/media/shop/97/a7/97a7180714aea6d3e6eb4b80af32c4d0.jpg  — 
+  https://box.magbaby.ua/media/shop/1f/0b/1f0b148e651639d293126de6872e7093.jpg  — 
+  https://box.magbaby.ua/media/shop/df/a4/dfa4750fc0832f817cea898fa92a98eb.png  — 
+  https://box.magbaby.ua/media/shop/e9/29/e9291e7a12a06a2b897ec63078092da5.jpg  — 
+  https://box.magbaby.ua/media/shop/31/10/31107c61c74e09149b3e34ea8447cfbd.jpg  — 
+  https://box.magbaby.ua/media/shop/6f/2a/6f2a059312a0bcdf379f4c93809c0100.jpg  — 
+  https://box.magbaby.ua/media/shop/a1/e9/a1e9bd7c2d27ec30fbcb0defad6c2bf7.jpg  — 
+  https://box.magbaby.ua/media/shop/3a/f5/3af5e66ba938016a90fb886dcd00e732.jpg  — 
+  https://box.magbaby.ua/media/shop/a5/d9/a5d98a9b152c61451f74aeb902c251dd.jpg  — 
+  https://box.magbaby.ua/media/shop/ce/9e/ce9e16d8b2a751e9751b16c6dfe3a3ce.jpg  — 
+  https://box.magbaby.ua/media/shop/0f/33/0f338bbf54f73299755a2b5292aa0f72.jpg  — 
+  https://box.magbaby.ua/media/shop/67/62/6762c90710602633cd4d0311dfee2786.jpg  — 
+  https://box.magbaby.ua/media/shop/c7/72/c7720d3f2eede4a0f851c9344f586782.jpg  — 
+  https://box.magbaby.ua/media/shop/e4/e5/e4e557fe091eaeb960c3c894c3b67f2c.jpg  — 
+  https://box.magbaby.ua/media/shop/4a/06/4a06da4fa8e7b5d3170f7cb8d791397b.jpg  — 
+  https://box.magbaby.ua/media/shop/10/fd/10fd1a515e2fe167a16e325eb992f1fd.jpg  — 
+  https://box.magbaby.ua/media/shop/e7/0d/e70d8ff0a39500361b969b55e45eaaf0.jpg  — 
+  https://box.magbaby.ua/media/shop/9f/79/9f79392753ae37f8afbf3ac8df2c4a36.jpg  — 
+  https://box.magbaby.ua/media/shop/0d/92/0d929463f152e69b76d341d2e4bbe7f6.jpg  — 
+  https://box.magbaby.ua/media/shop/7f/46/7f466809cdfd5426bf40b0345f5c3658.jpg  — 
+  https://box.magbaby.ua/media/shop/1e/bf/1ebfb06cb258c4d5c7c5ae31ff776f07.jpg  — 
+  https://box.magbaby.ua/media/shop/06/c4/06c4a136f19021dfdbb16266319831a8.jpg  — 
+  https://box.magbaby.ua/client/product/list/ ?page=5  — 6
+  https://box.magbaby.ua/media/shop/42/9d/429dd43bd21a555509a4b4417aa30abf.jpg  — 
+  https://box.magbaby.ua/media/shop/10/ab/10abb8cd59a638647e87014f6c5d801b.jpg  — 
+  https://box.magbaby.ua/media/shop/3b/d8/3bd8f0b575b272dff57e796ca224a218.jpg  — 
+  https://box.magbaby.ua/media/shop/83/3a/833a2b0b9666235692e949847674ed30.jpg  — 
+  https://box.magbaby.ua/media/shop/36/10/36107768495fbdf0a174263e410f7ca6.jpg  — 
+  https://box.magbaby.ua/media/shop/31/e1/31e1c072872bd87368a1dd7370d057e8.jpg  — 
+  https://box.magbaby.ua/media/shop/ad/6c/ad6c57f83eaad9608952e93232d3a663.jpg  — 
+  https://box.magbaby.ua/media/shop/8a/86/8a86cb90e79325fa94b1fc78f1ab30cb.jpg  — 
+  https://box.magbaby.ua/media/shop/cc/48/cc48472e4b3eb5e15f0650521b66ed6d.jpg  — 
+  https://box.magbaby.ua/media/shop/99/0d/990dc80b8a4f522cbb31f506d5a644a4.png  — 
+  https://box.magbaby.ua/media/shop/e1/03/e103112c70c808afe86c7e6635d694eb.jpg  — 
+  https://box.magbaby.ua/media/shop/f5/3e/f53ebb0b3b9e9f8a0c287f4077b38d4c.jpg  — 
+  https://box.magbaby.ua/media/shop/a2/00/a200d7b482fb6b7e9be8a6e51385f3af.jpg  — 
+  https://box.magbaby.ua/media/shop/74/3e/743ea51572684dcccce5c33b5ae9a2b6.jpg  — 
+  https://box.magbaby.ua/media/shop/36/51/3651874a5c777f9ddf9cc09d29007014.jpg  — 
+  https://box.magbaby.ua/media/shop/7d/8c/7d8c45899aeac82b0b012ca63e7de5a6.jpg  — 
+  https://box.magbaby.ua/media/shop/60/5e/605eab76851cbf749f1925ad20b64c74.jpg  — 
+  https://box.magbaby.ua/media/shop/78/9e/789e1b1cc3f0feac214287b65fd36e4e.png  — 
+  https://box.magbaby.ua/media/shop/ae/26/ae26520fa9481c8ad103996ad4a5b4f5.jpg  — 
+  https://box.magbaby.ua/media/shop/0d/2a/0d2aafe6bd229e09feed928177ab5a38.jpg  — 
+  https://box.magbaby.ua/media/shop/12/0d/120d8b8299d5ff5f1bea11f905522f1a.jpg  — 
+  https://box.magbaby.ua/media/shop/d2/09/d2091a2fe01f171412e82357c04b97af.jpg  — 
+  https://box.magbaby.ua/media/shop/dc/27/dc2762df0ae0aeadf4fd3c8b54700b6c.jpg  — 
+  https://box.magbaby.ua/media/shop/f2/3a/f23a93384dc4df4983e59d857e580ffa.jpg  — 
+  https://box.magbaby.ua/media/shop/c8/db/c8db8ee326dbdb705e32256ec7435563.jpg  — 
+  https://box.magbaby.ua/media/shop/c1/47/c1471d7750d16fd6b42633db8d98f9a6.jpg  — 
+  https://box.magbaby.ua/media/shop/08/4e/084ecb8530c445a1f80e6de4f273147c.png  — 
+  https://box.magbaby.ua/media/shop/8b/16/8b16e4b11cc2a200f515d33f28c503ed.jpg  — 
+  https://box.magbaby.ua/media/shop/78/b2/78b293e8b86aa3a4e8fbbe449cfda180.jpg  — 
+  https://box.magbaby.ua/media/shop/a1/c1/a1c128402f4f1a8407798f68a896561f.jpg  — 
+  https://box.magbaby.ua/media/shop/1a/3e/1a3ea6df306076aecd6d216e025dcb1a.jpg  — 
+  https://box.magbaby.ua/media/shop/8f/d9/8fd921dfebb19e12d13070d76d763b75.png  — 
+  https://box.magbaby.ua/media/shop/9e/73/9e7364b0c5424ac79d98d67f31e0a679.jpg  — 
+  https://box.magbaby.ua/media/shop//e4/da/e4daaed385ab381b86ea155d9ca6beea.jpg  — 
+  https://box.magbaby.ua/media/shop/c6/dd/c6ddb51eb6155791465ae164c6ac6f1a.jpg  — 
+  https://box.magbaby.ua/media/shop/7e/16/7e1604d6034934aa2f23f27743117503.jpg  — 
+  https://box.magbaby.ua/media/shop/99/d1/99d10b08d7cb5f02e94e8b4682221887.jpg  — 
+  https://box.magbaby.ua/media/shop/15/bd/15bda9b178892402165db009a18abc51.jpg  — 
+  https://box.magbaby.ua/client/product/list/ ?page=6  — 7
+  https://box.magbaby.ua/app/contact/90300/  — ФОП Климович Валентина Миколаївна (дроп, https://letimo.com.
+  https://box.magbaby.ua/admin/shop/file/download-public/49c0d7cc15f459c441384951a562bd95.pdf/64eb481766ea794ceadf1148b241ab7b/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/bf5074c53559eaf9ddc9393e0c0d5181.pdf/26eeb420bac719de8c444ce699741e4c/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/974743b8eabb19cca495c921acfc146b.pdf/ac27e660671a183a381a03a7af2d4f2c/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/680ff537a2ad777d68480e42fcd912fb.pdf/e0ea6bff83f31397f8ebf52f99f2ec52/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/a81295d4bafe4a6613e9e22b4f9e4365.pdf/94c20afa7a715dc92f2b8b0bcef8dbf7/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/1f14d393f0368523e2430ceced3fe865.pdf/bcd9b682556dd04c80c4a2fcde741448/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/c4e1adc1ba0c1e1ab419343ec28ee779.png/f4900bcc9ce83ffad26764c86059f9b6/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/f0791de7011641d1bd36b605cfce369a.pdf/1dcaf8be9495a1d86f5738794e615d0f/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/11f79c575434cfc5da95a768be52146b.pdf/92cead5c7e20dc04b7b85e25d1ecce7b/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/41cbf98e225fb5bc11a250c1c83e869b.png/d24d8f067a2e7b48570e16aeda25135c/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/ec7f1364247501c83f04bfec7f1cf88a.pdf/24d54a079e025efcb3bae7ecee92ff0f/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/556dab17f916e6b168f0523186120d78.png/8e6205c1e3c9b05c63fd9f8e42ccc410/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/99365929b0264787eac070ddc8cf9a78.pdf/ba5b3c388d73d8dfadbf5c9c9d09be82/  — 
+  https://box.magbaby.ua/admin/shop/file/download-public/2e7f70970b670d42d08020c70fc92685.pdf/090be63182ed6773683764da39a59bda/  — 
