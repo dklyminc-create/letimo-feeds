@@ -21,9 +21,12 @@ async function call(method, url, body) {
 (async () => {
   const log = { at: new Date().toISOString(), products: [], stock: null };
   if (!KEY) throw new Error("немає ключа");
-  const wh = await call("GET", "/warehouses?limit=50");
-  const whs = (wh.body && wh.body.data) || [];
-  log.warehouses = whs.map((w) => ({ id: w.id, title: w.title || w.name, active: w.is_active }));
+  const smp = await call("GET", "/offers/stocks?limit=5&include=warehouse&filter[details]=true");
+  log.sample = smp.body && smp.body.data ? smp.body.data.slice(0, 3) : smp;
+  const row = (smp.body && smp.body.data || []).find((o) => o.warehouse_id || (o.warehouse && o.warehouse.id) || (Array.isArray(o.warehouse) && o.warehouse[0]));
+  const whId = row && (row.warehouse_id || (row.warehouse && row.warehouse.id) || (Array.isArray(row.warehouse) && row.warehouse[0].id));
+  const whs = whId ? [{ id: whId }] : [];
+  log.warehouseId = whId || null;
   for (const it of ITEMS) {
     const ex = await call("GET", "/offers?filter[sku]=" + encodeURIComponent(it.sku));
     if (ex.status === 200 && (ex.body.data || []).some((o) => o.sku === it.sku)) { log.products.push({ sku: it.sku, skipped: true }); continue; }
@@ -34,7 +37,7 @@ async function call(method, url, body) {
   const w = whs[0];
   if (w) {
     log.stock = await call("PUT", "/offers/stocks", { warehouse_id: w.id, stocks: ITEMS.map((i) => ({ sku: i.sku, quantity: 1 })) });
-    const chk = await call("GET", "/offers/stocks?filter[sku]=" + ITEMS.map((i) => i.sku).join(","));
+    const chk = await call("GET", "/offers/stocks?filter[sku]=" + ITEMS.map((i) => i.sku).join(",") + "&include=warehouse");
     log.stockCheck = chk;
   }
   fs.writeFileSync(path.join(__dirname, "..", "_diag", "keycrm-add-handmade.json"), JSON.stringify(log, null, 1));
