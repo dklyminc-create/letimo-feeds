@@ -1,0 +1,41 @@
+Діагностика MagBaby 2026-11-28T22:11:57.304Z
+=== 1) MB_FEED_URL ===
+  адреса: https://magbaby.com.ua/google_merchant_center.xml ?hash_tag=…&product_ids=&label_ids=&group_ids=&export_lang=uk
+  помилка: The operation was aborted due to timeout
+
+=== 2) Публічний 15.xml (для Prom) ===
+  HTTP 200 text/xml; charset=utf-8
+  розмір 6.2 МБ; товарів (item/offer): 5821
+  теги першого товару: offer, price, external_id, vendorCode, currencyId, categoryId, picture, delivery, vendor, name, description, p, barcode, customart, param
+  available= {"true":4356,"false":1465}
+  <price>: 5821 шт; приклади: 645 | 695 | 695 | 1890 | 345 | 190; >0: 5821, =0: 0
+  <vendorCode>: 5821 шт; приклади: 103336 | 103338 | 103363 | 101798 | 108153 | 130270; >0: 5821, =0: 0
+  <barcode>: 5821 шт; приклади: 4821711033363 | 4821711033387 | 4821711033639 | 4820000351454 | 4821711081531 | 4821711302704; >0: 5821, =0: 0
+  приклад товару (обрізано):
+<offer id="2396552913" available="true"><price>645</price><external_id>2396552913</external_id><vendorCode>103336</vendorCode><currencyId>UAH</currencyId><categoryId>568</categoryId><picture>https://box.magbaby.ua/media/shop//f3/db/f3dba4dbdbbb6d4bd62f08511c6f0e87.jpg</picture><delivery>true</delivery><vendor><![CDATA[MagBaby]]></vendor><name><![CDATA[Накидка для годування з сумочкою чохлом, Квіти на зеленому]]></name><description>…</description><barcode>4821711033363</barcode><customart>-magbaby-103336-</customart><param name="Цвет">Зелёный</param><param name="Количество в упаковке">1</param><param name="Материал">Хлопок</param><param name="Колір">Зелений</param><param name="Матеріал">Хлопок</param><param name="Кількість в упаковці">1</param><param name="Колір">Зелёный</param><param name="Тип тканини">Бавовна</param></offer>
+
+=== 3) Кабінет box.magbaby.ua ===
+  секрети: MAGBABY_LOGIN є (12 симв., схоже на телефон), MAGBABY_PASSWORD є
+  GET / → 200 «OneBox» text/html; charset=utf-8 [є поле пароля]
+  GET /login → 404 «OneBox» text/html; charset=utf-8
+  GET /user/login → 404 «OneBox» text/html; charset=utf-8
+  GET /account/login → 404 «OneBox» text/html; charset=utf-8
+  GET /auth/login → 404 «OneBox» text/html; charset=utf-8
+  GET /customer/account/login → 404 «OneBox» text/html; charset=utf-8
+  GET /index.php?route=account/login → 403 «403 Forbidden» text/html; charset=utf-8
+  GET /cabinet → 404 «OneBox» text/html; charset=utf-8
+  GET /admin → 404 «OneBox» text/html; charset=utf-8
+  форма #0: POST https://box.magbaby.ua/desktop/ поля: auth_login:text, auth_password:password, logok:submit
+  форма #1: POST https://box.magbaby.ua/desktop/ поля: login_or_email:text, remindcode:text, goremindpassword:submit
+  ознаки платформи: vue
+  вхід: поле логіна знайдено, поле пароля знайдено
+  POST → 200 https://box.magbaby.ua/desktop/ «OneBox» → ВХІД УСПІШНИЙ (схоже)
+  куки сесії: PHPSESSID, utilsauthtoken, packageloadermodekey
+
+  --- https://box.magbaby.ua/desktop/ → 200 text/html; charset=utf-8 «OneBox» 111 КБ
+  форма #0: POST https://box.magbaby.ua/desktop/ поля: auth_login:text, auth_password:password, logok:submit
+  форма #1: POST https://box.magbaby.ua/desktop/ поля: login_or_email:text, remindcode:text, goremindpassword:submit
+  API/ajax у коді сторінки: /contents/shop/api/api.js?20261128071424
+
+  === усі посилання кабінету (1) ===
+  https://box.magbaby.ua/onebox-id/auth/start/ ?returnurl=/desktop/  — Войти через OneBox ID
