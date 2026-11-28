@@ -42,6 +42,14 @@ jobs:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
         run: node builder/keycrm-stock.js
 
+      - name: MagBaby — РРЦ і кількість з кабінету box.magbaby.ua
+        id: mb
+        env:
+          MAGBABY_LOGIN: ${{ secrets.MAGBABY_LOGIN }}
+          MAGBABY_PASSWORD: ${{ secrets.MAGBABY_PASSWORD }}
+          MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
+        run: node builder/mb-cabinet.js
+
       - name: Зібрати фіди
         env:
           MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
@@ -72,7 +80,8 @@ jobs:
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
           git add -A -- '*.xml' '*.xml.gz' '_test/*' || true
-          for f in _data/prom-stock-push.json _data/prom-stock-log.json _data/kasta-stock-push.json _data/kasta-stock-log.json; do if [ -f "$f" ]; then git add -- "$f"; fi; done
+          for f in _data/prom-stock-push.json _data/prom-stock-log.json _data/kasta-stock-push.json _data/kasta-stock-log.json _data/mb-stock.json _data/mb-alert.txt; do if [ -f "$f" ]; then git add -- "$f"; fi; done
+          if [ ! -f _data/mb-alert.txt ] && git ls-files --error-unmatch _data/mb-alert.txt >/dev/null 2>&1; then git rm -q --cached _data/mb-alert.txt; fi
           if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
           git commit -m "actions: prom kasta rozetka $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5; do
@@ -80,4 +89,10 @@ jobs:
             git pull --rebase -X theirs || { git rebase --abort; git pull --no-rebase -X ours; }
             sleep $((i*5))
           done
+          exit 1
+
+      - name: MagBaby — запобіжник (дані не оновлено)
+        if: steps.mb.outputs.alert == '1'
+        run: |
+          cat _data/mb-alert.txt || true
           exit 1

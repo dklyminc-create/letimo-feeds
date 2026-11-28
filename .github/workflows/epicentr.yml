@@ -42,6 +42,14 @@ jobs:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
         run: node builder/keycrm-stock.js
 
+      - name: MagBaby — РРЦ і кількість з кабінету box.magbaby.ua
+        id: mb
+        env:
+          MAGBABY_LOGIN: ${{ secrets.MAGBABY_LOGIN }}
+          MAGBABY_PASSWORD: ${{ secrets.MAGBABY_PASSWORD }}
+          MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
+        run: node builder/mb-cabinet.js
+
       - name: Зібрати фід Епіцентру
         env:
           MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
@@ -64,18 +72,25 @@ jobs:
         run: |
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
-          for f in epicentr.xml epi-cache.json _test/epicentr.xml _test/epi-cache.json _data/epi-stock-push.json _data/epi-stock-log.json; do
+          for f in epicentr.xml epi-cache.json _test/epicentr.xml _test/epi-cache.json _data/epi-stock-push.json _data/epi-stock-log.json _data/mb-stock.json _data/mb-alert.txt; do
             if [ -f "$f" ]; then git add -- "$f"; fi
           done
+          if [ ! -f _data/mb-alert.txt ] && git ls-files --error-unmatch _data/mb-alert.txt >/dev/null 2>&1; then git rm -q --cached _data/mb-alert.txt; fi
           if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
           git commit -m "actions: epicentr $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
           # 07.11.2026: push відхилявся, коли паралельно писав Apps Script, а pull --rebase падав через незакомічені службові файли
           # (fatal: no rebase in progress → exit 128). Тепер: прибираємо зайве, --autostash і жоден крок повтору не валить задачу.
           git checkout -- . 2>/dev/null || true
-          git clean -fdq -e epicentr.xml -e epi-cache.json -e _test/ -e _data/epi-stock-push.json -e _data/epi-stock-log.json 2>/dev/null || true
+          git clean -fdq -e epicentr.xml -e epi-cache.json -e _test/ -e _data/epi-stock-push.json -e _data/epi-stock-log.json -e _data/mb-stock.json -e _data/mb-alert.txt 2>/dev/null || true
           for i in 1 2 3 4 5 6; do
             if git push; then exit 0; fi
             git pull --rebase --autostash -X theirs || { git rebase --abort 2>/dev/null || true; git pull --no-rebase --autostash -X ours || true; }
             sleep $((i*5))
           done
+          exit 1
+
+      - name: MagBaby — запобіжник (дані не оновлено)
+        if: steps.mb.outputs.alert == '1'
+        run: |
+          cat _data/mb-alert.txt || true
           exit 1

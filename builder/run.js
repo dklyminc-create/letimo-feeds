@@ -214,8 +214,12 @@ const LanguageApp = {
 
 /* ---------------- завантаження коду ---------------- */
 function loadCode() {
+  // 29.11.2026: РРЦ і кількість MagBaby — з _data/mb-stock.json (пише builder/mb-cabinet.js з кабінету box.magbaby.ua)
+  let MB_STOCK_ = null;
+  try { MB_STOCK_ = JSON.parse(fs.readFileSync(path.join(DATA, 'mb-stock.json'), 'utf8')); console.log('MagBaby: mb-stock.json від ' + MB_STOCK_.t + ', товарів ' + Object.keys(MB_STOCK_.items || {}).length); }
+  catch (e) { console.log('MagBaby: немає _data/mb-stock.json (' + e.message + ')'); }
   const ctx = vm.createContext({
-    UrlFetchApp, Utilities, Logger, PropertiesService, CacheService, SpreadsheetApp, ScriptApp, ContentService, DriveApp, LanguageApp, console,
+    UrlFetchApp, Utilities, Logger, PropertiesService, CacheService, SpreadsheetApp, ScriptApp, ContentService, DriveApp, LanguageApp, console, MB_STOCK_,
   });
   const dir = path.join(__dirname, 'gs');
   const order = ['letimo-prom-feed-v2.gs', 'fast.gs', 'kw-market.gs'];
