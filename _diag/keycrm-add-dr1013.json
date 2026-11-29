@@ -1,0 +1,67 @@
+{
+ "at": "2026-11-29T11:43:01.268Z",
+ "items": [
+  {
+   "sku": "DR-2119-80",
+   "create": {
+    "status": 422,
+    "err": {
+     "message": "The barcode may only contain letters and numbers.",
+     "errors": {
+      "barcode": [
+       "The barcode may only contain letters and numbers."
+      ]
+     }
+    }
+   }
+  },
+  {
+   "sku": "DR-2118-80",
+   "create": {
+    "status": 422,
+    "err": {
+     "message": "The barcode may only contain letters and numbers.",
+     "errors": {
+      "barcode": [
+       "The barcode may only contain letters and numbers."
+      ]
+     }
+    }
+   }
+  },
+  {
+   "sku": "DR-2118-86",
+   "create": {
+    "status": 422,
+    "err": {
+     "message": "The barcode may only contain letters and numbers.",
+     "errors": {
+      "barcode": [
+       "The barcode may only contain letters and numbers."
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "stock": {
+  "status": 202,
+  "body": {
+   "status": true
+  }
+ },
+ "stocksSent": [
+  {
+   "sku": "DR-2119-80",
+   "quantity": 2
+  },
+  {
+   "sku": "DR-2118-80",
+   "quantity": 2
+  },
+  {
+   "sku": "DR-2118-86",
+   "quantity": 2
+  }
+ ]
+}
