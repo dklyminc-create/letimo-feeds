@@ -1489,6 +1489,35 @@ function convertOffer_(attrs, body) {
   return '<offer' + attrs + '>' + body + add + '</offer>';
 }
 
+// 29.11.2026 (Дмитро): дропові товари в наявності — кількість щонайменше 2 шт. Раніше в дропу стояла 1, і після продажу
+// маркетплейс сам ставив 0 — модель «вилітала» зі стоку до наступної збірки (до 30 хв). Власний склад не чіпаємо (там реальна кількість).
+const DROP_QTY_MIN_ = 2;
+function isOwnStock_(vc, body) {
+  vc = String(vc || '').trim();
+  if (!vc) return true; // без артикула — не чіпаємо
+  const sd = sdStock_(); if (sd && Object.prototype.hasOwnProperty.call(sd, vc)) return true; // є у KeyCRM = власний склад
+  if (tvOwnQty_(vc) > 0) return true;
+  if (DR_OWN_.indexOf(vc) >= 0) return true;
+  if (/^4820000\d{6}$/.test(vc)) return true; // Timi Tex
+  const v = ((body || '').match(/<vendor>(?:<!\[CDATA\[)?\s*([^<\]]*)/) || [])[1] || '';
+  return /^(LETIMO|Timi Tex|Apawwa|Clibee|American Club)/i.test(v.trim());
+}
+function dropQtyProm_(xml) {
+  let n = 0;
+  const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
+    if (!/available="true"/.test(attrs)) return all;
+    const vc = (body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
+    if (isOwnStock_(vc, body)) return all;
+    const q = Number((body.match(/<quantity_in_stock>\s*(\d+)/) || [])[1] || 0);
+    if (q >= DROP_QTY_MIN_) return all;
+    n++;
+    const b2 = /<quantity_in_stock>/.test(body) ? body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + DROP_QTY_MIN_ + '</quantity_in_stock>') : body + '<quantity_in_stock>' + DROP_QTY_MIN_ + '</quantity_in_stock>\n';
+    return '<offer' + attrs + '>' + b2 + '</offer>';
+  });
+  Logger.log('Дроп: кількість ' + DROP_QTY_MIN_ + ' шт виставлено ' + n + ' товарам');
+  return out;
+}
+
 function buildFeed_() {
   const res = srcRes_(); // 04.11.2026: читання експорту шматками
   if (res.getResponseCode() !== 200) throw new Error('Horoshop feed HTTP ' + res.getResponseCode());
@@ -1496,7 +1525,7 @@ function buildFeed_() {
   const conv = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     return convertOffer_(attrs, body);
   });
-  return mainInStock_(ownStockProm_(conv));
+  return mainInStock_(dropQtyProm_(ownStockProm_(conv))); // 29.11.2026: + дроп ≥ 2 шт
 }
 
 // 25.11.2026: Prom — наявність і кількість власного складу беремо прямо з залишків CRM (KeyCRM, раніше SalesDrive),
@@ -1944,7 +1973,8 @@ function kastaOffer_(attrs, body, nameMap) {
   o += '<description_ua>' + (desc.indexOf('<![CDATA[') === 0 ? desc : '<![CDATA[' + desc + ']]>') + '</description_ua>\n';
   o += '<price>' + price + '</price>\n';
   o += '<price_old>' + (old && parseFloat(old) > parseFloat(price) ? old : price) + '</price_old>\n';
-  o += '<stock_quantity>' + (avail ? STOCK_QTY : 0) + '</stock_quantity>\n';
+  o += '<stock_quantity>' + (avail ? (isOwnStock_((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], body) ? STOCK_QTY : DROP_QTY_MIN_) : 0) + '</stock_quantity>\n'; // 29.11.2026: дроп — 2 шт
+
   o += pics.slice(0, 20).join('\n') + '\n';
   if (col) o += '<param name="Колір">' + xmlEsc_(kastaColor_(col)) + '</param>\n';
   if (sz) {
