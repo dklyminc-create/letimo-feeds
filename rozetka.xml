@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-29 20:14">
+<yml_catalog date="2026-11-29 20:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -26375,7 +26375,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1473" available="true">
+   <offer id="1473" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -26386,7 +26386,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/24/19754941083869_%2Bc7f7d96d09.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/zymova-kurtka-puffer-brick-korychneva-116-5-6-rokiv-82958497403982_%2B3c1c1c67d4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/zymova-kurtka-puffer-brick-korychneva-116-5-6-rokiv-96255262085553_%2B24c7fe9b03.jpg</picture>
@@ -239286,7 +239286,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 <param name="Країна виробник">Україна</param>
 </offer>
-<offer id="98213280" available="true">
+<offer id="98213280" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
 <vendor>ДоРечі</vendor>
@@ -239296,7 +239296,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимовий конверт-кокон Baby XS у синьому кольорі розрахований на малюків від народження до 9-10 місяців. Розмір 75 x 40 см: дитині просторо, але тепло не губиться. Конверт підходить для виписки з пологового та для щоденних зимових прогулянок у колясці.</p><p>Верх із мембранної тканини захищає від вітру і вологи. Всередині двошаровий утеплювач і натуральна овчина зі 100% овечої вовни. Таке поєднання тримає тепло при температурі від +5 до -20 °C.</p><p>У конверті 5 вертикальних отворів для ременів безпеки, тож дитина надійно пристебнута в колясці. Догляд: хімчистка або ручне прання.</p>]]></description_ua>
 <price>2850</price>
 <price_old>2850</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://dorechi.ua/content/images/49/konvert-baby-xsbaby-xs-dorechi-blue-stars-90938204534295_%2B4b4f718453.jpg</picture>
 <picture>https://dorechi.ua/content/images/49/konvert-baby-xsbaby-xs-dorechi-blue-stars-66800443710603_%2B6ee7170b7b.jpg</picture>
 <picture>https://dorechi.ua/content/images/49/konvert-baby-xsbaby-xs-dorechi-blue-stars-70040630521198_%2B42a2a7125f.jpg</picture>
