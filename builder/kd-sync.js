@@ -49,10 +49,13 @@ async function kds(fn, body) {
 }
 
 async function hs(fn, body) {
-  for (let a = 0; a < 3; a++) {
-    const r = await fetch(HS + fn + "/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-    const t = await r.text();
-    try { return JSON.parse(t); } catch (e) { if (a === 2) throw new Error("Horoshop " + fn + " HTTP " + r.status + ": " + t.slice(0, 150)); await sleep(3000); }
+  for (let a = 0; a < 5; a++) {
+    let st = 0, t = "";
+    try {
+      const r = await fetch(HS + fn + "/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(60000) });
+      st = r.status; t = await r.text();
+      return JSON.parse(t);
+    } catch (e) { if (a === 4) throw new Error("Horoshop " + fn + " (" + (st || e.message) + "): " + t.slice(0, 150)); await sleep(5000 * (a + 1)); }
   }
 }
 let TOKEN = null, TOKEN_AT = 0;
@@ -109,7 +112,8 @@ function presText(p) {
 
   // 2) Іграшки на сайті (розділ «Іграшки», категорії 1170–1181) — з експорту Хорошопа
   if (!LOGIN || !PASS) { console.log("HS_LOGIN / HS_PASSWORD не задано — сайт пропускаю"); process.exitCode = 1; return; }
-  const xr = await fetch(SRC, { headers: { "Accept-Encoding": "identity" } });
+  let xr = null;
+  for (let a = 0; a < 4 && !xr; a++) { try { xr = await fetch(SRC, { headers: { "Accept-Encoding": "identity" } }); } catch (e) { if (a === 3) throw new Error("Експорт сайту: " + e.message); await sleep(10000); } }
   if (xr.status !== 200) throw new Error("Експорт сайту HTTP " + xr.status);
   const xml = await xr.text();
   const toys = new Set();
