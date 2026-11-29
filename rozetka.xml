@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-29 17:14">
+<yml_catalog date="2026-11-29 17:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -80074,7 +80074,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Комплект</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3831" available="true">
+   <offer id="3831" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1148</categoryId>
 <vendor>MagBaby</vendor>
@@ -80085,7 +80085,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Пижама Klood мягкая хлопчатобумажная пижама для спокойного сна и вечерних сказок.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Пуговицы на плечи для легкого одевания.</li><li> Эластичные манжеты с кашкорсом на рукавах и штанишках.</li><li> Легко стирается и быстро сохнет.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> пижама должна сидеть по фигуре, берите свой размер по росту.</p>]]></description>
 <price>1128</price>
 <price_old>1128</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/32/30344804861010_%2Bdb18e71f6e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/pizhama-klood-morska-98-2-3-roky-16467954669531_%2Bb50a4f5ac3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/pizhama-klood-morska-98-2-3-roky-56278540065948_%2B882138ad3f.jpg</picture>
