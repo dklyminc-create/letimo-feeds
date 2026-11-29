@@ -2098,7 +2098,7 @@ const DR_OWN_ = ['DR-1842-F','DR-1818-F','DR-1891-80','DR-1891-86','DR-1891-92',
 const DR_OWN_PRICE_ = { 'DR-1842-F': 3400, 'DR-1818-F': 1330, 'DR-1891-80': 3060, 'DR-1891-86': 3060, 'DR-1891-92': 3060, 'DR-2076-74': 3060, 'DR-2076-80': 3060, 'DR-2076-86': 3060, 'DR-2076-92': 3060, 'DR-1908-15': 620, 'DR-2030': 440, 'DR-2009-38': 880, 'DR-2009-40': 880, 'DR-2009-42': 880, 'DR-2066-38': 880, 'DR-2066-40': 880, 'DR-2066-42': 880, 'DR-2066-44': 880 };
 // 31.10.2026 (рішення Дмитра): Prom — справжня знижка 5% на власний склад до PROM_OWN_SALE_UNTIL включно (ціна −5%, oldprice = звичайна ціна).
 const PROM_OWN_DISC = 5;
-const PROM_OWN_SALE_UNTIL = '2026-11-30';
+const PROM_OWN_SALE_UNTIL = '2026-11-28'; // 29.11.2026 Дмитро: зняти знижку достроково
 const PROM_OWN_BRANDS = /^(Talvi|Timi Tex|Apawwa|Clibee|American Club)$/;
 function promOwnSale_(xml) {
   const today = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd');
