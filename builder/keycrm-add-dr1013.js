@@ -7,9 +7,9 @@ const H = { Authorization: "Bearer " + KEY, Accept: "application/json", "Content
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const WH = 1, CAT = 8; // основний склад; категорія «Комбінезони» (як у Аполло з рах. №754)
 const ITEMS = [
-  { sku: "DR-2119-80", name: "Комбінезон зимовий ДоРечі Аполло, Перший сніг, 80/86 см", price: 3670, purchased_price: 1835, qty: 2 },
-  { sku: "DR-2118-80", name: "Комбінезон зимовий ДоРечі Аполло, Мамонт, 80/86 см", price: 3670, purchased_price: 1835, qty: 2 },
-  { sku: "DR-2118-86", name: "Комбінезон зимовий ДоРечі Аполло, Мамонт, 86/92 см", price: 3670, purchased_price: 1835, qty: 2 },
+  { sku: "DR-2119-80", name: "Комбінезон зимовий ДоРечі Аполло, Перший сніг, 80/86 см", price: 3350, purchased_price: 1835, qty: 2 },
+  { sku: "DR-2118-80", name: "Комбінезон зимовий ДоРечі Аполло, Мамонт, 80/86 см", price: 3350, purchased_price: 1835, qty: 2 },
+  { sku: "DR-2118-86", name: "Комбінезон зимовий ДоРечі Аполло, Мамонт, 86/92 см", price: 3350, purchased_price: 1835, qty: 2 },
 ];
 async function call(method, url, body) {
   for (let a = 0; a < 3; a++) {
@@ -25,6 +25,13 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
   if (!KEY) throw new Error("немає ключа");
   const log = { at: new Date().toISOString(), items: [] };
   // режим «виправити залишок»: виставити точну кількість (не додавати), якщо зараз менше
+  if (process.env.MODE === "price") { // 29.11.2026 14:16 Дмитро: «став по 3350»
+    const offs = []; for (const it of ITEMS) { const o = await offer(it.sku); if (o) offs.push({ id: o.id, sku: o.sku, price: it.price }); }
+    log.update = await call("PUT", "/offers", { offers: offs }); await sleep(3000);
+    for (const it of ITEMS) log.items.push({ sku: it.sku, after: pick(await offer(it.sku)) });
+    fs.writeFileSync(path.join(__dirname, "..", "_diag", "keycrm-add-dr1013.json"), JSON.stringify(log, null, 1));
+    console.log(JSON.stringify(log)); return;
+  }
   if (process.env.MODE === "fix") {
     const fix = [];
     for (const it of ITEMS) { const o = await offer(it.sku); log.items.push({ sku: it.sku, before: pick(o) }); if (o && (Number(o.quantity) || 0) < it.qty) fix.push({ sku: it.sku, quantity: it.qty }); }

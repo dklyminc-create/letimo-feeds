@@ -17,7 +17,7 @@ jobs:
       - name: Додати
         env:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
-        run: MODE=fix node builder/keycrm-add-dr1013.js
+        run: MODE=price node builder/keycrm-add-dr1013.js
       - name: Зберегти лог
         if: always()
         run: |
