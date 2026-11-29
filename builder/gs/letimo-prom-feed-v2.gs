@@ -1108,6 +1108,15 @@ const DR_MTO_ = {};
 // 24.11.2026 (Дмитро): конверти «Тренд», у яких у таблиці ДоРечі залишок 0 (або менше), — теж «під замовлення»,
 // навіть якщо фід постачальника каже «немає»: такі вмикаємо в наявність на маркетплейсах (к-сть 1) з позначкою.
 const DR_MTO_ON_ = {};
+// 29.11.2026: ДоРечі з власного складу (DR_OWN_PRICE_, рах. №754 і №1013) — ціна = закупка × 2 і на Prom
+// (раніше на Prom ішла дроп-ціна ×2 з фіду ДоРечі; для рах. №754 вони збігалися, для №1013 — ні: 3930 замість 3670).
+function drOwnPrice_(o) {
+  const art = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
+  const p = art && DR_OWN_PRICE_[art];
+  if (!p) return o;
+  o = o.replace(/<price>[\d.]+<\/price>/, '<price>' + p + '</price>');
+  return o.replace(/<oldprice>([\d.]+)<\/oldprice>\s*/, function (a, v) { return parseFloat(v) > p ? a : ''; });
+}
 function drMtoMark_(o) {
   const art = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
   if (!art || !Object.prototype.hasOwnProperty.call(DR_MTO_, art)) return o;
@@ -3112,7 +3121,7 @@ function hsSetupTrigger() {
 // прибираємо, щоб не було дублів. Ця версія drAdd_ замінює попередню (у скрипті діє останнє оголошення функції).
 function drAdd_(xml) {
   xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) { return /<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o) ? '' : o; });
-  try { const dr = drOffers_().offers.map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
+  try { const dr = drOffers_().offers.map(drOwnPrice_).map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
   catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); return xml; }
 }
 // ===== /ДОРЕЧІ → САЙТ =====
