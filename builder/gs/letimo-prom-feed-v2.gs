@@ -3688,7 +3688,7 @@ function tvDropAvail_(xml) {
       // 30.11.2026 (Дмитро): повернення в наявність на маркетплейсах — одразу за даними постачальника/CRM, не чекаючи вивантаження сайту
       if (sd_ && Object.prototype.hasOwnProperty.call(sd_, vc_) && sd_[vc_] > 0 && !/available="true"/.test(o.slice(0, o.indexOf('>')))) { sdOn++; return setAvail_(o, true, sd_[vc_]); }
       const c_ = (o.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
-      if (vc_ && TOY_CATS.indexOf(c_) >= 0) { const kq = kdQty_(vc_); if (kq !== null) { const on_ = kq > 0, was_ = /available="true"/.test(o.slice(0, o.indexOf('>'))); if (on_ !== was_) { if (on_) kdOn++; else kdOff++; } return setAvail_(o, on_, kq); } }
+      if (vc_ && TOY_CATS.indexOf(c_) >= 0) { const kq = kdQty_(((o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1] || vc_).trim()); if (kq !== null) { const on_ = kq > 0, was_ = /available="true"/.test(o.slice(0, o.indexOf('>'))); if (on_ !== was_) { if (on_) kdOn++; else kdOff++; } return setAvail_(o, on_, kq); } }
       return o;
     }
     TV_DROP_IDS_[(o.match(/<offer\b[^>]*\bid="([^"]+)"/) || [])[1]] = 1;
