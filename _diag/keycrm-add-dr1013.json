@@ -1,22 +1,13 @@
 {
- "at": "2026-11-29T11:49:40.221Z",
+ "at": "2026-11-29T12:17:11.479Z",
  "items": [
   {
    "sku": "DR-2119-80",
-   "before": {
-    "id": 509,
-    "sku": "DR-2119-80",
-    "barcode": "DR211980",
-    "price": 3670,
-    "purchased_price": 1835,
-    "qty": 2,
-    "reserve": 0
-   },
    "after": {
     "id": 509,
     "sku": "DR-2119-80",
     "barcode": "DR211980",
-    "price": 3670,
+    "price": 3350,
     "purchased_price": 1835,
     "qty": 2,
     "reserve": 0
@@ -24,20 +15,11 @@
   },
   {
    "sku": "DR-2118-80",
-   "before": {
-    "id": 510,
-    "sku": "DR-2118-80",
-    "barcode": "DR211880",
-    "price": 3670,
-    "purchased_price": 1835,
-    "qty": 2,
-    "reserve": 0
-   },
    "after": {
     "id": 510,
     "sku": "DR-2118-80",
     "barcode": "DR211880",
-    "price": 3670,
+    "price": 3350,
     "purchased_price": 1835,
     "qty": 2,
     "reserve": 0
@@ -45,25 +27,21 @@
   },
   {
    "sku": "DR-2118-86",
-   "before": {
-    "id": 511,
-    "sku": "DR-2118-86",
-    "barcode": "DR211886",
-    "price": 3670,
-    "purchased_price": 1835,
-    "qty": 2,
-    "reserve": 0
-   },
    "after": {
     "id": 511,
     "sku": "DR-2118-86",
     "barcode": "DR211886",
-    "price": 3670,
+    "price": 3350,
     "purchased_price": 1835,
     "qty": 2,
     "reserve": 0
    }
   }
  ],
- "stocksSent": []
+ "update": {
+  "status": 202,
+  "body": {
+   "status": true
+  }
+ }
 }
