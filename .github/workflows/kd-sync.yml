@@ -1,0 +1,48 @@
+name: Kiddisvit — ціни й наявність іграшок (API Kiddisvit → сайт і фіди)
+
+on:
+  schedule:
+    - cron: '40 */3 * * *'   # кожні 3 год
+  workflow_dispatch: {}
+
+concurrency:
+  group: kd-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Kiddisvit → сайт letimo.com.ua
+        env:
+          KDS_TOKEN: ${{ secrets.KDS_TOKEN }}
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+        run: node --max-old-space-size=4096 builder/kd-sync.js
+
+      - name: Зберегти дані для фідів і журнал
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          for f in _data/kd-prices.json _data/kd-sync-log.json; do if [ -f "$f" ]; then git add -- "$f"; fi; done
+          if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
+          git commit -m "actions: kiddisvit $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            git pull --rebase -X theirs || { git rebase --abort; git pull --no-rebase -X ours; }
+            sleep $((i*5))
+          done
+          exit 1
