@@ -24,6 +24,16 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
 (async () => {
   if (!KEY) throw new Error("немає ключа");
   const log = { at: new Date().toISOString(), items: [] };
+  // режим «виправити залишок»: виставити точну кількість (не додавати), якщо зараз менше
+  if (process.env.MODE === "fix") {
+    const fix = [];
+    for (const it of ITEMS) { const o = await offer(it.sku); log.items.push({ sku: it.sku, before: pick(o) }); if (o && (Number(o.quantity) || 0) < it.qty) fix.push({ sku: it.sku, quantity: it.qty }); }
+    if (fix.length) log.stock = await call("PUT", "/offers/stocks", { warehouse_id: WH, stocks: fix });
+    log.stocksSent = fix; await sleep(5000);
+    for (const e of log.items) e.after = pick(await offer(e.sku));
+    fs.writeFileSync(path.join(__dirname, "..", "_diag", "keycrm-add-dr1013.json"), JSON.stringify(log, null, 1));
+    console.log(JSON.stringify(log)); return;
+  }
   const stocks = [];
   for (const it of ITEMS) {
     const ex = await offer(it.sku);
