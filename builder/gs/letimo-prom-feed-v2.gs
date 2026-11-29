@@ -2134,7 +2134,7 @@ function promOwnSale_(xml) {
 
 // 15.11.2026: іграшки Kiddisvit на маркетплейсах — ціна з _data/kd-prices.json (правило з 29.11 — див. kdMpPrice_).
 // Дроп-ціну беремо з _data/kd-prices.json (його кладе kdSync із дилерського прайсу в пошті). Нема в прайсі — старе правило нижче.
-let KD_P_ = null;
+let KD_P_ = null, KD_Q_ = null;
 function kdPrices_() {
   if (KD_P_) return KD_P_;
   KD_P_ = {};
@@ -2142,7 +2142,7 @@ function kdPrices_() {
     const p = PropertiesService.getScriptProperties();
     const r = UrlFetchApp.fetch('https://api.github.com/repos/' + p.getProperty('GH_REPO') + '/contents/_data/kd-prices.json?ref=' + GH_BRANCH,
       { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + p.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } });
-    if (r.getResponseCode() === 200) { const j = JSON.parse(r.getContentText()); KD_P_ = j.p || {}; Logger.log('kd-prices: ' + (j.src || '?') + ' — ' + Object.keys(KD_P_).length); }
+    if (r.getResponseCode() === 200) { const j = JSON.parse(r.getContentText()); KD_P_ = j.p || {}; KD_Q_ = j.q || null; Logger.log('kd-prices: ' + (j.src || '?') + ' — ' + Object.keys(KD_P_).length); }
     else Logger.log('kd-prices: HTTP ' + r.getResponseCode() + ' — іграшки за старим правилом');
   } catch (e) { Logger.log('kd-prices: ' + e.message); }
   return KD_P_;
@@ -3656,6 +3656,19 @@ function tvDropMap_() {
   } catch (e) { Logger.log('Talvi-дроп: таблиця залишків недоступна: ' + e.message); }
   return tvDropMap_.m;
 }
+// 30.11.2026: виставити наявність і кількість в офері (атрибути — лише у відкривальному тегу).
+function setAvail_(o, on, q) {
+  const i = o.indexOf('>'); let head = o.slice(0, i); const rest = o.slice(i);
+  head = /\savailable="/.test(head) ? head.replace(/\savailable="[^"]*"/, ' available="' + (on ? 'true' : 'false') + '"') : head + ' available="' + (on ? 'true' : 'false') + '"';
+  head = on ? head.replace(/\sin_stock="[^"]*"/, ' in_stock="true"') : head.replace(/\sin_stock="[^"]*"/, '');
+  return head + rest.replace(/<(quantity_in_stock|stock_quantity)>[^<]*<\/\1>/g, function (a, t) { return '<' + t + '>' + (on ? Math.max(1, Math.floor(q) || 1) : 0) + '</' + t + '>'; });
+}
+// 30.11.2026: залишок іграшки Kiddisvit з API (_data/kd-prices.json, поле q). null — даних немає (тоді правила як раніше).
+function kdQty_(art) {
+  kdPrices_();
+  if (!KD_Q_ || Object.keys(KD_Q_).length < 1500) return null;
+  return Object.prototype.hasOwnProperty.call(KD_Q_, art) ? Math.max(0, Number(KD_Q_[art]) || 0) : 0;
+}
 function tvDropAvail_(xml) {
   // 04.11.2026: Google віддає максимум 50 МБ — експорт Horoshop (61 МБ) обрізається посередині офера. Відкидаємо обрізаний хвіст і закриваємо XML.
   if (!TV_SRC_CHUNKED_ && xml.indexOf('</offers>') < 0) { const p = xml.lastIndexOf('</offer>'); if (p > 0) { xml = xml.slice(0, p + 8) + '\n</offers>\n</shop>\n</yml_catalog>\n'; Logger.log('Експорт Horoshop обрізано Google (>50 МБ) — хвіст відкинуто, XML закрито'); } }
@@ -3664,7 +3677,7 @@ function tvDropAvail_(xml) {
   // 04.11.2026: Talvi-дроп не в наявності прибираємо одразу (економія пам'яті на всіх етапах);
   // TV_DROP_MAX_ (якщо задано) — максимум позицій Talvi-дропу, зайве знімаємо цілими моделями (group_id).
   if (!TV_DROP_STATE_) TV_DROP_STATE_ = { g: {}, kept: 0 };
-  const keptGroups = TV_DROP_STATE_.g; let kept = TV_DROP_STATE_.kept, cut = 0, capped = 0, sdOos = 0;
+  const keptGroups = TV_DROP_STATE_.g; let kept = TV_DROP_STATE_.kept, cut = 0, capped = 0, sdOos = 0, sdOn = 0, kdOn = 0, kdOff = 0;
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
     const k = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(TALVI-[^<\]\s]+)/) || [])[1];
     if (!k) {
@@ -3672,6 +3685,10 @@ function tvDropAvail_(xml) {
       const vc_ = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
       const sd_ = vc_ ? sdStock_() : null;
       if (sd_ && Object.prototype.hasOwnProperty.call(sd_, vc_) && sd_[vc_] <= 0 && !/available="false"/.test(o)) { sdOos++; return o.replace(/available="[^"]*"/, 'available="false"'); }
+      // 30.11.2026 (Дмитро): повернення в наявність на маркетплейсах — одразу за даними постачальника/CRM, не чекаючи вивантаження сайту
+      if (sd_ && Object.prototype.hasOwnProperty.call(sd_, vc_) && sd_[vc_] > 0 && !/available="true"/.test(o.slice(0, o.indexOf('>')))) { sdOn++; return setAvail_(o, true, sd_[vc_]); }
+      const c_ = (o.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
+      if (vc_ && TOY_CATS.indexOf(c_) >= 0) { const kq = kdQty_(vc_); if (kq !== null) { const on_ = kq > 0, was_ = /available="true"/.test(o.slice(0, o.indexOf('>'))); if (on_ !== was_) { if (on_) kdOn++; else kdOff++; } return setAvail_(o, on_, kq); } }
       return o;
     }
     TV_DROP_IDS_[(o.match(/<offer\b[^>]*\bid="([^"]+)"/) || [])[1]] = 1;
@@ -3689,7 +3706,8 @@ function tvDropAvail_(xml) {
     return o.replace(/available="[^"]*"/, 'available="true"'); // 05.11.2026: у Horoshop для дропу буває available="" (порожньо) — раніше такі позиції лишались «не в наявності»
   });
   TV_DROP_STATE_.kept = kept;
-  if (sdOos) Logger.log('SalesDrive: власний склад із залишком 0 → немає в наявності: ' + sdOos);
+  if (sdOos || sdOn) Logger.log('CRM: власний склад — немає в наявності ' + sdOos + ', повернуто в наявність ' + sdOn);
+  if (kdOn || kdOff) Logger.log('Kiddisvit (API): увімкнено ' + kdOn + ', знято ' + kdOff + ' відносно сайту');
   Logger.log('Talvi-дроп: лишено ' + kept + ', не в наявності прибрано ' + cut + (capped ? ', понад ліміт ' + TV_DROP_MAX_ + ' знято ' + capped : ''));
   return out;
 }
