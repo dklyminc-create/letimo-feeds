@@ -29,12 +29,12 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     const ex = await offer(it.sku);
     const e = { sku: it.sku, before: pick(ex) };
     if (!ex) {
-      const r = await call("POST", "/products", { name: it.name, sku: it.sku, barcode: it.sku, price: it.price, purchased_price: it.purchased_price, currency_code: "UAH", category_id: CAT, description: "ДоРечі, рахунок №1013 від 24.11.2026" });
+      const r = await call("POST", "/products", { name: it.name, sku: it.sku, barcode: it.sku.replace(/[^A-Za-z0-9]/g, ""), price: it.price, purchased_price: it.purchased_price, currency_code: "UAH", category_id: CAT, description: "ДоРечі, рахунок №1013 від 24.11.2026" });
       e.create = { status: r.status, id: r.body && r.body.id, err: r.status >= 300 ? r.body : undefined };
       stocks.push({ sku: it.sku, quantity: it.qty });
     } else {
       // уже є в KeyCRM — ціну/закупку оновлюємо, кількість додаємо до наявної
-      e.update = await call("PUT", "/offers", { offers: [{ id: ex.id, sku: ex.sku, price: it.price, purchased_price: it.purchased_price, barcode: ex.barcode || it.sku }] });
+      e.update = await call("PUT", "/offers", { offers: [{ id: ex.id, sku: ex.sku, price: it.price, purchased_price: it.purchased_price, barcode: ex.barcode || it.sku.replace(/[^A-Za-z0-9]/g, "") }] });
       stocks.push({ sku: it.sku, quantity: (Number(ex.quantity) || 0) + it.qty });
     }
     log.items.push(e);
