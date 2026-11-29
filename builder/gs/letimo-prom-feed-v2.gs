@@ -2132,7 +2132,7 @@ function promOwnSale_(xml) {
   return xml;
 }
 
-// 15.11.2026: правило Дмитра від 13.11 — іграшки Kiddisvit на маркетплейсах = дроп-ціна × 2 + комісія майданчика.
+// 15.11.2026: іграшки Kiddisvit на маркетплейсах — ціна з _data/kd-prices.json (правило з 29.11 — див. kdMpPrice_).
 // Дроп-ціну беремо з _data/kd-prices.json (його кладе kdSync із дилерського прайсу в пошті). Нема в прайсі — старе правило нижче.
 let KD_P_ = null;
 function kdPrices_() {
@@ -2147,9 +2147,14 @@ function kdPrices_() {
   } catch (e) { Logger.log('kd-prices: ' + e.message); }
   return KD_P_;
 }
+// 29.11.2026 (рішення Дмитра, замінює правило 13.11 «дроп × 2 + комісія»): усі маркетплейси = РРЦ +20%,
+// але не менше 100 грн прибутку після комісії майданчика: max(РРЦ × 1,2; (дроп + 100) / (1 − комісія)). Дані — _data/kd-prices.json (builder/kd-sync.js, API Kiddisvit).
+const KD_MP_RRP_PCT = 20, KD_MIN_PROFIT = 100;
 function kdMpPrice_(art, pct) {
   const v = kdPrices_()[String(art || '').trim()];
-  return v && v[1] > 0 ? Math.round(v[1] * 2 * (1 + pct / 100)) : null;
+  if (!v || !(v[1] > 0)) return null;
+  const rrp = v[0] > 0 ? v[0] : v[1] / 0.74;
+  return Math.max(Math.round(rrp * (1 + KD_MP_RRP_PCT / 100)), Math.ceil((v[1] + KD_MIN_PROFIT) / (1 - pct / 100)));
 }
 // 15.11.2026 правило Дмитра: чого немає у фіді постачальника — того немає в наявності.
 // Іграшка, якої немає в дилерському прайсі Kiddisvit, іде у фід як «немає в наявності» (лише коли прайс завантажився повністю).
