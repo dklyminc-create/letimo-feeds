@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 16:10">
+<yml_catalog date="2026-11-30 16:46">
 <offers>
 <offer id="1076013175" available="false">
 <price>785</price>
@@ -8781,7 +8781,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Тип застібки" paramcode="2407" valuecode="80a4923d758236d64c78cf77bc5605e8">кнопки</param>
 </offer>
-<offer id="2053139547" available="true">
+<offer id="2053139547" available="false">
 <price>565</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -10321,8 +10321,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Обхват голови" paramcode="2127" valuecode="bc5ab465568e5b8ff34dc0d8643a600b,ebef37fc756ba1af65a87ea746b321f8,3dcb92fc64dfe7b179359eef3c963ead,492aa559912421e54d66364c5120b3ac,ca8daae8824af9225b890cef7e8afdaa">46,47,48,49,50</param>
 </offer>
-<offer id="2059254580" available="true">
-<price>275</price>
+<offer id="2059254580" available="false">
+<price>245</price>
 <category code="6587">Труси дитячі</category>
 <attribute_set code="6587">Труси дитячі</attribute_set>
 <name lang="ua">Трусики-блумери на підгузник, сизі 62/68 (0-6 міс), Блакитний</name>
@@ -10350,8 +10350,8 @@
 <param name="Зріст" paramcode="11972" valuecode="4907,4909">62,68</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2059254583" available="true">
-<price>275</price>
+<offer id="2059254583" available="false">
+<price>245</price>
 <category code="6587">Труси дитячі</category>
 <attribute_set code="6587">Труси дитячі</attribute_set>
 <name lang="ua">Трусики-блумери на підгузник, сизі 74/80 (6-12 міс.), Блакитний</name>
@@ -18083,7 +18083,7 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de511c70,gaslt0maz3oaouua">бавовна,поліестер</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="1805550906" available="false">
+<offer id="1805550906" available="true">
 <price>1690</price>
 <category code="9092">Комбінезони дитячі</category>
 <attribute_set code="9092">Комбінезони дитячі</attribute_set>
@@ -23820,7 +23820,7 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de511c70,gaslt0maz3oaouua">бавовна,поліестер</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="2333486776" available="true">
+<offer id="2333486776" available="false">
 <price>1490</price>
 <category code="9092">Комбінезони дитячі</category>
 <attribute_set code="9092">Комбінезони дитячі</attribute_set>
@@ -23854,7 +23854,7 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de511c70,gaslt0maz3oaouua">бавовна,поліестер</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="2333486777" available="true">
+<offer id="2333486777" available="false">
 <price>1490</price>
 <category code="9092">Комбінезони дитячі</category>
 <attribute_set code="9092">Комбінезони дитячі</attribute_set>
@@ -24728,7 +24728,7 @@
 <param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
 <param name="Розмір" paramcode="2293" valuecode="yi1tvewd3vlbp9oc">4</param>
 </offer>
-<offer id="2816782882" available="false">
+<offer id="2816782882" available="true">
 <price>275</price>
 <category code="2419">Дитячі рукавиці</category>
 <attribute_set code="2419">Дитячі рукавиці</attribute_set>
@@ -30981,7 +30981,7 @@
 <param name="Розмір" paramcode="5575" valuecode="0ffb6aaa190b17eb33c4b62ee43e7b82">98</param>
 <param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 </offer>
-<offer id="2030716627" available="true">
+<offer id="2030716627" available="false">
 <price>2985</price>
 <category code="801">Куртки дитячі</category>
 <attribute_set code="801">Куртки дитячі</attribute_set>
@@ -31019,7 +31019,7 @@
 <param name="Розмір" paramcode="5575" valuecode="ade88b6abbef5cc9c6d21196e5b51f8d">104</param>
 <param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 </offer>
-<offer id="2030716628" available="true">
+<offer id="2030716628" available="false">
 <price>2985</price>
 <category code="801">Куртки дитячі</category>
 <attribute_set code="801">Куртки дитячі</attribute_set>
@@ -31057,7 +31057,7 @@
 <param name="Розмір" paramcode="5575" valuecode="84d8b407bf5d319dd0b62a75238d22bd">110</param>
 <param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 </offer>
-<offer id="2030716629" available="true">
+<offer id="2030716629" available="false">
 <price>2985</price>
 <category code="801">Куртки дитячі</category>
 <attribute_set code="801">Куртки дитячі</attribute_set>
@@ -32469,7 +32469,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Тип застібки" paramcode="2407" valuecode="80a4923d758236d64c78cf77bc5605e8">кнопки</param>
 </offer>
-<offer id="2055856189" available="true">
+<offer id="2055856189" available="false">
 <price>390</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
@@ -40254,7 +40254,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2127343272" available="true">
+<offer id="2127343272" available="false">
 <price>675</price>
 <category code="2427">Костюми дитячі</category>
 <attribute_set code="2427">Костюми дитячі</attribute_set>
@@ -40294,7 +40294,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2127343273" available="true">
+<offer id="2127343273" available="false">
 <price>675</price>
 <category code="2427">Костюми дитячі</category>
 <attribute_set code="2427">Костюми дитячі</attribute_set>
@@ -50404,7 +50404,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Колір виробника" paramcode="78" valuecode="m1ibfybx,ophru6z8">молочний,білий</param>
 </offer>
-<offer id="2332189491" available="true">
+<offer id="2332189491" available="false">
 <price>2250</price>
 <category code="788">Набори для новонароджених</category>
 <attribute_set code="788">Набори для новонароджених</attribute_set>
@@ -50433,7 +50433,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Колір виробника" paramcode="78" valuecode="miekopstv2ldi1tl,u2rqrf0q">сизий,блакитний</param>
 </offer>
-<offer id="2332189492" available="true">
+<offer id="2332189492" available="false">
 <price>2250</price>
 <category code="788">Набори для новонароджених</category>
 <attribute_set code="788">Набори для новонароджених</attribute_set>
@@ -51800,7 +51800,7 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Зріст" paramcode="11972" valuecode="4933">116</param>
 </offer>
-<offer id="2634653549" available="true">
+<offer id="2634653549" available="false">
 <price>365</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
@@ -51834,7 +51834,7 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="2634653550" available="true">
+<offer id="2634653550" available="false">
 <price>365</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
@@ -51868,7 +51868,7 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="2634653551" available="true">
+<offer id="2634653551" available="false">
 <price>365</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
@@ -54530,7 +54530,7 @@
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 <param name="Розмір" paramcode="5575" valuecode="0ffb6aaa190b17eb33c4b62ee43e7b82">98</param>
 </offer>
-<offer id="2334486507" available="false">
+<offer id="2334486507" available="true">
 <price>4950</price>
 <category code="796">Дитячі зимові комбінезони</category>
 <attribute_set code="796">Дитячі зимові комбінезони</attribute_set>
@@ -58493,7 +58493,7 @@
 <param name="Тип" paramcode="4596" valuecode="b3baea4483dc059b257c82092e8cff7e">напівкомбінезон</param>
 <param name="Розмір" paramcode="5575" valuecode="ae21b8270a3e952a3e7ee9e92e81f733">86</param>
 </offer>
-<offer id="2389571073" available="false">
+<offer id="2389571073" available="true">
 <price>1785</price>
 <category code="796">Дитячі зимові комбінезони</category>
 <attribute_set code="796">Дитячі зимові комбінезони</attribute_set>
@@ -69301,7 +69301,7 @@
 <param name="Зріст" paramcode="11972" valuecode="4933">116</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2507914928" available="true">
+<offer id="2507914928" available="false">
 <price>680</price>
 <category code="6587">Труси дитячі</category>
 <attribute_set code="6587">Труси дитячі</attribute_set>
@@ -69388,7 +69388,7 @@
 <param name="Зріст" paramcode="11972" valuecode="4924">104</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e">для хлопчиків</param>
 </offer>
-<offer id="2507914931" available="true">
+<offer id="2507914931" available="false">
 <price>680</price>
 <category code="6587">Труси дитячі</category>
 <attribute_set code="6587">Труси дитячі</attribute_set>
@@ -81213,7 +81213,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
 <param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 </offer>
-<offer id="2582284793" available="true">
+<offer id="2582284793" available="false">
 <price>645</price>
 <category code="6524">Пісочники дитячі</category>
 <attribute_set code="6524">Пісочники дитячі</attribute_set>
@@ -90540,7 +90540,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2680270939" available="true">
+<offer id="2680270939" available="false">
 <price>1590</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -90577,7 +90577,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2680270940" available="true">
+<offer id="2680270940" available="false">
 <price>1590</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -90614,7 +90614,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2680270941" available="true">
+<offer id="2680270941" available="false">
 <price>1590</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -96710,7 +96710,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2701718909" available="true">
+<offer id="2701718909" available="false">
 <price>645</price>
 <category code="2428">Штани дитячі</category>
 <attribute_set code="2428">Штани дитячі</attribute_set>
@@ -96744,7 +96744,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2701718910" available="true">
+<offer id="2701718910" available="false">
 <price>645</price>
 <category code="2428">Штани дитячі</category>
 <attribute_set code="2428">Штани дитячі</attribute_set>
@@ -96778,7 +96778,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2701718911" available="true">
+<offer id="2701718911" available="false">
 <price>645</price>
 <category code="2428">Штани дитячі</category>
 <attribute_set code="2428">Штани дитячі</attribute_set>
@@ -96812,7 +96812,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2701718912" available="true">
+<offer id="2701718912" available="false">
 <price>645</price>
 <category code="2428">Штани дитячі</category>
 <attribute_set code="2428">Штани дитячі</attribute_set>
@@ -99918,7 +99918,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
-<offer id="2742009415" available="true">
+<offer id="2742009415" available="false">
 <price>780</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -99951,7 +99951,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
-<offer id="2742009416" available="true">
+<offer id="2742009416" available="false">
 <price>780</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -99984,7 +99984,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
-<offer id="2742009417" available="true">
+<offer id="2742009417" available="false">
 <price>780</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -100050,7 +100050,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
-<offer id="2742011955" available="true">
+<offer id="2742011955" available="false">
 <price>780</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -115456,7 +115456,7 @@
 <param name="Сезон" paramcode="2295" valuecode="c66f6045e0a38e52f7672d3e8e959bba">літо</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
 </offer>
-<offer id="2899648241" available="true">
+<offer id="2899648241" available="false">
 <price>895</price>
 <category code="6852">Сарафани дитячі</category>
 <attribute_set code="6852">Сарафани дитячі</attribute_set>
@@ -115489,7 +115489,7 @@
 <param name="Сезон" paramcode="2295" valuecode="c66f6045e0a38e52f7672d3e8e959bba">літо</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
 </offer>
-<offer id="2899648242" available="true">
+<offer id="2899648242" available="false">
 <price>895</price>
 <category code="6852">Сарафани дитячі</category>
 <attribute_set code="6852">Сарафани дитячі</attribute_set>
@@ -115522,7 +115522,7 @@
 <param name="Сезон" paramcode="2295" valuecode="c66f6045e0a38e52f7672d3e8e959bba">літо</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
 </offer>
-<offer id="2899648380" available="true">
+<offer id="2899648380" available="false">
 <price>895</price>
 <category code="6852">Сарафани дитячі</category>
 <attribute_set code="6852">Сарафани дитячі</attribute_set>
@@ -120090,8 +120090,8 @@
 <param name="Матеріал верху" paramcode="8546" valuecode="gb3h2yj810vel6li">кістка</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="2953020046" available="true">
-<price>275</price>
+<offer id="2953020046" available="false">
+<price>245</price>
 <category code="4817">Прорізувачі</category>
 <attribute_set code="4817">Прорізувачі</attribute_set>
 <name lang="ua">Силіконовий прорізувач-рукавичка "Bird", Бежевий</name>
@@ -120856,7 +120856,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2956702049" available="true">
+<offer id="2956702049" available="false">
 <price>765</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -120891,7 +120891,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2956702050" available="true">
+<offer id="2956702050" available="false">
 <price>765</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -120926,7 +120926,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2956702051" available="true">
+<offer id="2956702051" available="false">
 <price>765</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -125308,8 +125308,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Зріст" paramcode="11972" valuecode="4924">104</param>
 </offer>
-<offer id="3026692549" available="true">
-<price>363</price>
+<offer id="3026692549" available="false">
+<price>345</price>
 <category code="2429">Шорти дитячі</category>
 <attribute_set code="2429">Шорти дитячі</attribute_set>
 <name lang="ua">Велосипедки "Maya", Чорні 110 (4-5 роки)</name>
@@ -125339,8 +125339,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Зріст" paramcode="11972" valuecode="4926">110</param>
 </offer>
-<offer id="3026692550" available="true">
-<price>363</price>
+<offer id="3026692550" available="false">
+<price>345</price>
 <category code="2429">Шорти дитячі</category>
 <attribute_set code="2429">Шорти дитячі</attribute_set>
 <name lang="ua">Велосипедки "Maya", Чорні 116 (5-6 роки)</name>
@@ -125370,8 +125370,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Зріст" paramcode="11972" valuecode="4933">116</param>
 </offer>
-<offer id="3026692950" available="true">
-<price>363</price>
+<offer id="3026692950" available="false">
+<price>345</price>
 <category code="2429">Шорти дитячі</category>
 <attribute_set code="2429">Шорти дитячі</attribute_set>
 <name lang="ua">Велосипедки "Maya", Персикові 80 (9-12 міс.)</name>
@@ -128618,8 +128618,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="3040158480" available="true">
-<price>345</price>
+<offer id="3040158480" available="false">
+<price>325</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
 <name lang="ua">Футболка "Basic", Чорна 104 (3-4 роки)</name>
@@ -128650,7 +128650,7 @@
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
 <offer id="3040158481" available="false">
-<price>345</price>
+<price>325</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
 <name lang="ua">Футболка "Basic", Чорна 110 (4-5 роки)</name>
@@ -128681,7 +128681,7 @@
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
 <offer id="3040158482" available="false">
-<price>345</price>
+<price>325</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
 <name lang="ua">Футболка "Basic", Чорна 116 (5-6 роки)</name>
@@ -129292,8 +129292,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="3049949990" available="true">
-<price>451</price>
+<offer id="3049949990" available="false">
+<price>445</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
 <name lang="ua">Футболка "Joe", Чорна 98 (2-3 роки)</name>
@@ -129327,8 +129327,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="3049949991" available="true">
-<price>451</price>
+<offer id="3049949991" available="false">
+<price>445</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
 <name lang="ua">Футболка "Joe", Чорна 104 (3-4 роки)</name>
@@ -129362,8 +129362,8 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="3049949992" available="true">
-<price>451</price>
+<offer id="3049949992" available="false">
+<price>445</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
 <name lang="ua">Футболка "Joe", Чорна 110 (4-5 роки)</name>
@@ -138377,34 +138377,6 @@
 <param name="Тип" paramcode="50" valuecode="g3ti6gswjibbowmf">кубик рубік</param>
 <param name="Матеріал" paramcode="52" valuecode="59474de512fee">полімер</param>
 </offer>
-<offer id="BZZBRSC01UA" available="true">
-<price>599</price>
-<category code="770">Настільні ігри</category>
-<attribute_set code="770">Настільні ігри</attribute_set>
-<name lang="ua">Пізнавальна гра - BrainBox Наука</name>
-<picture>https://letimo.com.ua/content/images/16/20568150063829_+c17983a699.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/60303241882161_+37ff1aa337.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/42693765111477_+5d1dc40912.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/60519985447503_+b0d7d1d46c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/44551323993409_+1041164eb3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/93232426209110_+55aabf426e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/47019510340191_+f41ac547d3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/79463153469943_+7d35657aa6.jpg</picture>
-<description lang="ua">&lt;p&gt;Вітаємо у світі BrainBox! Підготуйтеся отримувати цікаві знання, відповідати на запитання та тренувати мозок!&lt;/p&gt;&lt;p&gt;У грі  Наука  ви знайдете 55 різних карток на теми будови та життєдіяльності рослин, анатомії людини, всесвіту та властивостей матеріалів! Уважно розглядайте їх, а потім спробуйте дати відповідь на 440 різних запитань, використовуючи лише власну пам ять! Грайте та навчайтеся всією родиною разом з BrainBox!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;BrainBox   це весела карткова гра на пам'ять та спостережливість, яка перевіряє вашу уважність до деталей. Що ви можете запам'ятати всього за 10 секунд?&lt;/li&gt; &lt;li&gt;Вивчайте ключові поняття з біології, хімії та фізики, перевіряючи свою пам'ять та спостережливість. Навчання може бути цікавим!&lt;/li&gt; &lt;li&gt;440 різноманітних запитань для веселої та пізнавальної гри.&lt;/li&gt; &lt;li&gt;Грати у BrainBox можна як самому, так і з компанією.&lt;/li&gt; &lt;li&gt;Кожна картка містить цікаві ілюстрації, які допомагають пояснити наукові теорії на численних прикладах.&lt;/li&gt; &lt;li&gt;Гру зручно брати з собою на прогулянки чи у подорожі.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Правила гри:&lt;/p&gt;&lt;ol&gt; &lt;li&gt;Візьміть картку.&lt;/li&gt; &lt;li&gt;Розглядайте зображення на ній протягом 10 секунд.&lt;/li&gt; &lt;li&gt;Киньте кубик.&lt;/li&gt; &lt;li&gt;Дайте відповідь на запитання з картки, номер якого показав кубик.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Гра допомагає дітям розширити свої наукові знання та розвити логіку, концентрацію уваги та пам ять.&lt;/p&gt;&lt;p&gt;До комплекту входить:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;55 ігрових карток,&lt;/li&gt; &lt;li&gt;1 пісочний годинник на 10 секунд,&lt;/li&gt; &lt;li&gt;1 гральний кубик.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендовано для дітей віком від 8 років.&lt;/p&gt;</description>
-<vendor code="usozpmhpiye6mepm">YaGo</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">120</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">120</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Тематика" paramcode="2479" valuecode="4d8634b1b2acb7352fc8cc242613ab85">наука</param>
-<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
-<param name="Кількість гравців" paramcode="4845" valuecode="e04bf77e4c9ff011f08a3c4e4b908502">для компанії</param>
-<param name="Жанр" paramcode="11781" valuecode="ee15129bc068e4d667abe1242a4ad243">пізнавальні ігри</param>
-<param name="Вікова група" paramcode="2868" valuecode="6c780411fe1db0f0f5372106135b9ca1">для дітей</param>
-</offer>
 <offer id="83183GQ1" available="true">
 <price>714</price>
 <category code="772">Конструктори</category>
@@ -138910,34 +138882,6 @@
 <param name="Тип керування" paramcode="11979" valuecode="bfdf9796b4d23362d5b983cf96db2712">радіокерування</param>
 <param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
 <param name="Колір виробника" paramcode="78" valuecode="lcjfhn4e">помаранчевий</param>
-</offer>
-<offer id="HKTF0100" available="true">
-<price>719</price>
-<category code="773">Ляльки</category>
-<attribute_set code="773">Ляльки</attribute_set>
-<name lang="ua">Лялька 4SF Manga Dolls серії Hello Kitty – Тедді Рок</name>
-<picture>https://letimo.com.ua/content/images/17/78383448406225_+72722bfa98.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/58675436243091_+43ec14c8f0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/56992055922651_+834a209a4d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/77743283566596_+5403767a5d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/15514670993892_+118c32fc1d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/76140850404488_+147e5de812.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/66331437292722_+4d075bd8ea.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/93700780975532_+da4ffd1758.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/19515942901709_+ffffbceeff.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/39893705346204_+cefb9f39fd.jpg</picture>
-<description lang="ua">&lt;p&gt;Зустрічайте модних суперфанаток Hello Kitty! Кожна лялька має унікальний японський стиль, що дозволяє дівчаткам досліджувати різні образи. Їхня мода   це мікс попкультури, ліцензії, стилю та ніжної аніме-естетики. Відкрийте для себе цікавий спосіб зануритися у світ Hello Kitty і дайте волю своїй уяві!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;15 точок артикуляції ляльки для позування як героїні коміксу.&lt;/li&gt; &lt;li&gt;Ліцензія Hello Kitty.&lt;/li&gt; &lt;li&gt;Японська стилістика: великі очі з блакитним відтінком, усмішка й витончені риси обличчя   все це справжній дух манґа-персонажа!&lt;/li&gt; &lt;li&gt;Розкішне волосся, яке можна розчісувати та створювати різні зачіски.&lt;/li&gt; &lt;li&gt;Стильні деталізовані елементи одягу.&lt;/li&gt; &lt;li&gt;Висота ляльки   19,5 см.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;До набору входить:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;1 лялька,&lt;/li&gt; &lt;li&gt;комплект одягу,&lt;/li&gt; &lt;li&gt;пара взуття,&lt;/li&gt; &lt;li&gt;панчохи,&lt;/li&gt; &lt;li&gt;аксесуар для волосся.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендовано для дітей від 4 років.&lt;/p&gt;</description>
-<vendor code="57ca6b695e4546188f8fb6da03552172">4SF Manga Dolls</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">250</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">60</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Тип" paramcode="11867" valuecode="9fc17560b3b374036ba64cb4651eb86a">ляльки</param>
-<param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
-<param name="Висота" paramcode="110">19.5</param>
 </offer>
 <offer id="063404" available="true">
 <price>2996</price>
@@ -140473,30 +140417,6 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="75581" available="false">
-<price>2370</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! cерії Великий куш - Ямато</name>
-<picture>https://letimo.com.ua/content/images/15/69741686669660_+70ae944696.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/25430434127616_+b551f0199a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/56201121624438_+088211dc37.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/55055132536454_+9b216e41a9.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! у вигляді улюбленого героя стане чудовим подарунком для колекціонера!&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою.&lt;/li&gt;&lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим!&lt;/li&gt;&lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати та емоційного інтелекту.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 cm (в залежності від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">200</param>
-<param name="Глибина" paramcode="length">160</param>
-<param name="Ширина" paramcode="width">130</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">14</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="547570" available="true">
 <price>1554</price>
 <category code="773">Ляльки</category>
@@ -141300,29 +141220,6 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="90111" available="false">
-<price>630</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Набір фігурок Bitty POP! Rides серії Sanrio - Хелоу Кітті та перегоновий автомобіль</name>
-<picture>https://letimo.com.ua/content/images/34/83232974301349_+70cfd694e2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/34/40867579301448_+6adc061e23.jpg</picture>
-<picture>https://letimo.com.ua/content/images/34/78237182703324_+31283bf8ee.jpg</picture>
-<description lang="ua">&lt;p&gt;Набір вінілових ігрових фігурок BITTY POP! Rides серії  Sanrio  - ХЕЛОУ КІТТІ ТА ПЕРЕГОНОВИЙ АВТОМОБІЛЬ стане чудовим подарунком як для колекціонерів, так і для прихильників ліцензії Sanrio. Поповніть свою колекцію неймовірною Хелоу Кітті та її крутим перегоновим автомобілем. Врум-врум!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом і великою головою.&lt;/li&gt; &lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Ігрові фігурки сподобаються як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрові фігурки BITTY POP! Rides сприяють розвитку уяви, вмінню грати та емоційного інтелекту.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 3,7 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію BITTY POP! Rides&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">80</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">50</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">3.7</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="9e13d69b34048713a16f064ba3babf08">для дівчинки</param>
-<param name="Тип" paramcode="11927" valuecode="fabb4cd64a2244570c56acd053171b5f">набори</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="85715" available="true">
 <price>1134</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -141993,29 +141890,6 @@
 <param name="Стать дитини" paramcode="2292" valuecode="7ecaeb7a550dca339347f64ddcc00667">для хлопчика</param>
 <param name="Тип" paramcode="11927" valuecode="654e8896b6aa1f0d4b0a371d96cf8b0a">трансформери</param>
 <param name="Призначення" paramcode="4342" valuecode="48628f9c49318d8438aad24d8c82dd99">ігрові</param>
-</offer>
-<offer id="90770" available="false">
-<price>1134</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Історія іграшок 5 - Ліліпад</name>
-<picture>https://letimo.com.ua/content/images/31/35154470075083_+27ad2f97d0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/31/53889897627916_+200ef48357.jpg</picture>
-<picture>https://letimo.com.ua/content/images/31/85445842599515_+eb3ef0f0fb.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Історія іграшок 5  - ЛІЛІПАД стане чудовим подарунком як для колекціонерів, так і для шанувальників культового мультфільму  Історія іграшок 5 . Ліліпад   це сучасний дитячий планшет у формі яскравої жабки, який стає головним технологічним конкурентом для класичних героїв. У сюжеті вона відіграє роль антагоністки, адже завдяки своїм інтерактивним іграм та штучному інтелекту повністю захоплює увагу Бонні, змушуючи дівчинку забути про старі іграшки. Її персонаж уособлює виклик сучасної цифрової епохи, де гаджети поступово витісняють традиційні забави.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
 <offer id="86954" available="true">
 <price>1134</price>
@@ -142696,35 +142570,6 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
-<offer id="BT4537Z" available="true">
-<price>1314</price>
-<category code="768">Іграшки для малюків</category>
-<attribute_set code="768">Іграшки для малюків</attribute_set>
-<name lang="ua">Ігровий набір – Валізка лікаря</name>
-<picture>https://letimo.com.ua/content/images/45/90326623042947_+ae74447f16.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/19441700312777_+e509549666.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/40556002633714_+aa8d9c5be8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/87823555611071_+55e7b7dc4a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/32997869688606_+39446af819.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/63391077014575_+05bbb1a2de.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/13787205493416_+8b1ea24733.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/36367761413421_+17b1bec57f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/16028004652111_+777141493d.jpg</picture>
-<description lang="ua">&lt;p&gt;Зручний кейс містить всі аксесуари, необхідні для маленького доктора:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;фонендоскоп,&lt;/li&gt; &lt;li&gt;отоскоп для огляду вушок,&lt;/li&gt; &lt;li&gt;молоточок для перевірки рефлексів,&lt;/li&gt; &lt;li&gt;медичне дзеркало,&lt;/li&gt; &lt;li&gt;термометр,&lt;/li&gt; &lt;li&gt;ножиці,&lt;/li&gt; &lt;li&gt;пінцети,&lt;/li&gt; &lt;li&gt;шприц,&lt;/li&gt; &lt;li&gt;підставку для інструментів.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Пацієнту потрібна швидка допомога? Всі інструменти розмістяться в переносній валізці.&lt;/p&gt;&lt;p&gt;Розмір упаковки: 24х10х21 сm.&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="cbnjzgdjdgcjabws">Battat Lite</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">210</param>
-<param name="Глибина" paramcode="length">240</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Колір виробника" paramcode="78" valuecode="hbrprb2v">різнокольоровий</param>
-<param name="Вид" paramcode="11848" valuecode="0638459965e9d8caa4b0f755ee19828a">розвиваючі</param>
-<param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
 </offer>
 <offer id="61374" available="true">
 <price>534</price>
@@ -143967,29 +143812,6 @@
 <param name="Масштаб" paramcode="11446" valuecode="4bd634942eaa4309a278ac7483f1fd10">1:24</param>
 <param name="Вид моделі" paramcode="11454" valuecode="a210cbd6d3d03445c525b0777b10c096">автомобілі</param>
 </offer>
-<offer id="95802" available="false">
-<price>1614</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Кейпоп-мисливиці на демонів S2 - Еббі</name>
-<picture>https://letimo.com.ua/content/images/40/23890240963932_+5266f7b3ae.jpg</picture>
-<picture>https://letimo.com.ua/content/images/40/25623863090631_+0ea4947109.jpg</picture>
-<picture>https://letimo.com.ua/content/images/40/84787848295261_+6644900737.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Кейпоп-мисливиці на демонів  S2 - ЕББІ стане чудовим подарунком як для колекціонерів, так і для шанувальників мультфільму  Кейпоп-мисливиці на демонів . Еббі (Abby Saja)   це харизматичний учасник популярного бойз-бенду Saja Boys, який під маскою бездоганного K-pop айдола приховує свою справжню сутність демона. Він відомий серед фанатів як  Abs  завдяки своїй вражаючій атлетичній статурі та сценічній чарівності, що робить його одним із найяскравіших суперників для головних героїнь з гурту HUNTR/X.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="544876" available="true">
 <price>2994</price>
 <category code="773">Ляльки</category>
@@ -144436,29 +144258,6 @@
 <param name="Тип" paramcode="11927" valuecode="3b8dc9f6e2934fcae8719e88eb3d9c4a">монстри</param>
 <param name="Призначення" paramcode="4342" valuecode="48628f9c49318d8438aad24d8c82dd99">ігрові</param>
 </offer>
-<offer id="75996" available="false">
-<price>1134</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Думками навиворіт 2 - Тривожність</name>
-<picture>https://letimo.com.ua/content/images/25/21499048533105_+f968cd8364.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/14450224320458_+cbd4dd10e0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/46513353539268_+40b2222a84.jpg</picture>
-<description lang="ua">&lt;p&gt;Ігрова фігурка FUNKO POP!   ТРИВОЖНІСТЬ стане чудовим подарунком для любителів мультфільму  Думками навиворіт 2 .&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою.&lt;/li&gt; &lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим!&lt;/li&gt; &lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 см (в залежності від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">11</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="90648" available="true">
 <price>714</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -144732,35 +144531,6 @@
 <param name="Тип" paramcode="11867" valuecode="cad149c5e8d7fe01420368f5e05b64aa">лялькові набори</param>
 <param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
 <param name="Висота" paramcode="110">23</param>
-</offer>
-<offer id="BX2438Z" available="true">
-<price>2754</price>
-<category code="768">Іграшки для малюків</category>
-<attribute_set code="768">Іграшки для малюків</attribute_set>
-<name lang="ua">Ігровий набір – Барвистий боулінг</name>
-<picture>https://letimo.com.ua/content/images/2/32619805286753_+6471034675.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/68701831802445_+5b2b5009ff.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/57555093846219_+f44fed31ad.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/92365090986208_+47ef0a13ce.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/16175676358092_+6c220e9951.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/58298120120194_+491d407f3d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/99002413031886_+c1365c2521.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/89303347224119_+6ce1da3549.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/97380366666242_+be77f4f99b.jpg</picture>
-<description lang="ua">&lt;p&gt;Дитячий боулінг   це чудова можливість для Вашої дитини чудово провести час у компанії друзів за веселою грою.&lt;/p&gt;&lt;p&gt;Правила досить прості: дитині необхідно за найменше число кидків збити всі кеглі за допомогою кулі. Коли ви зіб єте кеглі влучним ударом, різнокольорові кульки будуть підстрибувати всередині, додаючи шалених стрибковеселощів до класичної гри. А завдяки підставці боулінг зручно брати з собою куди завгодно.&lt;/p&gt;&lt;p&gt;Ігровий набір БАРВИСТИЙ БОУЛІНГ покращує рухливість дітей, розвиває влучність, координацію рухів і зміцнює м'язи.&lt;/p&gt;&lt;p&gt;До набору входить:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;6 кеглів,&lt;/li&gt; &lt;li&gt;Куля,&lt;/li&gt; &lt;li&gt;Підставка,&lt;/li&gt; &lt;li&gt;Інструкція.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Розмір набору   24,6 х 24,6 х 23,5 см.&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 2 років.&lt;/p&gt;</description>
-<vendor code="xmlid262">Battat</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">230</param>
-<param name="Глибина" paramcode="length">240</param>
-<param name="Ширина" paramcode="width">240</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Колір виробника" paramcode="78" valuecode="hbrprb2v">різнокольоровий</param>
-<param name="Вид" paramcode="11848" valuecode="0638459965e9d8caa4b0f755ee19828a">розвиваючі</param>
-<param name="Матеріал" paramcode="2481" valuecode="cwcwxpvb,ohpuwj1j">пластик,метал</param>
-<param name="Вік дитини" paramcode="2289" valuecode="b5bd9ae0c599f7cae943bdd094531fe4">від 2 років</param>
 </offer>
 <offer id="90588" available="true">
 <price>2370</price>
@@ -145692,7 +145462,7 @@
 <param name="Тип" paramcode="11927" valuecode="fabb4cd64a2244570c56acd053171b5f">набори</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="28161" available="true">
+<offer id="28161" available="false">
 <price>2154</price>
 <category code="771">Інтерактивні іграшки</category>
 <attribute_set code="771">Інтерактивні іграшки</attribute_set>
@@ -145899,7 +145669,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="1686ee243823e5970deb530733dbed5c">від 8 років</param>
 <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
 </offer>
-<offer id="9556B" available="true">
+<offer id="9556B" available="false">
 <price>714</price>
 <category code="771">Інтерактивні іграшки</category>
 <attribute_set code="771">Інтерактивні іграшки</attribute_set>
@@ -146090,29 +145860,6 @@
 <picture>https://letimo.com.ua/content/images/48/27573747219143_+c44c12e877.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/82620324528629_+d8ddfd7f6b.jpg</picture>
 <description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Футбол: Франція  - ЕДУАРДУ КАМАВІНГА стане чудовим подарунком як для колекціонерів, так і для шанувальників футболу. Едуарду Камавінга   універсальний півзахисник  Реала  і збірної Франції, який може грати на кількох позиціях, зокрема й у захисті. Він відомий своєю технікою, швидкістю та вмінням відбирати м яч. У молодому віці Камавінга вже виграв Ліга чемпіонів УЄФА та чемпіонат Іспанії.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
-<offer id="92036" available="false">
-<price>1614</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Великий куш S1 - Крокодайл</name>
-<picture>https://letimo.com.ua/content/images/49/51481127033439_+9ff8eb4683.jpg</picture>
-<picture>https://letimo.com.ua/content/images/49/38645338993369_+cc5a0f3f65.jpg</picture>
-<picture>https://letimo.com.ua/content/images/49/46636580563012_+51b173312b.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Великий куш  S1 - КРОКОДАЙЛ стане чудовим подарунком як для колекціонерів, так і для шанувальників фільму, аніме та манґи  Великий куш . Крокодайл   холоднокровний антагоніст з аніме One Piece, один із колишніх Шічібукаїв. Він володіє силою піщаного плоду, що дозволяє йому контролювати пісок і висушувати все навколо. Крокодайл був лідером таємної організації Барок Воркс і прагнув захопити королівство Алабаста. Його фішка   абсолютна впевненість і любов до складних, багатоходових планів.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
 <vendor code="ikmcdpytmmctnlkt">Funko</vendor>
 <country_of_origin code="vnm">В'єтнам</country_of_origin>
 <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
@@ -146885,7 +146632,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 </offer>
-<offer id="838426" available="true">
+<offer id="838426" available="false">
 <price>5514</price>
 <category code="773">Ляльки</category>
 <attribute_set code="773">Ляльки</attribute_set>
@@ -147792,6 +147539,29 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
+<offer id="83464" available="true">
+<price>1134</price>
+<category code="779">Дитячі ігрові фігурки</category>
+<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
+<name lang="ua">Ігрова фігурка Funko POP! серії Дім Дракона S4 - Деймон Тарґарієн з мечем</name>
+<picture>https://letimo.com.ua/content/images/36/71072096563581_+1e78b02579.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/80440603564573_+67c515b011.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/22585281283032_+cad1e4d015.jpg</picture>
+<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Дім Дракона  S4 - ДЕЙМОН ТАРҐАРІЄН З МЕЧЕМ стане чудовим подарунком як для колекціонерів, так і для шанувальників серіалу  Дім Дракона . Деймон Тарґарієн   харизматичний і небезпечний принц, який став головним полководцем у війні за престол своєї дружини Рейніри. У серіалі він майстерно володіє Темною Сестрою   стародавнім мечем із валірійської сталі, що належав ще Вісеньї, сестрі Ейґона Завойовника. Цікаво, що цей витончений та легкий клинок ідеально підходить до швидкого стилю бою Деймона, роблячи його майже непереможним дуелянтом. Саме завдяки Темній Сестрі принц здійснив свій найвідоміший подвиг, довівши, що в його жилах тече справжня кров дракона.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
+<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
+<country_of_origin code="vnm">В'єтнам</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">150</param>
+<param name="Глибина" paramcode="length">110</param>
+<param name="Ширина" paramcode="width">80</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Висота" paramcode="110">9.6</param>
+<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
+<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
+</offer>
 <offer id="BZZBRDI02UA" available="true">
 <price>599</price>
 <category code="770">Настільні ігри</category>
@@ -148310,29 +148080,6 @@
 <param name="Ширина" paramcode="width">80</param>
 <param name="Вага" paramcode="weight">250</param>
 <param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
-<offer id="65650" available="true">
-<price>1134</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! cерії Гаррі Поттер - Добі</name>
-<picture>https://letimo.com.ua/content/images/32/81228437635249_+942e06490a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/50276876364992_+725cfb7bef.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/17815773107755_+67411e1bbf.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! у вигляді улюбленого героя стане чудовим подарунком для колекціонера!&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою.&lt;/li&gt;&lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим!&lt;/li&gt;&lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати та емоційного інтелекту.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 cm (в залежності від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">11</param>
 <param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
@@ -150738,7 +150485,7 @@
 <param name="Тип" paramcode="11927" valuecode="fabb4cd64a2244570c56acd053171b5f">набори</param>
 <param name="Призначення" paramcode="4342" valuecode="48628f9c49318d8438aad24d8c82dd99">ігрові</param>
 </offer>
-<offer id="45542" available="true">
+<offer id="45542" available="false">
 <price>1134</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -150885,29 +150632,6 @@
 <param name="Вид" paramcode="11848" valuecode="309a4b6711c824676dcea665bf91dd2e">транспорт</param>
 <param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
 <param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-</offer>
-<offer id="48600" available="true">
-<price>659</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Перлини дракона - Супер Саян Ґоку</name>
-<picture>https://letimo.com.ua/content/images/13/46147974217385_+5bc681ec7a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/71823402958103_+186904dec6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/68805058191032_+2670cc2d52.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Перлини дракона  - СУПЕР САЯН ҐОКУ стане чудовим подарунком як для колекціонерів, так і для прихильників медіафраншизи  Перлини дракона  ( Dragon Ball ). Ще немовлям Ґоку був посланий знищити Землю, але врешті-решт став одним з найбільших героїв планети після того, як травма голови позбавила юного сайянина від його безглуздої руйнівної природи.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом і великою головою.&lt;/li&gt; &lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати та емоційного інтелекту.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
 <offer id="83308" available="true">
 <price>551</price>
@@ -151375,29 +151099,6 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="87244" available="false">
-<price>3810</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! cерії Великий куш - Луффі (25 см)</name>
-<picture>https://letimo.com.ua/content/images/50/19212534554964_+3b18d6087b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/50/96113848653936_+349e16518a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/50/69071074426117_+f97319f506.jpg</picture>
-<description lang="ua">&lt;p style'font-variant-ligatures: normal; orphans: 2; widows: 2;'&gt;Вінілова ігрова фігурка FUNKO POP! - ЛУФФІ (25 см) стане чудовим подарунком як для колекціонерів, так і для шанувальників культового аніме  Великий куш . Монкі Ді. Луффі   безстрашний і невиправно оптимістичний капітан Піратів Солом яного Капелюха з легендарного аніме  Великий куш . Його головна мета   стати Королем Піратів і знайти загадковий скарб Ван Піс, що прихований десь у Гранд Лайні. Завдяки силі Гому Гому но Мі (Гумового фрукта), непохитній вірі у друзів та волелюбній вдачі, Луффі став іконою пригод, дружби та нескінченного прагнення до мрії.&lt;/p&gt;&lt;ul style'font-variant-ligatures: normal; orphans: 2; widows: 2;'&gt;&lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом і великою головою.&lt;/li&gt;&lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим!&lt;/li&gt;&lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p style'font-variant-ligatures: normal; orphans: 2; widows: 2;'&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати та емоційного інтелекту.&lt;/p&gt;&lt;p style'font-variant-ligatures: normal; orphans: 2; widows: 2;'&gt;Розмір фігурки близько 25 см (залежно від аксесуарів).&lt;/p&gt;&lt;p style'font-variant-ligatures: normal; orphans: 2; widows: 2;'&gt;Створіть власну колекцію FUNKO POP! Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">330</param>
-<param name="Глибина" paramcode="length">220</param>
-<param name="Ширина" paramcode="width">210</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">25</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="839560" available="true">
 <price>2994</price>
 <category code="773">Ляльки</category>
@@ -151448,7 +151149,7 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="61529" available="true">
+<offer id="61529" available="false">
 <price>1134</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -151607,6 +151308,31 @@
 <param name="Вік дитини" paramcode="2289" valuecode="d0c506276a985773b0c79933548c06d2">від 5 років</param>
 <param name="Стать дитини" paramcode="2292" valuecode="7ecaeb7a550dca339347f64ddcc00667">для хлопчика</param>
 <param name="Тип" paramcode="11927" valuecode="654e8896b6aa1f0d4b0a371d96cf8b0a">трансформери</param>
+<param name="Призначення" paramcode="4342" valuecode="48628f9c49318d8438aad24d8c82dd99">ігрові</param>
+</offer>
+<offer id="00524" available="true">
+<price>719</price>
+<category code="779">Дитячі ігрові фігурки</category>
+<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
+<name lang="ua">Ігровий набір Littlest Pet Shop – Сафарі</name>
+<picture>https://letimo.com.ua/content/images/17/31563913582811_+5a37c4bcaf.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/95881766634081_+ca13c65a0d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/62918892586742_+e85e8c51a6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/66672583785327_+4c04076997.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/71473165027023_+a6c147a86c.jpg</picture>
+<description lang="ua">&lt;p&gt;Приготуйтеся до безтурботних веселощів у світі Littlest Pet Shop! Тут ви знайдете не лише фігурки улюблених домашніх тваринок і захопливі ігрові набори, але й поринете у віртуальний ігровий світ на платформі Roblox! У кожному ігровому наборі є код, який відкриває нові сюрпризи у грі! Збирайте свою найбільшу колекцію домашніх улюбленців, знаходьте нових персонажів, досліджуйте світи, розважайтесь, отримуйте призи, грайте й обмінюйтесь з друзями!&lt;/p&gt;&lt;p&gt;Вирушайте у надзвичайно цікаву сафарі-експедицію з ігровим набором LITTLEST PET SHOP   САФАРІ! Троє друзів зібрали усе необхідне спорядження і готові вирушати на зустріч пригодам! Щоб подорож була ще веселішою і цікавішою, запрошуйте інших звірят Littlest Pet Shop! Прокладайте нові шляхи у незвіданих місцях, зустрічайте цікавих друзів і насолоджуйтесь дивовижними пригодами!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Надзвичайно милі домашні тваринки зачаровують своїми великими казковими очима!&lt;/li&gt; &lt;li&gt;Голова фігурки прикріплена таким чином, що при русі вона кумедно трясеться.&lt;/li&gt; &lt;li&gt;Дизайн фігурок точно відтворює героїв з гри на платформі Roblox.&lt;/li&gt; &lt;li&gt;Аксесуари дають змогу створити реалістичну атмосферу та розіграти власні сценки дивовижних пригод!&lt;/li&gt;&lt;/ul&gt;&lt;ul&gt; &lt;li&gt;У наборі є ексклюзивний віртуальний код, який дає змогу отримати унікальні сюрпризи у грі на платформі Roblox.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Зберіть усіх героїв, щоб примножити розваги і веселощі!&lt;/p&gt;&lt;p&gt;До набору входять:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;3 фігурки;&lt;/li&gt; &lt;li&gt;10 аксесуарів;&lt;/li&gt; &lt;li&gt;1 колекційна картка;&lt;/li&gt; &lt;li&gt;лист колекціонера;&lt;/li&gt; &lt;li&gt;код на ексклюзивний віртуальний предмет.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігровий набір допомагає збагатити уяву, розвинути уміння гратися і підвищити емоційний розвиток.&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 4 років.&lt;/p&gt;</description>
+<vendor code="xmlid660">LITTLEST PET SHOP</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">250</param>
+<param name="Глибина" paramcode="length">210</param>
+<param name="Ширина" paramcode="width">60</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Висота" paramcode="110">6</param>
+<param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Тип" paramcode="11927" valuecode="fabb4cd64a2244570c56acd053171b5f">набори</param>
 <param name="Призначення" paramcode="4342" valuecode="48628f9c49318d8438aad24d8c82dd99">ігрові</param>
 </offer>
 <offer id="28059" available="true">
@@ -152215,6 +151941,32 @@
 <param name="Тип" paramcode="11927" valuecode="fabb4cd64a2244570c56acd053171b5f">набори</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
+<offer id="565628" available="false">
+<price>1439</price>
+<category code="773">Ляльки</category>
+<attribute_set code="773">Ляльки</attribute_set>
+<name lang="ua">Лялька Rainbow High серії Junior High Rockband - Санні</name>
+<picture>https://letimo.com.ua/content/images/18/39611597117823_+e3368992ea.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/47261646899070_+6a3e10a053.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/99623506513442_+291e71a176.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/29209646761254_+0c072ee7d3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/69927355955394_+d33d629d37.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/76123053548974_+4e8dc5dd43.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/38278887943131_+e552969294.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/31408480480422_+27cf0a2b21.jpg</picture>
+<description lang="ua">&lt;p&gt;Зустрічайте нову серію RAINBOW HIGH  Junior High Rockband    гурт, що диктує ритм не лише в музиці, а й у моді! Чотири молодші версії улюблених героїнь збираються разом, щоб створити власний гурт: з гітарами, мікрофонами та вибуховим настроєм. Від репетицій до справжніх концертів   шоу триває, а ваша уява задає ритм! Зберіть їх усі та створіть свою модну та стильну веселку!&lt;/p&gt;&lt;p&gt;Лялька RAINBOW HIGH серії 'Junior High Rockband'   САННІ   стильна красуня з волоссям ніжних жовтого та помаранчевого кольорів.&lt;/p&gt;&lt;p&gt;Особливості:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;повна артикуляція ляльки;&lt;/li&gt; &lt;li&gt;довге розкішне волосся, яке можна розчісувати та створювати різні зачіски;&lt;/li&gt; &lt;li&gt;неймовірно гарні та виразні скляні очі зі  справжніми  віями;&lt;/li&gt; &lt;li&gt;гребінець та аксесуари для музичного гурту;&lt;/li&gt; &lt;li&gt;висота ляльки   23 см.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;До набору входять:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;1 лялька,&lt;/li&gt; &lt;li&gt;1 топ,&lt;/li&gt; &lt;li&gt;1 штани,&lt;/li&gt; &lt;li&gt;1 пара взуття,&lt;/li&gt; &lt;li&gt;1 ланцюжок для штанів,&lt;/li&gt; &lt;li&gt;1 іграшкова гітара з ремінцем,&lt;/li&gt; &lt;li&gt;1 аркуш з наліпками,&lt;/li&gt; &lt;li&gt;1 гребінець.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендовано для дітей віком від 4 років.&lt;/p&gt;</description>
+<vendor code="ba4b2ecc088948ca93ed4c6da7b24a70">Rainbow High</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">270</param>
+<param name="Глибина" paramcode="length">200</param>
+<param name="Ширина" paramcode="width">60</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Тип" paramcode="11867" valuecode="9fc17560b3b374036ba64cb4651eb86a">ляльки</param>
+<param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
+<param name="Висота" paramcode="110">23</param>
+</offer>
 <offer id="81366" available="true">
 <price>714</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -152544,29 +152296,6 @@
 <param name="Масштаб" paramcode="11446" valuecode="4bd634942eaa4309a278ac7483f1fd10">1:24</param>
 <param name="Вид моделі" paramcode="11454" valuecode="a210cbd6d3d03445c525b0777b10c096">автомобілі</param>
 </offer>
-<offer id="95806" available="false">
-<price>1614</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Кейпоп-мисливиці на демонів S2 - Загадковий</name>
-<picture>https://letimo.com.ua/content/images/46/14598084323263_+644f37caf4.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/74549973816470_+2bc676fa30.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/92254355492775_+747dbbcc22.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії  Кейпоп-мисливиці на демонів  S2 - ЗАГАДКОВИЙ стане чудовим подарунком як для колекціонерів, так і для шанувальників  Кейпоп-мисливиці на демонів . Загадковий (Mystery Saja)   це найбільш таємничий та енігматичний учасник популярного бойз-бенду Saja Boys, який під маскою бездоганного K-pop айдола приховує свою справжню сутність демона. Він зберігає стриманість, рідко виявляє емоції, позує сором'язливо і зазвичай мовчить під час своїх виступів. Але як вокаліст гурту Saja Boys, Mystery має надзвичайно ангельський голос і може співати на надзвичайно високих нотах.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="35215" available="true">
 <price>930</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -152739,29 +152468,6 @@
 <param name="Вид" paramcode="11848" valuecode="0638459965e9d8caa4b0f755ee19828a">розвиваючі</param>
 <param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
 <param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
-</offer>
-<offer id="95688" available="false">
-<price>534</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка на кліпсі Funko POP! серії Кейпоп-мисливиці на демонів - Зої</name>
-<picture>https://letimo.com.ua/content/images/21/64481643575211_+d212047fb9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/21/74922885140455_+8212620591.jpg</picture>
-<picture>https://letimo.com.ua/content/images/21/74526464412354_+e410f9b0f0.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка на кліпсі FUNKO POP! серії  Кейпоп-мисливиці на демонів  - ЗОЇ стане чудовим подарунком як для колекціонерів, так і для шанувальників мультфільму  Кейпоп-мисливиці на демонів ! Зої   реперка та наймолодша учасниця жіночого гурту  Hunter/X , що вдень підкорює серця фанатів потужними виступами, а вночі таємно бореться із темними силами. Зої життєрадісна, весела та енергійна, з нею легко ладнати і приємно спілкуватися. Вона дуже любить своїх подруг Румі та Міру і завджи демонструє свою любов до шанувальників. Поповніть свою колекцію цією милю фігуркою Зої!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;За допомогою кліпси фігурку можна причепити на рюкзак, ключі та брати з собою куди завгодно.&lt;/li&gt; &lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Розмір фігурки приблизно 3,8 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">70</param>
-<param name="Глибина" paramcode="length">40</param>
-<param name="Ширина" paramcode="width">40</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">3.8</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
 <offer id="86430" available="true">
 <price>1134</price>
@@ -153327,30 +153033,6 @@
 <param name="Масштаб" paramcode="11446" valuecode="2cbb9baea51f706e9d871d209f26519b">1:32</param>
 <param name="Вид моделі" paramcode="11454" valuecode="1ec8e081ed8936f292278cccde2a8d0c">трактори</param>
 </offer>
-<offer id="54463" available="false">
-<price>1134</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! серії Великий куш - Брук</name>
-<picture>https://letimo.com.ua/content/images/14/78440787825890_+61b1d823f7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/99402057464207_+d700b8676a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/67766985495367_+4239e95a7b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/55211016814356_+2e1bfbf7cd.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! серії &amp;laquo;Великий куш&amp;raquo; - БРУК стане чудовим подарунком як для колекціонерів, так і для шанувальників аніме &amp;laquo;Великий куш&amp;raquo;. Брук - живий скелет-музикант та другий мечник команди Луффі, якого знайшли на кораблі-привиді у Флорианському трикутнику. Завдяки фрукту Йомі-Йомі він воскрес із мертвих і тепер мріє знову зустріти свого давнього друга - кита Лабуна. Його гумор, харизма та музика роблять його яскравим серцем пригод команди Солом&amp;rsquo;яного Капелюха.&lt;/p&gt;  &lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі &amp;laquo;чібі&amp;raquo; - персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.&lt;/li&gt; &lt;li&gt;Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;  &lt;p&gt;Розмір фігурки близько 9,6 см (залежно від аксесуарів).&lt;/p&gt;  &lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;  &lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="BT1991Z" available="true">
 <price>2874</price>
 <category code="768">Іграшки для малюків</category>
@@ -153583,29 +153265,6 @@
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">30</param>
 </offer>
-<offer id="95660" available="true">
-<price>4254</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Набір ігрових фігурок Funko POP! серії 5 ночей у Фредді (4 фігурки)</name>
-<picture>https://letimo.com.ua/content/images/36/65927686575793_+82a235fff0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/63032755349361_+493031d3da.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/32576488120044_+ae503eab6b.jpg</picture>
-<description lang="ua">&lt;p&gt;Набір вінілових ігрових фігурок FUNKO POP! серії  5 ночей у Фредді  стане чудовим подарунком як для колекціонерів, так і для шанувальників відеогри та фільму  5 ночей у Фредді . Ця моторошна історія розпочалася з однойменної відеогри, у якій гравцеві доводиться працювати нічним охоронцем у піцерії Freddy Fazbear s Pizza та переживати ніч за ніччю, уникаючи загадкових аніматроніків. Згодом популярний всесвіт отримав кінематографічне продовження, перенісши моторошну атмосферу, знайомих героїв та загадки Freddy Fazbear s Pizza на великий екран. Фредді, Бонні, Чіка та Фоксі вдень здаються звичайними героями дитячої піцерії, але вночі вони перетворюються на головну загрозу   тож будьте напоготові, адже коли вимикається світло, починається справжня гра на виживання!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурок виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом і великою головою.&lt;/li&gt; &lt;li&gt;Фігурки надзвичайно деталізовані, що робить ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;Колекційні фігурки сподобаються як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрові фігурки Funko POP! сприяють розвитку уяви, вмінню грати і емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурок приблизно від 10,4 до 13,7 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію Funko POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">340</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">13.7</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="fabb4cd64a2244570c56acd053171b5f">набори</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="BX2274Z" available="true">
 <price>1314</price>
 <category code="768">Іграшки для малюків</category>
@@ -153783,34 +153442,6 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
-<offer id="HKTF0200" available="true">
-<price>719</price>
-<category code="773">Ляльки</category>
-<attribute_set code="773">Ляльки</attribute_set>
-<name lang="ua">Лялька 4SF Manga Dolls серії Hello Kitty – Золота Діва</name>
-<picture>https://letimo.com.ua/content/images/46/61899415489959_+5f0660a1f3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/59022705216831_+263a763e3c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/74146983024277_+4e7d6664de.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/22047656842126_+c48b37c14a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/67798325063920_+e9557480d2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/63985150947403_+2b31b97e4a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/12849082950655_+3496daa4e7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/16819957540853_+80b0ec0ef9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/27549873528969_+822ea82c66.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/26061334860925_+380409973d.jpg</picture>
-<description lang="ua">&lt;p&gt;Зустрічайте модних суперфанаток Hello Kitty! Кожна лялька має унікальний японський стиль, що дозволяє дівчаткам досліджувати різні образи. Їхня мода   це мікс попкультури, ліцензії, стилю та ніжної аніме-естетики. Відкрийте для себе цікавий спосіб зануритися у світ Hello Kitty і дайте волю своїй уяві!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;15 точок артикуляції ляльки для позування як героїні коміксу.&lt;/li&gt; &lt;li&gt;Ліцензія Hello Kitty.&lt;/li&gt; &lt;li&gt;Японська стилістика: великі очі з золотистим відтінком, усмішка й витончені риси обличчя   все це справжній дух манґа-персонажа!&lt;/li&gt; &lt;li&gt;Розкішне волосся, яке можна розчісувати та створювати різні зачіски.&lt;/li&gt; &lt;li&gt;Стильні деталізовані елементи одягу.&lt;/li&gt; &lt;li&gt;Висота ляльки   19,5 см.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;До набору входить:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;1 лялька,&lt;/li&gt; &lt;li&gt;комплект одягу,&lt;/li&gt; &lt;li&gt;пара взуття,&lt;/li&gt; &lt;li&gt;панчохи,&lt;/li&gt; &lt;li&gt;аксесуар для волосся.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендовано для дітей від 4 років.&lt;/p&gt;</description>
-<vendor code="57ca6b695e4546188f8fb6da03552172">4SF Manga Dolls</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">250</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">60</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Тип" paramcode="11867" valuecode="9fc17560b3b374036ba64cb4651eb86a">ляльки</param>
-<param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
-<param name="Висота" paramcode="110">19.5</param>
 </offer>
 <offer id="452000-2" available="true">
 <price>594</price>
@@ -154187,29 +153818,6 @@
 <param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
 <param name="Вік дитини" paramcode="2289" valuecode="d0c506276a985773b0c79933548c06d2">від 5 років</param>
 </offer>
-<offer id="80318" available="false">
-<price>659</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko POP! - Помпом</name>
-<picture>https://letimo.com.ua/content/images/36/63450939003437_+3326838513.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/58588323173783_+fafed2e345.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/35775871160566_+26b65d778e.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка FUNKO POP! у вигляді улюбленого героя стане чудовим подарунком для колекціонера!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою.&lt;/li&gt; &lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим!&lt;/li&gt; &lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати та емоційного інтелекту.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 cm (в залежності від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">150</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">11</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
 <offer id="90255" available="true">
 <price>1134</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -154387,7 +153995,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="1686ee243823e5970deb530733dbed5c">від 8 років</param>
 <param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
 </offer>
-<offer id="EU580874" available="true">
+<offer id="EU580874" available="false">
 <price>812</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -155494,7 +155102,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 </offer>
-<offer id="9556A" available="true">
+<offer id="9556A" available="false">
 <price>714</price>
 <category code="771">Інтерактивні іграшки</category>
 <attribute_set code="771">Інтерактивні іграшки</attribute_set>
@@ -160193,33 +159801,6 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de5112c1,59474de5129e0,gaslt0maz3oaouua">акрил,вовна,поліестер</param>
 <param name="Розмір" paramcode="2293" valuecode="5ab93a3fffbac7a75f7a7b32ba31f11b">48-50</param>
 <param name="Колір виробника" paramcode="78" valuecode="kd4hovsb">зелений</param>
-<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
-<offer id="TALVI-03244-84648" available="true">
-<price>414</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">Манішка з флісом «МініМаус», світло-сірий, 48–54 см</name>
-<name lang="ru">Монишка с флисом «МиниМаус», светло-серый, 48–54 см.</name>
-<picture>https://letimo.com.ua/content/images/35/11334130190629_+d862f50907.jpg</picture>
-<picture>https://letimo.com.ua/content/images/35/24223639263609_+1c1ba5234d.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка з флісом  МініМаус &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тепла манішка з мінні маусом для дівчаток&lt;/li&gt;&lt;li&gt;Щільна в'язка + додатково утеплена шаром флісу по всій грудині&lt;/li&gt;&lt;li&gt;Горловина вив'язана в щільний рубчик, що забезпечує її еластичність&lt;/li&gt;&lt;li&gt;Підійде на холодну осінь-зиму&lt;/li&gt;&lt;li&gt;Орієнтовно на вік від 3-х років, а також підліткам з окружністю голівки до 54 см&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри: 48 54 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Персик, Світло-бежевий меланж, Лаванда, Світло-сірий, Рожевий, Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[МініМаус]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5112c1,59474de5129e0,gaslt0maz3oaouua">акрил,вовна,поліестер</param>
-<param name="Розмір" paramcode="2293" valuecode="5ab93a3fffbac7a75f7a7b32ba31f11b">48-50</param>
-<param name="Колір виробника" paramcode="78" valuecode="695">світло-сірий</param>
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -173442,37 +173023,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
-</offer>
-<offer id="TALVI-04613-99200" available="true">
-<price>680</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">В'язаний комплект «Супер Хеп» unisex, світла пудра, 46–48 см</name>
-<name lang="ru">Вязаный комплект «Супер Хэп» unisex, светлая пудра, 46–48 см</name>
-<picture>https://letimo.com.ua/content/images/7/42675885576412_+6dc97a0cd0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/54123071866318_+f1b7cc0446.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язаний комплект  Супер Хеп  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язаний комплект виготовлений з пряжі преміальної якості&lt;/li&gt;&lt;li&gt;Одношаровий, шапка з відворотом, відворот закріплений&lt;/li&gt;&lt;li&gt;Декорована мінімалістичним шевроном з екошкіри&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Підійде орієнтовно на вік 1-2 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 52% віскоза, 26% еластан, 22% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 48 50 см, 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Сірий, Світлий хакі, Кава, Коричневий, Помаранчевий, Світла пудра, Світлий беж, Темно-синій, Бежевий, Чорний, Молочний, Джинс&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Супер Хеп]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">52% віскоза, 26% еластан, 22% нейлон</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,59474de512e74,59474de511b68">еластан,віскоза,нейлон</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="rlw0sagvkdvthagh">світла пудра</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 </offer>
 <offer id="TALVI-04613-99261" available="true">
 <price>680</price>
@@ -214855,6 +214405,37 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 </offer>
+<offer id="TALVI-03185-87246" available="true">
+<price>460</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Демісезонна шапка «Пет» unisex, світла пудра, 38–40 см</name>
+<name lang="ru">Демисезонная шапка «Пэт» unisex, светлая пудра, 38–40 см</name>
+<picture>https://letimo.com.ua/content/images/47/52437077803958_+c7a6f97be8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/60431092472596_+fee8448d2c.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Демісезонна шапка  Пет  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана шапочка для малюків з преміальної пряжі&lt;/li&gt;&lt;li&gt;Тепла щільна в'язка + підклад бавовна&lt;/li&gt;&lt;li&gt;З відворотом, що закріплений (додає в зоні вушок третій шар)&lt;/li&gt;&lt;li&gt;Декорована стильним пришивним шевроном&lt;/li&gt;&lt;li&gt;Підійде орієнтовно для малюків 1-3 міс (зверніть увагу - дітки можуть народжуватися одразу з такою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан&lt;/li&gt;&lt;li&gt;Вік: 1-3 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 38 40 см, 42 44 см&lt;/li&gt;&lt;li&gt;Кольори: Світло-рожевий, Світла пудра, Світлий хакі, Сірий, Чорний, Світло-сірий, Блакитний&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Пет]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de512e74">бавовна,еластан,віскоза</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">38–40 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="07dc617fb586a7e8ff8e764118c6208d,4eaa1425d50359dd3fbcd593c4e881f4,1fbe64642f71dba5997e79517225ff4d">38,39,40</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="rlw0sagvkdvthagh">світла пудра</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
 <offer id="TALVI-03185-87234" available="true">
 <price>460</price>
 <category code="3795">Шапки</category>
@@ -219890,6 +219471,37 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
+<offer id="TALVI-03561-92924" available="true">
+<price>241</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Одношарова шапка «Грізний Пупс», l165 темно-синій, 46–48 см</name>
+<name lang="ru">Однослойная шапка «Грозный Пупс», l165 темно-синий, 46–48 см</name>
+<picture>https://letimo.com.ua/content/images/4/85576981381135_+01cb6463eb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/73783801576441_+43c9a1a41a.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Одношарова шапка  Грізний Пупс &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапка з бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована написом у вигляді наліпки&lt;/li&gt;&lt;li&gt;Підійде на теплу весну-осінь, або прохолодне літо&lt;/li&gt;&lt;li&gt;Для діток 1-2 рочків&lt;/li&gt;&lt;li&gt;Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 48 50 см&lt;/li&gt;&lt;li&gt;Кольори: L165 Темно-синій, Помаранчевий, KZ0414 Оливковий, Світло-сірий, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Грізний Пупс]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">97% бавовна, 3% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad">бавовна,еластан</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e852c5c">літо</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
 <offer id="TALVI-03561-92918" available="true">
 <price>241</price>
 <category code="3795">Шапки</category>
@@ -219920,6 +219532,37 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e852c5c">літо</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+</offer>
+<offer id="TALVI-03561-90749" available="true">
+<price>241</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Одношарова шапка «Грізний Пупс», kz0414 оливковий, 46–48 см</name>
+<name lang="ru">Однослойная шапка «Грозный Пупс», оливковый kz0414, 46–48 см</name>
+<picture>https://letimo.com.ua/content/images/6/27714341106504_+9bc3934908.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/55730944180882_+3ff44dfd81.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Одношарова шапка  Грізний Пупс &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапка з бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована написом у вигляді наліпки&lt;/li&gt;&lt;li&gt;Підійде на теплу весну-осінь, або прохолодне літо&lt;/li&gt;&lt;li&gt;Для діток 1-2 рочків&lt;/li&gt;&lt;li&gt;Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 48 50 см&lt;/li&gt;&lt;li&gt;Кольори: L165 Темно-синій, Помаранчевий, KZ0414 Оливковий, Світло-сірий, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Грізний Пупс]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">97% бавовна, 3% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad">бавовна,еластан</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="e6zxjitn">оливковий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e852c5c">літо</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 </offer>
 <offer id="TALVI-03776-92928" available="true">
 <price>241</price>
@@ -246925,36 +246568,6 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 </offer>
-<offer id="TALVI-03253-81932" available="true">
-<price>700</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Шапка зимова з помпончиком «Сімо», світла пудра, 44–46 см</name>
-<name lang="ru">Шапка зимняя с помпончиком «Симо», светлая пудра, 44–46 см</name>
-<picture>https://letimo.com.ua/content/images/2/14987752910316_+4bc153412e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/55529466546474_+0dc870d52b.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка зимова з помпончиком  Сімо &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'якесенька шапка на зав'язках з пряжі преміальної пряжі для діток&lt;/li&gt;&lt;li&gt;Щільна в'язка + утеплення флісом по всій площині зсередини&lt;/li&gt;&lt;li&gt;Декорована трикотажним помпончиком (пришивним) та мінімалістичною фірмовою нашивкою&lt;/li&gt;&lt;li&gt;Відворот на шапці пришитий&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Cклад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Вік: 1-3 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см, 46 48 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Малиновий, Пудра, Чорний, Світлий хакі, Рожевий, Коричневий, Темно-синій, Світлий беж, Джинс, Кава, Світла пудра, Молочний, Світло-рожевий, Блакитний, Сірий&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Сімо]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,gaslt0maz3oaouua,59474de512e74">еластан,поліестер,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">44–46 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="c24c1a524dbfa40df41ace2dc4068703,037c46443341b974735dea64b49b327d,7e02ea9f55dfa7f3a905104f9b38b33e">44,45,46</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="rlw0sagvkdvthagh">світла пудра</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-</offer>
 <offer id="TALVI-03253-86906" available="true">
 <price>700</price>
 <category code="3795">Шапки</category>
@@ -247194,37 +246807,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
-</offer>
-<offer id="TALVI-03823-93383" available="true">
-<price>500</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Шапка зимова з пухнастої пряжі «Флаффі-2», молочний, 52–56 см</name>
-<name lang="ru">Шапка зимняя из пушистой пряжи «Флаффи-2», молочный, 52–56 см</name>
-<picture>https://letimo.com.ua/content/images/32/65706270792239_+1beaf3e036.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/53486106744923_+3a9f09450a.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка зимова з пухнастої пряжі  Флаффі-2 &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тепла зимова шапка для підлітків та дорослих жінок&lt;/li&gt;&lt;li&gt;Однотонна, базова, без декору - її легко можна стилізувати під будь який образ&lt;/li&gt;&lt;li&gt;Всередині утеплена флісом по всій площині, добре тримає форму&lt;/li&gt;&lt;li&gt;Зверніть увагу: фото з моделлю створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 100% нейлон; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 8-9 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Коричневий, Молочний, Білий, Пудра, Світлий беж, Світла пудра, Чорний, Бежевий&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Флаффі-2]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">основа - 100% нейлон; підклад - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de511b68">поліестер,фліс,нейлон</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="m1ibfybx">молочний</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
 <offer id="TALVI-03823-93474" available="true">
 <price>500</price>
@@ -265278,6 +264860,36 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 </offer>
+<offer id="TALVI-04915-101721" available="true">
+<price>480</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Зимова шапка на флісі «Джем», коричневий, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/18/67738904967913_+635adffe53.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/36366804152864_+25c88e8cf3.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка на флісі  Джем &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тепленька базова шапка для діток&lt;/li&gt;&lt;li&gt;Бавовняна в'язка + підклад фліс по всій площині всередині&lt;/li&gt;&lt;li&gt;Чудово поєднується з нашим светриком Монно, повторено те саме переплетення та пряжа&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% бавовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 9-12 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 44 46 см, 48 50 см, 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Темно-синій, Коричневий, Пудра, Темно-бежевий, Світла пудра, Світло-сірий, Світло-бежевий, Чорний, Світлий джинс, Молочний, Кавовий, Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Джем]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% бавовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,gaslt0maz3oaouua,59474de5123ea">бавовна,поліестер,фліс</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+</offer>
 <offer id="TALVI-04915-101713" available="true">
 <price>480</price>
 <category code="3795">Шапки</category>
@@ -271033,6 +270645,36 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
+<offer id="TALVI-03169-88524" available="true">
+<price>540</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Демісезонний в'язаний шолом «Санчо», рожевий, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/32/77476997625316_+3530547656.jpg</picture>
+<picture>https://letimo.com.ua/content/images/32/34192448038984_+fa723f1313.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Демісезонний в'язаний шолом  Санчо &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий шолом для діток з вушками ведмедика&lt;/li&gt;&lt;li&gt;Однотонний, базовий&lt;/li&gt;&lt;li&gt;Оснащений додатково резиночкою в зоні шиї для надійного захисту від вітру та холода, а також зручного вдягання&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 3-6 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 42 44 см, 46 48 см, 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Джинсовий меланж, Світло-сірий меланж, Малина, Чорний, Блакитний, Молочний, Білий, Пудра, Рожевий, Світло-рожевий, Світло-бежевий меланж, Темно-сірий меланж, Кавовий, Коричневий, Темно-синій&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Санчо]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="dvtux1vbuggitmif">шапка-шолом</param>
+<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
 <offer id="TALVI-04231-96179" available="true">
 <price>540</price>
 <category code="3795">Шапки</category>
@@ -271483,13 +271125,13 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
 </offer>
-<offer id="TALVI-02331-100714" available="true">
+<offer id="TALVI-02331-104424" available="true">
 <price>640</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Теплий шолом з помпонами «Одді», кавовий, 46–48 см</name>
-<picture>https://letimo.com.ua/content/images/10/44024733588179_+b93077191c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/10/64288407069795_+c630debfef.jpg</picture>
+<name lang="ua">Теплий шолом з помпонами «Одді», бежевий, 46–48 см</name>
+<picture>https://letimo.com.ua/content/images/9/66263148149197_+b34beb5881.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/78992860168299_+af387d7627.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Теплий шолом з помпонами  Одді &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Теплий зимовий шолом із помпонами. Шолом утеплений флісом&lt;/li&gt;&lt;li&gt;Для малюків 1-2 роки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - шерсть 50%, акрил 50%, низ - фліс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Помаранчевий, Лаванда, Джинсовий меланж, Світло-рожевий, Малина, Світло-сірий, Світло-сірий меланж, Блакитний, Рожевий, Бежевий, Кавовий, Світло-бежевий меланж, Світлий джинс, Пудра, Гірчиця, Світлий хакі&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Одді]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -271509,7 +271151,7 @@
 <param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
 <param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
 <param name="Дизайн" paramcode="4826" valuecode="b56c177c63f1c30826745452692fa651">з помпонами</param>
-<param name="Колір виробника" paramcode="78" valuecode="zkpqfywqduirb8ow">кавовий</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
@@ -287783,7 +287425,7 @@
 <param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 <param name="Особливість" paramcode="10899" valuecode="9806bdd9f5bb4ef64fa606d9705f68c4">на овчині</param>
 </offer>
-<offer id="DR-1889" available="false">
+<offer id="DR-1889" available="true">
 <price>2850</price>
 <category code="795">Конверти для новонароджених</category>
 <attribute_set code="795">Конверти для новонароджених</attribute_set>
