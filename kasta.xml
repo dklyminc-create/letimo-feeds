@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 12:10">
+<yml_catalog date="2026-11-30 12:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -178403,6 +178403,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="12441" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3405451</article>
+<name_ua><![CDATA[Шапка з двома помпонами «Олаф» зимова]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка з двома помпонами  Олаф  зимова</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла зимова шапочка, що підійде і для дівчаток, і для хлопчиків</li><li>Декорована милими помпонами з пряжі в колір шапки та стильним нашивним шервоном</li><li>Утеплена флісом по всій площині зсередини</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Вік: 9-12 міс</li><li>Розміри (обхват голови): 44 46 см, 46 48 см, 48 50 см</li><li>Кольори: Персикова пудра, Молочний, Коричневий, Темно-синій, Чорний, Пудра, Світло-сірий, Світлий беж, Бежевий, Темно-сірий</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/42/44223006688601_%2B85c01d6c98.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/88944659314249_%2B037d575f63.jpg</picture>
+<param name="Колір">темно-сірий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="12443" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -198565,6 +198582,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="14959" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3547451</article>
+<name_ua><![CDATA[Теплий шолом з помпонами «Одді»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Теплий шолом з помпонами  Одді </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Теплий зимовий шолом із помпонами. Шолом утеплений флісом</li><li>Для малюків 1-2 роки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - шерсть 50%, акрил 50%, низ - фліс</li><li>Розміри (обхват голови): 46 48 см, 50 52 см</li><li>Кольори: Помаранчевий, Лаванда, Джинсовий меланж, Світло-рожевий, Малина, Світло-сірий, Світло-сірий меланж, Блакитний, Рожевий, Бежевий, Кавовий, Світло-бежевий меланж, Світлий джинс, Пудра, Гірчиця, Світлий хакі</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/10/44024733588179_%2Bb93077191c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/10/64288407069795_%2Bc630debfef.jpg</picture>
+<param name="Колір">кавовий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">верх - шерсть 50%, акрил 50%, низ - фліс</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="14961" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -200975,23 +201009,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/49/19288245188848_%2B581a0ad403.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/73809755316533_%2B91bc35c61b.jpg</picture>
 <param name="Колір">бордовий</param>
-<param name="Розмір">50-54</param>
-
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="15200" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3559451-wybw2</article>
-<name_ua><![CDATA[Комплект з флісом «Освін»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Комплект з флісом  Освін </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul>]]></description_ua>
-<price>720</price>
-<price_old>720</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/1/52928049072758_%2B9d4d1098f0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/43544856495995_%2B303cd58930.jpg</picture>
-<param name="Колір">комбінований</param>
 <param name="Розмір">50-54</param>
 
 <param name="страна-производитель">Україна</param>
