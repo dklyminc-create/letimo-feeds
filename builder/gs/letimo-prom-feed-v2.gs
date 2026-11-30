@@ -2756,6 +2756,55 @@ function epiDiagOwn() {
   const rep = JSON.parse(buildEpicentr_('report'));
   Logger.log('DIAG ' + JSON.stringify({ total: rep.total, ok: rep.ok, noRule: rep.noRule, bySet: rep.bySet, samples: rep.samples }));
 }
+// 30.11.2026: Епіцентр переніс дитячі шапки й панамки з набору 166 «Головні убори для новонароджених» у набори
+// 3795 «Шапки» і 7345 «Панамки» — 4034 картки стали «Наповнення контентом» (бракувало Вид, Обхват голови, Розмір (міжнародний), Призначення).
+// Чепчики, пов'язки, косинки, бандани лишаються в 166.
+function epiHatRule_(rule, nl) {
+  if (!rule || rule[2] !== '166') return rule;
+  if (/чепчик|пов.?яз|косинк|бандан|чалм/.test(nl)) return rule;
+  if (/панам/.test(nl)) return [rule[0], rule[1], '7345', 'Панамки', rule[4]];
+  return [rule[0], rule[1], '3795', 'Шапки', rule[4]];
+}
+function epiHatVals_(a, S, ctx, opts, size) {
+  if (S !== '3795' && S !== '7345') return null;
+  const c = String(a.c), nl = ctx.nl || '';
+  const pick = function (list) { const o = []; list.forEach(function (v) { v = String(v || '').toLowerCase().trim(); if (v && opts[v] && o.indexOf(v) < 0) o.push(v); }); return o; };
+  if (c === '8076' || c === '1854') return pick(['one size']);
+  if (c === '4777') return pick(['для повсякденного використання']);
+  if (c === '51' && S === '3795') {
+    const set = /комплект|набір/.test(nl);
+    if (set && /снуд|хомут/.test(nl)) return pick(['шапка+снуд', 'шапка']).slice(0, 1);
+    if (set && /ман[іи]шк|мон[іи]шк/.test(nl)) return pick(['шапка+манишка', 'шапка']).slice(0, 1);
+    if (set && /шарф/.test(nl)) return pick(['шапка+шарф', 'шапка']).slice(0, 1);
+    if (set && /рукавич/.test(nl)) return pick(['шапка+рукавички', 'шапка']).slice(0, 1);
+    if (/вушанк/.test(nl)) return pick(['шапка-вушанка', 'шапка']).slice(0, 1);
+    if (/шолом/.test(nl)) return pick(['шапка-шолом', 'шапка']).slice(0, 1);
+    if (/біні|beanie/.test(nl)) return pick(['шапка-біні', 'шапка']).slice(0, 1);
+    if (/капор/.test(nl)) return pick(['капор', 'шапка']).slice(0, 1);
+    if (/морячк/.test(nl)) return pick(['шапка-морячка', 'шапка']).slice(0, 1);
+    return pick(['шапка']);
+  }
+  if (c === '4771' || c === '2127') {
+    // обхват голови: «38-42 (3-6 міс.)», «54–56 см», «48/50», «Універсальний» (Talvi 2+ роки)
+    const raw = String(size || '').replace(/\(.*$/, '').replace(/[–—]/g, '-');
+    let n = (raw.match(/\d{2}/g) || []).map(Number).filter(function (x) { return x >= 30 && x <= 62; });
+    if (!n.length && /універс/i.test(String(size || ''))) n = [50, 56];
+    if (!n.length) return [];
+    const lo = Math.min.apply(null, n), hi = Math.max.apply(null, n), out = [];
+    for (let x = lo; x <= hi; x++) out.push(String(x));
+    return pick(out);
+  }
+  if (c === '2465') {
+    if (/панам/.test(nl)) return pick(['літо', 'весна']);
+    if (/зимов|утеплен|тепл|хутр|пухнаст|фліс|вушанк|вовн|мерин|в.язан|плюш|тедді/.test(nl)) return pick(['зима', 'осінь']);
+    if (/літн|муслін|льнян|батист|котон|одношаров/.test(nl)) return pick(['літо']);
+    if (/всесезон/.test(nl)) return pick(['всесезонний']);
+    return pick(['весна', 'осінь']);
+  }
+  if (c === '2469') return pick(ctx.sex === 'g' ? ['для дівчаток', 'дитячі'] : ctx.sex === 'b' ? ['для хлопчиків', 'дитячі'] : ['дитячі', 'унісекс']);
+  if (c === '52') { const m = pick(ctx.mats || []); return m.length ? m.slice(0, 3) : pick(['трикотаж', 'бавовна']).slice(0, 1); }
+  return null;
+}
 function buildEpicentr_(mode, from) {
   const res = srcRes_(); // 04.11.2026: читання експорту шматками
   if (res.getResponseCode() !== 200) throw new Error('Horoshop feed HTTP ' + res.getResponseCode());
@@ -2796,7 +2845,7 @@ function buildEpicentr_(mode, from) {
       if (tr.skip) { const why = tr.skip.length > 120 ? tr.skip.slice(0, 120) : tr.skip; TR.skip[why] = (TR.skip[why] || 0) + 1; rep.samples = rep.samples || {}; const sk = tr.set[3] + ' / ' + why; rep.samples[sk] = rep.samples[sk] || []; if (rep.samples[sk].length < 3) rep.samples[sk].push(tArt + ' ' + nameUa.slice(0, 60)); return all; }
       out.push(tr.offer); TR.ok++; rep.ok++; return all;
     }
-    const rule = tvR_ || EPI_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
+    const rule = epiHatRule_(tvR_ || EPI_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0], nl); // 30.11.2026: 166 → Шапки/Панамки
     if (!rule || !rule[2]) { const k = cat + ' ' + nameUa.split(/\s+/).slice(0, 2).join(' '); rep.noRule[k] = (rep.noRule[k] || 0) + 1; return all; }
     const S = rule[2];
     const R = rep.bySet[S] = rep.bySet[S] || { title: rule[3], ok: 0, skip: {} };
@@ -2841,11 +2890,13 @@ function buildEpicentr_(mode, from) {
       if (a.t !== 'select' && a.t !== 'multiselect') { if (a.c === '7286' && /^TALVI-/.test(art) && size) { parts.push('<param lang="ua" paramcode="7286" name="' + xmlEsc_(a.n) + '">' + xmlEsc_(/універс/i.test(size) ? 'Універсальний' : String(size).replace(/(\s*см)+$/, ' см')) + '</param>'); return; } if (a.r && a.c === '2437') { const qn = (nameUa.match(/(\d+)\s*(?:шт|од\.|пелюш)/i) || nameUa.match(/набір\s+з\s+(\d+)/i) || [])[1] || '1'; parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="2437">' + qn + '</param>'); return; } /* 26.11.2026: Кількість в упаковці */ if (a.r) miss.push(a.n); return; } // 05.11.2026: «Розмір виробника» (текст) для Talvi
       let opts; try { opts = epiOptions_(S, a.c); } catch (e) { if (a.r) miss.push(a.n + ' (API)'); return; }
       if (ctx.dr && a.c === '78') opts = Object.assign({}, opts, DR_EPI_COLOR78); // ДоРечі: базові кольори довідника
+    { const hv = epiHatVals_(a, S, ctx, opts, size || P['Розмір'] || ''); if (hv && hv.length) { const tp = epiParam_(a.n, a.c, opts, hv); if (tp) { parts.push(tp); return; } } } // 30.11.2026: Шапки/Панамки
     if (/^TALVI-/.test(art)) { const dv = tvDropEpiVals_(a, S, opts, P, nameUa); if (dv && dv.length) { const tp = epiParam_(a.n, a.c, opts, dv); if (tp) { parts.push(tp); return; } } }
     if (/^TV-/.test(art)) { const tvv = tvEpiVals_(a, nameUa, opts); if (tvv) { const tp = epiParam_(a.n, a.c, opts, tvv); if (tp) { parts.push(tp); return; } } }
     let vals = (ctx.dr && drEpiVals_(a, ctx, opts)) || epiDerive_(a, ctx, opts);
       if (!vals || !vals.length) vals = epiMbVals_(a, mbP, opts);
       if (/^(TV-|TALVI-|4820000)/.test(art) && !(vals && vals.length && epiParam_(a.n, a.c, opts, vals))) { const ov = ownEpiVals_(a, ctx, opts); if (ov.length) vals = ov; } // 30.10.2026: власний склад (Talvi, Timi Tex) — заповнення пропусків
+      if ((S === '3795' || S === '7345') && a.c === '78' && vals && vals.length > 1) vals = vals.filter(function (v) { return !!opts[String(v).toLowerCase()]; }).slice(0, 1); // 30.11.2026: модельний атрибут — одне значення
       let prm = vals && vals.length ? epiParam_(a.n, a.c, opts, vals) : null;
       if (!prm && a.r) { const fb = epiFallback_(a, ctx, opts, rule[3]); if (fb && fb.length) prm = epiParam_(a.n, a.c, opts, fb); } // 26.11.2026: резервні правила (EPI_WHY)
       if (prm) parts.push(prm); else if (a.r) miss.push(a.n);
