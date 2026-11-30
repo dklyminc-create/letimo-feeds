@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 21:15">
+<yml_catalog date="2026-11-30 21:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -84677,7 +84677,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Комбинезон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3979" available="false">
+   <offer id="3979" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -84688,7 +84688,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Baloo с ушками похож на комплект куртки и брюк.</p><h3> Что важно</h3><ul><li> Верх из мягкого меха тедди.</li><li> Низ из плащевки, защищает от снега и влаги.</li><li> Утепленный для зимы.</li><li> Капюшон с ушками.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> подходит к меховой шапке Baloo.</p>]]></description>
 <price>4542</price>
 <price_old>4542</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/30156561137308_%2Bf6c9bbc0eb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/kombinezon-baloo-chornyi-74-6-9-mis.-35880105846711_%2B2c540a009e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/kombinezon-baloo-chornyi-74-6-9-mis.-33132140950093_%2B644d8f27f9.jpg</picture>
