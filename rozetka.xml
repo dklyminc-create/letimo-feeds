@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 15:10">
+<yml_catalog date="2026-11-30 15:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -27500,7 +27500,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Триниточний трикотаж з петелю: 70% бавовна, 30% поліестер</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1516" available="false">
+   <offer id="1516" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -27511,7 +27511,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек с шапочкой Wild flowers для девочек праздничный комплект в молочном цвете для крещения или выписки.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Рукава с цветочной вышивкой в ​​стиле вышиванки, пояс с кружевом макраме.</li><li> Застегивается на деревянные пуговицы между ножками на кнопки.</li><li> К комплекту подходят плед и полотенце из той же серии.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, гладить вышивку с изнаночной стороны.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника успеете при необходимости обменять размер.</p>]]></description>
 <price>1554</price>
 <price_old>1554</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/44968167939269_%2B772cb6b5db.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/cholovichok-z-shapochkoiu-wild-flowers-molochnyi-56-0-1-mis-22347340131985_%2B210d593ea2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/cholovichok-z-shapochkoiu-wild-flowers-molochnyi-56-0-1-mis-33805385254384_%2B12557c1a28.jpg</picture>
@@ -40758,7 +40758,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Всесезонний</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2115" available="false">
+   <offer id="2115" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -40769,7 +40769,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Боди «Emeri» в сизом цвете из интерлока.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, интерлок – гладкий с обеих сторон.</li><li> Очень мягкий.</li><li> Скандинавский стиль.</li><li> Подходит к человечку «Emeri».</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> боди – базовый нижний слой на любой сезон.</p>]]></description>
 <price>510</price>
 <price_old>510</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/14084442706599_%2Ba18c343078.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/bodi-emeri-syzyi-56-0-1-mis.-22164470307081_%2B824795092f.jpg</picture>
 <param name="Розмір">56см</param>
@@ -54534,7 +54534,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унісекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2765" available="true">
+   <offer id="2765" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -54545,7 +54545,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Костюм Sharlen – мягкий и теплый комплект для ежедневных приключений в прохладную пору.</p><h3> Что важно</h3><ul><li> Кофта из футера тринитки с начесом.</li><li> Удлиненная спинка закрывает поясницу.</li><li> Мягкий вырез и манжеты.</li><li> Брюки можно докупить отдельно и совмещать с другой кофтой.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> к костюму подходят лосины Sharlen для более легкого варианта дома.</p>]]></description>
 <price>2028</price>
 <price_old>2703</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/15764697033319_%2Bf7e01ba965.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/kostium-sharlen-svitlo-lilovyi-92-18-24-mis.-26928727979442_%2B8cf9c8407f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/kostium-sharlen-svitlo-lilovyi-92-18-24-mis.-15542692354799_%2Bc6a5e87ba6.jpg</picture>
@@ -64774,7 +64774,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3161" available="false">
+   <offer id="3161" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -64785,7 +64785,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Костюм Adam – базовый костюм на весну и осень, когда погода меняется несколько раз в день.</p><h3> Что важно</h3><ul><li> Состав: 70% хлопок, 30% полиэстер; футер с петлей без начеса.</li><li> Кофта с капюшоном на молнии, с карманами.</li><li> Кофта и брюки стягиваются снизу защитой от ветра.</li><li> Декоративный пояс и боковые полосы.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> костюм удобно носить под жилетку или демисезонную куртку.</p>]]></description>
 <price>2736</price>
 <price_old>2736</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/99650167864181_%2B97a3ca0810.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/kostium-adam-sapfirovyi-86-12-18-mis.-71311165193816_%2B5eb918600c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/kostium-adam-sapfirovyi-86-12-18-mis.-52040129359368_%2B4f1bac2e4e.jpg</picture>
@@ -70116,7 +70116,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унисекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3524" available="false">
+   <offer id="3524" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -70127,7 +70127,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Брюки «Henry» – базовые штаны из кулирного трикотажа, которые легко совмещать на каждый день.</p><h3> Что важно</h3><ul><li> Кулир: 95% хлопок, 5% эластан – не скатывается и держит форму.</li><li> Широкая резинка на поясе и шнурок для регулировки посадки.</li><li> Карманы и стильный необработанный край.</li><li> Бывают в нескольких цветах.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> берите свой размер по росту: шнурок позволяет подогнать посадку.</p>]]></description>
 <price>714</price>
 <price_old>953</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/25/67905044713050_%2B6b1f56dd69.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/55578044894221_%2B28e16b12bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/35216399596640_%2B487b326023.jpg</picture>
@@ -89294,7 +89294,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4168" available="false">
+   <offer id="4168" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89305,7 +89305,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Флисовая шапка «Ted» с ушками — теплая шапочка на весну и осень, плотно закрывающая ушки и лобик.</p><h3> Что важно</h3><ul><li> Флис на хлопковой подкладке.</li><li> Застежка на липучке регулирует объем.</li><li> Отлично защищает от ветра.</li><li> Ушки, которые нравятся малышам.</li></ul><h3> Уход</h3><p> Стирать при 30 °C, сушить разложенной.</p><p> <strong>Совет:</strong> липучка позволяет носить шапку дольше, когда головка растет.</p>]]></description>
 <price>798</price>
 <price_old>798</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/98290245448418_%2B53fdc59e93.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/flisova-shapka-ted-molochna-46-50-1-2-roky-29579548856167_%2Bd654d903cf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/flisova-shapka-ted-molochna-46-50-1-2-roky-14685794324225_%2Bd1d21be20f.jpg</picture>
@@ -89746,7 +89746,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4186" available="false">
+   <offer id="4186" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89757,7 +89757,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Флисовая шапка «Ted» с ушками — теплая шапочка на весну и осень, плотно закрывающая ушки и лобик.</p><h3> Что важно</h3><ul><li> Флис на хлопковой подкладке.</li><li> Застежка на липучке регулирует объем.</li><li> Отлично защищает от ветра.</li><li> Ушки, которые нравятся малышам.</li></ul><h3> Уход</h3><p> Стирать при 30 °C, сушить разложенной.</p><p> <strong>Совет:</strong> липучка позволяет носить шапку дольше, когда головка растет.</p>]]></description>
 <price>798</price>
 <price_old>798</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/35016643181800_%2Bab180fbaf7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/flisova-shapka-ted-korychneva-38-42-3-6-mis.-23804039605268_%2B7b2ea403e3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/flisova-shapka-ted-korychneva-38-42-3-6-mis.-39451712863280_%2B10fcb0304e.jpg</picture>
@@ -239731,7 +239731,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">104см</param>
 <param name="Країна виробник">Україна</param>
 </offer>
-<offer id="96360921" available="true">
+<offer id="96360921" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
@@ -239741,7 +239741,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Синій напівкомбінезон на зиму для дітей зі зростом 92-110 см, орієнтовно 2-5 років. Зручний для активних ігор на вулиці та прогулянок у сльоту.</p><p>Утеплювач Thermoloft Active 200 і мембрана 5 000 мм / 5 000 г/м² тримають тепло від +5 до -20 °C і не пропускають вологу. Бретелі регулюються за зростом, спинка з флісу.</p><p>Розміри: 92-98 см (2-3 роки), 98-104 см (3-4 роки), 104-110 см (4-5 років). Догляд: рідкі засоби для мембранних тканин, допускається сушіння в барабані.</p>]]></description_ua>
 <price>1790</price>
 <price_old>1790</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://dorechi.ua/content/images/3/pants_navy_98-64315864590133_%2B9392c02d36.jpg</picture>
 <picture>https://dorechi.ua/content/images/2/pants_navy_92-12325144248604_%2B884ea3a1e0.jpg</picture>
 <picture>https://dorechi.ua/content/images/2/pants_navy_92-89499227468196_%2B677f81ac7e.jpg</picture>
