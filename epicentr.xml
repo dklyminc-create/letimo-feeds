@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 11:10">
+<yml_catalog date="2026-11-30 11:45">
 <offers>
 <offer id="1076013175" available="false">
 <price>785</price>
@@ -7135,7 +7135,7 @@
 <param name="Розмір" paramcode="2293" valuecode="t8rpzuhctaynejme">50-54</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="1793120328" available="false">
+<offer id="1793120328" available="true">
 <price>780</price>
 <category code="760">Пелюшки дитячі</category>
 <attribute_set code="760">Пелюшки дитячі</attribute_set>
@@ -96765,7 +96765,7 @@
 <param name="Розмір" paramcode="2293" valuecode="lsiylkmxfabc7ri1">38-42</param>
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 </offer>
-<offer id="2741905708" available="false">
+<offer id="2741905708" available="true">
 <price>745</price>
 <category code="166">Головні убори для новонароджених</category>
 <attribute_set code="166">Головні убори для новонароджених</attribute_set>
@@ -274824,11 +274824,12 @@
 <param name="Тип" paramcode="4596" valuecode="14dd0e5f8b95a78d03598d7c30b4076a">комбінезон</param>
 <param name="Розмір" paramcode="5575" valuecode="2489e66bdb89d5ffe1e2b14a6aa873d5">74</param>
 </offer>
-<offer id="DR-2107" available="true">
+<offer id="DR-2107" available="false">
 <price>3640</price>
 <category code="795">Конверти для новонароджених</category>
 <attribute_set code="795">Конверти для новонароджених</attribute_set>
-<name lang="ua">Конверт Тренд на флісі Шоколад (під замовлення)</name>
+<name lang="ua">Конверт Тренд на флісі Шоколад</name>
+<name lang="ru">Конверт Тренд на флисе Шоколад</name>
 <picture>https://dorechi.ua/content/images/7/trend_chocolade-29906283710983_+8435485843.jpg</picture>
 <picture>https://dorechi.ua/content/images/7/trend_chocolade-54736789615834_+d09e648447.jpg</picture>
 <picture>https://dorechi.ua/content/images/7/trend_chocolade-21958791286369_+b4b8c82f98.jpg</picture>
@@ -274836,7 +274837,8 @@
 <picture>https://dorechi.ua/content/images/7/trend_chocolade-18881775925681_+7e5686acc6.jpg</picture>
 <picture>https://dorechi.ua/content/images/7/trend_chocolade-96488674859548_+c0a8e5df62.jpg</picture>
 <picture>https://dorechi.ua/content/images/7/trend_chocolade-91023372483585_+c4f633c0e2.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Під замовлення&lt;/strong&gt;: товар шиє виробник, відправка орієнтовно через 15 робочих днів після оформлення замовлення.&lt;/p&gt;&lt;p&gt;Конверт Тренд шоколадного кольору для дитини від 6 місяців до 3 років. Розмір 100 x 48 см. До нього пасує муфта на флісі Шоколад.&lt;/p&gt;&lt;p&gt;Зверху плащова тканина, яка відштовхує вітер і вологу. Всередині силіконізований утеплювач 400 г/м² і фліс Polar: тепло від +5 до -20 °C.&lt;/p&gt;&lt;p&gt;У ногах вміщається зимове взуття, є 5 отворів для ременів безпеки. Догляд: машинне прання.&lt;/p&gt;</description>
+<description lang="ua">&lt;p&gt;Конверт Тренд шоколадного кольору для дитини від 6 місяців до 3 років. Розмір 100 x 48 см. До нього пасує муфта на флісі Шоколад.&lt;/p&gt;&lt;p&gt;Зверху плащова тканина, яка відштовхує вітер і вологу. Всередині силіконізований утеплювач 400 г/м² і фліс Polar: тепло від +5 до -20 °C.&lt;/p&gt;&lt;p&gt;У ногах вміщається зимове взуття, є 5 отворів для ременів безпеки. Догляд: машинне прання.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Конверт Тренд шоколадного цвета для ребенка от 6 месяцев до 3 лет. Размер 100 x 48 см. К нему подходит муфта на флисе Шоколад.</p><p> Сверху плащевая ткань, отталкивающая ветер и влагу. Внутри силиконизированный утеплитель 400 г/м² и флис Polar: от +5 до -20 °C.</p><p> В ногах умещается зимняя обувь, есть 5 отверстий для ремней безопасности. Уход: машинная стирка.</p>]]></description>
 <vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>
 <country_of_origin code="ukr">Україна</country_of_origin>
 <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
@@ -276436,13 +276438,15 @@
 <param name="Вік дитини" paramcode="2289" valuecode="9a2add252cc81f133ce3daf38d78b69d">від народження</param>
 <param name="Колір виробника" paramcode="78" valuecode="591f86e85126e,hbrprb2v">принт,різнокольоровий</param>
 </offer>
-<offer id="DR-2114" available="true">
+<offer id="DR-2114" available="false">
 <price>1420</price>
 <category code="847">Аксесуари для колясок та автокрісел</category>
 <attribute_set code="847">Аксесуари для колясок та автокрісел</attribute_set>
-<name lang="ua">Муфта на флісі Шоколад (під замовлення)</name>
+<name lang="ua">Муфта на флісі Шоколад</name>
+<name lang="ru">Муфта на флисе Шоколад</name>
 <picture>https://dorechi.ua/content/images/13/handmuff_chocolate-26512225055808_+6655f6b02b.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Під замовлення&lt;/strong&gt;: товар шиє виробник, відправка орієнтовно через 15 робочих днів після оформлення замовлення.&lt;/p&gt;&lt;p&gt;Муфта на коляску шоколадного кольору. До неї пасує конверт Тренд Шоколад, тож коляска виглядатиме цілісно.&lt;/p&gt;&lt;p&gt;Фліс і чотиришаровий утеплювач гріють руки при температурі від +5 до -20 °C. Рука не торкається холодної ручки.&lt;/p&gt;&lt;p&gt;Підходить для одинарних і подвійних ручок, з гальмом і без. Догляд: машинне прання.&lt;/p&gt;</description>
+<description lang="ua">&lt;p&gt;Муфта на коляску шоколадного кольору. До неї пасує конверт Тренд Шоколад, тож коляска виглядатиме цілісно.&lt;/p&gt;&lt;p&gt;Фліс і чотиришаровий утеплювач гріють руки при температурі від +5 до -20 °C. Рука не торкається холодної ручки.&lt;/p&gt;&lt;p&gt;Підходить для одинарних і подвійних ручок, з гальмом і без. Догляд: машинне прання.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Муфта на коляске шоколадного цвета. К ней подходит конверт Тренд Шоколад, так что коляска будет выглядеть целостно.</p><p> Флис и четырехслойный утеплитель греют руки при температуре от +5 до -20 °C. Рука не касается холодной ручки.</p><p> Подходит для одинарных и двойных ручек, с тормозом и без. Уход: машинная стирка.</p>]]></description>
 <vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>
 <country_of_origin code="ukr">Україна</country_of_origin>
 <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
@@ -279955,7 +279959,7 @@
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34">зима</param>
 <param name="Штрих-код" paramcode="barcodes">6980026258712</param>
 </offer>
-<offer id="HA828-3-PINK-27" available="true">
+<offer id="HA828-3-PINK-27" available="false">
 <price>1570</price>
 <category code="819">Черевики дитячі</category>
 <attribute_set code="819">Черевики дитячі</attribute_set>
