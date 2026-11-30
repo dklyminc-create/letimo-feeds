@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 22:11">
+<yml_catalog date="2026-11-30 22:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -110863,7 +110863,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5140" available="true">
+   <offer id="5140" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1144</categoryId>
 <vendor>MagBaby</vendor>
@@ -110874,7 +110874,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Держатель для пустышки и грызуна Simply пустышка всегда под рукой.</p><h3> Что важно</h3><ul><li> Клипса крепится к одежде.</li><li> Пустышка не падает на пол.</li><li> Подходит и для грызунца.</li><li> Удобно дома и в пути.</li></ul><h3> Уход</h3><p> Промывайте теплой водой с мягким средством.</p><p> <strong>Совет:</strong> регулярно проверяйте крепеж и используйте только под наблюдением взрослых.</p>]]></description>
 <price>289</price>
 <price_old>289</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/41/97576649458268_%2Bb9cae0371b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/52892068654254_%2Be8cdf7f82b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/65154885335671_%2Bd3385ad6d9.jpg</picture>
@@ -194444,24 +194444,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">46–48 см</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="Окружність голови" paramid="232291" valueid="3518635, 3518647">46, 48</param>
-</offer>
-   <offer id="11287" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3322451-h5nwe</article>
-<name><![CDATA[Меховая шапка «Ушанка» Talvi комбинированный 54–58 см]]></name>
-<name_ua><![CDATA[Хутряна шапка «Вушанка» Talvi комбінований 54–58 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Хутряна шапка  Вушанка </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла вушанка з штучного м'якого хутра, утеплена флісом</li><li>Декорована додатковим вушком з одного боку</li><li>UNISEX</li><li>Для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% поліестер</li><li>Розміри (обхват голови): 54 58 см</li><li>Кольори: Пудра, Молочний, Світло-сірий, Темно-синій</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Меховая шапка Ушанка</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Теплая ушанка из искусственного мягкого меха, утепленная флисом</li><li> Декорирована дополнительным ушком с одной стороны</li><li> UNISEX</li><li> Для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% полиэстер</li><li> Размеры (обхват головы): 54 58 см</li><li> Цвета: Пудра, Молочный, Светло-серый, Темно-синий</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>237</price>
-<price_old>237</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/38/44171860218497_%2B46486af9f1.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
-<param name="Розмір">54–58 см</param>
-<param name="Склад">100% поліестер</param>
-<param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 </offer>
    <offer id="11288" available="true">
 <currencyId>UAH</currencyId>
