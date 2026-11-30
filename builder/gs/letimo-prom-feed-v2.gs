@@ -2787,7 +2787,10 @@ function epiHatVals_(a, S, ctx, opts, size) {
   if (c === '4771' || c === '2127') {
     // обхват голови: «38-42 (3-6 міс.)», «54–56 см», «48/50», «Універсальний» (Talvi 2+ роки)
     const raw = String(size || '').replace(/\(.*$/, '').replace(/[–—]/g, '-');
-    let n = (raw.match(/\d{2}/g) || []).map(Number).filter(function (x) { return x >= 30 && x <= 62; });
+    // одне число з віком у дужках («62 (0-3 міс)») — це зріст дитини, переводимо в обхват голови
+    const H = { 50: [34, 35], 56: [35, 36, 37], 62: [38, 39, 40], 68: [40, 41, 42], 74: [42, 43, 44], 80: [44, 45, 46], 86: [46, 47, 48], 92: [48, 49, 50], 98: [50, 51, 52], 104: [51, 52, 53], 110: [52, 53, 54], 116: [53, 54, 55] };
+    const one = raw.trim().match(/^(\d{2,3})$/);
+    let n = one && H[+one[1]] && /\(.*(міс|рок|рік)/.test(String(size || '')) ? H[+one[1]].slice() : (raw.match(/\d{2}/g) || []).map(Number).filter(function (x) { return x >= 30 && x <= 62; });
     if (!n.length && /універс/i.test(String(size || ''))) n = [50, 56];
     if (!n.length) return [];
     const lo = Math.min.apply(null, n), hi = Math.max.apply(null, n), out = [];
@@ -2800,6 +2803,13 @@ function epiHatVals_(a, S, ctx, opts, size) {
     if (/літн|муслін|льнян|батист|котон|одношаров/.test(nl)) return pick(['літо']);
     if (/всесезон/.test(nl)) return pick(['всесезонний']);
     return pick(['весна', 'осінь']);
+  }
+  if (c === '404') return pick(['україна']);
+  if (c === '12097') {
+    const words = (ctx.color + ' ' + nl).toLowerCase().split(/[^а-яіїєґa-z'-]+/);
+    const cand = [epiBaseColor_(ctx.color)];
+    words.forEach(function (w) { const b = epiBaseColor_(w); if (b && b !== 'різнокольоровий') cand.push(b); });
+    const r = pick(cand); return r.slice(0, 1);
   }
   if (c === '2469') return pick(ctx.sex === 'g' ? ['для дівчаток', 'дитячі'] : ctx.sex === 'b' ? ['для хлопчиків', 'дитячі'] : ['дитячі', 'унісекс']);
   if (c === '52') { const m = pick(ctx.mats || []); return m.length ? m.slice(0, 3) : pick(['трикотаж', 'бавовна']).slice(0, 1); }
@@ -2890,7 +2900,7 @@ function buildEpicentr_(mode, from) {
       if (a.t !== 'select' && a.t !== 'multiselect') { if (a.c === '7286' && /^TALVI-/.test(art) && size) { parts.push('<param lang="ua" paramcode="7286" name="' + xmlEsc_(a.n) + '">' + xmlEsc_(/універс/i.test(size) ? 'Універсальний' : String(size).replace(/(\s*см)+$/, ' см')) + '</param>'); return; } if (a.r && a.c === '2437') { const qn = (nameUa.match(/(\d+)\s*(?:шт|од\.|пелюш)/i) || nameUa.match(/набір\s+з\s+(\d+)/i) || [])[1] || '1'; parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="2437">' + qn + '</param>'); return; } /* 26.11.2026: Кількість в упаковці */ if (a.r) miss.push(a.n); return; } // 05.11.2026: «Розмір виробника» (текст) для Talvi
       let opts; try { opts = epiOptions_(S, a.c); } catch (e) { if (a.r) miss.push(a.n + ' (API)'); return; }
       if (ctx.dr && a.c === '78') opts = Object.assign({}, opts, DR_EPI_COLOR78); // ДоРечі: базові кольори довідника
-    { const hv = epiHatVals_(a, S, ctx, opts, size || P['Розмір'] || ''); if (hv && hv.length) { const tp = epiParam_(a.n, a.c, opts, hv); if (tp) { parts.push(tp); return; } } } // 30.11.2026: Шапки/Панамки
+    { const hv = epiHatVals_(a, S, ctx, opts, size || P['Розмір'] || ''); if (hv && hv.length) { const tp = epiParam_(a.n, a.c, opts, hv); if (tp) { parts.push(tp); return; } } if ((S === '3795' || S === '7345') && a.c === '404') return; } // 30.11.2026: Шапки/Панамки («Країна реєстрації бренду» — лише Україна, без пошуку в назві: «панама» ≠ Панама)
     if (/^TALVI-/.test(art)) { const dv = tvDropEpiVals_(a, S, opts, P, nameUa); if (dv && dv.length) { const tp = epiParam_(a.n, a.c, opts, dv); if (tp) { parts.push(tp); return; } } }
     if (/^TV-/.test(art)) { const tvv = tvEpiVals_(a, nameUa, opts); if (tvv) { const tp = epiParam_(a.n, a.c, opts, tvv); if (tp) { parts.push(tp); return; } } }
     let vals = (ctx.dr && drEpiVals_(a, ctx, opts)) || epiDerive_(a, ctx, opts);
