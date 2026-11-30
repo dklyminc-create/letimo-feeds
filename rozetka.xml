@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 11:16">
+<yml_catalog date="2026-11-30 11:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -6026,7 +6026,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Шапка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="934" available="false">
+   <offer id="934" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -6037,7 +6037,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Безразмерная пеленка Каспер на молнии пеленка-кокон, которая растет вместе с малышом: низ завязывается подвижным узелком.</p><h3> Что важно</h3><ul><li> Застежка: молния.</li><li> Узелок внизу передвигается по мере роста не нужно покупать коконы разных размеров.</li><li> В комплекте шапочка.</li><li> Удобно для сна первых месяцев.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> кокон помогает малышу спокойнее спать в первые недели; следите, чтобы ножки могли свободно изгибаться.</p>]]></description>
 <price>936</price>
 <price_old>936</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/37315354613685_%2Bf4e9b473ad.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/54462321351232_%2B4234f1fd71.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/15900704686249_%2Be04c47579f.jpg</picture>
@@ -89013,7 +89013,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4157" available="false">
+   <offer id="4157" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89024,7 +89024,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховая шапка Baloo с тедди теплая зимняя шапка, похожая на медвежонка.</p><h3> Что важно</h3><ul><li> Мех тедди на хлопковой трикотажной подкладке.</li><li> Дополнительный слой теплоизолятора.</li><li> Не парит и не раздражает.</li><li> Для морозных дней.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> подходит к флисовому снуду Ted.</p>]]></description>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/13313552998278_%2B9b916eda79.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-71577798803710_%2Bdfeb8b4715.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-17333246359033_%2B4bbf788bb9.jpg</picture>
@@ -125252,7 +125252,7 @@ SYSTEM "shops.dtd">
 <param name="страна-производитель">Китай</param>
 <barcode>6980026258712</barcode>
 </offer>
-   <offer id="6073" available="true">
+   <offer id="6073" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11681</categoryId>
 <vendor>Clibee</vendor>
@@ -125263,7 +125263,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Детские зимние ботинки Clibee HA828-3 Pink</strong></p><p> Нежно-розовые зимние ботинки с пушистой меховой опушкой тепло и по-девичьи стильно.</p><ul><li> Шнурки+липучка фиксируют ногу и регулируют посадку</li><li> Молния сбоку быстро обувает даже малыша</li><li> Высокая рифленая подошва держит на снегу и катке.</li><li> Подкладка из искусственного меха</li></ul><p> <strong>Бренд:</strong> Clibee <strong>цвет:</strong> розовый <strong>сезон:</strong> зима <strong>верх:</strong> искусственная кожа <strong>подкладка:</strong> искусственный мех <strong>страна:</strong> Китай.</p><p> Перед заказом измерьте стопу и сверьте таблицу размеров.</p>]]></description>
 <price>1570</price>
 <price_old>1570</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/24/15803910636208_%2Bc6c6c037e7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/20485011115478_%2Ba13f091644.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/92793263598381_%2B521decb63e.jpg</picture>
@@ -226584,7 +226584,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3559451</article>
-<name><![CDATA[Комплект с флисом «Освин» Talvi хаки 50–52 см]]></name>
+<name><![CDATA[Комплект с флисом «Освин» Talvi хаки 50–52 см (15189)]]></name>
 <name_ua><![CDATA[Комплект з флісом «Освін» Talvi хакі 50–52 см (15189)]]></name_ua>
 <description_ua><![CDATA[<p><strong>Комплект з флісом  Освін </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul>]]></description_ua>
 <price>560</price>
@@ -226618,7 +226618,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3559451-1gika</article>
-<name><![CDATA[Комплект з флісом «Освін» Talvi хакі 50–52 см]]></name>
+<name><![CDATA[Комплект с флисом «Освин» Talvi хаки 50–52 см (15192)]]></name>
 <name_ua><![CDATA[Комплект з флісом «Освін» Talvi хакі 50–52 см (15192)]]></name_ua>
 <description_ua><![CDATA[<p><strong>Комплект з флісом  Освін </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul>]]></description_ua>
 <price>720</price>
