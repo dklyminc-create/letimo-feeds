@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30 08:41">
+<yml_catalog date="2026-11-30 09:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -47200,7 +47200,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Зима</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2442" available="true">
+   <offer id="2442" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -47211,7 +47211,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Термокомбинезон Nord зимний комбинезон из водонепроницаемой плащевки.</p><h3> Что важно</h3><ul><li> Водонепроницаемая плащевка, грязь вытирается тряпкой.</li><li> Усиленные колени и ягодицы для горок и снега.</li><li> Для активных зимних прогулок.</li><li> Утепленный для холодного времени.</li></ul><h3> Уход</h3><p> Протирайте влажной губкой; стирать при необходимости при 30 C средством для мембранных тканей.</p><p> <strong>Совет:</strong> под термокомбинезон надевайте хлопковый нижний слой и флис.</p>]]></description>
 <price>5940</price>
 <price_old>7921</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/78466787060823_%2B0bc634db1e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/termokombinezon-nord-mokko-110-4-5-roky-53477750891856_%2B7c0c128295.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/termokombinezon-nord-mokko-110-4-5-roky-28012808199015_%2B7dab7f3018.jpg</picture>
