@@ -1,9 +1,147 @@
 {
- "at": "2026-12-01T19:48:14.574Z",
+ "at": "2026-12-01T20:18:28.749Z",
  "rozetka": {
   "success": true,
   "content": {
    "orders": [
+    {
+     "id": 914014451,
+     "market_id": 74384,
+     "created": "2026-12-01 22:14:00",
+     "changed": "2026-12-01 22:15:37",
+     "amount": "796.00",
+     "amount_with_discount": "796.00",
+     "cost": "796.00",
+     "cost_with_discount": "796.00",
+     "status": 1,
+     "status_group": 1,
+     "items_photos": [
+      {
+       "id": 630905042,
+       "url": "https://content.rozetka.com.ua/goods/images/original/490367620.jpg",
+       "item_url": "https://rozetka.com.ua/630905042/p630905042",
+       "item_name": "Ігровий набір Littlest Pet Shop – Сафарі LITTLEST PET SHOP (7166)",
+       "item_price": "796.00"
+      }
+     ],
+     "seller_comment": [],
+     "seller_comment_created": "",
+     "current_seller_comment": "",
+     "comment": "",
+     "user_title": {},
+     "user_rating": 1,
+     "recipient_title": {},
+     "from_warehouse": 0,
+     "ttn": "",
+     "total_quantity": 1,
+     "mk_created": false,
+     "can_copy": false,
+     "created_type": 4,
+     "is_viewed": true,
+     "callback_off": 0,
+     "is_fulfillment": false,
+     "duplicate_order_id": null,
+     "is_delivery_edit_available": false,
+     "can_prolong": false,
+     "is_review_request_send": 0,
+     "review_request_status": "Запит на відгук не відправлений",
+     "delivery": {
+      "delivery_service_id": 5,
+      "delivery_service_name": "Нова Пошта",
+      "recipient_title": "Биданец Константин Анатольевич",
+      "recipient_first_name": "Константин",
+      "recipient_last_name": "Биданец",
+      "recipient_second_name": "Анатольевич",
+      "another_recipient": false,
+      "place_id": 820027,
+      "pickup_rz_id": "e78dd65b-4686-4f48-889b-9d96d3d218da",
+      "pickup_type": 0,
+      "place_number": "139",
+      "cost": null,
+      "delivery_method_id": 1,
+      "ref_id": "d16081d3-5e5f-11eb-a5a6-b8830365bd14",
+      "name_logo": "nova-pochta",
+      "street_directory_id": null,
+      "street_id": null,
+      "reserve_date": null,
+      "delivery_date": null,
+      "is_action_np": false,
+      "delivery_window": null
+     },
+     "purchases": [
+      {
+       "id": 275612262,
+       "cost": "796.00",
+       "cost_with_discount": "796.00",
+       "price": "796.00",
+       "price_with_discount": "796.00",
+       "quantity": 1,
+       "item_id": 630905042,
+       "item_name": "Ігровий набір Littlest Pet Shop – Сафарі LITTLEST PET SHOP (7166)",
+       "item": {
+        "id": 630905042,
+        "name": "Ігровий набір Littlest Pet Shop – Сафарі LITTLEST PET SHOP (7166)",
+        "name_ua": "Ігровий набір Littlest Pet Shop – Сафарі LITTLEST PET SHOP (7166)",
+        "market_id": 74384,
+        "article": "LT2654451",
+        "price_offer_id": "7166",
+        "price": "796.00",
+        "stock_quantity": 1,
+        "weight": 4.47,
+        "commission_percent": 24,
+        "commission_sum": "206.32",
+        "catalog_category": {
+         "category_id": 99253,
+         "name": "Ігрові фігурки",
+         "parent_id": 100808
+        },
+        "catalog_id": 99253,
+        "group_id": null,
+        "photo_preview": "https://content.rozetka.com.ua/goods/images/original/490367620.jpg",
+        "photo": [
+         "https://content.rozetka.com.ua/goods/images/original/490367620.jpg"
+        ],
+        "moderation_status": 0,
+        "sla_id": 394559,
+        "sla_rz_id": 394559,
+        "url": "https://rozetka.com.ua/630905042/p630905042",
+        "sold": 0,
+        "uploader_offer_id": "7166",
+        "uploader_status": null,
+        "details": null,
+        "producer_id": null,
+        "price_old": "796.00"
+       },
+       "kit_id": 0,
+       "conf_details": null,
+       "ttn": null,
+       "order_status": null,
+       "status": 1,
+       "is_additional_item": false,
+       "is_smart": false,
+       "bonus_amount": null
+      }
+     ],
+     "status_data": {
+      "id": 1,
+      "name": "Новый заказ",
+      "name_uk": "Нове замовлення",
+      "name_en": "New Order",
+      "status_group": 1,
+      "status": 1,
+      "color": "#FFAB00",
+      "title": "Нове замовлення"
+     },
+     "payment": {
+      "payment_method_id": 1,
+      "payment_method_name": "Оплата під час отримання товару",
+      "payment_type": "cash",
+      "payment_type_title": "Готівкова",
+      "payment_status": null,
+      "credit": null
+     },
+     "payment_type": "cash"
+    },
     {
      "id": 914006728,
      "market_id": 74384,
@@ -85,11 +223,11 @@
         "market_id": 74384,
         "article": "LT1879451",
         "price_offer_id": "6391",
-        "price": "576.00",
+        "price": "642.00",
         "stock_quantity": 2,
         "weight": null,
         "commission_percent": 24,
-        "commission_sum": "149.30",
+        "commission_sum": "166.41",
         "catalog_category": {
          "category_id": 102829,
          "name": "Аксесуари до ляльок і пупсів",
@@ -110,7 +248,7 @@
         "uploader_status": null,
         "details": null,
         "producer_id": 278115,
-        "price_old": "576.00"
+        "price_old": "642.00"
        },
        "kit_id": 0,
        "conf_details": null,
@@ -223,11 +361,11 @@
         "market_id": 74384,
         "article": "LT207451",
         "price_offer_id": "2665",
-        "price": "309.00",
+        "price": "415.00",
         "stock_quantity": 2,
         "weight": 0.1,
         "commission_percent": 23,
-        "commission_sum": "76.76",
+        "commission_sum": "103.09",
         "catalog_category": {
          "category_id": 4669801,
          "name": "Дитячі рукавиці і рукавички",
@@ -248,7 +386,7 @@
         "uploader_status": null,
         "details": null,
         "producer_id": 180889,
-        "price_old": "309.00"
+        "price_old": "415.00"
        },
        "kit_id": 0,
        "conf_details": null,
@@ -1189,11 +1327,11 @@
         "market_id": 74384,
         "article": "LT292451",
         "price_offer_id": "1385",
-        "price": "630.00",
+        "price": "693.00",
         "stock_quantity": 0,
         "weight": 0.1,
         "commission_percent": 23,
-        "commission_sum": "156.49",
+        "commission_sum": "172.14",
         "catalog_category": {
          "category_id": 4669759,
          "name": "Дитячі шапки",
@@ -1214,7 +1352,7 @@
         "uploader_status": null,
         "details": null,
         "producer_id": 180889,
-        "price_old": "630.00"
+        "price_old": "693.00"
        },
        "kit_id": 0,
        "conf_details": null,
@@ -1248,16 +1386,16 @@
     }
    ],
    "_meta": {
-    "totalCount": 9,
+    "totalCount": 10,
     "pageCount": 1,
     "currentPage": 1,
     "perPage": 20
    },
    "totalFields": {
-    "amount": "10466.00",
-    "amount_with_discount": "10466.00",
-    "cost": "10466.00",
-    "cost_with_discount": "10466.00"
+    "amount": "11262.00",
+    "amount_with_discount": "11262.00",
+    "cost": "11262.00",
+    "cost_with_discount": "11262.00"
    }
   }
  },
