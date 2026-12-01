@@ -14,7 +14,7 @@ const BODY = `Добрий вечір! Дякуємо за замовлення 
 
 Обидва набори можемо відправити вже завтра. Напишіть, будь ласка, який обираєте. Якщо заміна не підходить, також напишіть — все оформимо без проблем. Ще раз вибачте за незручність!`;
 async function rz(m, u, t, b) { const r = await fetch(API + u, { method: m, headers: { "Content-Type": "application/json", "Content-Language": "uk", ...(t ? { Authorization: "Bearer " + t } : {}) }, body: b ? JSON.stringify(b) : undefined }); const tx = await r.text(); try { return JSON.parse(tx); } catch (e) { return { http: r.status, text: tx.slice(0, 300) }; } }
-const red = (o) => JSON.parse(JSON.stringify(o, (k, v) => (/phone|email|first_name|last_name|second_name|full_name|address/i.test(k) ? "***" : v)));
+const red = (o) => JSON.parse(JSON.stringify(o, (k, v) => (/phone|email|first_name|last_name|second_name|full_name|address|fio|contact|user$/i.test(k) ? "***" : v)));
 (async () => {
   const out = { at: new Date().toISOString() };
   if (fs.existsSync(MARK)) { out.skip = "уже надіслано раніше: " + fs.readFileSync(MARK, "utf8"); }
@@ -23,12 +23,7 @@ const red = (o) => JSON.parse(JSON.stringify(o, (k, v) => (/phone|email|first_na
     const o = await rz("GET", "/orders/" + ORDER + "?expand=user,chats", t);
     const oc = (o && o.content) || {};
     out.order = red({ id: oc.id, status: oc.status, user_id: oc.user_id || (oc.user && oc.user.id), chats: oc.chats });
-    const chats = await rz("GET", "/messages/search?order_id=" + ORDER, t);
-    out.chats = red(chats);
-    const cc = (chats && chats.content && (chats.content.chats || chats.content.items)) || [];
-    const chat = cc[0] || (oc.chats && oc.chats[0]) || null;
     const req = { body: BODY, order_id: ORDER, receiver_id: out.order.user_id };
-    if (chat && (chat.id || chat.chat_id)) req.chat_id = chat.id || chat.chat_id;
     const res = await rz("POST", "/messages/create", t, req);
     out.request = Object.assign({}, req, { body: "(текст " + BODY.length + " симв.)" });
     out.result = red(res);
