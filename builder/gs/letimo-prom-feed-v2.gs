@@ -3033,7 +3033,7 @@ function mbMp_(p, pct) { return p > 0 && (pct === MP_MARKUP.kasta || pct === MP_
 function mbCom_(p, pct) { return mbMp_(p, pct); } // сумісність зі старими викликами
 // 29.11.2026 (Дмитро: «щоб я не пішов у мінус», «не менше 50 грн», 29.11 01:44 — 100 грн, 01:50 — назад 50: де за РРЦ не виходить 100, піднімаємо лише до 50): ціна MagBaby на маркетплейсі не нижче (закупка + 50) ÷ (1 − комісія),
 // тобто після комісії (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15 %) лишається закупка з кабінету + щонайменше MB_MIN_PROFIT_ грн.
-const MB_MIN_PROFIT_ = 50;
+const MB_MIN_PROFIT_ = 100; // 01.12.2026 Дмитро: «на MagBaby заробіток не менше 100 грн на всіх платформах»
 function mbFinal_(art, sitePrice, pct) {
   const p = mbMp_(mbPrice_(art, sitePrice), pct);
   const buy = MB_BUY_[String(art || '').trim()];
