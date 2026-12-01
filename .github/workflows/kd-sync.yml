@@ -2,7 +2,12 @@ name: Kiddisvit — ціни й наявність іграшок (API Kiddisvit
 
 on:
   schedule:
-    - cron: '40 */3 * * *'   # кожні 3 год
+    - cron: '40 */3 * * *'   # кожні 3 год (GitHub реально запускав раз на ~12 год)
+  # 02.12.2026: + разом зі збиранням фідів кожні 30 хв (тік із Apps Script), бо через рідкий розклад
+  # залишки Kiddisvit бували застарілі на 14+ год — продали на Rozetka набір, якого в постачальника вже не було.
+  push:
+    branches: [main]
+    paths: ['_data/tick.txt']
   workflow_dispatch: {}
 
 concurrency:
