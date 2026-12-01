@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 10:14">
+<yml_catalog date="2026-12-01 10:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -73193,7 +73193,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4191" available="true">
+   <offer id="4191" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -73202,7 +73202,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <price>936</price>
 <price_old>936</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/21234917603618_%2Bdcb8e6f4c1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/shapka-sholom-yumi-molochna-38-42-3-6-mis.-26388207893100_%2B8149422bda.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/shapka-sholom-yumi-molochna-38-42-3-6-mis.-11540292169390_%2B26b4446617.jpg</picture>
@@ -172568,23 +172568,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/41/61240366609683_%2B70562b941c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/50973183571232_%2Bca96233810.jpg</picture>
 <param name="Колір">білий</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="11741" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3352451-spjd6</article>
-<name_ua><![CDATA[Шапка демісезонна «Фейт»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка демісезонна  Фейт </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Подвійна шапочка з м'якої пряжі в універсальному розмірі</li><li>Відворот на шапці не пришитий, тож висоту (глибину) шапки можна регулювати за зручністю</li><li>Підійде діткам від 2-х рочків, а також підліткам та дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза 52%, еластан 26%, нейлон 22%</li><li>Розміри (обхват голови): Універсальний</li><li>Кольори: Білий, Блакитний, Світло-сірий, Світлий беж, Гірчичний, Джинс, Світлий жовтий, Бордовий, Індиго, Червоний, Пудра, Темно-сірий, Темно-синій, Світло-рожевий, Кава, Персикова пудра, Малиновий, Чорний, Світлий хакі, М'ята, Помаранчевий, Хакі, Світла пудра, Рожевий, Бежевий, Лавандовий, Зелений, Молочний, Темна пудра, Сірий, Коричневий, Капучіно</li></ul>]]></description_ua>
-<price>415</price>
-<price_old>415</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/42/46769653613131_%2Bd0bc438b0f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/42/97475253628729_%2Bcde1ba929d.jpg</picture>
-<param name="Колір">жовтий</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="страна-производитель">Україна</param>
