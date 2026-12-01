@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 18:10">
+<yml_catalog date="2026-12-01 18:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -219737,6 +219737,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518659, 3518671">50, 52</param>
 </offer>
+   <offer id="14129" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3508451-jjlom</article>
+<name><![CDATA[Зимняя шапка для девочек «Лойл» Talvi белый 50–52 см]]></name>
+<name_ua><![CDATA[Зимова шапка для дівчат «Лойл» Talvi білий 50–52 см]]></name_ua>
+<description_ua><![CDATA[<p><strong>Зимова шапка для дівчат  Лойл </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла зимова шапочка для дівчаток з вушками котика</li><li>Шапка утеплена флісом по всій площині зсередини, з відворотом, відворот закріплений</li><li>Шапка декорована металевою нашивкою talvi</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 54 56 см</li><li>Кольори: Світлий беж, (517) Білий, Світла пудра, (541) Світло-сірий, (542) Сірий меланж, (527) Персикова пудра, Бежевый, (568) Лаванда, Темна пудра, Пудра, (591) Молочний, Чорний, Бузок, Бежевий, Білий</li></ul>]]></description_ua>
+<price>324</price>
+<price_old>324</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/30/11234511627900_%2Bb5cfbfda5f.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008176">Білий</param>
+<param name="Розмір">50–52 см</param>
+<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
+<param name="Окружність голови" paramid="232291" valueid="3518659, 3518671">50, 52</param>
+</offer>
    <offer id="14130" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -223474,22 +223491,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">помаранчевий</param>
 <param name="Розмір">110см см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-</offer>
-   <offer id="14601" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3533451-1988j</article>
-<name><![CDATA[Теплый хомут с флисом «Карл» Talvi бежевый 48–56 см (14601)]]></name>
-<name_ua><![CDATA[Теплий хомут з флісом «Карл» Talvi бежевий 48–56 см (14601)]]></name_ua>
-<description_ua><![CDATA[<p><strong>Теплий хомут з флісом  Карл </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут з теплої, приємної на дотик пряжі</li><li>Двошаровий + підклад фліс</li><li>UNISEX</li><li>Чудово підійде на холодну осінь-теплу зиму</li><li>Підійде як для діток від 3-х рочків, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер(фліс)</li><li>Розміри: 48 56 см</li><li>Кольори: Світлий беж, (108) Блакитний, Чорний, Бежевий, (568) Лаванда, Світла пудра, Коричневий, (591) Молочний, (527) Персикова пудра, Білий, Молочний, Кавовий, Марсала, Світло-сірий, Темна пудра, Темно-синій</li></ul>]]></description_ua>
-<price>324</price>
-<price_old>324</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/2/60824969688687_%2B2e046a7bed.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
-<param name="Розмір">48–56 см</param>
-<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер(фліс)</param>
 </offer>
    <offer id="14602" available="true">
 <currencyId>UAH</currencyId>
