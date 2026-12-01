@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 19:10">
+<yml_catalog date="2026-12-01 19:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -90483,7 +90483,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон, натуральне шлифоване дерево</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5130" available="true">
+   <offer id="5130" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1094</categoryId>
 <vendor>MagBaby</vendor>
@@ -90492,7 +90492,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Силіконовий слинявчик  Simply  з кишенькою   ловить усе, що не потрапило до рота.</p><h3>Що важливо</h3><ul><li>Харчовий силікон без BPA, ПВХ і фталатів.</li><li>Кишенька-збірник.</li><li>Захищає одяг від плям.</li><li>Легко мити.</li></ul><h3>Догляд</h3><p>Перед першим використанням і після кожного промивайте теплою водою з м'яким засобом, сушіть на повітрі.</p><p><strong>Порада LETIMO:</strong> зручний для прикорму й самостійного харчування.</p>]]></description_ua>
 <price>252</price>
 <price_old>252</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/57452404318207_%2B7686934afa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/30159013884752_%2Bd88939b0f9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/35255926064525_%2B9b4b562e3f.jpg</picture>

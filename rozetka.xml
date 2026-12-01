@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 19:11">
+<yml_catalog date="2026-12-01 19:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -110729,7 +110729,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон, натуральне шлифоване дерево</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5130" available="true">
+   <offer id="5130" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1094</categoryId>
 <vendor>MagBaby</vendor>
@@ -110740,7 +110740,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Силиконовый слюнявчик Simply с карманом ловит все, что не попало в рот.</p><h3> Что важно</h3><ul><li> Пищевый силикон без BPA, ПВХ и фталатов.</li><li> Карманчик-сборник.</li><li> Защищает одежду от пятен.</li><li> Легко мыть.</li></ul><h3> Уход</h3><p> Перед первым использованием и после каждого промывайте теплой водой с мягким средством, сушите на воздухе.</p><p> <strong>Совет:</strong> удобен для прикорма и самостоятельного питания.</p>]]></description>
 <price>260</price>
 <price_old>260</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/57452404318207_%2B7686934afa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/30159013884752_%2Bd88939b0f9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/35255926064525_%2B9b4b562e3f.jpg</picture>
