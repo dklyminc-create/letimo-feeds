@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 21:23">
+<yml_catalog date="2026-12-01 21:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -75868,7 +75868,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4368" available="false">
+   <offer id="4368" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -75877,7 +75877,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рукавиці  Mitten    зимові рукавиці, які не промокають і не продувають.</p><h3>Що важливо</h3><ul><li>Плащова тканина на мембрані зовні.</li><li>Усередині   полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Підходять для сніжних ігор.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> візьміть запасну пару на тривалі зимові прогулянки.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/61141512110065_%2B24ad82668d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/rukavytsi-mitten-chorni-6-12-mis.-96341771493922_%2B808dd100d7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/rukavytsi-mitten-chorni-6-12-mis.-45231635027082_%2Ba4199330f8.jpg</picture>
@@ -78101,7 +78101,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Двониточний трикотаж з начосом: 100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4478" available="true">
+   <offer id="4478" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -78110,7 +78110,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Утеплена євро пелюшка  Cozy  на блискавці   пелюшка-кокон для спокійного сну перших тижнів.</p><h3>Що важливо</h3><ul><li>Застібка: блискавка   сповивання майже одним рухом.</li><li>Двонитка з начосом (100% бавовна), вишивка на грудях.</li><li>Шапочка в комплекті.</li><li>Малюк може рухати ручками й ніжками всередині.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> кокон допомагає зменшити рефлекс здригання уві сні.</p>]]></description_ua>
 <price>714</price>
 <price_old>714</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/29414598915937_%2Be051e6f386.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/uteplena-yevro-peliushka-na-blyskavtsi-z-shapochkoiu-cozy-vershkova-3-6-mis.-45872224331557_%2B3d48d9cc50.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/uteplena-yevro-peliushka-na-blyskavtsi-z-shapochkoiu-cozy-vershkova-3-6-mis.-22666769290092_%2Bbbf620b9fa.jpg</picture>
