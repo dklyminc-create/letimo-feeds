@@ -2151,15 +2151,17 @@ function kdPrices_() {
 // але не менше 100 грн прибутку після комісії майданчика: max(РРЦ × 1,2; (дроп + 100) / (1 − комісія)). Дані — _data/kd-prices.json (builder/kd-sync.js, API Kiddisvit).
 // 01.12.2026 (Дмитро): Rozetka з кожного замовлення ще знімає 30 грн за переказ коштів — додаємо до мінімального заробітку,
 // щоб після комісії І переказу лишалося 100 грн (MagBaby і Kiddisvit).
-const MP_FIX_FEE_ = { rozetka: 30 };
+// 02.12.2026 (Дмитро): плата Rozetka за переказ — завжди 20 грн + 2% від суми (було фіксовано 30).
+const MP_FIX_FEE_ = { rozetka: 20 }, MP_PCT_FEE_ = { rozetka: 2 };
 function mpFixFee_(pct) { return pct === MP_MARKUP.rozetka ? MP_FIX_FEE_.rozetka : 0; }
+function mpPctFee_(pct) { return pct === MP_MARKUP.rozetka ? MP_PCT_FEE_.rozetka : 0; }
 const KD_MP_RRP_PCT = 20, KD_MIN_PROFIT = 100;
 const KD_COST_K = 1.06; // 01.12.2026: реальна закупка Kiddisvit ≈ clientPrice з API +6% (838570: 334.62 → заплачено 354.66)
 function kdMpPrice_(art, pct) {
   const v = kdPrices_()[String(art || '').trim()];
   if (!v || !(v[1] > 0)) return null;
   const rrp = v[0] > 0 ? v[0] : v[1] / 0.74;
-  return Math.max(Math.round(rrp * (1 + KD_MP_RRP_PCT / 100)), Math.ceil((v[1] * KD_COST_K + KD_MIN_PROFIT + mpFixFee_(pct)) / (1 - pct / 100)));
+  return Math.max(Math.round(rrp * (1 + KD_MP_RRP_PCT / 100)), Math.ceil((v[1] * KD_COST_K + KD_MIN_PROFIT + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100)));
 }
 // 15.11.2026 правило Дмитра: чого немає у фіді постачальника — того немає в наявності.
 // Іграшка, якої немає в дилерському прайсі Kiddisvit, іде у фід як «немає в наявності» (лише коли прайс завантажився повністю).
@@ -3042,7 +3044,7 @@ const MB_MIN_PROFIT_ = 100; // 01.12.2026 Дмитро: «на MagBaby заро�
 function mbFinal_(art, sitePrice, pct) {
   const p = mbMp_(mbPrice_(art, sitePrice), pct);
   const buy = MB_BUY_[String(art || '').trim()];
-  if (buy > 0 && pct < 100) { const floor = Math.ceil((buy + MB_MIN_PROFIT_ + mpFixFee_(pct)) / (1 - pct / 100)); if (p < floor) return floor; }
+  if (buy > 0 && pct < 100) { const floor = Math.ceil((buy + MB_MIN_PROFIT_ + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100)); if (p < floor) return floor; }
   return p;
 }
 function mpPrice_(art, name, sitePrice, pct) {
