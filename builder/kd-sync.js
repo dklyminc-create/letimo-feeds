@@ -28,9 +28,12 @@ const liveFile = path.join(DATA, "kd-sync-live.txt");
 const LIVE = String(process.env.KD_SYNC_LIVE || "") === "1" || (fs.existsSync(liveFile) && fs.readFileSync(liveFile, "utf8").trim() === "1");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// 01.12.2026 (Дмитро): фактична закупка більша за clientPrice з API — пляшечка 838570: API 334.62, заплачено 354.66 (+6%).
+// Рахуємо заробіток від закупки = дроп × KD_COST_K. Те саме число — у фід-збирачі (KD_COST_K у letimo-prom-feed-v2.gs).
+const KD_COST_K = 1.06;
 function sitePrice(rrp, drop) {
   const base = rrp > 0 ? rrp : drop / 0.74;
-  return Math.max(Math.round(base), Math.ceil(drop + MIN_PROFIT));
+  return Math.max(Math.round(base), Math.ceil(drop * KD_COST_K + MIN_PROFIT));
 }
 
 async function kds(fn, body) {
