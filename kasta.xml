@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 22:12">
+<yml_catalog date="2026-12-01 22:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -76078,7 +76078,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Полар-фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4378" available="false">
+   <offer id="4378" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -76087,7 +76087,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рукавиці  Mitten    зимові рукавиці, які не промокають і не продувають.</p><h3>Що важливо</h3><ul><li>Плащова тканина на мембрані зовні.</li><li>Усередині   полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Підходять для сніжних ігор.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> візьміть запасну пару на тривалі зимові прогулянки.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/82990380998572_%2B2ff5d0483c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/rukavytsi-mitten-mokko-3-4-roky-82378835557120_%2Bf1482f57bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/rukavytsi-mitten-mokko-3-4-roky-12720979962602_%2B5b9d7e0f77.jpg</picture>
