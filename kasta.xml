@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 15:15">
+<yml_catalog date="2026-12-01 15:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -20399,7 +20399,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1377" available="false">
+   <offer id="1377" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -20408,7 +20408,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимова шапка  Pooh    тепла шапка з плащової тканини на флісі.</p><h3>Що важливо</h3><ul><li>Плащова тканина зовні.</li><li>Підкладка   м'який фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Багато кольорів.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> пасує до зимового комбінезона  Pooh .</p>]]></description_ua>
 <price>630</price>
 <price_old>630</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/56748545480665_%2Bc03f153f0f.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">42-46 (6-12 міс.)</param>
@@ -72545,7 +72545,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Фліс: 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4156" available="false">
+   <offer id="4156" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -72554,7 +72554,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна шапка  Baloo  з тедді   тепла зимова шапка, схожа на ведмежатко.</p><h3>Що важливо</h3><ul><li>Хутро тедді на бавовняній трикотажній підкладці.</li><li>Додатковий шар утеплювача.</li><li>Не парить і не подразнює.</li><li>Для морозних днів.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> пасує до флісового снуда  Ted .</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/7/63295117174281_%2Bc522bb6813.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/khutriana-shapka-baloo-molochna-38-42-3-6-mis.-31334096954239_%2B26db1daf54.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/khutriana-shapka-baloo-molochna-38-42-3-6-mis.-55420963340417_%2Bd350e9e76f.jpg</picture>
@@ -76036,7 +76036,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Полар-фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4376" available="false">
+   <offer id="4376" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -76045,7 +76045,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рукавиці  Mitten    зимові рукавиці, які не промокають і не продувають.</p><h3>Що важливо</h3><ul><li>Плащова тканина на мембрані зовні.</li><li>Усередині   полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Підходять для сніжних ігор.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> візьміть запасну пару на тривалі зимові прогулянки.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/90636658816066_%2B6ff9501007.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/rukavytsi-mitten-mokko-6-12-mis.-93462966009335_%2B17d158ea6f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/rukavytsi-mitten-mokko-6-12-mis.-49150153183882_%2Ba51bac1cf2.jpg</picture>
@@ -76560,7 +76560,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Мікровельвет</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4402" available="false">
+   <offer id="4402" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11471</categoryId>
 <vendor>MagBaby</vendor>
@@ -76569,7 +76569,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Вельветові штани-банани  Andreo  з м'якого мікровельвету   теплий низ для прохолодної пори.</p><h3>Що важливо</h3><ul><li>Мікровельвет: ніжний, із плюшевою текстурою.</li><li>Трендовий фасон  банани .</li><li>Добре тримають форму.</li><li>Поєднуються майже з усім.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> до штанів пасують світшоти й гольфи в спокійних кольорах.</p>]]></description_ua>
 <price>774</price>
 <price_old>774</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/80996791485537_%2B319969a0b6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/velvetovi-shtany-andreo-korychnevi-104-3-4-roky-26334461840334_%2B16d6f23764.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/velvetovi-shtany-andreo-korychnevi-104-3-4-roky-98026145268577_%2B236262f52a.jpg</picture>
