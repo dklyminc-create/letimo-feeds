@@ -23,7 +23,7 @@ const red = (o) => JSON.parse(JSON.stringify(o, (k, v) => (/phone|email|first_na
     const o = await rz("GET", "/orders/" + ORDER + "?expand=user,chats", t);
     const oc = (o && o.content) || {};
     out.order = red({ id: oc.id, status: oc.status, user_id: oc.user_id || (oc.user && oc.user.id), chats: oc.chats });
-    const req = { body: BODY, order_id: ORDER, receiver_id: out.order.user_id };
+    const req = { body: BODY, order_id: ORDER, receiver_id: out.order.user_id, type: 2, subject: "Замовлення №" + ORDER };
     const res = await rz("POST", "/messages/create", t, req);
     out.request = Object.assign({}, req, { body: "(текст " + BODY.length + " симв.)" });
     out.result = red(res);
