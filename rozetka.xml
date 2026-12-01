@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 14:41">
+<yml_catalog date="2026-12-01 15:15">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -34508,7 +34508,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1838" available="false">
+   <offer id="1838" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -34519,7 +34519,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Zoo из двунити можно одевать на голое тело или под комбинезон.</p><h3> Что важно</h3><ul><li> 100% хлопок, двунить с большой петлей внутри.</li><li> Пуговицы спереди, кнопки внизу.</li><li> Кожаная нашивка и вышивка.</li><li> Подходит к комбинезону Zoo.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> как утеплительный слой удобен в прохладную погоду.</p>]]></description>
 <price>774</price>
 <price_old>968</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/39/19398814316718_%2Bb0105bc9a2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/cholovichok-zoo-syzyi-74-6-9-mis-42066031742832_%2B0e95a55e80.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/cholovichok-zoo-syzyi-74-6-9-mis-69938974461427_%2Bd4af1894ee.jpg</picture>

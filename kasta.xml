@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-01 14:41">
+<yml_catalog date="2026-12-01 15:15">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -28298,7 +28298,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1838" available="false">
+   <offer id="1838" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -28307,7 +28307,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чоловічок  Zoo  з двонитки   можна вдягати на голе тіло або під комбінезон.</p><h3>Що важливо</h3><ul><li>100% бавовна, двонитка з великою петлею всередині.</li><li>Ґудзики спереду, кнопки внизу.</li><li>Шкіряна нашивка й вишивка.</li><li>Пасує до комбінезона  Zoo .</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> як утеплювальний шар зручний у прохолодну погоду.</p>]]></description_ua>
 <price>774</price>
 <price_old>968</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/39/19398814316718_%2Bb0105bc9a2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/cholovichok-zoo-syzyi-74-6-9-mis-42066031742832_%2B0e95a55e80.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/cholovichok-zoo-syzyi-74-6-9-mis-69938974461427_%2Bd4af1894ee.jpg</picture>
