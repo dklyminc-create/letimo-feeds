@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T20:02:15.334Z",
+ "at": "2026-12-01T21:57:55.044Z",
  "client": [
   "OrganizationID",
   "OrganizationName",
@@ -10,6 +10,7 @@
   "DeliveryServiceNewPostAccounts",
   "allow_new_post_generate_ttn"
  ],
+ "cat00524": null,
  "raw838570": {
   "ProductID": "755595",
   "ProductArticle": "838570",
@@ -23,8 +24,8 @@
   "Barcode": "4001167838570"
  },
  "stats": {
-  "n": 2260,
-  "clientPriceBelowWithoutAction": 2260,
+  "n": 2257,
+  "clientPriceBelowWithoutAction": 2257,
   "examples": [
    [
     "3DS-ECO08-GREY-24",
@@ -80,7 +81,7 @@
   "ratioTop": [
    [
     "135",
-    1929
+    1925
    ],
    [
     "130",
@@ -103,11 +104,11 @@
     16
    ],
    [
-    "150",
-    12
+    "177",
+    13
    ],
    [
-    "177",
+    "150",
     12
    ]
   ]
