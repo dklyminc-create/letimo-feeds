@@ -9,6 +9,7 @@ async function kds(fn, body) { const r = await fetch(KDS + fn, { method: body ? 
   const cl = (await kds("clients/list")).data.clients[0];
   out.client = Object.keys(cl);
   const prods = (await kds("catalog/products/ua/1")).data.products || [];
+  out.cat00524 = prods.find((p) => String(p.sku || "").trim() === "00524") || null;
   const id2sku = {}; prods.forEach((p) => { id2sku[String(p.productID)] = String(p.sku || "").trim(); });
   const ids = prods.map((p) => p.productID);
   let n = 0, act = 0; const ex = []; const ratio = {};
@@ -17,7 +18,7 @@ async function kds(fn, body) { const r = await fetch(KDS + fn, { method: body ? 
     const list = (j.data && (j.data.products || j.data)) || [];
     (Array.isArray(list) ? list : []).forEach((x) => {
       const sku = id2sku[String(x.ProductID)] || String(x.ProductArticle || "").trim();
-      if (sku === "838570") out.raw838570 = Object.fromEntries(Object.entries(x).filter(([k]) => k !== "rest"));
+      if (sku === "00524") out.raw00524 = Object.assign({}, x); if (sku === "838570") out.raw838570 = Object.fromEntries(Object.entries(x).filter(([k]) => k !== "rest"));
       const a = Number(x.clientPrice) || 0, b = Number(x.clientPriceWithoutAction) || 0;
       if (a > 0 && b > 0) { n++; if (a < b - 0.01) { act++; if (ex.length < 10) ex.push([sku, a, b]); } const r = Math.round(b / a * 100); ratio[r] = (ratio[r] || 0) + 1; }
     });
