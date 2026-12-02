@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 10:10">
+<yml_catalog date="2026-12-02 10:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -14804,7 +14804,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1017" available="true">
+   <offer id="1017" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -14815,7 +14815,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Комбинезон Loony на флисе теплый и практичный вариант для дома, прохладных прогулок и как утеплительный слой под верхнюю одежду.</p><h3> Что важно</h3><ul><li> Тринитка с начесом теплая и мягкая.</li><li> Удлиненные манжеты на рукавах и штанинах: их отворачивают, когда малыш подрастает.</li><li> К комбинезону можно подобрать пинетки.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам комбинезон носится дольше, поэтому можно брать размер без запаса.</p>]]></description>
 <price>1788</price>
 <price_old>1788</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/93679842536553_%2Bf3b64c0b2d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-na-flisi-loony-syzyi-68-3-6-mis-95513062787039_%2B76e2b93c4a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-na-flisi-loony-syzyi-68-3-6-mis-99681302565346_%2B0b51ce0980.jpg</picture>
@@ -84310,7 +84310,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Комбинезон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3971" available="true">
+   <offer id="3971" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -84321,7 +84321,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Baloo с ушками похож на комплект куртки и брюк.</p><h3> Что важно</h3><ul><li> Верх из мягкого меха тедди.</li><li> Низ из плащевки, защищает от снега и влаги.</li><li> Утепленный для зимы.</li><li> Капюшон с ушками.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> подходит к меховой шапке Baloo.</p>]]></description>
 <price>4542</price>
 <price_old>4542</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/22/77814905257765_%2B6084aa210c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/kombinezon-baloo-korychnevyi-74-6-9-mis.-17586158542248_%2B030125aa7a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/kombinezon-baloo-korychnevyi-74-6-9-mis.-20507147127652_%2Ba3c191ad9c.jpg</picture>
@@ -88987,7 +88987,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4156" available="true">
+   <offer id="4156" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -88998,7 +88998,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховая шапка Baloo с тедди теплая зимняя шапка, похожая на медвежонка.</p><h3> Что важно</h3><ul><li> Мех тедди на хлопковой трикотажной подкладке.</li><li> Дополнительный слой теплоизолятора.</li><li> Не парит и не раздражает.</li><li> Для морозных дней.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> подходит к флисовому снуду Ted.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/7/63295117174281_%2Bc522bb6813.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/khutriana-shapka-baloo-molochna-38-42-3-6-mis.-31334096954239_%2B26db1daf54.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/khutriana-shapka-baloo-molochna-38-42-3-6-mis.-55420963340417_%2Bd350e9e76f.jpg</picture>
@@ -161006,6 +161006,23 @@ SYSTEM "shops.dtd">
 <param name="Розмір">Універсальний</param>
 <param name="Склад">50%-бавовна, 50%-ПАН.</param>
 </offer>
+   <offer id="7952" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1122</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3146451</article>
+<name><![CDATA[Вязаная хлопчатобумажная манишка «Айрис» Talvi светло-бежевый Универсальный]]></name>
+<name_ua><![CDATA[В'язана бавовняна манішка «Айріс» Talvi світло-бежевий Універсальний]]></name_ua>
+<description_ua><![CDATA[<p><strong>В'язана бавовняна манішка  Айріс </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана манішка з м'якої бавовняної пряжі, не кусається, в універсальному розмірі. Підійде дітям від 2-х років та дорослим.</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50%-бавовна, 50%-ПАН.</li><li>Розміри: Універсальний</li><li>Кольори: Червоний, Джинс, Антрацит, Лаванда, Хакі, Темно-синій, Блакитний, Кава, Салатовий, Пудра, Небесний, Темний беж, Бежевий, Корал, Лимонний, Світло-сірий, Світло-рожевий, Світлий хакі, Чорний, Світла пудра, Гірчиця, Світлий джинс, Білий, Рожевий, Молочний, Світло-бежевий, Фісташковий, Темно-сірий меланж</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Вязаная хлопчатобумажная манишка Айрис</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная манишка из мягкой хлопковой пряжи, не кусающаяся, в универсальном размере. Подойдет детям от 2-х лет и взрослым.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50%-хлопок, 50%-ПАН.</li><li> Размеры: Универсальный</li><li> Цвета: Красный, Джинс, Антрацит, Лаванда, Хаки, Темно-синий, Голубой, Кофе, Салатовый, Пудра, Небесный, Темный беж, Бежевый, Коралл, Лимонный, Светло-серый, Светло-розовый, Светлый хаки, Черный, Светлая пудра, Гир Розовый, Молочный, Светло-бежевый, Фисташковый, Темно-серый меланж.</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>477</price>
+<price_old>477</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/3/97394216384064_%2B888c38066b.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
+<param name="Розмір">Універсальний</param>
+<param name="Склад">50%-бавовна, 50%-ПАН.</param>
+</offer>
    <offer id="7959" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1122</categoryId>
@@ -168881,24 +168898,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/33994976161533_%2B24e55a4cc3.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008176">Білий</param>
-<param name="Розмір">50–52 см</param>
-<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
-<param name="Окружність голови" paramid="232291" valueid="3518659, 3518671">50, 52</param>
-</offer>
-   <offer id="8869" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3197451-1ilsm</article>
-<name><![CDATA[Зимний комплект с вышивкой «Хелицер» Talvi серый 50–52 см]]></name>
-<name_ua><![CDATA[Зимовий комплект з вишивкою «Хеліцер» Talvi сірий 50–52 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимовий комплект з вишивкою  Хеліцер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Комплект для хлопчиків, виготовлений з теплої та приємної на дотик пряжі</li><li>Шапка: двошарова в'язка + утеплення флісом по лінії вух</li><li>Відворот не закріплений, можна регулювати до межі початку флісової підкладки</li><li>Хомут двошаровий</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</li><li>Вік: 3-5 років</li><li>Розміри (обхват голови): 50 52 см, 52 54 см</li><li>Кольори: Світло-сірий, Коричневий, Темно-синій, Білий, Сірий меланж</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Зимний комплект с вышивкой &quot;Хелицер&quot;</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Комплект для мальчиков, изготовленный из теплой и приятной на ощупь пряжи.</li><li> Шапка: двухслойная вязка + утепление флисом по линии ушей</li><li> Отворот не закреплен, можно регулировать до предела начала флисовой подложки.</li><li> Хомут двухслойный</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 50% акрил, 28% ПБТ, 22% нейлон, подклад – 100% полиэстер (флис)</li><li> Возраст: 3-5 лет</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Светло-серый, Коричневый, Темно-синий, Белый, Серый меланж</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>900</price>
-<price_old>900</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/20/94006349630566_%2Bb4a8cbd74e.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
 <param name="Розмір">50–52 см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518659, 3518671">50, 52</param>
@@ -224525,23 +224524,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/9/44779036519985_%2B329e2eecdc.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
-<param name="Розмір">46–48 см</param>
-<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="Окружність голови" paramid="232291" valueid="3518635, 3518647">46, 48</param>
-</offer>
-   <offer id="14910" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3546451</article>
-<name><![CDATA[Шлем с ушками «Герман» Talvi молочный 46–48 см]]></name>
-<name_ua><![CDATA[Шолом з вушками «Герман» Talvi молочний 46–48 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шолом з вушками  Герман </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Теплий шолом із кумедними вушками</li><li>Декорований фірмовою нашивкою talvi</li><li>Утеплений по всій площині зсередини</li><li>Підійде на холодну осінь-зиму</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 48 см, 50 52 см</li><li>Кольори: Джинсовий меланж, Темна пудра, Малина, Хакі, Світло-сірий, Червоний, Помаранчевий, (MLN) Бордовий меланж, Блакитний, Рожевий, Лаванда, Світлий джинс, Світло-сірий меланж, Персик, Білий, Пудра, Гірчиця, Світлий хакі, Молочний, Темно-сірий меланж, BORDO Темно-бордовий, Світло-рожевий, Зелений, Темно-синій, Коричневий, Світло-бежевий меланж, Чорний, Бежевий, Кавовий, Хаки</li></ul>]]></description_ua>
-<price>620</price>
-<price_old>620</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/11/69347416594810_%2B4ab80d9cee.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
 <param name="Розмір">46–48 см</param>
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518635, 3518647">46, 48</param>
