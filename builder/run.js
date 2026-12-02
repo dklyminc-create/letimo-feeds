@@ -223,7 +223,7 @@ function loadCode() {
     UrlFetchApp, Utilities, Logger, PropertiesService, CacheService, SpreadsheetApp, ScriptApp, ContentService, DriveApp, LanguageApp, console, MB_STOCK_,
   });
   const dir = path.join(__dirname, 'gs');
-  const order = ['letimo-prom-feed-v2.gs', 'fast.gs', 'kw-market.gs'];
+  const order = ['letimo-prom-feed-v2.gs', 'fast.gs', 'kw-market.gs', 'seo-names.gs']; // 02.12.2026: + SEO-назви
   order.forEach(f => {
     let code = fs.readFileSync(path.join(dir, f), 'utf8');
     code = patchForNode(code);

@@ -4027,7 +4027,7 @@ function srcXml_() {
   Logger.log('Експорт прочитано шматками: ' + parts.length + ', ' + Math.round(total / 1048576) + ' МБ → ' + Math.round(out.length / 1048576) + 'M символів');
   return out;
 }
-function srcRes_() { return { getResponseCode: function () { return 200; }, getContentText: function () { return mbAvail_(srcXml_()); } }; }
+function srcRes_() { return { getResponseCode: function () { return 200; }, getContentText: function () { const x = mbAvail_(srcXml_()); return typeof seoNames_ === 'function' ? seoNames_(x) : x; } }; } // 02.12.2026: + SEO-назви власного складу (seo-names.gs)
 
 // 23.11.2026 (Дмитро): на маркетплейсах висіли товари MagBaby, які постачальник давно не шиє —
 // синхронізація сайту з MagBaby не знімає їх з наявності. Тепер для маркетплейсів (Prom, Kasta, Rozetka, Епіцентр):
