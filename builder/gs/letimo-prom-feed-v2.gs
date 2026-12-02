@@ -2851,7 +2851,7 @@ function buildEpicentr_(mode, from) {
     const nameUa = (epiTag_(body, 'name_ua').text || epiTag_(body, 'name').text).trim();
     const nl = nameUa.toLowerCase();
     const tvArt_ = (epiTag_(body, 'vendorCode').text || '').trim();
-    if (/<vendor>(?:<!\[CDATA\[)?\s*LETIMO\s*(?:\]\]>)?<\/vendor>/.test(body)) { const kL = 'LETIMO (бренду немає в довіднику Епіцентру — запит надіслано 26.11.2026)'; rep.noRule[kL] = (rep.noRule[kL] || 0) + 1; return all; } // 26.11.2026: не підставляти Mag Baby
+    if (/<vendor>(?:<!\[CDATA\[)?\s*LETIMO\s*(?:\]\]>)?<\/vendor>/.test(body) && !epiBrands_()['letimo']) { const kL = 'LETIMO (немає коду бренду в _data/epi-brands.json)'; rep.noRule[kL] = (rep.noRule[kL] || 0) + 1; return all; } // 26.11.2026: не підставляти Mag Baby; 02.12.2026: бренд LETIMO з'явився в довіднику Епіцентру — вивантажуємо з його кодом
     const tvR_ = /^TALVI-/.test(tvArt_) ? tvDropEpiRule_(cat, nl, (body.match(/<param name="Розмір">([^<]*)</) || [])[1] || '') : undefined; // 04.11.2026 Talvi-дроп
     if (tvR_ === false) { const kk = 'Talvi ' + cat + ' (немає відповідника в Епіцентрі)'; rep.noRule[kk] = (rep.noRule[kk] || 0) + 1; return all; }
     if (TOY_CATS.indexOf(cat) >= 0) { // 24.11.2026: іграшки Kiddisvit — окремі правила (epiToyOffer_)
@@ -2929,7 +2929,7 @@ function buildEpicentr_(mode, from) {
     out.push('<offer id="' + xmlEsc_(art) + '" available="' + avail + '">\n<price>' + price + '</price>\n' +
       '<category code="' + S + '">' + rule[3] + '</category>\n<attribute_set code="' + S + '">' + rule[3] + '</attribute_set>\n' +
       '<name lang="ua">' + xmlEsc_(nameUa) + '</name>\n' + (ruN ? '<name lang="ru">' + xmlEsc_(ruN) + '</name>\n' : '') + pics + '\n<description lang="ua">' + desc + '</description>\n' + (ruD ? '<description lang="ru"><![CDATA[' + ruD.replace(/\]\]>/g, '').replace(/Совет LETIMO:/g, 'Совет:') + ']]></description>\n' : '') + ((nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1] ? '<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[' + (nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1].trim() + ']]></param>\n' : '') +
-      (drIsArt_(art) ? '<vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>\n' : /^(TV|TALVI)-/.test(art) ? '<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>\n' : /^4820000\d{6}$/.test(art) ? '<vendor code="uw1446137643j6c6">Тімі текс</vendor>\n' : '<vendor code="' + EPI_BRAND_CODE + '">Mag Baby</vendor>\n') + '<country_of_origin code="' + countryUkr + '">Україна</country_of_origin>\n' + measure +
+      (/^LETIMO-\d/.test(art) && epiBrands_()['letimo'] ? '<vendor code="' + epiBrands_()['letimo'] + '">LETIMO</vendor>\n' : drIsArt_(art) ? '<vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>\n' : /^(TV|TALVI)-/.test(art) ? '<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>\n' : /^4820000\d{6}$/.test(art) ? '<vendor code="uw1446137643j6c6">Тімі текс</vendor>\n' : '<vendor code="' + EPI_BRAND_CODE + '">Mag Baby</vendor>\n') + '<country_of_origin code="' + countryUkr + '">Україна</country_of_origin>\n' + measure +
       '<param name="Мінімальна кратність товару" paramcode="ratio">1</param>\n' +
       '<param name="Висота" paramcode="height">' + pk.height + '</param>\n<param name="Глибина" paramcode="length">' + pk.length + '</param>\n' +
       '<param name="Ширина" paramcode="width">' + pk.width + '</param>\n<param name="Вага" paramcode="weight">' + pk.weight + '</param>\n' +
