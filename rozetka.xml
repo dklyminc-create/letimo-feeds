@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 09:11">
+<yml_catalog date="2026-12-02 09:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -83565,7 +83565,7 @@ SYSTEM "shops.dtd">
 <param name="Хутряна обробка">True</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3945" available="true">
+   <offer id="3945" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -83576,7 +83576,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Nikola для первой зимы малыша.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер; плотная плащевка от снега, ветра и влаги.</li><li> Утеплитель лебединый биопух, внутри флиса и подкладка.</li><li> Две молнии в ножке.</li><li> Для прогулок в коляске.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в деликатном режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> две молнии облегчают одевание и переодевание.</p>]]></description>
 <price>4062</price>
 <price_old>4062</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/49479005630652_%2B14aebdbacf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/kombinezon-nikola-pudrovyi-80-9-12-mis.-79110555056062_%2B1bee2b66e6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/kombinezon-nikola-pudrovyi-80-9-12-mis.-95984038528605_%2Bb46faba11f.jpg</picture>
