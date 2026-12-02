@@ -72,7 +72,7 @@ jobs:
         run: |
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
-          for f in epicentr.xml epi-cache.json _test/epicentr.xml _test/epi-cache.json _data/epi-stock-push.json _data/epi-stock-log.json _data/mb-stock.json _data/mb-alert.txt; do
+          for f in epicentr.xml epi-cache.json _test/epicentr.xml _test/epi-cache.json _data/epi-stock-push.json _data/epi-stock-log.json _data/mb-stock.json _data/mb-alert.txt _data/pic-check.json; do
             if [ -f "$f" ]; then git add -- "$f"; fi
           done
           if [ ! -f _data/mb-alert.txt ] && git ls-files --error-unmatch _data/mb-alert.txt >/dev/null 2>&1; then git rm -q --cached _data/mb-alert.txt; fi
@@ -81,7 +81,7 @@ jobs:
           # 07.11.2026: push відхилявся, коли паралельно писав Apps Script, а pull --rebase падав через незакомічені службові файли
           # (fatal: no rebase in progress → exit 128). Тепер: прибираємо зайве, --autostash і жоден крок повтору не валить задачу.
           git checkout -- . 2>/dev/null || true
-          git clean -fdq -e epicentr.xml -e epi-cache.json -e _test/ -e _data/epi-stock-push.json -e _data/epi-stock-log.json -e _data/mb-stock.json -e _data/mb-alert.txt 2>/dev/null || true
+          git clean -fdq -e epicentr.xml -e epi-cache.json -e _test/ -e _data/epi-stock-push.json -e _data/epi-stock-log.json -e _data/mb-stock.json -e _data/mb-alert.txt -e _data/pic-check.json 2>/dev/null || true
           for i in 1 2 3 4 5 6; do
             if git push; then exit 0; fi
             git pull --rebase --autostash -X theirs || { git rebase --abort 2>/dev/null || true; git pull --no-rebase --autostash -X ours || true; }

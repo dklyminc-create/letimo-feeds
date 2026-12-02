@@ -21,6 +21,7 @@ const os = require('os');
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, '_data');
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'lf-'));
+const WRITTEN = []; // 02.12.2026: усі записані фіди — після збирання перевіряємо в них фото (builder/pic-check.js)
 
 /* ---------------- байти ---------------- */
 // Apps Script повертає byte[] як масив знакових чисел (-128..127). Тут — Buffer, а назовні віддаємо Int8Array-сумісний масив.
@@ -230,7 +231,7 @@ function loadCode() {
   });
   // Публікація: замість GitHub API пишемо файли в робочу папку, коміт робить workflow (git, з повтором).
   const OUT = path.join(ROOT, process.env.FEEDS_LIVE === '1' ? '' : '_test/'); // поки FEEDS_LIVE≠1 — тестова папка _test/
-  const write = (name, data) => { const f = path.join(OUT, name); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); console.log('  → ' + path.relative(ROOT, f) + ' (' + (data.length / 1048576).toFixed(1) + ' МБ)'); };
+  const write = (name, data) => { const f = path.join(OUT, name); WRITTEN.push(f); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); console.log('  → ' + path.relative(ROOT, f) + ' (' + (data.length / 1048576).toFixed(1) + ' МБ)'); };
   const oos = (t) => (typeof ctx.oosPatch_ === 'function' ? ctx.oosPatch_(t) : t);
   // Кеш перекладів ru-cache.json лежить у цьому ж репозиторії — читаємо з диска (без токена GitHub API).
   const ruF = path.join(ROOT, 'ru-cache.json');
@@ -326,6 +327,9 @@ function main() {
     }
   });
   try { fs.rmSync(TMP, { recursive: true, force: true }); } catch (e) {}
-  process.exit(failed ? 1 : 0);
+  // 02.12.2026: биті фото прибираємо з фідів, а товари лишаємо (раніше маркетплейс відхиляв товар через одне бите фото)
+  require('./pic-check').checkFeeds(WRITTEN)
+    .catch(e => console.log('pic-check: помилка (фіди лишились як є) — ' + (e && e.stack || e)))
+    .then(() => process.exit(failed ? 1 : 0));
 }
 main();
