@@ -1,0 +1,32 @@
+name: Довідник брендів Епіцентру
+# 02.12.2026: оновлює _data/epi-brands.json (назва бренду -> код) повністю з API Епіцентру.
+# Запуск вручну або зміною файлу _diag/epi-brands.run.
+on:
+  push:
+    paths: ['_diag/epi-brands.run']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: epi-brands
+jobs:
+  brands:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Повний довідник брендів
+        env:
+          EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
+          EPI_DIAG_FORCE: '1'
+        run: node builder/epi-diag.js
+      - name: Перевірка LETIMO
+        run: node -e "const m=require('./_data/epi-brands.json').m; console.log('брендів', Object.keys(m).length, '| LETIMO ->', m['letimo'] || 'НЕМАЄ')"
+      - name: Зберегти
+        run: |
+          git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
+          git add _data/epi-brands.json _data/epi-countries.json; git commit -m "Довідник брендів Епіцентру оновлено" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs; done
