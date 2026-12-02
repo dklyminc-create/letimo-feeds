@@ -3331,6 +3331,12 @@ function translateRu() {
     if (d && (prIsUa_(d.replace(/<[^>]+>/g, '')) || d === prTag_(body, 'description'))) { const h = prHash_(d); if (!cache.d[h]) descs[h] = d; }
     return '';
   });
+  // 02.12.2026: точний список неперекладеного з фіду Prom (_data/ru-todo.json пише генератор на GitHub)
+  try {
+    const pp = PropertiesService.getScriptProperties();
+    const rt = UrlFetchApp.fetch('https://api.github.com/repos/' + pp.getProperty('GH_REPO') + '/contents/_data/ru-todo.json' + '?ref=' + GH_BRANCH, { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + pp.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } });
+    if (rt.getResponseCode() === 200) { const td = JSON.parse(rt.getContentText('UTF-8')); Object.keys(td.n || {}).forEach(function (k) { if (!cache.n[k]) names[k] = 1; }); Object.keys(td.d || {}).forEach(function (h) { if (!cache.d[h]) descs[h] = td.d[h]; }); }
+  } catch (e) { Logger.log('ru-todo: ' + e.message); }
   let nAdd = 0, dAdd = 0, err = '';
   const nl = Object.keys(names);
   try {
@@ -3341,7 +3347,7 @@ function translateRu() {
       else chunk.forEach(function (k) { const t = LanguageApp.translate(k, 'uk', 'ru'); if (t) { cache.n[k] = t.trim(); nAdd++; } });
     }
     const dl = Object.keys(descs);
-    for (let i = 0; i < dl.length && Date.now() - t0 < 270000; i++) {
+    for (let i = 0; i < dl.length && Date.now() - t0 < 230000; i++) {
       const t = LanguageApp.translate(descs[dl[i]], 'uk', 'ru', { contentType: 'html' });
       if (t) { cache.d[dl[i]] = t; dAdd++; }
     }
