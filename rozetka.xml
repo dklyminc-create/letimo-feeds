@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 11:44">
+<yml_catalog date="2026-12-02 12:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -240204,7 +240204,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 <param name="Країна виробник">Україна</param>
 </offer>
-<offer id="98235351" available="true">
+<offer id="98235351" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>ДоРечі</vendor>
@@ -240214,7 +240214,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>М'ятна муфта на ручку коляски - ніжний колір і тепло для рук на зимових прогулянках. Долоня не торкається холодної ручки.</p><p>Чотиришаровий утеплювач і флісова підкладка гріють при температурі від +5 до -20 °C.</p><p>Універсальне кріплення підходить для одинарних і подвійних ручок, з гальмом або без. Догляд: машинне прання.</p>]]></description_ua>
 <price>1420</price>
 <price_old>1420</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://dorechi.ua/content/images/44/handmuffs_mint-86840143968888_%2Ba04847b4dc.jpg</picture>
 <picture>https://dorechi.ua/content/images/44/handmuff_mint-55460026589396_%2B3b106f7d0c.jpg</picture>
 <picture>https://dorechi.ua/content/images/44/handmuff_mint-83086474790676_%2B0abc2ac0b5.jpg</picture>
