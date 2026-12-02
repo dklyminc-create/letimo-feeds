@@ -3239,6 +3239,7 @@ function testKw() {
 // ---- головне ----
 function promEnrich_(xml) {
   const cache = prRuLoad_();
+  const todo = { t: Date.now(), n: {}, d: {} }; // 02.12.2026: чого немає в ru-cache — у _data/ru-todo.json, translateRu (GAS) перекладе
   const st = { ruName: 0, ruDesc: 0, kw: 0, params: 0, matched: 0 };
   const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     const nameUa = prTag_(body, 'name_ua') || prTag_(body, 'name');
@@ -3249,11 +3250,13 @@ function promEnrich_(xml) {
     if (prIsUa_(prTag_(body, 'name')) || prTag_(body, 'name') === nameUa) {
       const sp = prSplitName_(nameUa), m = cache.n[sp[0]];
       if (m) { nameRu = m + prTailRu_(sp[1]); body = body.replace(/<name>[\s\S]*?<\/name>/, '<name>' + prCdata_(nameRu) + '</name>'); st.ruName++; }
+      else if (prIsUa_(sp[0])) todo.n[sp[0]] = 1;
     } else nameRu = prTag_(body, 'name');
     const dRu = prTag_(body, 'description');
     if (descUa && (prIsUa_(dRu.replace(/<[^>]+>/g, '')) || dRu === descUa)) {
       const t = cache.d[prHash_(descUa)];
       if (t) { body = body.replace(/<description>[\s\S]*?<\/description>/, '<description>' + prCdata_(t) + '</description>'); st.ruDesc++; }
+      else todo.d[prHash_(descUa)] = descUa;
     }
     // 2) пошукові запити
     let add = '';
@@ -3276,6 +3279,8 @@ function promEnrich_(xml) {
     if (body.indexOf('<param name="Стан"') < 0 && add.indexOf('<param name="Стан"') < 0) add += '<param name="Стан">Новий</param>\n';
     return '<offer' + attrs + '>' + body + add + '</offer>';
   });
+  st.todoNames = Object.keys(todo.n).length; st.todoDesc = Object.keys(todo.d).length;
+  try { if (typeof ghPublish_ === 'function') ghPublish_({ '_data/ru-todo.json': JSON.stringify(todo) }, 'ru-todo ' + st.todoNames + ' names ' + st.todoDesc + ' desc'); } catch (e) { Logger.log('ru-todo: ' + e.message); }
   Logger.log('promEnrich: ' + JSON.stringify(st));
   PR_STATS_ = st;
   return out;
@@ -3733,7 +3738,7 @@ function srcXml_() {
   Logger.log('Експорт прочитано шматками: ' + parts.length + ', ' + Math.round(total / 1048576) + ' МБ → ' + Math.round(out.length / 1048576) + 'M символів');
   return out;
 }
-function srcRes_() { return { getResponseCode: function () { return 200; }, getContentText: function () { return mbAvail_(srcXml_()); } }; }
+function srcRes_() { return { getResponseCode: function () { return 200; }, getContentText: function () { const x = mbAvail_(srcXml_()); return typeof seoNames_ === 'function' ? seoNames_(x) : x; } }; } // 02.12.2026: + SEO-назви власного складу (seo-names.gs)
 
 // 23.11.2026 (Дмитро): на маркетплейсах висіли товари MagBaby, які постачальник давно не шиє —
 // синхронізація сайту з MagBaby не знімає їх з наявності. Тепер для маркетплейсів (Prom, Kasta, Rozetka, Епіцентр):

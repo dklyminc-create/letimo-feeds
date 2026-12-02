@@ -80,7 +80,7 @@ jobs:
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
           git add -A -- '*.xml' '*.xml.gz' '_test/*' || true
-          for f in _data/prom-stock-push.json _data/prom-stock-log.json _data/kasta-stock-push.json _data/kasta-stock-log.json _data/mb-stock.json _data/mb-alert.txt _data/pic-check.json; do if [ -f "$f" ]; then git add -- "$f"; fi; done
+          for f in _data/prom-stock-push.json _data/prom-stock-log.json _data/kasta-stock-push.json _data/kasta-stock-log.json _data/mb-stock.json _data/mb-alert.txt _data/pic-check.json _data/ru-todo.json; do if [ -f "$f" ]; then git add -- "$f"; fi; done
           if [ ! -f _data/mb-alert.txt ] && git ls-files --error-unmatch _data/mb-alert.txt >/dev/null 2>&1; then git rm -q --cached _data/mb-alert.txt; fi
           if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
           git commit -m "actions: prom kasta rozetka $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
