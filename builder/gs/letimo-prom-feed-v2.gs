@@ -1108,15 +1108,6 @@ const DR_MTO_ = {};
 // 24.11.2026 (Дмитро): конверти «Тренд», у яких у таблиці ДоРечі залишок 0 (або менше), — теж «під замовлення»,
 // навіть якщо фід постачальника каже «немає»: такі вмикаємо в наявність на маркетплейсах (к-сть 1) з позначкою.
 const DR_MTO_ON_ = {};
-// 29.11.2026: ДоРечі з власного складу (DR_OWN_PRICE_, рах. №754 і №1013) — ціна = закупка × 2 і на Prom
-// (раніше на Prom ішла дроп-ціна ×2 з фіду ДоРечі; для рах. №754 вони збігалися, для №1013 — ні: 3930 замість 3670).
-function drOwnPrice_(o) {
-  const art = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
-  const p = art && DR_OWN_PRICE_[art];
-  if (!p) return o;
-  o = o.replace(/<price>[\d.]+<\/price>/, '<price>' + p + '</price>');
-  return o.replace(/<oldprice>([\d.]+)<\/oldprice>\s*/, function (a, v) { return parseFloat(v) > p ? a : ''; });
-}
 function drMtoMark_(o) {
   const art = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
   if (!art || !Object.prototype.hasOwnProperty.call(DR_MTO_, art)) return o;
@@ -1245,11 +1236,7 @@ function drOffers_() {
     if (!cat) { rep.noCat.push(fid + ' ' + name.slice(0, 40)); return all; }
     // 14.11.2026 (Дмитро): онлайн-таблиця ДоРечі застаріла — наявність беремо з фіду SalesDrive ДоРечі (у ньому лише товари в наявності, available="true").
     // Таблиця лишається джерелом дроп-ціни; кількість — з таблиці, якщо там > 0, інакше 1.
-    // 28.11.2026 (Дмитро, після замовлення DR-1842 «Тренд на овчині» на Епіцентрі): фід ДоРечі буває застарілим (available="true"),
-    // а в онлайн-прайсі «немає» і склад 0 — тоді товару немає (на dorechi.ua теж «Немає в наявності»). Прайс має пріоритет.
-    const drNo = /^\s*немає/i.test(p.av || '') && !(p.st > 0);
-    if (drNo && /available="true"/.test(attrs)) { rep.prNo = (rep.prNo || []); rep.prNo.push(vc || fid); }
-    const qty = /available="true"/.test(attrs) && !drNo ? (p.st > 0 ? p.st : 1) : 0;
+    const qty = /available="true"/.test(attrs) ? (p.st > 0 ? p.st : 1) : 0;
     const desc = drClean_((body.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '') || drDescFallback_(name);
     const pics = (body.match(/<picture>[^<]*<\/picture>/g) || []).slice(0, 15);
     const size = drSize_(p.name);
@@ -1257,7 +1244,7 @@ function drOffers_() {
     groupsSeen[gid] = 1;
     const drArt = 'DR-' + key.replace(/[\s\/]+/g, '-');
     if (/очіку/.test(p.av || '')) DR_MTO_[drArt] = p.lt || ''; // 22.11.2026: у прайсі ДоРечі «очікується» = шиють під замовлення
-    if (/^\s*Тренд/i.test(p.name || '') && !(p.st > 0) && !drNo) { if (!DR_MTO_[drArt]) DR_MTO_[drArt] = p.lt || '15 робочих днів'; DR_MTO_ON_[drArt] = 1; } // 24.11.2026: «Тренд» з нулем у таблиці — під замовлення; 28.11.2026: крім «немає» у прайсі
+    if (/^\s*Тренд/i.test(p.name || '') && !(p.st > 0)) { if (!DR_MTO_[drArt]) DR_MTO_[drArt] = p.lt || '15 робочих днів'; DR_MTO_ON_[drArt] = 1; } // 24.11.2026: «Тренд» з нулем у таблиці — під замовлення
     let id = 90000000 + drHash_(drArt); while (ids[id]) id++; ids[id] = 1;
     const sizeTxt = /^\d{2,3}([\/\-]\d{2,3})?$/.test(size) ? size + ' см' : size;
     const fullName = (name + (sizeTxt ? ' ' + sizeTxt : '')).replace(/\]\]>/g, '');
@@ -1447,8 +1434,12 @@ function tvBarcode_(xml) {
     return o.replace('</offer>', '<barcode>' + bc + '</barcode>\n</offer>');
   });
 }
-// 28.11.2026: ручні фото HA828-3 Pink прибрано — Дмитро замінив фото на сайті, Prom бере їх із сайту
-const PROM_OVERRIDES = {};
+const PROM_OVERRIDES = {
+  'HA828-3-PINK': { pics: [
+    'https://images.prom.ua/7798560198_w640_h640_detskie-zimnie-botinki.jpg',
+    'https://images.prom.ua/7798560200_w640_h640_detskie-zimnie-botinki.jpg',
+    'https://images.prom.ua/7798560235_w640_h640_detskie-zimnie-botinki.jpg'] }
+};
 
 function convertOffer_(attrs, body) {
   const cat = (body.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
@@ -1498,35 +1489,6 @@ function convertOffer_(attrs, body) {
   return '<offer' + attrs + '>' + body + add + '</offer>';
 }
 
-// 29.11.2026 (Дмитро): дропові товари в наявності — кількість щонайменше 2 шт. Раніше в дропу стояла 1, і після продажу
-// маркетплейс сам ставив 0 — модель «вилітала» зі стоку до наступної збірки (до 30 хв). Власний склад не чіпаємо (там реальна кількість).
-const DROP_QTY_MIN_ = 2;
-function isOwnStock_(vc, body) {
-  vc = String(vc || '').trim();
-  if (!vc) return true; // без артикула — не чіпаємо
-  const sd = sdStock_(); if (sd && Object.prototype.hasOwnProperty.call(sd, vc)) return true; // є у KeyCRM = власний склад
-  if (tvOwnQty_(vc) > 0) return true;
-  if (DR_OWN_.indexOf(vc) >= 0) return true;
-  if (/^4820000\d{6}$/.test(vc)) return true; // Timi Tex
-  const v = ((body || '').match(/<vendor>(?:<!\[CDATA\[)?\s*([^<\]]*)/) || [])[1] || '';
-  return /^(LETIMO|Timi Tex|Apawwa|Clibee|American Club)/i.test(v.trim());
-}
-function dropQtyProm_(xml) {
-  let n = 0;
-  const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
-    if (!/available="true"/.test(attrs)) return all;
-    const vc = (body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
-    if (isOwnStock_(vc, body)) return all;
-    const q = Number((body.match(/<quantity_in_stock>\s*(\d+)/) || [])[1] || 0);
-    if (q >= DROP_QTY_MIN_) return all;
-    n++;
-    const b2 = /<quantity_in_stock>/.test(body) ? body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + DROP_QTY_MIN_ + '</quantity_in_stock>') : body + '<quantity_in_stock>' + DROP_QTY_MIN_ + '</quantity_in_stock>\n';
-    return '<offer' + attrs + '>' + b2 + '</offer>';
-  });
-  Logger.log('Дроп: кількість ' + DROP_QTY_MIN_ + ' шт виставлено ' + n + ' товарам');
-  return out;
-}
-
 function buildFeed_() {
   const res = srcRes_(); // 04.11.2026: читання експорту шматками
   if (res.getResponseCode() !== 200) throw new Error('Horoshop feed HTTP ' + res.getResponseCode());
@@ -1534,33 +1496,7 @@ function buildFeed_() {
   const conv = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     return convertOffer_(attrs, body);
   });
-  return mainInStock_(dropQtyProm_(ownStockProm_(conv))); // 29.11.2026: + дроп ≥ 2 шт
-}
-
-// 25.11.2026: Prom — наявність і кількість власного складу беремо прямо з залишків CRM (KeyCRM, раніше SalesDrive),
-// а не зі статусу на сайті: продане/зарезервоване одразу «немає в наявності», решта — з реальною кількістю.
-function ownStockProm_(xml) {
-  const sd = sdStock_(); if (!sd) return xml;
-  let off = 0, on = 0;
-  const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
-    const vc = (body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
-    if (!vc || !Object.prototype.hasOwnProperty.call(sd, vc)) return all;
-    const q = sd[vc];
-    if (q <= 0) {
-      if (/available="false"/.test(attrs) && /<quantity_in_stock>0</.test(body)) return all;
-      off++;
-      attrs = attrs.replace(/available="[^"]*"/, 'available="false"').replace(/\sin_stock="[^"]*"/, '');
-      body = /<quantity_in_stock>/.test(body) ? body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>0</quantity_in_stock>') : body + '<quantity_in_stock>0</quantity_in_stock>\n';
-    } else {
-      on++;
-      attrs = /available="/.test(attrs) ? attrs.replace(/available="[^"]*"/, 'available="true"') : attrs + ' available="true"';
-      if (!/in_stock=/.test(attrs)) attrs += ' in_stock="true"';
-      body = /<quantity_in_stock>/.test(body) ? body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + q + '</quantity_in_stock>') : body + '<quantity_in_stock>' + q + '</quantity_in_stock>\n';
-    }
-    return '<offer' + attrs + '>' + body + '</offer>';
-  });
-  Logger.log('Prom: власний склад за CRM — немає в наявності ' + off + ', в наявності з кількістю ' + on);
-  return out;
+  return mainInStock_(conv);
 }
 
 // Prom вважає основним товаром групи ПЕРШИЙ різновид у файлі. Якщо він не в наявності —
@@ -1899,10 +1835,9 @@ function buildRozetka_() {
     let sz = (o.match(/<param name="Розмір">([^<]*)<\/param>/) || [])[1] || '';
     if (sz === '-') sz = ''; // товар без розміру — без «-» у назві (09.10.2026)
     sz = sz.replace(/^(\d+)см$/, '$1 см');
-    const vendorInName = vendor && name.toLowerCase().indexOf(vendor.toLowerCase()) >= 0; // 26.11.2026: LETIMO вже в назві — не дублюємо
-    const full = [name, vendorInName ? '' : vendor, col, sz].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim() + ' (' + id + ')';
+    const full = [name, vendor, col, sz].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim() + ' (' + id + ')';
     // 24.11.2026 (Дмитро): ДоРечі «під замовлення» на Rozetka не продаємо — там лише «є/немає», а затримку відправки Rozetka штрафує.
-    if (/\(під замовлення\)/.test(name) && (/<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o) || vendor.trim() === 'ДоРечі')) { // 25.11.2026: у фіді Rozetka ДоРечі мають <article>, не vendorCode DR- — перевіряємо й бренд
+    if (/\(під замовлення\)/.test(name) && /<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o)) {
       o = o.replace(/available="true"/, 'available="false"').replace(/\sin_stock="[^"]*"/, '')
         .replace(/<(stock_quantity|quantity_in_stock|quantity|count|stock)>[^<]*<\/\1>/g, '<$1>0</$1>');
     }
@@ -1934,10 +1869,7 @@ function kastaColor_(c) {
   if (KASTA_COLORS.indexOf(s) >= 0) return s;
   if (KASTA_COLOR_MAP[s]) return KASTA_COLOR_MAP[s];
   if (COLOR_RULES[0][0].test(s)) return 'комбінований';
-  const ws = s.split(/\s+/);
-  // 26.11.2026: «світлий хакі», «темний шоколад» — Kasta не співставляє «світлий/темний» (CHARACTERISTICS_MATCH_ERROR) → беремо наступне слово
-  if (ws.length > 1 && /^(світлий|темний|світла|темна|світле|темне)$/.test(ws[0])) { const r = kastaColor_(ws.slice(1).join(' ')); if (r && r !== 'не визначено') return r; }
-  const w = ws[0];
+  const w = s.split(/\s+/)[0];
   if (KASTA_COLORS.indexOf(w) >= 0) return w;
   const b = baseColor_(s).toLowerCase();
   if (b === 'різні кольори') return 'комбінований';
@@ -1959,13 +1891,9 @@ function kastaOffer_(attrs, body, nameMap) {
   const group = (attrs.match(/group_id="(\d+)"/) || [])[1];
   const id = (attrs.match(/\bid="(\d+)"/) || [])[1];
   const avail = /available="true"/.test(attrs);
+  const col = (body.match(/<param name="Цвет">([^<]*)<\/param>/) || [])[1];
   const sz = (body.match(/<param name="Розмір">([^<]*)<\/param>/) || [])[1];
   const nameUa = (body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || body.match(/<name>([\s\S]*?)<\/name>/) || [])[1] || '';
-  // 26.11.2026: власний бренд LETIMO на сайті не має характеристики «Колір» — колір лише в назві («…LETIMO, рожевий, 62 см»).
-  // Без нього на Rozetka/Kasta всі кольори моделі мали однакову назву. Беремо колір з назви (2-й фрагмент через кому).
-  const col0 = (body.match(/<param name="Цвет">([^<]*)<\/param>/) || [])[1]; // для артикула — як було (артикул не змінюємо)
-  const col = col0 ||
-    (/<vendor>LETIMO<\/vendor>/.test(body) ? ((nameUa.replace(/^<!\[CDATA\[|\]\]>$/g, '').split(',')[1] || '').trim() || undefined) : undefined);
   const desc = (body.match(/<description_ua>([\s\S]*?)<\/description_ua>/) || body.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '';
   const price = (body.match(/<price>([\d.]+)<\/price>/) || [])[1];
   const old = (body.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1];
@@ -1977,13 +1905,12 @@ function kastaOffer_(attrs, body, nameMap) {
   const cleanName = nameUa.replace(/^<!\[CDATA\[|\]\]>$/g, '');
   let o = '<offer id="' + id + '" available="' + (avail ? 'true' : 'false') + '">\n';
   o += '<currencyId>UAH</currencyId>\n<categoryId>' + cat + '</categoryId>\n';
-  o += '<vendor>' + xmlEsc_(vendor) + '</vendor>\n<article>LT' + (group || id) + kastaArtSuffix_(col0) + '</article>\n';
+  o += '<vendor>' + xmlEsc_(vendor) + '</vendor>\n<article>LT' + (group || id) + kastaArtSuffix_(col) + '</article>\n';
   o += '<name_ua><![CDATA[' + ((nameMap && nameMap[group]) || kastaName_(cleanName)) + ']]></name_ua>\n';
   o += '<description_ua>' + (desc.indexOf('<![CDATA[') === 0 ? desc : '<![CDATA[' + desc + ']]>') + '</description_ua>\n';
   o += '<price>' + price + '</price>\n';
   o += '<price_old>' + (old && parseFloat(old) > parseFloat(price) ? old : price) + '</price_old>\n';
-  o += '<stock_quantity>' + (avail ? (isOwnStock_((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], body) ? STOCK_QTY : DROP_QTY_MIN_) : 0) + '</stock_quantity>\n'; // 29.11.2026: дроп — 2 шт
-
+  o += '<stock_quantity>' + (avail ? STOCK_QTY : 0) + '</stock_quantity>\n';
   o += pics.slice(0, 20).join('\n') + '\n';
   if (col) o += '<param name="Колір">' + xmlEsc_(kastaColor_(col)) + '</param>\n';
   if (sz) {
@@ -2102,12 +2029,12 @@ Object.assign(KASTA_RZ, { '1171': 100193, '1172': 99392, '1173': 99674, '1174': 
 const TOY_PROM_PCT = 0;
 // 31.10.2026 (рішення Дмитра): дропшип із закупкою < 400 грн (визначаємо за РРЦ) — у ціні повна комісія майданчика: Prom 18, Rozetka 24,5, Kasta 22, Епіцентр 15 (MP_MARKUP). Власний склад — без комісії.
 const TOY_CHEAP_LT = 500; // 31.10.2026 18:38: поріг дешевого дропшипу 500 грн (було 400) — іграшки й ДоРечі (дропшип)
-const DR_OWN_ = ['DR-1842-F','DR-1818-F','DR-1891-80','DR-1891-86','DR-1891-92','DR-2076-74','DR-2076-80','DR-2076-86','DR-2076-92','DR-1908-15','DR-2030','DR-2009-38','DR-2009-40','DR-2009-42','DR-2066-38','DR-2066-40','DR-2066-42','DR-2066-44','DR-2119-80','DR-2118-80','DR-2118-86']; // ДоРечі рах. №754 (таблиця «Штрихкоди»)
+const DR_OWN_ = ['DR-1842-F','DR-1818-F','DR-1891-80','DR-1891-86','DR-1891-92','DR-2076-74','DR-2076-80','DR-2076-86','DR-2076-92','DR-1908-15','DR-2030','DR-2009-38','DR-2009-40','DR-2009-42','DR-2066-38','DR-2066-40','DR-2066-42','DR-2066-44']; // ДоРечі рах. №754 (таблиця «Штрихкоди»)
 // 31.10.2026 (рішення Дмитра): ДоРечі з власного складу — ціна = закупка за рах. №754 × 2 (на сайті й усіх майданчиках)
-const DR_OWN_PRICE_ = { 'DR-1842-F': 3400, 'DR-1818-F': 1330, 'DR-1891-80': 3060, 'DR-1891-86': 3060, 'DR-1891-92': 3060, 'DR-2076-74': 3060, 'DR-2076-80': 3060, 'DR-2076-86': 3060, 'DR-2076-92': 3060, 'DR-1908-15': 620, 'DR-2030': 440, 'DR-2009-38': 880, 'DR-2009-40': 880, 'DR-2009-42': 880, 'DR-2066-38': 880, 'DR-2066-40': 880, 'DR-2066-42': 880, 'DR-2066-44': 880, 'DR-2119-80': 3350, 'DR-2118-80': 3350, 'DR-2118-86': 3350 /* 29.11.2026: рах. №1013 від 24.11.2026, закупка 1835; ціну 3350 задав Дмитро (замість ×2 = 3670) */ };
+const DR_OWN_PRICE_ = { 'DR-1842-F': 3400, 'DR-1818-F': 1330, 'DR-1891-80': 3060, 'DR-1891-86': 3060, 'DR-1891-92': 3060, 'DR-2076-74': 3060, 'DR-2076-80': 3060, 'DR-2076-86': 3060, 'DR-2076-92': 3060, 'DR-1908-15': 620, 'DR-2030': 440, 'DR-2009-38': 880, 'DR-2009-40': 880, 'DR-2009-42': 880, 'DR-2066-38': 880, 'DR-2066-40': 880, 'DR-2066-42': 880, 'DR-2066-44': 880 };
 // 31.10.2026 (рішення Дмитра): Prom — справжня знижка 5% на власний склад до PROM_OWN_SALE_UNTIL включно (ціна −5%, oldprice = звичайна ціна).
 const PROM_OWN_DISC = 5;
-const PROM_OWN_SALE_UNTIL = '2026-11-28'; // 29.11.2026 Дмитро: зняти знижку достроково
+const PROM_OWN_SALE_UNTIL = '2026-11-30';
 const PROM_OWN_BRANDS = /^(Talvi|Timi Tex|Apawwa|Clibee|American Club)$/;
 function promOwnSale_(xml) {
   const today = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd');
@@ -2132,9 +2059,9 @@ function promOwnSale_(xml) {
   return xml;
 }
 
-// 15.11.2026: іграшки Kiddisvit на маркетплейсах — ціна з _data/kd-prices.json (правило з 29.11 — див. kdMpPrice_).
+// 15.11.2026: правило Дмитра від 13.11 — іграшки Kiddisvit на маркетплейсах = дроп-ціна × 2 + комісія майданчика.
 // Дроп-ціну беремо з _data/kd-prices.json (його кладе kdSync із дилерського прайсу в пошті). Нема в прайсі — старе правило нижче.
-let KD_P_ = null, KD_Q_ = null;
+let KD_P_ = null;
 function kdPrices_() {
   if (KD_P_) return KD_P_;
   KD_P_ = {};
@@ -2142,26 +2069,14 @@ function kdPrices_() {
     const p = PropertiesService.getScriptProperties();
     const r = UrlFetchApp.fetch('https://api.github.com/repos/' + p.getProperty('GH_REPO') + '/contents/_data/kd-prices.json?ref=' + GH_BRANCH,
       { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + p.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } });
-    if (r.getResponseCode() === 200) { const j = JSON.parse(r.getContentText()); KD_P_ = j.p || {}; KD_Q_ = j.q || null; Logger.log('kd-prices: ' + (j.src || '?') + ' — ' + Object.keys(KD_P_).length); }
+    if (r.getResponseCode() === 200) { const j = JSON.parse(r.getContentText()); KD_P_ = j.p || {}; Logger.log('kd-prices: ' + (j.src || '?') + ' — ' + Object.keys(KD_P_).length); }
     else Logger.log('kd-prices: HTTP ' + r.getResponseCode() + ' — іграшки за старим правилом');
   } catch (e) { Logger.log('kd-prices: ' + e.message); }
   return KD_P_;
 }
-// 29.11.2026 (рішення Дмитра, замінює правило 13.11 «дроп × 2 + комісія»): усі маркетплейси = РРЦ +20%,
-// але не менше 100 грн прибутку після комісії майданчика: max(РРЦ × 1,2; (дроп + 100) / (1 − комісія)). Дані — _data/kd-prices.json (builder/kd-sync.js, API Kiddisvit).
-// 01.12.2026 (Дмитро): Rozetka з кожного замовлення ще знімає 30 грн за переказ коштів — додаємо до мінімального заробітку,
-// щоб після комісії І переказу лишалося 100 грн (MagBaby і Kiddisvit).
-// 02.12.2026 (Дмитро): плата Rozetka за переказ — завжди 20 грн + 2% від суми (було фіксовано 30).
-const MP_FIX_FEE_ = { rozetka: 20 }, MP_PCT_FEE_ = { rozetka: 2 };
-function mpFixFee_(pct) { return pct === MP_MARKUP.rozetka ? MP_FIX_FEE_.rozetka : 0; }
-function mpPctFee_(pct) { return pct === MP_MARKUP.rozetka ? MP_PCT_FEE_.rozetka : 0; }
-const KD_MP_RRP_PCT = 20, KD_MIN_PROFIT = 100;
-const KD_COST_K = 1.06; // 01.12.2026: реальна закупка Kiddisvit ≈ clientPrice з API +6% (838570: 334.62 → заплачено 354.66)
 function kdMpPrice_(art, pct) {
   const v = kdPrices_()[String(art || '').trim()];
-  if (!v || !(v[1] > 0)) return null;
-  const rrp = v[0] > 0 ? v[0] : v[1] / 0.74;
-  return Math.max(Math.round(rrp * (1 + KD_MP_RRP_PCT / 100)), Math.ceil((v[1] * KD_COST_K + KD_MIN_PROFIT + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100)));
+  return v && v[1] > 0 ? Math.round(v[1] * 2 * (1 + pct / 100)) : null;
 }
 // 15.11.2026 правило Дмитра: чого немає у фіді постачальника — того немає в наявності.
 // Іграшка, якої немає в дилерському прайсі Kiddisvit, іде у фід як «немає в наявності» (лише коли прайс завантажився повністю).
@@ -2609,69 +2524,6 @@ function epiDerive_(a, ctx, opts) {
   // інше: значення, яке дослівно є в назві товару
   return Object.keys(opts).filter(function (o) { return o.length >= 4 && ctx.nl.indexOf(o) > -1 && epiWordRx_(o).test(ctx.nl); });
 }
-// 26.11.2026: резервні значення обов'язкових полів Епіцентру, коли epiDerive_ не знайшов дослівного збігу.
-// Причини з логу EPI_WHY: «Тип» шапок, «Вид» чоловічків/кофт/пісочників/майок/жилетів/трусів, «Склад комплекту» костюмів,
-// «Особливість» комбінезонів, «Тип» пелюшок. Лише значення, які є в довіднику (opts); інакше поле лишається порожнім.
-function epiFallback_(a, ctx, opts, setTitle) {
-  const n = String(a.n).toLowerCase(), nl = ctx.nl || '', t = ctx.t || '', st = String(setTitle || '').toLowerCase();
-  const pick = function (arr) { return arr.filter(function (v) { return !!opts[v]; }).slice(0, 1); };
-  // колір / візерунок з назви, коли в товарі немає характеристики «Колір» («… "Liam", сірий меланж 56»)
-  const nameCol = (String(ctx.nl || '').split(',')[1] || '').replace(/\d.*$/, '').replace(/[«»"]/g, '').trim();
-  if (/^базовий колір/.test(n)) { const b = epiBaseColor_(nameCol) || epiBaseColor_(nl); return b ? pick([b]) : []; }
-  if (/^колір виробника/.test(n) || a.c === '78') { const b = epiBaseColor_(nameCol) || epiBaseColor_(nl); return pick([nameCol, b]).slice(0, 1); } // 28.11.2026: 78 — модельний атрибут (isModel), лише ОДНЕ значення; «молочний,білий» лишало картку Чернеткою (обов'язкові 9/10)
-  if (/^візерунок/.test(n)) return epiPattern_(nameCol || nl).filter(function (v) { return !!opts[v]; }).slice(0, 1);
-  if (/^вік дитини/.test(n)) {
-    const h = (ctx.heights && ctx.heights.length) ? +ctx.heights[0] : 0;
-    if (!h) return [];
-    const A = h <= 56 ? ['від народження', '0-1 рік'] : h <= 62 ? ['від 1 місяця', 'від 2 місяців', 'від народження', '0-1 рік'] : h <= 68 ? ['від 3 місяців', '0-1 рік'] : h <= 74 ? ['від 6 місяців', '0-1 рік'] : h <= 80 ? ['від 9 місяців', '0-1 рік'] : h <= 86 ? ['від 1 року', 'від 12 місяців', '1-2 роки'] : h <= 92 ? ['від 1,5 року', 'від 18 місяців', '1-2 роки'] : h <= 98 ? ['від 2 років', '2-3 роки'] : h <= 104 ? ['від 3 років', '3-4 роки', '3-6 років'] : h <= 110 ? ['від 4 років', '4-5 років', '3-6 років'] : h <= 116 ? ['від 5 років', '5-6 років', '3-6 років'] : ['від 6 років', '6-7 років'];
-    return pick(A);
-  }
-  if (/головні убори/.test(st) && /^тип/.test(n)) {
-    if (/набір|комплект/.test(nl)) return pick(['набір']);
-    if (/чепчик/.test(nl)) return pick(['чепчик']);
-    if (/пов'?язк/.test(nl)) return pick(["пов'язка"]);
-    if (/косинк/.test(nl)) return pick(['косинка']);
-    if (/бандан/.test(nl)) return pick(['бандана']);
-    return pick(['шапочка']);
-  }
-  if (/склад комплекту/.test(n)) {
-    const top = /худі|світшот|толстовк/.test(t) ? 'кофта' : /реглан/.test(t) ? 'реглан' : /светр/.test(t) ? 'светр' : /футболк/.test(t) ? 'футболка' : /кофт|кофточ|жакет|бомбер/.test(t) ? 'кофта' : '';
-    const bot = /шорт/.test(nl) ? 'шорти' : /штан|штанц|джогер|брюк/.test(t) ? 'штани' : /спідниц/.test(t) ? 'спідниця' : /лосин|легінс/.test(t) ? (/футболк/.test(t) ? 'лосини' : 'лосини') : '';
-    if (/чоловіч/.test(nl) && /шапоч/.test(t)) return pick(['чоловічок та шапочка']);
-    if (top && bot) return pick([top + ' і ' + bot, top + ' та ' + bot, 'кофта і ' + bot, 'реглан і ' + bot]);
-    if (bot === 'штани') return pick(['кофта і штани', 'реглан і штани']);
-    return [];
-  }
-  if (a.c === '10899' || /^особлив/.test(n)) {
-    if (/напівкомбінезон|бретел/.test(t)) return pick(['з широкою бретелькою']);
-    if (ctx.sleeve === 'короткі') return pick(['з короткими рукавами']);
-    if (ctx.sleeve === 'без рукавів') return pick(['з широкою бретелькою']);
-    return pick(['з довгими рукавами']);
-  }
-  if (/^вид/.test(n)) {
-    if (/чоловічки/.test(st)) {
-      if (ctx.sleeve === 'короткі' || /коротк\S* рукав/.test(t)) return pick(['з коротким рукавом']);
-      if (/відкрит\S* ніж/.test(t)) return pick(['з відкритими ніжками']);
-      if (/закрит\S* ніж/.test(t)) return pick(['із закритими ніжками']);
-      return pick(['з довгим рукавом']);
-    }
-    if (/светри|кофти/.test(st)) {
-      const M = [[/худі/, 'худі'], [/світшот/, 'світшот'], [/толстовк/, 'толстовка'], [/лонгслів/, 'лонгслів'], [/реглан/, 'реглан'], [/гольф/, 'гольф'], [/джемпер/, 'джемпер'], [/кардиган/, 'кардиган'], [/бомбер/, 'бомбер'], [/жакет/, 'жакет'], [/тунік/, 'туніка'], [/жилет/, 'жилет'], [/светр/, 'светр'], [/кофт/, 'кофта']];
-      for (let i = 0; i < M.length; i++) if (M[i][0].test(nl)) return pick([M[i][1]]);
-      return pick(['кофта']);
-    }
-    if (/пісочники/.test(st)) {
-      if (/капюшон/.test(nl)) return pick(['з капюшоном']);
-      if (ctx.sleeve === 'без рукавів' || /бретел|без рукав/.test(t)) return pick(['без рукавів']);
-      return pick(['з коротким рукавом']);
-    }
-    if (/майки/.test(st)) return pick([/вузьк|тонк\S* бретел/.test(t) ? 'з вузькою бретелькою' : 'з широкою бретелькою']);
-    if (/жилети/.test(st)) return pick([/тепл|утеплен|стьоб|пух|синтепон|фліс/.test(t) ? 'теплі' : /в'?язан/.test(t) ? "в'язані" : /трикотаж/.test(t) ? 'трикотажні' : 'класичні']);
-    if (/труси/.test(st)) return pick([/боксер/.test(nl) ? 'боксери' : /плавк/.test(nl) ? 'плавки' : /тренувальн/.test(nl) ? 'тренувальні' : /бікіні/.test(nl) ? 'бікіні' : /набір|сет\b/.test(nl) ? 'набір' : 'труси']);
-  }
-  if (/пелюшки/.test(st) && /^тип/.test(n)) return pick([/кокон/.test(nl) ? 'кокон' : 'тканинні', 'багаторазові']);
-  return [];
-}
 // Значення поля Епіцентру з однойменної характеристики MagBaby — лише точний збіг з довідником
 function epiMbVals_(a, mbP, opts) {
   const n = String(a.n).toLowerCase().trim();
@@ -2763,65 +2615,6 @@ function epiDiagOwn() {
   const rep = JSON.parse(buildEpicentr_('report'));
   Logger.log('DIAG ' + JSON.stringify({ total: rep.total, ok: rep.ok, noRule: rep.noRule, bySet: rep.bySet, samples: rep.samples }));
 }
-// 30.11.2026: Епіцентр переніс дитячі шапки й панамки з набору 166 «Головні убори для новонароджених» у набори
-// 3795 «Шапки» і 7345 «Панамки» — 4034 картки стали «Наповнення контентом» (бракувало Вид, Обхват голови, Розмір (міжнародний), Призначення).
-// Чепчики, пов'язки, косинки, бандани лишаються в 166.
-function epiHatRule_(rule, nl) {
-  if (!rule || rule[2] !== '166') return rule;
-  if (/чепчик|пов.?яз|косинк|бандан|чалм/.test(nl)) return rule;
-  if (/панам/.test(nl)) return [rule[0], rule[1], '7345', 'Панамки', rule[4]];
-  return [rule[0], rule[1], '3795', 'Шапки', rule[4]];
-}
-function epiHatVals_(a, S, ctx, opts, size) {
-  if (S !== '3795' && S !== '7345') return null;
-  const c = String(a.c), nl = ctx.nl || '';
-  const pick = function (list) { const o = []; list.forEach(function (v) { v = String(v || '').toLowerCase().trim(); if (v && opts[v] && o.indexOf(v) < 0) o.push(v); }); return o; };
-  if (c === '8076' || c === '1854') return pick(['one size']);
-  if (c === '4777') return pick(['для повсякденного використання']);
-  if (c === '51' && S === '3795') {
-    const set = /комплект|набір/.test(nl);
-    if (set && /снуд|хомут/.test(nl)) return pick(['шапка+снуд', 'шапка']).slice(0, 1);
-    if (set && /ман[іи]шк|мон[іи]шк/.test(nl)) return pick(['шапка+манишка', 'шапка']).slice(0, 1);
-    if (set && /шарф/.test(nl)) return pick(['шапка+шарф', 'шапка']).slice(0, 1);
-    if (set && /рукавич/.test(nl)) return pick(['шапка+рукавички', 'шапка']).slice(0, 1);
-    if (/вушанк/.test(nl)) return pick(['шапка-вушанка', 'шапка']).slice(0, 1);
-    if (/шолом/.test(nl)) return pick(['шапка-шолом', 'шапка']).slice(0, 1);
-    if (/біні|beanie/.test(nl)) return pick(['шапка-біні', 'шапка']).slice(0, 1);
-    if (/капор/.test(nl)) return pick(['капор', 'шапка']).slice(0, 1);
-    if (/морячк/.test(nl)) return pick(['шапка-морячка', 'шапка']).slice(0, 1);
-    return pick(['шапка']);
-  }
-  if (c === '4771' || c === '2127') {
-    // обхват голови: «38-42 (3-6 міс.)», «54–56 см», «48/50», «Універсальний» (Talvi 2+ роки)
-    const raw = String(size || '').replace(/\(.*$/, '').replace(/[–—]/g, '-');
-    // одне число з віком у дужках («62 (0-3 міс)») — це зріст дитини, переводимо в обхват голови
-    const H = { 50: [34, 35], 56: [35, 36, 37], 62: [38, 39, 40], 68: [40, 41, 42], 74: [42, 43, 44], 80: [44, 45, 46], 86: [46, 47, 48], 92: [48, 49, 50], 98: [50, 51, 52], 104: [51, 52, 53], 110: [52, 53, 54], 116: [53, 54, 55] };
-    const one = raw.trim().match(/^(\d{2,3})$/);
-    let n = one && H[+one[1]] && /\(.*(міс|рок|рік)/.test(String(size || '')) ? H[+one[1]].slice() : (raw.match(/\d{2}/g) || []).map(Number).filter(function (x) { return x >= 30 && x <= 62; });
-    if (!n.length && /універс/i.test(String(size || ''))) n = [50, 56];
-    if (!n.length) return [];
-    const lo = Math.min.apply(null, n), hi = Math.max.apply(null, n), out = [];
-    for (let x = lo; x <= hi; x++) out.push(String(x));
-    return pick(out);
-  }
-  if (c === '2465') {
-    if (/панам/.test(nl)) return pick(['літо', 'весна']);
-    if (/зимов|утеплен|тепл|хутр|пухнаст|фліс|вушанк|вовн|мерин|в.язан|плюш|тедді/.test(nl)) return pick(['зима', 'осінь']);
-    if (/літн|муслін|льнян|батист|котон|одношаров/.test(nl)) return pick(['літо']);
-    if (/всесезон/.test(nl)) return pick(['всесезонний']);
-    return pick(['весна', 'осінь']);
-  }
-  if (c === '404') return pick(['україна']);
-  if (c === '12097') {
-    const words = (ctx.color + ' ' + nl).toLowerCase().split(/[^а-яіїєґa-z'-]+/);
-    const cand = [epiBaseColor_(ctx.color)];
-    words.forEach(function (w) { const b = epiBaseColor_(w); if (b && b !== 'різнокольоровий') cand.push(b); });
-    const r = pick(cand); return r.slice(0, 1);
-  }
-  if (c === '2469') return pick(ctx.sex === 'g' ? ['для дівчаток', 'дитячі'] : ctx.sex === 'b' ? ['для хлопчиків', 'дитячі'] : ['дитячі', 'унісекс']);
-  if (c === '52') { const m = pick(ctx.mats || []); return m.length ? m.slice(0, 3) : pick(['трикотаж', 'бавовна']).slice(0, 1); }
-  return null;
-}
 function buildEpicentr_(mode, from) {
   const res = srcRes_(); // 04.11.2026: читання експорту шматками
   if (res.getResponseCode() !== 200) throw new Error('Horoshop feed HTTP ' + res.getResponseCode());
@@ -2851,18 +2644,9 @@ function buildEpicentr_(mode, from) {
     const nameUa = (epiTag_(body, 'name_ua').text || epiTag_(body, 'name').text).trim();
     const nl = nameUa.toLowerCase();
     const tvArt_ = (epiTag_(body, 'vendorCode').text || '').trim();
-    if (/<vendor>(?:<!\[CDATA\[)?\s*LETIMO\s*(?:\]\]>)?<\/vendor>/.test(body)) { const kL = 'LETIMO (бренду немає в довіднику Епіцентру — запит надіслано 26.11.2026)'; rep.noRule[kL] = (rep.noRule[kL] || 0) + 1; return all; } // 26.11.2026: не підставляти Mag Baby
     const tvR_ = /^TALVI-/.test(tvArt_) ? tvDropEpiRule_(cat, nl, (body.match(/<param name="Розмір">([^<]*)</) || [])[1] || '') : undefined; // 04.11.2026 Talvi-дроп
     if (tvR_ === false) { const kk = 'Talvi ' + cat + ' (немає відповідника в Епіцентрі)'; rep.noRule[kk] = (rep.noRule[kk] || 0) + 1; return all; }
-    if (TOY_CATS.indexOf(cat) >= 0) { // 24.11.2026: іграшки Kiddisvit — окремі правила (epiToyOffer_)
-      const tArt = epiTag_(body, 'vendorCode').text.trim(), tPrice = tArt && kdMpPrice_(tArt, MP_MARKUP.epicentr);
-      const tr = tArt && tPrice ? epiToyOffer_(cat, nameUa, body, attrs, tArt, tPrice, countryUkr) : null;
-      if (!tr) { const k = cat + ' ' + (!tArt ? 'немає артикула' : !tPrice ? 'немає в дилерському прайсі Kiddisvit' : nameUa.split(/\s+/).slice(0, 2).join(' ')); rep.noRule[k] = (rep.noRule[k] || 0) + 1; return all; }
-      const TR = rep.bySet[tr.set[2]] = rep.bySet[tr.set[2]] || { title: tr.set[3], ok: 0, skip: {} };
-      if (tr.skip) { const why = tr.skip.length > 120 ? tr.skip.slice(0, 120) : tr.skip; TR.skip[why] = (TR.skip[why] || 0) + 1; rep.samples = rep.samples || {}; const sk = tr.set[3] + ' / ' + why; rep.samples[sk] = rep.samples[sk] || []; if (rep.samples[sk].length < 3) rep.samples[sk].push(tArt + ' ' + nameUa.slice(0, 60)); return all; }
-      out.push(tr.offer); TR.ok++; rep.ok++; return all;
-    }
-    const rule = epiHatRule_(tvR_ || EPI_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0], nl); // 30.11.2026: 166 → Шапки/Панамки
+    const rule = tvR_ || EPI_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
     if (!rule || !rule[2]) { const k = cat + ' ' + nameUa.split(/\s+/).slice(0, 2).join(' '); rep.noRule[k] = (rep.noRule[k] || 0) + 1; return all; }
     const S = rule[2];
     const R = rep.bySet[S] = rep.bySet[S] || { title: rule[3], ok: 0, skip: {} };
@@ -2904,18 +2688,15 @@ function buildEpicentr_(mode, from) {
     let attrsList; try { attrsList = epiSetAttrs_(S); } catch (e) { skip('API: ' + e.message); return all; }
     attrsList.forEach(function (a) {
       if (EPI_SYS.indexOf(a.c) > -1) return;
-      if (a.t !== 'select' && a.t !== 'multiselect') { if (a.c === '7286' && /^TALVI-/.test(art) && size) { parts.push('<param lang="ua" paramcode="7286" name="' + xmlEsc_(a.n) + '">' + xmlEsc_(/універс/i.test(size) ? 'Універсальний' : String(size).replace(/(\s*см)+$/, ' см')) + '</param>'); return; } if (a.r && a.c === '2437') { const qn = (nameUa.match(/(\d+)\s*(?:шт|од\.|пелюш)/i) || nameUa.match(/набір\s+з\s+(\d+)/i) || [])[1] || '1'; parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="2437">' + qn + '</param>'); return; } /* 26.11.2026: Кількість в упаковці */ if (a.r) miss.push(a.n); return; } // 05.11.2026: «Розмір виробника» (текст) для Talvi
+      if (a.t !== 'select' && a.t !== 'multiselect') { if (a.c === '7286' && /^TALVI-/.test(art) && size) { parts.push('<param lang="ua" paramcode="7286" name="' + xmlEsc_(a.n) + '">' + xmlEsc_(/універс/i.test(size) ? 'Універсальний' : String(size).replace(/(\s*см)+$/, ' см')) + '</param>'); return; } if (a.r) miss.push(a.n); return; } // 05.11.2026: «Розмір виробника» (текст) для Talvi
       let opts; try { opts = epiOptions_(S, a.c); } catch (e) { if (a.r) miss.push(a.n + ' (API)'); return; }
       if (ctx.dr && a.c === '78') opts = Object.assign({}, opts, DR_EPI_COLOR78); // ДоРечі: базові кольори довідника
-    { const hv = epiHatVals_(a, S, ctx, opts, size || P['Розмір'] || ''); if (hv && hv.length) { const tp = epiParam_(a.n, a.c, opts, hv); if (tp) { parts.push(tp); return; } } if ((S === '3795' || S === '7345') && a.c === '404') return; } // 30.11.2026: Шапки/Панамки («Країна реєстрації бренду» — лише Україна, без пошуку в назві: «панама» ≠ Панама)
     if (/^TALVI-/.test(art)) { const dv = tvDropEpiVals_(a, S, opts, P, nameUa); if (dv && dv.length) { const tp = epiParam_(a.n, a.c, opts, dv); if (tp) { parts.push(tp); return; } } }
     if (/^TV-/.test(art)) { const tvv = tvEpiVals_(a, nameUa, opts); if (tvv) { const tp = epiParam_(a.n, a.c, opts, tvv); if (tp) { parts.push(tp); return; } } }
     let vals = (ctx.dr && drEpiVals_(a, ctx, opts)) || epiDerive_(a, ctx, opts);
       if (!vals || !vals.length) vals = epiMbVals_(a, mbP, opts);
       if (/^(TV-|TALVI-|4820000)/.test(art) && !(vals && vals.length && epiParam_(a.n, a.c, opts, vals))) { const ov = ownEpiVals_(a, ctx, opts); if (ov.length) vals = ov; } // 30.10.2026: власний склад (Talvi, Timi Tex) — заповнення пропусків
-      if ((S === '3795' || S === '7345') && a.c === '78' && vals && vals.length > 1) vals = vals.filter(function (v) { return !!opts[String(v).toLowerCase()]; }).slice(0, 1); // 30.11.2026: модельний атрибут — одне значення
-      let prm = vals && vals.length ? epiParam_(a.n, a.c, opts, vals) : null;
-      if (!prm && a.r) { const fb = epiFallback_(a, ctx, opts, rule[3]); if (fb && fb.length) prm = epiParam_(a.n, a.c, opts, fb); } // 26.11.2026: резервні правила (EPI_WHY)
+      const prm = vals && vals.length ? epiParam_(a.n, a.c, opts, vals) : null;
       if (prm) parts.push(prm); else if (a.r) miss.push(a.n);
     });
     EPI_TB_ += Date.now() - tB_;
@@ -2940,14 +2721,6 @@ function buildEpicentr_(mode, from) {
   });
   Logger.log('epi: цикл ' + Math.round((Date.now() - EPI_T0_) / 1000) + 's, API ' + EPI_CALLS_ + ' викл./' + Math.round(EPI_MS_ / 1000) + 's');
   if (mode === 'report') return JSON.stringify(rep, null, 1);
-  // 26.11.2026: причини, чому товари сайту не потрапили у фід Епіцентру (видно в лозі GitHub Actions)
-  try {
-    const skipSum = {}; Object.keys(rep.bySet).forEach(function (s) { const R = rep.bySet[s]; Object.keys(R.skip || {}).forEach(function (w) { const k = R.title + ' | ' + w; skipSum[k] = (skipSum[k] || 0) + R.skip[w]; }); });
-    const top = function (o, n) { return Object.keys(o).sort(function (a, b) { return o[b] - o[a]; }).slice(0, n).map(function (k) { return o[k] + ' × ' + k; }); };
-    Logger.log('EPI_WHY total=' + rep.total + ' ok=' + rep.ok + ' noPrice=' + rep.noPrice);
-    top(rep.noRule, 60).forEach(function (l) { Logger.log('EPI_WHY noRule ' + l); });
-    top(skipSum, 80).forEach(function (l) { Logger.log('EPI_WHY skip ' + l); });
-  } catch (e) { Logger.log('EPI_WHY error ' + e.message); }
   const d = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   return '<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog date="' + d + '">\n<offers>\n' + (mode === 'xml' ? out.concat(epiShoeOffers_(xml), extraEpiOffers_()) : out).join('\n') + '\n</offers>\n</yml_catalog>';
 }
@@ -2968,17 +2741,8 @@ let MB_AV_ = null; // наявність з фіду MagBaby: g:id → g:availab
 // беремо останню успішну копію з кешу (до 6 год). Якщо й її немає — помилка: фід маркетплейсу НЕ віддається
 // з неправильними цінами (майданчик лишається на попередній правильній версії).
 const MB_MIN_ITEMS = 5000;
-let MB_BUY_ = {}; // 29.11.2026: закупка з кабінету (артикул сайту → грн) — для захисту від мінуса
-let MB_QTY_ = null; // 29.11.2026: кількість з кабінету box.magbaby.ua (артикул сайту → шт), див. builder/mb-cabinet.js
 function p1ByArt_() {
   if (P1_BY_ART_) return P1_BY_ART_;
-  // 29.11.2026: на GitHub Actions РРЦ і кількість дає builder/mb-cabinet.js (_data/mb-stock.json → MB_STOCK_), фід тут не качаємо.
-  if (typeof MB_STOCK_ !== 'undefined') {
-    if (!MB_STOCK_ || !MB_STOCK_.items) throw new Error('Немає даних MagBaby (_data/mb-stock.json) — фід маркетплейсу не сформовано, щоб не віддати неправильні ціни');
-    const map = {}, q = {}, c = {};
-    Object.keys(MB_STOCK_.items).forEach(function (k) { const v = MB_STOCK_.items[k]; if (v[0] > 0) map[k] = v[0]; q[k] = v[1]; if (v[2] > 0) c[k] = v[2]; });
-    P1_BY_ART_ = map; MB_QTY_ = q; MB_BUY_ = c; return map;
-  }
   const url = PropertiesService.getScriptProperties().getProperty('MB_FEED_URL');
   if (!url) throw new Error('Немає MB_FEED_URL у властивостях скрипту');
   const cache = CacheService.getScriptCache();
@@ -3018,48 +2782,27 @@ function kastaPriceGuard_(xml) {
   xml.replace(/<offer\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g, function (all, oid, body) {
     const art = idArt[oid] || '';
     const pr = Number((body.match(/<price>([\d.]+)<\/price>/) || [])[1]);
-    if (p1[art] > 0 && pr > 0) { checked++; const exp = mbFinal_(art, p1[art], MP_MARKUP.kasta); /* 29.11.2026: MagBaby на Kasta = РРЦ +20% */ if (pr !== exp) { bad++; if (ex.length < 5) ex.push(art + ': ' + pr + ' замість ' + exp); } }
+    if (p1[art] > 0 && pr > 0) { checked++; const exp = mbCom_(mbPrice_(art, p1[art]), MP_MARKUP.kasta); /* 02.11.2026: MagBaby = закупка ×2 */ if (pr !== exp) { bad++; if (ex.length < 5) ex.push(art + ': ' + pr + ' замість ' + exp); } }
     return all;
   });
-  if (checked < 1000 || bad > checked * 0.01) throw new Error('Kasta: ціни не відповідають правилу «MagBaby = РРЦ +20%» (перевірено ' + checked + ', помилок ' + bad + ': ' + ex.join('; ') + ') — фід не опубліковано');
+  if (checked < 1000 || bad > checked * 0.01) throw new Error('Kasta: ціни не відповідають правилу «MagBaby = закупка ×2» (перевірено ' + checked + ', помилок ' + bad + ': ' + ex.join('; ') + ') — фід не опубліковано');
   return { checked: checked, bad: bad };
 }
 
 // 02.11.2026 (рішення Дмитра): MagBaby на маркетплейсах = закупка з кабінету box.magbaby.ua × 2 (не нижче РРЦ). Ключ = g:id MagBaby (vendorCode), значення = ціна кабінету. Без ціни кабінету = РРЦ × 1,5 (кабінет = 75% РРЦ).
 const MB_CAB_ = {"335968075":51,"613761677":51,"613764695":51,"613765288":51,"613767599":51,"731285088":296,"731285617":296,"731285618":296,"731286805":106.2,"761679201":106.2,"992750652":296,"1040832766":517,"1040909002":26.4,"1065642069":1342,"1076013176":588,"1076013177":588,"1076013178":588,"1076013179":588,"1076015105":296,"1196814203":521,"1196823610":71,"1196823611":71,"1196823612":71,"1196823613":71,"1196839551":663,"1196843707":663,"1210848654":660,"1210848655":660,"1261379877":318,"1261379878":318,"1261379879":318,"1282254272":442,"1282254273":442,"1291146820":1042,"1311322971":517,"1365176627":262.8,"1365176628":262.8,"1376924728":221,"1376924729":221,"1376924730":221,"1391958801":238.8,"1391967387":663,"1399351759":262.8,"1399351760":262.8,"1410958539":296,"1410958540":296,"1410958541":296,"1421916177":189.6,"1421916178":189.6,"1421916179":189.6,"1421916180":189.6,"1421916181":189.6,"1421917633":189.6,"1421917634":189.6,"1421917635":189.6,"1421917636":189.6,"1421917637":189.6,"1421921248":189.6,"1423445149":281,"1471698216":163.1,"1471698217":163.1,"1471698422":163.1,"1471698546":163.1,"1471698705":163.1,"1471698793":163.1,"1471698794":163.1,"1471700346":163.1,"1478337499":420,"1478337500":420,"1478337585":420,"1478337586":420,"1478338494":1005.75,"1478338495":1005.75,"1521174256":2463,"1521175220":2463,"1521175221":2463,"1521175222":2463,"1521175223":2463,"1535651556":442,"1535651557":442,"1553218307":367,"1553218311":367,"1553225013":367,"1553225017":367,"1565537562":1496,"1565537563":1496,"1565546933":1496,"1565546934":1496,"1565734691":513,"1565734692":513,"1565734693":513,"1565734694":513,"1565735801":513,"1565735802":513,"1565735803":513,"1565735804":513,"1565739184":513,"1565739185":513,"1565739186":513,"1565739187":513,"1622957279":296,"1639500721":271.2,"1688380179":25.2,"1688381318":25.2,"1688381319":25.2,"1689997781":92.4,"1700582978":221,"1700582979":221,"1721648312":1042,"1721648313":1042,"1721648314":1042,"1721648315":1042,"1721648316":1042,"1721652347":1042,"1723596591":1042,"1723596592":1042,"1723596593":1042,"1723596594":1042,"1723631782":71,"1723652245":71,"1723668045":71,"1768362389":667,"1768820737":427.8,"1793115047":502,"1797608144":502,"1797608331":585,"1799475165":817,"1799478182":817,"1799478183":817,"1799478184":817,"1801221781":79.2,"1801229468":79.2,"1801229469":79.2,"1801245177":79.2,"1801247468":79.2,"1804590069":1117,"1804590070":1117,"1804590071":1117,"1805550898":1117,"1805550899":1117,"1805550900":1117,"1805560932":91.5,"1805563148":367,"1805563150":367,"1805563627":367,"1805563628":367,"1805563630":367,"1807763827":1042,"1807763828":1042,"1807763829":1042,"1807763830":1042,"1808176221":221,"1808176222":221,"1808176223":221,"1816843210":870,"1816857003":345.75,"1818497316":221,"1818501805":221,"1818503470":221,"1818508936":221,"1818510202":221,"1819744535":1196,"1823342359":107.8,"1849982701":271.2,"1849982702":271.2,"1860686270":146.9,"1860686272":146.9,"1860691358":146.9,"1860691360":146.9,"1860691361":146.9,"1860749341":335.25,"1860749344":335.25,"1861376541":570,"1861376542":570,"1861850653":335.25,"1861850656":335.25,"1864928623":296,"1864928624":296,"1864940095":175.2,"1864947203":92.95,"1864947204":92.95,"1864947205":92.95,"1864947206":92.95,"1864947207":92.95,"1864947208":92.95,"1865431141":1117,"1865431142":1117,"1865431143":1117,"1894975900":877,"1920834515":924,"1920834516":924,"1920834517":924,"1920834518":924,"1920840323":924,"1920863056":628.5,"1943271096":521,"1943271097":521,"1943271098":521,"1943271099":521,"1979701276":296,"1981813295":513,"1981813296":513,"1981813297":513,"1981816042":513,"1981816043":513,"1981817086":521,"1981835602":2463,"1981835603":2463,"1981835604":2463,"1981835605":2463,"1981836012":2463,"1981836013":2463,"1981836014":2463,"1981836015":2463,"1981837608":2463,"1981837609":2463,"1981837610":2463,"1981837611":2463,"1997756552":468.65,"2004567184":1576.8,"2020439027":296,"2020439028":296,"2020439029":296,"2020439030":296,"2020439031":296,"2020447565":296,"2020447566":296,"2020447567":296,"2020447568":296,"2020448424":296,"2020448425":296,"2020448426":296,"2020448427":296,"2020588139":521,"2020588140":521,"2020590688":521,"2020590689":521,"2020590690":521,"2020593528":521,"2020593529":521,"2020593530":521,"2020593531":521,"2020611525":570,"2020611526":570,"2020611527":570,"2020611528":570,"2020614612":570,"2020614613":570,"2020614614":570,"2020614615":570,"2020624237":367,"2020624239":367,"2030879967":1342,"2030883152":1342,"2030883154":1342,"2030883155":1342,"2030883156":1342,"2039041338":971,"2039045404":896,"2039045405":896,"2053116766":271.2,"2053116768":271.2,"2053116769":271.2,"2053119759":271.2,"2053119760":271.2,"2053119761":271.2,"2053119762":271.2,"2053119763":271.2,"2053130330":271.2,"2053139548":271.2,"2053171882":106.2,"2055875972":25.2,"2055875973":25.2,"2055875974":25.2,"2055875975":25.2,"2055875976":25.2,"2055878640":25.2,"2055878641":25.2,"2055926220":522.75,"2055930914":522.75,"2055951914":570,"2055951915":570,"2055955278":570,"2055958873":1346,"2055995275":183,"2055997156":183,"2055997157":183,"2055997469":183,"2055997470":183,"2055998542":183,"2055998543":183,"2059237947":296,"2059237948":296,"2059237949":296,"2063454861":423,"2063463923":431,"2063463924":431,"2063467616":431,"2063467617":431,"2063470003":431,"2063470004":431,"2063476198":431,"2063476199":431,"2063506950":660,"2063506951":660,"2066086536":281,"2066086537":281,"2066110680":427.8,"2066110682":427.8,"2066110683":427.8,"2066110684":427.8,"2066112869":427.8,"2066112871":427.8,"2066112872":427.8,"2066112873":427.8,"2066116011":454.8,"2066116012":454.8,"2066123141":454.8,"2066123144":454.8,"2066123145":454.8,"2085246085":483,"2085246086":483,"2085246087":483,"2085246088":483,"2085249761":483,"2085249762":483,"2085249763":483,"2085249764":483,"2085253488":323.4,"2085253489":323.4,"2086370591":483,"2086370592":483,"2087378773":427.8,"2087378775":427.8,"2087378776":427.8,"2087378777":427.8,"2099562375":91.5,"2099562376":91.5,"2100016412":157,"2100508795":333,"2100508796":333,"2100508797":333,"2102611529":333,"2113451835":1481,"2113451836":1481,"2113451838":1481,"2113451839":1481,"2113462565":1481,"2113462566":1481,"2113462568":1481,"2113462569":1481,"2113471707":1481,"2113471708":1481,"2113471710":1481,"2113471711":1481,"2113474405":1481,"2113474406":1481,"2113474407":1481,"2113474408":1481,"2113474409":1481,"2115505155":381.6,"2115505156":381.6,"2115505157":381.6,"2115542529":456,"2115542530":456,"2121075833":901.85,"2121079183":901.85,"2121169801":309.6,"2121169802":309.6,"2121169803":309.6,"2121169804":309.6,"2121170701":309.6,"2121170702":309.6,"2121170703":309.6,"2121170704":309.6,"2124737326":335.25,"2124737329":335.25,"2124737330":335.25,"2127330597":213.85,"2127338066":213.85,"2127338072":213.85,"2129895965":326.2,"2129904437":326.2,"2134617671":335.25,"2136668887":296,"2136668888":296,"2136668889":296,"2136668890":296,"2143918121":146.9,"2143918123":146.9,"2143918125":146.9,"2143918126":146.9,"2143920557":146.9,"2143920559":146.9,"2143920560":146.9,"2143920561":146.9,"2143924728":115.05,"2143926090":115.05,"2143926092":115.05,"2143926093":115.05,"2143926094":115.05,"2186361653":105.4,"2186376797":105.4,"2186376798":105.4,"2193282486":236.6,"2193282488":236.6,"2209364263":1346,"2216725669":258,"2216725671":258,"2216725672":258,"2216725673":258,"2216726748":258,"2216726750":258,"2216726751":258,"2216726752":258,"2216728884":258,"2216728886":258,"2216728887":258,"2216728888":258,"2216734913":258,"2216734915":258,"2216734916":258,"2216734917":258,"2250373909":48,"2250376386":48,"2250379336":48,"2250380692":48,"2250383818":48,"2250387379":48,"2250540322":48,"2251596602":408,"2251596603":408,"2252751153":67,"2252751154":67,"2252752670":67,"2252752671":67,"2252755261":67,"2252755262":67,"2252757259":67,"2252757260":67,"2252773426":318,"2252773427":318,"2252780093":1121,"2252796708":1121,"2282448834":1687,"2282448835":1687,"2282457575":1687,"2282457576":1687,"2285077092":585,"2285082731":585,"2290456865":502,"2298156372":2467,"2298156373":2467,"2321646545":1492,"2321646546":1492,"2321646547":1492,"2321646548":1492,"2321646549":1492,"2321646550":1492,"2322288577":1492,"2328357589":1492,"2328357590":1492,"2328357591":1492,"2328357592":1492,"2328357593":1492,"2328357594":1492,"2328357595":1492,"2328880090":1492,"2328880091":1492,"2328913658":1492,"2328913659":1492,"2328913660":1492,"2328913661":1492,"2328913662":1492,"2328913663":1492,"2328913664":1492,"2328915358":955.2,"2328915362":955.2,"2328915363":955.2,"2328917802":955.2,"2328917803":955.2,"2328921830":955.2,"2328924202":955.2,"2328924203":955.2,"2328928959":254.8,"2328928960":254.8,"2328928961":254.8,"2328928962":254.8,"2328928963":254.8,"2328928964":254.8,"2328971997":254.8,"2328975274":254.8,"2328975275":254.8,"2328975276":254.8,"2328975278":254.8,"2328975279":254.8,"2329010174":193.5,"2329010177":193.5,"2329010178":193.5,"2329010179":193.5,"2329010180":193.5,"2329019534":193.5,"2329025415":258,"2329025416":258,"2329025417":258,"2329025418":258,"2329028842":258,"2329028843":258,"2329028844":258,"2329028845":258,"2329033530":258,"2329033531":258,"2329041079":345,"2329041080":345,"2329041081":345,"2329041082":345,"2329043854":345,"2329043855":345,"2329043856":345,"2329043857":345,"2329047968":193.5,"2329047969":193.5,"2329047970":193.5,"2329050725":345,"2329050726":345,"2329050727":345,"2329050728":345,"2329635320":333,"2329635321":333,"2329635322":333,"2329635323":333,"2329635662":333,"2329636321":333,"2329636322":333,"2329636323":333,"2329636324":333,"2329636483":333,"2329636484":333,"2329636485":333,"2329636486":333,"2329637600":1342,"2329637601":1342,"2329637602":1342,"2329637603":1342,"2329637604":1342,"2329637605":1342,"2329637606":1342,"2329638357":1342,"2329638358":1342,"2329638359":1342,"2329638360":1342,"2329638361":1342,"2329638362":1342,"2329638363":1342,"2329638938":1342,"2329638939":1342,"2329638940":1342,"2329638941":1342,"2329638942":1342,"2329638943":1342,"2329638944":1342,"2329784442":1342,"2332190469":2467,"2332190470":2467,"2332190910":2467,"2332190911":2467,"2332191195":147,"2332191622":71,"2332191623":71,"2332191939":71,"2332191940":71,"2332192133":71,"2332192134":71,"2332197646":165.75,"2332197647":165.75,"2333482561":1267,"2333482562":1267,"2333482563":1267,"2333515112":83,"2333515113":83,"2333515114":73,"2333515115":73,"2333521960":83,"2333521961":83,"2333521962":83,"2333521963":83,"2333522946":83,"2333524265":83,"2333524858":83,"2333524859":83,"2333524860":83,"2333524861":83,"2333536559":1677.6,"2333536560":1677.6,"2333536561":1677.6,"2333537872":1677.6,"2333537873":1677.6,"2333537874":1677.6,"2333542234":1042,"2333542235":1042,"2333543778":1042,"2334409257":521,"2334409258":521,"2334409259":521,"2334409260":521,"2334446392":79.2,"2334446736":79.2,"2334448592":79.2,"2334464410":633,"2334464411":633,"2334464412":633,"2334464413":633,"2334464414":633,"2334483052":2088,"2334483055":2088,"2334483056":2088,"2334483057":2088,"2334486503":2088,"2334486504":2088,"2334486505":2088,"2334486506":2088,"2334486507":2088,"2334486508":2088,"2334492116":2088,"2335745369":375,"2335745370":375,"2335745371":375,"2335745372":375,"2335745373":375,"2335749468":375,"2335749469":375,"2335749470":375,"2335749471":375,"2335749472":375,"2335754701":375,"2335754703":375,"2335754705":375,"2335754706":375,"2335754707":375,"2335761796":375,"2335761797":375,"2335765121":375,"2335765122":375,"2335765123":375,"2335765124":375,"2335765125":375,"2335797712":296,"2335797713":296,"2335797714":296,"2335797715":296,"2335797716":296,"2335801118":296,"2335801119":296,"2335801120":296,"2335801121":296,"2335801122":296,"2335807862":157.85,"2335824050":1687,"2335824051":1687,"2335825865":1687,"2335825866":1687,"2353644142":221,"2353645308":221,"2353645309":221,"2353649120":438,"2353652990":438,"2353660202":438,"2353663191":438,"2372377181":1672,"2372377183":1672,"2372377184":1672,"2372377185":1672,"2372377186":1672,"2372377187":1672,"2372409652":1672,"2372409653":1672,"2372409654":1672,"2372409655":1672,"2372409656":1672,"2372409657":1672,"2372409658":1672,"2372418983":1672,"2372418984":1672,"2372418985":1672,"2372422234":1672,"2372422235":1672,"2372451214":471.8,"2372451215":471.8,"2372451216":471.8,"2372451217":471.8,"2372451218":471.8,"2372451219":471.8,"2372451220":471.8,"2372457099":471.8,"2372457100":471.8,"2372457101":471.8,"2372498033":471.8,"2389568054":1338,"2389568055":1338,"2389568056":1338,"2389568057":1338,"2389568058":1338,"2389568059":1338,"2389568060":1338,"2389571071":1338,"2389571072":1338,"2389571073":1338,"2389571074":1338,"2389571075":1338,"2389571076":1338,"2389571077":1338,"2396530104":742,"2396530105":742,"2396530106":742,"2396530107":742,"2396532114":742,"2396532115":742,"2396532116":742,"2396532117":742,"2396534167":742,"2396534168":742,"2396534169":742,"2396552913":483,"2396553689":483,"2396561168":521,"2396561169":521,"2396561170":521,"2396561171":521,"2396564747":495,"2396564748":521,"2396564749":521,"2396564750":521,"2396567755":521,"2396567756":521,"2396567757":521,"2396567758":521,"2396640737":446,"2396640738":446,"2396693937":120,"2396693938":120,"2396693939":120,"2396704244":120,"2396704245":120,"2396704246":120,"2396705454":120,"2396705455":120,"2396705456":120,"2401827530":2242,"2401827531":2242,"2401833286":2242,"2401833287":2242,"2401848438":416,"2401848439":416,"2401849288":416,"2401849289":416,"2401850296":416,"2401850297":416,"2401875097":1496,"2401875098":1496,"2401885941":521,"2401894915":521,"2437714532":1312,"2437717801":1312,"2437720299":967,"2437721572":967,"2437724146":618.4,"2437825187":937,"2437825188":937,"2437825189":937,"2437825190":937,"2437826982":937,"2437826983":937,"2437826984":937,"2437826985":937,"2437834531":746,"2437834532":746,"2437834533":746,"2437834534":746,"2437838093":746,"2440039636":885,"2440039638":885,"2440039640":885,"2440039641":885,"2440039642":885,"2440045995":885,"2440045996":885,"2440045997":885,"2440045998":885,"2440045999":885,"2440046000":885,"2440046001":885,"2440048856":885,"2440056362":885,"2440109575":315.25,"2440109576":315.25,"2440109577":315.25,"2440109578":315.25,"2440109579":315.25,"2440109580":315.25,"2440109581":315.25,"2440114645":315.25,"2440114646":315.25,"2440114647":315.25,"2440114648":315.25,"2440114649":315.25,"2440114650":315.25,"2440114651":315.25,"2440120726":315.25,"2440120727":315.25,"2440120728":315.25,"2440120729":315.25,"2440120730":315.25,"2440120731":315.25,"2440120732":315.25,"2440181680":431,"2440181681":431,"2440185222":431,"2440185223":431,"2440185224":431,"2440185225":431,"2440188659":431,"2440188660":431,"2440188661":431,"2440188662":431,"2444723227":712.5,"2444723228":712.5,"2444723229":712.5,"2444723230":712.5,"2444723231":712.5,"2444723232":712.5,"2444723233":712.5,"2444726360":712.5,"2444728753":712.5,"2444728754":712.5,"2444757386":371,"2444757387":371,"2444757388":371,"2444757389":371,"2444757390":371,"2444757391":371,"2444757392":371,"2444759161":208.5,"2444762218":208.5,"2444762219":208.5,"2444762220":208.5,"2444762221":208.5,"2444762222":208.5,"2444762223":208.5,"2444762224":208.5,"2445003829":348,"2445003830":348,"2445003831":348,"2445003832":348,"2445003833":348,"2445003834":348,"2445003835":348,"2445005918":348,"2445005919":348,"2445005920":348,"2445005921":348,"2445005922":348,"2445005923":348,"2445005924":348,"2445006666":348,"2445006667":348,"2445008354":348,"2445008355":348,"2445008356":348,"2445008357":348,"2445008358":348,"2445008359":348,"2445008360":348,"2446999230":735,"2446999231":735,"2446999232":735,"2446999233":735,"2446999234":735,"2446999235":735,"2446999976":735,"2446999977":735,"2447000955":735,"2447002163":735,"2447002164":735,"2447002165":735,"2447002166":735,"2447002167":735,"2447002168":735,"2447002169":735,"2450688523":971,"2450688524":971,"2450688525":971,"2450688526":971,"2450691569":971,"2450691570":971,"2450691571":971,"2450691572":971,"2453863206":345,"2453893651":345,"2453893652":345,"2453893653":345,"2470091740":442,"2470091741":442,"2470092737":1196,"2470095546":1196,"2471189686":1131.75,"2471189687":1131.75,"2471189688":1131.75,"2471189689":1131.75,"2471204832":1131.75,"2471204833":1131.75,"2471204834":1131.75,"2471204835":1131.75,"2471217222":1131.75,"2471217223":1131.75,"2471217224":1131.75,"2471217225":1131.75,"2471222693":1131.75,"2471222694":1131.75,"2471222695":1131.75,"2471222696":1131.75,"2471230140":662.4,"2471230141":662.4,"2471230142":662.4,"2471230144":828,"2471230695":1035,"2471230696":1035,"2471230697":1035,"2471231175":1035,"2471231176":1035,"2471231177":1035,"2471231178":1035,"2471275041":1098,"2471275042":1098,"2471276409":1098,"2471276410":1098,"2471276411":1098,"2471277435":1098,"2471277436":1098,"2471277437":1098,"2474583020":521,"2474583023":521,"2474583025":521,"2474583026":521,"2474591179":521,"2474591180":521,"2474591181":521,"2474591182":521,"2474592327":521,"2474592328":521,"2474592329":521,"2474592330":521,"2474603219":521,"2474603220":521,"2474603221":521,"2474603222":521,"2474670047":1792,"2474671940":1792,"2474671941":1792,"2474671942":1792,"2474671943":1792,"2474674678":663,"2474674679":663,"2474674680":663,"2474674681":663,"2474675651":663,"2474675652":663,"2474675653":663,"2474675654":663,"2474677220":663,"2474677221":663,"2474677222":663,"2474677223":663,"2474678607":663,"2474678608":663,"2474678609":663,"2474678610":663,"2474680090":663,"2474680091":663,"2474680092":663,"2474680093":663,"2474680874":663,"2474680875":663,"2474680876":663,"2474680877":663,"2484546974":2088,"2484546975":2088,"2484550870":2088,"2484555430":2088,"2484558200":2088,"2484558201":2088,"2484558202":2088,"2484558203":2088,"2487058663":1788,"2487058664":1788,"2487058665":1788,"2487058666":1788,"2487059845":1788,"2487059846":1788,"2487059847":1788,"2487059848":1788,"2487061335":1788,"2487061336":1788,"2487061337":1788,"2487061338":1788,"2487062913":1788,"2487062914":1788,"2487062915":1788,"2487062916":1788,"2506346992":655.9,"2506346996":655.9,"2506346997":655.9,"2506346998":655.9,"2506348556":655.9,"2506348557":655.9,"2506348559":655.9,"2506348560":655.9,"2506348561":655.9,"2506348562":655.9,"2507836622":648,"2507841619":648,"2511717332":135,"2511727212":135,"2513212461":648,"2513212810":648,"2513215013":648,"2513216154":648,"2513243484":60,"2513245417":60,"2513247215":60,"2513252220":60,"2513252409":60,"2513252698":60,"2513257510":60,"2513259437":60,"2541678806":1421,"2541678807":1421,"2541678808":1421,"2541685999":1421,"2541686000":1421,"2541686001":1421,"2541689144":1421,"2541689145":1421,"2541689146":1421,"2546156364":1710,"2546157840":1710,"2546157841":1710,"2546157842":1710,"2546157843":1710,"2546157844":1710,"2546157845":1710,"2546157846":1710,"2546162522":1710,"2546162523":1710,"2546162524":1710,"2546162525":1710,"2546162526":1710,"2546162527":1710,"2546162528":1710,"2546165495":1710,"2546165496":1710,"2546165497":1710,"2546165498":1710,"2546165499":1710,"2546165500":1710,"2546165501":1710,"2546171352":273,"2546171353":273,"2546176030":273,"2546176031":273,"2547772071":258,"2547772072":258,"2547777389":258,"2547777390":258,"2547912944":648,"2547912945":648,"2547912946":648,"2547912947":648,"2547957002":648,"2547997366":648,"2548004078":596,"2548004082":596,"2548499956":108,"2548500825":108,"2548505152":108,"2548505943":108,"2548509985":123,"2548509987":123,"2548509988":123,"2548511629":123,"2548513703":123,"2548519487":335.25,"2548532680":296,"2548532681":296,"2548532682":296,"2548534725":146.9,"2548534726":146.9,"2548534727":146.9,"2548534728":146.9,"2548534729":146.9,"2548534730":146.9,"2548541570":133.2,"2548541571":133.2,"2548541572":133.2,"2548541573":133.2,"2548541574":133.2,"2548541575":133.2,"2552282227":521,"2552282228":521,"2552282229":521,"2552283111":521,"2552283989":521,"2552283990":521,"2552283991":521,"2552283992":521,"2552283993":521,"2552285252":521,"2552285253":521,"2552285254":521,"2552285255":521,"2552285256":521,"2559335195":108,"2559347901":135,"2559368950":273,"2559368951":273,"2559378807":877,"2559433412":208.5,"2559433413":208.5,"2559435747":208.5,"2559445283":175.2,"2559445284":175.2,"2559445285":175.2,"2559445286":175.2,"2559445287":175.2,"2559453466":175.2,"2559453467":175.2,"2559456443":175.2,"2559456444":175.2,"2559456445":175.2,"2559456447":175.2,"2559458837":175.2,"2559458838":175.2,"2559462133":175.2,"2559462134":175.2,"2559467386":175.2,"2559471001":175.2,"2559476413":333,"2559476414":333,"2559476415":333,"2559476416":333,"2559476417":333,"2559476418":333,"2559478796":333,"2559478797":333,"2559478798":333,"2559478799":333,"2559478800":333,"2559478801":333,"2559491932":250.5,"2559491933":250.5,"2559491934":250.5,"2559491935":250.5,"2559491936":250.5,"2559491937":250.5,"2578041244":345,"2578041245":345,"2578041634":345,"2578041635":345,"2578041636":345,"2578042040":345,"2578042041":345,"2578042042":345,"2578042253":345,"2578042254":345,"2578042255":345,"2582185643":221,"2582185644":221,"2582185645":221,"2582193484":502,"2582195976":502,"2582198732":296,"2582198733":296,"2582198734":296,"2582198735":296,"2582198736":296,"2582200794":296,"2582200795":296,"2582200796":296,"2582200797":296,"2582200798":296,"2582206135":296,"2582206136":296,"2582206137":296,"2582206138":296,"2582206139":296,"2582209055":296,"2582209056":296,"2582209057":296,"2582209059":296,"2582209060":296,"2582213291":333,"2582213292":333,"2582213293":333,"2582213294":333,"2582213295":333,"2582216099":333,"2582216100":333,"2582216101":333,"2582216102":333,"2582216103":333,"2582219142":333,"2582219143":333,"2582219144":333,"2582219145":333,"2582219146":333,"2582223828":352,"2582223829":352,"2582226770":352,"2582226771":352,"2582247562":296,"2582252473":296,"2582252474":296,"2582252475":296,"2582252476":296,"2582252477":296,"2582259348":296,"2582259349":296,"2582259350":296,"2582264345":1046,"2582264346":1046,"2582264347":1046,"2582264348":1046,"2582274564":483,"2582278298":483,"2582278299":483,"2582278300":483,"2582278301":483,"2582278302":483,"2582278303":483,"2582283073":483,"2582283074":483,"2582283075":483,"2582283076":483,"2582283077":483,"2582283078":483,"2582284795":483,"2582289118":221,"2582289119":221,"2582293044":221,"2582293045":221,"2582293046":221,"2582293047":221,"2582306426":648,"2583023908":146,"2583023909":146,"2583024733":146,"2583024734":146,"2583031903":250.5,"2583031904":250.5,"2583031905":250.5,"2583031906":250.5,"2583031907":250.5,"2583031908":250.5,"2596875698":236.8,"2596875700":236.8,"2596875701":236.8,"2596875702":236.8,"2596875703":236.8,"2596875704":236.8,"2596880095":236.8,"2596880097":236.8,"2596880098":236.8,"2596880099":236.8,"2596880100":236.8,"2596880101":236.8,"2596886294":236.8,"2596886295":236.8,"2596886296":236.8,"2596886297":236.8,"2596886298":236.8,"2596886299":236.8,"2596886300":236.8,"2596891509":195.75,"2596891510":195.75,"2596892923":195.75,"2596892924":195.75,"2596892925":195.75,"2596892926":195.75,"2596892927":195.75,"2596892928":195.75,"2596892929":195.75,"2596897288":195.75,"2596913619":250.5,"2596915470":250.5,"2596915471":250.5,"2596915472":250.5,"2596915473":250.5,"2596915474":250.5,"2596915475":250.5,"2596915476":250.5,"2596916988":250.5,"2596916989":250.5,"2596941066":742,"2600850259":108,"2600851445":108,"2624142460":352,"2624142461":352,"2624143857":146,"2624143858":146,"2626342103":221,"2626342104":221,"2626342105":221,"2626342106":221,"2626343530":221,"2626343531":221,"2626343532":221,"2626343533":221,"2626345382":221,"2626345383":221,"2626345384":221,"2626345385":221,"2626362520":333,"2626362521":333,"2626364465":333,"2626367632":333,"2626369093":333,"2626369094":333,"2626369095":333,"2626369096":333,"2632648586":146.9,"2632648587":146.9,"2632648588":146.9,"2632648589":146.9,"2632648590":146.9,"2632648591":146.9,"2632648592":146.9,"2633846891":183,"2633846892":183,"2633846893":183,"2633846894":183,"2633846895":183,"2633846896":183,"2633846897":183,"2633851103":183,"2633851104":183,"2633851105":183,"2633851106":183,"2633851107":183,"2633858633":183,"2633860074":183,"2633860075":183,"2633860076":183,"2633860077":183,"2633860078":183,"2633860079":183,"2633860080":183,"2633860883":183,"2633860884":183,"2633860885":183,"2633860886":183,"2633860887":183,"2633860888":183,"2633860889":183,"2633861371":183,"2633861372":183,"2633861373":183,"2633861374":183,"2633861375":183,"2633861376":183,"2633861377":183,"2633861969":183,"2633861970":183,"2633861971":183,"2633861972":183,"2633861973":183,"2633861974":183,"2633861975":183,"2634653550":115.05,"2634653551":115.05,"2634653552":115.05,"2634653553":115.05,"2634653554":115.05,"2634653555":115.05,"2635576208":667,"2635576209":667,"2635576210":667,"2635576211":667,"2635576212":667,"2635576213":667,"2635576214":667,"2635578406":667,"2635578407":667,"2635578408":667,"2635578409":667,"2635578410":667,"2635578411":667,"2635578412":667,"2635585565":667,"2635585566":667,"2635585567":667,"2635585568":667,"2635585569":667,"2635603620":513,"2635603622":513,"2635603624":513,"2635608270":513,"2635608271":513,"2635608272":513,"2635608273":513,"2635608274":513,"2635608275":513,"2635608276":513,"2635610389":513,"2635610390":513,"2635610391":513,"2635610392":513,"2635610393":513,"2635610394":513,"2635610395":513,"2635620012":705,"2635620013":705,"2635620014":705,"2635620015":705,"2635620016":705,"2635620017":705,"2635620018":705,"2635625406":705,"2635625407":705,"2635625408":705,"2635625409":705,"2635625410":705,"2635625411":705,"2635625412":705,"2635635270":705,"2635646439":513,"2635646440":513,"2635646441":513,"2635646442":513,"2635646443":513,"2635646444":513,"2635646445":513,"2635647516":513,"2635647517":513,"2635647518":513,"2635647519":513,"2635647520":513,"2635647521":513,"2635647522":513,"2635649400":513,"2635649401":513,"2635649402":513,"2635649403":513,"2635649404":513,"2635649405":513,"2635649406":513,"2643931670":967,"2643933106":967,"2643933493":967,"2643962109":821,"2643962113":821,"2643962115":821,"2643962117":821,"2643962119":821,"2643964198":821,"2643964199":821,"2643964200":821,"2643964201":821,"2643964202":821,"2643968286":798,"2643968287":798,"2643968288":798,"2643968289":798,"2643970966":798,"2643970967":798,"2643970968":798,"2643970969":798,"2643970970":798,"2654022339":483,"2654022340":483,"2654022341":483,"2654022342":483,"2654024143":483,"2654024144":483,"2654024145":483,"2654024146":483,"2654088008":423,"2654088009":423,"2654088992":423,"2654104606":393,"2654104607":393,"2654107551":393,"2654107554":393,"2654117664":821,"2654119732":821,"2654150573":705,"2654150574":705,"2654150575":705,"2654150576":705,"2654150577":705,"2654150578":705,"2654150579":705,"2656598761":71,"2656598762":71,"2656598763":71,"2656598764":71,"2656599255":71,"2656599256":71,"2656599257":71,"2656599258":71,"2656776376":551,"2657546875":48,"2657550669":48,"2667999636":618,"2668207036":333,"2668207037":333,"2668207038":333,"2668207039":333,"2668207040":333,"2680235028":48,"2680239889":48,"2680270941":583.8,"2680302045":221,"2680302046":221,"2680303843":221,"2680303844":221,"2680318488":273,"2680318489":273,"2686541485":1117,"2686541486":1117,"2686541487":1117,"2686541488":1117,"2686541489":1117,"2686541490":1117,"2686541491":1117,"2686542894":1117,"2686542895":1117,"2686542896":1117,"2686542897":1117,"2686542898":1117,"2686542899":1117,"2686542900":1117,"2686543653":1117,"2686543654":1117,"2686543655":1117,"2686543656":1117,"2686543657":1117,"2686543658":1117,"2686543659":1117,"2686545635":1117,"2686545636":1117,"2686545638":1117,"2686545639":1117,"2686545640":1117,"2686545641":1117,"2686548147":1117,"2686548148":1117,"2686548149":1117,"2686548150":1117,"2686548151":1117,"2686548152":1117,"2686550703":1117,"2686550704":1117,"2686550705":1117,"2686550706":1117,"2686550707":1117,"2686550708":1117,"2686556126":1117,"2686556127":1117,"2686556128":1117,"2686556129":1117,"2686556130":1117,"2686556131":1117,"2686557733":1117,"2686557734":1117,"2686557735":1117,"2686557736":1117,"2686557737":1117,"2686557738":1117,"2686565219":2538,"2686565220":2538,"2686565221":2538,"2686565222":2538,"2686565941":2538,"2686565942":2538,"2686565943":2538,"2686565944":2538,"2686566211":2538,"2686566212":2538,"2686566213":2538,"2686566214":2538,"2686567366":2538,"2686567367":2538,"2686567368":2538,"2686567369":2538,"2688304257":2238,"2688309100":2238,"2688310355":2238,"2688321112":2013,"2688321709":2013,"2688339797":2013,"2688344158":2013,"2688370120":2088,"2688370121":2088,"2688370122":2088,"2688370123":2088,"2688371548":2088,"2688371549":2088,"2688371550":2088,"2688371551":2088,"2688373939":2088,"2688386466":2838,"2688386467":2838,"2688386468":2838,"2688386469":2838,"2688388705":2838,"2688388706":2838,"2688388707":2838,"2688388708":2838,"2688403346":2238,"2688403347":2238,"2688403348":2238,"2688403349":2238,"2688411357":2238,"2688414559":2238,"2688417140":2238,"2688417141":2238,"2688417142":2238,"2688417143":2238,"2688434552":1485,"2688434553":1485,"2688434554":1485,"2688434555":1485,"2688434556":1485,"2688434557":1485,"2688434558":1485,"2688444494":1485,"2688444495":1485,"2688444496":1485,"2688444497":1485,"2688447560":1485,"2688450232":1485,"2688450233":1485,"2688450234":1485,"2688450235":1485,"2688450236":1485,"2688450237":1485,"2688450238":1485,"2693855537":667,"2693855539":667,"2693855541":667,"2693855542":667,"2693855544":667,"2693855545":667,"2693855547":667,"2693858372":667,"2693858373":667,"2693858374":667,"2693858375":667,"2693858376":667,"2693858377":667,"2693858378":667,"2693867325":521,"2693870968":521,"2693874259":558,"2693876029":558,"2701717632":483,"2701717633":483,"2701717634":483,"2701717635":483,"2701717636":483,"2701717637":483,"2701718911":483,"2701718912":483,"2701718913":483,"2701718914":483,"2702731896":1346,"2741512791":1042,"2741513186":1117,"2741513187":1117,"2741513188":1117,"2741513189":1117,"2741513190":1117,"2741513191":1117,"2741514216":618,"2741519738":618,"2741528141":592,"2741530217":592,"2741532278":592,"2741534100":592,"2741553150":232,"2741553151":232,"2741553152":232,"2741553153":232,"2741564515":232,"2741564516":232,"2741564517":232,"2741566863":232,"2741778732":2163,"2741778733":2163,"2741778734":2163,"2741778735":2163,"2741778736":2163,"2741778737":2163,"2741778738":2163,"2741804114":2238,"2741804115":2238,"2741804116":2238,"2741804117":2238,"2741804118":2238,"2741804119":2238,"2741804120":2238,"2741807367":2238,"2741807368":2238,"2741807369":2238,"2741807370":2238,"2741807371":2238,"2741807372":2238,"2741807373":2238,"2741809182":2238,"2741809183":2238,"2741809184":2238,"2741809185":2238,"2741809186":2238,"2741809187":2238,"2741809188":2238,"2741821354":1777,"2741826037":1777,"2741828036":1777,"2741857903":110,"2741861715":135,"2741864375":150,"2741866093":110,"2741866680":120,"2741867595":135,"2741869256":150,"2741870737":110,"2741871774":120,"2741872466":135,"2741902863":558,"2741905710":558,"2741909400":558,"2741985869":498,"2741985870":498,"2741985871":498,"2741985872":498,"2741985873":498,"2741989994":498,"2741989995":498,"2741989996":498,"2741989997":498,"2741989998":498,"2741993486":498,"2741993487":498,"2741993488":498,"2741993489":498,"2741993490":498,"2741996986":498,"2741996987":498,"2741996988":498,"2741996989":498,"2741996990":498,"2741999897":498,"2742002823":585,"2742005763":585,"2742009417":585,"2742009418":585,"2742011955":585,"2742011956":585,"2742011957":585,"2742011958":585,"2742011959":585,"2742015716":585,"2742015717":585,"2742015718":585,"2742015719":585,"2742015720":585,"2784431762":318,"2784431763":318,"2784432292":318,"2784442205":183,"2784442206":183,"2784442207":183,"2784442208":183,"2784442209":183,"2786085432":1338,"2786085433":1338,"2786085434":1338,"2786085435":1338,"2786085436":1338,"2786100989":345,"2786100990":345,"2786100991":345,"2786104600":345,"2786104601":345,"2786104602":345,"2786108398":345,"2786108399":345,"2786108400":345,"2786116462":345,"2786116463":345,"2786116464":345,"2786124431":345,"2786124432":345,"2786124433":345,"2801445261":333,"2801445262":333,"2801445263":333,"2801445264":333,"2801445591":333,"2801445592":333,"2801445593":333,"2801445594":333,"2801445670":333,"2801445671":333,"2801445672":333,"2801445673":333,"2801445754":333,"2801445755":333,"2801445871":333,"2801445872":333,"2801445873":333,"2801445874":333,"2801447787":333,"2801447788":333,"2801447789":333,"2801447790":333,"2801448222":333,"2801448223":333,"2801448224":333,"2801448225":333,"2801450088":333,"2801450089":333,"2801450090":333,"2801450091":333,"2814404028":517,"2814404029":517,"2814404663":517,"2814419530":517,"2814419531":517,"2814420425":517,"2814420635":517,"2816782882":183,"2818806172":183,"2829567032":363,"2829567033":363,"2829567034":363,"2829567035":363,"2829567036":363,"2829567037":363,"2829567038":363,"2829567585":363,"2829567586":363,"2829567587":363,"2829567588":363,"2829567589":363,"2829567590":363,"2829567591":363,"2829567938":363,"2829567939":363,"2829567940":363,"2829567941":363,"2829567942":363,"2829567943":363,"2829574396":435,"2829574397":435,"2829575586":435,"2829575587":435,"2829577774":435,"2829577775":435,"2829577776":435,"2829577777":435,"2829577778":435,"2829577779":435,"2829577780":435,"2829580734":435,"2829580735":435,"2829580736":435,"2829580737":435,"2829580738":435,"2829580739":435,"2829580740":435,"2829593227":521,"2829593228":521,"2829593229":521,"2829593230":521,"2829594335":521,"2829594336":521,"2829594337":521,"2829594338":521,"2829596615":967,"2829603727":1035,"2829603728":1035,"2829603729":1035,"2829603730":1035,"2830275107":592,"2830275108":592,"2830275109":592,"2830275110":592,"2830275766":592,"2830280318":513,"2830280319":513,"2830280320":513,"2830280321":513,"2830292929":513,"2830292930":513,"2830292931":513,"2830292932":513,"2830293931":513,"2830293932":513,"2830293933":513,"2830293934":513,"2830295447":513,"2830295448":513,"2830295449":513,"2830295450":513,"2830311175":558,"2830311176":558,"2830311733":558,"2830311734":558,"2830312177":558,"2830312178":558,"2830684678":183,"2849131761":483,"2849131762":483,"2849131763":483,"2849131764":483,"2849131765":483,"2849131766":483,"2849131767":483,"2849133871":483,"2849133872":483,"2849133873":483,"2849133874":483,"2849133875":483,"2849133876":483,"2849133877":483,"2849134414":483,"2849134415":483,"2849134416":483,"2849134417":483,"2849134418":483,"2849134419":483,"2849134420":483,"2849136507":720,"2849136508":720,"2849136509":720,"2849136510":720,"2849136511":720,"2849136512":720,"2849136513":720,"2849137666":720,"2849137667":720,"2849137668":720,"2849137669":720,"2849137670":720,"2849137671":720,"2849137672":720,"2849139319":720,"2849139320":720,"2849139321":720,"2849139322":720,"2849139323":720,"2849139324":720,"2849139325":720,"2849145190":333,"2849145191":333,"2849147710":333,"2849147711":333,"2849147712":333,"2849147713":333,"2849147714":333,"2849147715":333,"2849147716":333,"2849161460":333,"2849161461":333,"2849161462":333,"2849161463":333,"2849161464":333,"2849161465":333,"2849161466":333,"2849169665":333,"2849169666":333,"2849169667":333,"2849169668":333,"2849169669":333,"2849169670":333,"2849169671":333,"2849191299":333,"2849191300":333,"2849191301":333,"2849191302":333,"2849191303":333,"2849191304":333,"2849191305":333,"2849208891":333,"2849208892":333,"2849212106":333,"2849212107":333,"2849220472":333,"2849220473":333,"2850402353":1312,"2853900565":446,"2853900566":446,"2853901460":446,"2853901461":446,"2853902587":446,"2853902588":446,"2853903204":446,"2853903205":446,"2853910364":416,"2859783366":667,"2859783367":667,"2859783368":667,"2859783369":667,"2859783370":667,"2859783371":667,"2859785571":667,"2859785572":667,"2859793090":667,"2859793091":667,"2859793092":667,"2859793093":667,"2859793094":667,"2859793095":667,"2859793096":667,"2859796656":667,"2859796657":667,"2859796658":667,"2859796659":667,"2859796660":667,"2859796661":667,"2859796662":667,"2864628566":663,"2864628567":663,"2864628568":663,"2864628569":663,"2864628570":663,"2864628571":663,"2864628572":663,"2864640179":663,"2864640180":663,"2864640181":663,"2864640182":663,"2864640183":663,"2864640184":663,"2864640185":663,"2864642803":663,"2864642804":663,"2864642805":663,"2864642806":663,"2864642807":663,"2864642808":663,"2864642809":663,"2864644935":663,"2864644936":663,"2864668067":630,"2864668068":630,"2864668069":630,"2864668070":630,"2864668209":630,"2864668210":630,"2864668211":630,"2864668212":630,"2864670286":630,"2864670287":630,"2864670288":630,"2864670289":630,"2864682419":588,"2864682420":588,"2864682421":588,"2864682422":588,"2864684969":588,"2864687397":588,"2864687398":588,"2864687399":588,"2864687400":588,"2864687401":588,"2864687402":588,"2864687403":588,"2864688258":588,"2864688259":588,"2864688260":588,"2864688261":588,"2864688262":588,"2864688263":588,"2864688264":588,"2864700717":521,"2864700718":521,"2864700719":521,"2864700720":521,"2864702416":521,"2864702417":521,"2864702418":521,"2864702419":521,"2864703341":521,"2864703342":521,"2864703343":521,"2864703344":521,"2864704019":521,"2864704020":521,"2864704021":521,"2864704022":521,"2864705636":671,"2864707197":671,"2864708709":671,"2864708988":671,"2864709112":671,"2864709679":671,"2864709851":671,"2864710749":671,"2881705962":1417,"2881705963":1417,"2881705964":1417,"2881705965":1417,"2881705966":1417,"2881705967":1417,"2881705968":1417,"2881711574":1417,"2881711575":1417,"2881711576":1417,"2881711577":1417,"2881711578":1417,"2881711579":1417,"2881711580":1417,"2881714377":1417,"2881714378":1417,"2881714379":1417,"2881717309":1417,"2881722347":1417,"2881722348":1417,"2881722349":1417,"2881722350":1417,"2881722351":1417,"2881722352":1417,"2881722353":1417,"2883669531":896,"2883669532":896,"2883669533":896,"2883669534":896,"2883669535":896,"2883669536":896,"2883669537":896,"2883669930":896,"2883669931":896,"2883669932":896,"2883669933":896,"2883669934":896,"2883669935":896,"2883669936":896,"2883670440":896,"2883670441":896,"2883670442":896,"2883672107":896,"2883685544":648,"2883686052":648,"2883690113":90,"2883690114":90,"2883690272":90,"2883690273":90,"2883690512":90,"2883690513":90,"2883690729":90,"2883690730":90,"2894119419":258,"2894119420":258,"2894125895":258,"2894125896":258,"2894134378":281,"2894134379":281,"2894134380":281,"2894139206":281,"2894140114":281,"2894140115":281,"2894140116":281,"2894143694":281,"2894143695":281,"2894143696":281,"2894143996":281,"2894143997":281,"2894143998":281,"2894148686":1485,"2894148687":1485,"2894148688":1485,"2894148689":1485,"2894148690":1485,"2894148691":1485,"2894148692":1485,"2894149189":1485,"2894149190":1485,"2894149191":1485,"2894149192":1485,"2894149193":1485,"2894149194":1485,"2894149195":1485,"2894149551":1485,"2894149552":1485,"2894149553":1485,"2894149554":1485,"2894149555":1485,"2894149556":1485,"2894149557":1485,"2896806032":720,"2896806033":720,"2896806034":720,"2896806035":720,"2896806036":720,"2896806037":720,"2896806038":720,"2896808440":720,"2896808441":720,"2896808442":720,"2896808443":720,"2896808444":720,"2896808445":720,"2896808446":720,"2896808734":720,"2896808735":720,"2896808736":720,"2896808737":720,"2896808738":720,"2896808739":720,"2896808740":720,"2896809484":720,"2896809485":720,"2896809486":720,"2896809487":720,"2896809488":720,"2896809489":720,"2896809490":720,"2899622363":502,"2899625249":502,"2899634062":1185,"2899634063":1185,"2899634064":1185,"2899634065":1185,"2899634066":1185,"2899634067":1185,"2899634068":1185,"2899639351":1185,"2899639352":1185,"2899639353":1185,"2899639354":1185,"2899639355":1185,"2899639356":1185,"2899639357":1185,"2899648380":671,"2899648381":671,"2899648382":671,"2899648383":671,"2899648384":671,"2899648385":671,"2899648386":671,"2899659812":1642,"2899659813":1642,"2899659814":1642,"2899659815":1642,"2899659816":1642,"2899659817":1642,"2899659818":1642,"2899662314":1642,"2899662315":1642,"2899662316":1642,"2899662317":1642,"2899662318":1642,"2899662319":1642,"2899662320":1642,"2899671258":521,"2899673365":521,"2899674362":521,"2899680562":483,"2899683009":483,"2899683863":483,"2902151580":86,"2902151581":86,"2902151582":86,"2902153298":86,"2902153299":86,"2902153300":86,"2902161928":270,"2902161929":270,"2902161930":270,"2902162303":270,"2902162304":270,"2902162305":270,"2902171896":195,"2902171897":195,"2902171898":195,"2902171899":195,"2902178694":195,"2902178697":195,"2902178699":195,"2902178709":195,"2902224722":195,"2902224723":195,"2902224724":195,"2902225237":195,"2902225238":195,"2902225239":195,"2911711287":423,"2911711288":423,"2911711762":423,"2912253928":1038,"2912255314":1038,"2912255315":1038,"2912255316":1038,"2912255317":1038,"2912255318":1038,"2912255319":1038,"2912255320":1038,"2912258190":1038,"2912258191":1038,"2912258192":1038,"2912258193":1038,"2912258194":1038,"2912258195":1038,"2912258196":1038,"2912261220":1038,"2912261221":1038,"2912261222":1038,"2912261223":1038,"2912261224":1038,"2912261225":1038,"2912261226":1038,"2913254822":420,"2913254823":420,"2913254824":420,"2913254825":420,"2913254826":420,"2913254827":420,"2913254828":420,"2913256950":420,"2913256951":420,"2913256952":420,"2913256953":420,"2913256954":420,"2913256955":420,"2913256956":420,"2913258931":420,"2913260322":420,"2913682017":420,"2913682018":420,"2913682019":420,"2913682020":420,"2913682021":420,"2913682022":420,"2913682023":420,"2930598680":296,"2930598681":296,"2930598682":296,"2930598683":296,"2930598684":296,"2930600332":296,"2930600333":296,"2930600334":296,"2930600335":296,"2930600336":296,"2930603155":296,"2930635389":393,"2930639522":393,"2930642388":393,"2930642389":393,"2930644773":393,"2930644774":393,"2930658547":1263,"2930658548":1263,"2930658549":1263,"2930658550":1263,"2930658551":1263,"2930658552":1263,"2930658553":1263,"2930662675":1263,"2930662676":1263,"2930662677":1263,"2930662678":1263,"2930662679":1263,"2930662680":1263,"2930662681":1263,"2930667070":1263,"2930667071":1263,"2941700216":247,"2941700217":247,"2941700218":247,"2941702996":247,"2941702997":247,"2941702998":247,"2941706111":247,"2941706112":247,"2941706113":247,"2941706551":247,"2941706552":247,"2941706553":247,"2949513538":326,"2949513854":326,"2949520932":326,"2949535986":120,"2949536459":120,"2949538903":120,"2949541708":120,"2949580244":221,"2949598110":221,"2949598956":221,"2949606889":221,"2949608932":120,"2949657314":120,"2949670287":363,"2949670453":363,"2949679436":363,"2949680648":363,"2949688890":296,"2949705683":296,"2949707005":296,"2949708649":296,"2949712954":333,"2949724151":333,"2949725767":333,"2949735976":146,"2949736111":146,"2949738150":146,"2949739584":146,"2949901018":345,"2949946031":345,"2949947085":345,"2949948602":345,"2949950345":296,"2949953509":296,"2949954725":296,"2952759165":513,"2952759327":513,"2952761110":513,"2952761911":513,"2952810174":742,"2952820651":742,"2952824053":742,"2952831097":742,"2952832465":742,"2952859157":168,"2952859602":168,"2952873995":168,"2952875320":168,"2952922441":1387,"2952922442":1387,"2952922443":1387,"2952922444":1387,"2952922445":1387,"2952922446":1387,"2952922447":1387,"2952940909":1387,"2952940910":1387,"2952940911":1387,"2952940912":1387,"2952940913":1387,"2952940914":1387,"2952940915":1387,"2952952426":195,"2952953183":195,"2952954608":195,"2952956061":195,"2952957126":195,"2952959556":195,"2952971108":168,"2952971109":168,"2952972936":168,"2952972938":168,"2952975228":168,"2952975229":168,"2952977665":168,"2952977666":168,"2953020159":183,"2953022747":183,"2953024222":183,"2953025175":183,"2954628251":742,"2954769368":521,"2954784280":221,"2954787707":221,"2954788797":221,"2954790404":221,"2954792283":221,"2954795689":221,"2954798539":221,"2954835412":146,"2954836447":146,"2954838830":146,"2954840268":146,"2955145054":296,"2955152035":371,"2955153957":371,"2955155643":371,"2955157002":371,"2955170579":168,"2955170748":168,"2955171545":168,"2955172325":168,"2955176983":60,"2955181406":60,"2955182372":60,"2956697484":573,"2956697485":573,"2956697486":573,"2956697487":573,"2956698971":573,"2956698972":573,"2956698973":573,"2956698974":573,"2956702051":573,"2956707601":71,"2956708243":71,"2956709415":71,"2956710378":71,"2964565818":371,"2964569717":371,"2964569718":371,"2964569719":371,"2964569720":371,"2964569721":371,"2964571375":371,"2964571376":371,"2964571377":371,"2964571378":371,"2964571379":371,"2964572858":371,"2964572859":371,"2964572860":371,"2964572861":371,"2964572862":371,"2980244309":183,"3025659077":483,"3025659078":483,"3025659079":483,"3025659080":483,"3025659081":483,"3025659082":483,"3025659083":483,"3025711207":483,"3025711208":483,"3025711209":483,"3025711210":483,"3025711211":483,"3025711212":483,"3025711213":483,"3025718032":483,"3025718033":483,"3025718034":483,"3025718035":483,"3025718036":483,"3025718037":483,"3025718038":483,"3025775671":221,"3025775672":221,"3025775673":221,"3025775675":221,"3025775676":221,"3025775677":221,"3025775678":221,"3025778634":221,"3025778635":221,"3025786937":221,"3025786938":221,"3025786939":221,"3025786940":221,"3025786941":221,"3025786942":221,"3025786943":221,"3025790669":221,"3025790670":221,"3025790671":221,"3025790672":221,"3025790673":221,"3025790674":221,"3025790675":221,"3025833106":731,"3025833107":731,"3025833108":731,"3025833109":731,"3025833110":731,"3025833111":731,"3025833112":731,"3025838306":731,"3025838307":731,"3025838308":731,"3025838309":731,"3025838310":731,"3025838311":731,"3025838312":731,"3026106631":521,"3026106632":521,"3026106633":521,"3026106634":521,"3026106635":521,"3026108538":521,"3026108539":521,"3026108540":521,"3026108541":521,"3026108542":521,"3026109991":521,"3026109992":521,"3026109993":521,"3026109994":521,"3026109995":521,"3026119175":521,"3026119176":521,"3026119177":521,"3026119178":521,"3026119179":521,"3026130098":483,"3026130099":483,"3026130100":483,"3026130101":483,"3026130102":483,"3026131856":483,"3026133124":483,"3026134442":483,"3026134443":483,"3026134444":483,"3026134445":483,"3026134446":483,"3026692950":258,"3026692951":258,"3026692952":258,"3026692953":258,"3026692954":258,"3026692955":258,"3026692956":258,"3026693194":258,"3026693195":258,"3026693196":258,"3026693197":258,"3026693198":258,"3026693199":258,"3026693200":258,"3026693606":258,"3026693607":258,"3026693608":258,"3026693609":258,"3026693610":258,"3026693611":258,"3026693612":258,"3026700386":198,"3026700387":198,"3026700838":198,"3026700839":198,"3026705627":468,"3026705628":468,"3026705629":468,"3026705630":468,"3026705631":468,"3026706903":468,"3026706904":468,"3026706905":468,"3026706906":468,"3026706907":468,"3026709970":468,"3026712082":468,"3026725092":513,"3026725093":513,"3026725094":513,"3026725095":513,"3026725097":513,"3026725098":513,"3026725099":513,"3026728655":513,"3026728656":513,"3026728657":513,"3026728658":513,"3026728659":513,"3026728660":513,"3026728661":513,"3026730720":513,"3026730721":513,"3026730722":513,"3026730723":513,"3026730724":513,"3026730725":513,"3026730726":513,"3027953269":877,"3027954920":877,"3027955570":877,"3027971495":513,"3027971496":513,"3027971497":513,"3027973735":513,"3027976080":513,"3027976081":513,"3027976082":513,"3027976083":513,"3027976084":513,"3027976085":513,"3027976086":513,"3027980019":513,"3027980021":513,"3027980022":513,"3027980023":513,"3027980024":513,"3027980025":513,"3027980026":513,"3040118312":521,"3040118313":521,"3040130687":296,"3040130688":296,"3040130689":296,"3040130690":296,"3040130691":296,"3040134025":296,"3040134026":296,"3040134027":296,"3040134028":296,"3040134029":296,"3040137811":296,"3040137812":296,"3040137813":296,"3040137814":296,"3040137815":296,"3040140679":296,"3040140680":296,"3040140681":296,"3040140682":296,"3040140683":296,"3040154355":243,"3040154356":243,"3040154357":243,"3040154358":243,"3040154359":243,"3040154360":243,"3040154361":243,"3040158482":243,"3040162908":588,"3040162909":588,"3040162910":588,"3040162911":588,"3040162912":588,"3040164565":588,"3040164566":588,"3040164567":588,"3040164568":588,"3040164569":588,"3043179723":570,"3043237517":371,"3043237518":371,"3043237519":371,"3045216949":333,"3045216950":333,"3045218343":333,"3045218344":333,"3045220992":333,"3045220993":333,"3045222858":333,"3045222859":333,"3045229100":333,"3045235360":333,"3049939198":333,"3049939199":333,"3049939200":333,"3049939201":333,"3049939202":333,"3049939203":333,"3049939204":333,"3049944339":333,"3049944340":333,"3049944341":333,"3049944342":333,"3049944343":333,"3049944344":333,"3049944345":333,"3049960782":333,"3049960783":333,"3049960784":333,"3049960785":333,"3049960786":333,"3049960787":333,"3049960788":333,"3049969001":333,"3049969005":333,"3049969007":333,"3049969009":333,"3049969011":333,"3049969013":333,"3049969015":333,"3049976311":333,"3049976312":333,"3049976313":333,"3049976314":333,"3049976315":333,"3049976316":333,"3049976317":333,"3050307050":333,"3050307051":333,"3050307052":333,"3050307053":333,"3050307054":333,"3050307055":333,"3050307056":333,"3050313038":333,"3050313039":333,"3050313040":333,"3050313041":333,"3050313043":333,"3050313044":333,"3050313045":333,"3050318107":333,"3050318109":333,"3050318110":333,"3050318111":333,"3050318112":333,"3050318113":333,"3050318114":333,"3050325070":333,"3050325071":333,"3050325072":333,"3050325073":333,"3050325074":375,"3050325075":375,"3050325076":375,"3050355765":371,"3050355766":371,"3050355767":371,"3050355768":371,"3050355769":371,"3050355770":371,"3050355771":371,"3050360587":371,"3050360588":371,"3050360589":371,"3050360590":371,"3050360591":371,"3050360592":371,"3050360593":371,"3050364551":371,"3050364553":371,"3050364554":371,"3050364555":371,"3050364556":371,"3050364557":371,"3050364558":371,"3057183966":483,"3057183967":483,"3057183968":483,"3057186827":483,"3057189186":483,"3057189187":483,"3057189188":483,"3057189189":483,"3057189190":483,"3057189191":483,"3057189192":483,"3069130356":333,"3069130357":333,"3069130358":333,"3069130359":333,"3069130360":333,"3069130361":333,"3069130362":333,"3069137365":333,"3069137366":333,"3069137367":333,"3069137368":333,"3069137369":333,"3069137370":333,"3069137371":333,"3069142306":333,"3069149260":333,"3069149261":333,"3069149263":333,"3069149264":333,"3069149265":333,"3069149266":333,"3069149267":333,"3069200067":296,"3069200068":296,"3069200069":296,"3069215804":296,"3069215805":296,"3069215807":296,"3069304555":446,"3069304556":446,"3069304557":446,"3069304558":446,"3069304559":446,"3069304560":446,"3069304561":446,"3069306160":446,"3069306161":446,"3069306162":446,"3069306163":446,"3069306164":446,"3069306165":446,"3069306166":446,"3069307871":446,"3069307872":446,"3069319377":483,"3069321049":483,"3069321050":483,"3069321051":483,"3069321052":483,"3069321053":483,"3069321054":483,"3069321055":483,"3069323085":483,"3069323086":483,"3069323087":483,"3069323088":483,"3069323089":483,"3069323090":483,"3069323091":483,"3069324418":483,"3069324419":483,"3069324420":483,"3069324421":483,"3069324422":483,"3069324423":483,"3069386132":1342,"3069389308":1342,"3135131736":1042,"3202615661":183,"3206691906":183};
-// 29.11.2026 (рішення Дмитра 28.11): MagBaby = РРЦ (g:price фіду MagBaby / 15.xml). Prom і Епіцентр — РРЦ, Kasta і Rozetka — РРЦ +20%.
-// Націнку +50% (РРЦ ×1,5 без ціни кабінету), правило «закупка ×2» і комісію до 400 грн для MagBaby прибрано. MB_CAB_ більше не використовується.
 function mbPrice_(art, sitePrice) {
   const a = String(art || '').trim();
   let rrp = p1ByArt_()[a];
   if (!(rrp > 0)) rrp = parseFloat(sitePrice);
-  return Math.round(rrp);
+  const cab = MB_CAB_[a];
+  if (cab > 0) return Math.max(Math.round(cab * 2), Math.round(rrp));
+  return Math.round(rrp * 1.5);
 }
-const MB_MP_UP_ = 20; // % до РРЦ на Kasta і Rozetka
-function mbMp_(p, pct) { return p > 0 && (pct === MP_MARKUP.kasta || pct === MP_MARKUP.rozetka) ? Math.round(p * (1 + MB_MP_UP_ / 100)) : p; }
-function mbCom_(p, pct) { return mbMp_(p, pct); } // сумісність зі старими викликами
-// 29.11.2026 (Дмитро: «щоб я не пішов у мінус», «не менше 50 грн», 29.11 01:44 — 100 грн, 01:50 — назад 50: де за РРЦ не виходить 100, піднімаємо лише до 50): ціна MagBaby на маркетплейсі не нижче (закупка + 50) ÷ (1 − комісія),
-// тобто після комісії (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15 %) лишається закупка з кабінету + щонайменше MB_MIN_PROFIT_ грн.
-const MB_MIN_PROFIT_ = 100; // 01.12.2026 Дмитро: «на MagBaby заробіток не менше 100 грн на всіх платформах»
-function mbFinal_(art, sitePrice, pct) {
-  const p = mbMp_(mbPrice_(art, sitePrice), pct);
-  const buy = MB_BUY_[String(art || '').trim()];
-  if (buy > 0 && pct < 100) { const floor = Math.ceil((buy + MB_MIN_PROFIT_ + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100)); if (p < floor) return floor; }
-  return p;
-}
-// 02.12.2026 (Дмитро «Давай»): Talvi на всіх маркетплейсах — заробіток не менше 100 грн після комісії (і на Rozetka — після 20 грн + 2% переказу).
-// Закупка Talvi = ціна сайту ÷ 2 (правило «дроп × 2»; дроп-цін Talvi у збирачі немає).
-const TV_MIN_PROFIT_ = 100;
+
+// 04.11.2026 рішення Дмитра: MagBaby дешевше 400 грн на маркетплейсі (закупка ×2) — плюс комісія майданчика
+function mbCom_(p, pct) { return p > 0 && p < 400 ? Math.round(p * (1 + pct / 100)) : p; }
 function mpPrice_(art, name, sitePrice, pct) {
-  const p = mpPriceBase_(art, name, sitePrice, pct);
-  const a = String(art || '').trim(), sp = parseFloat(sitePrice);
-  if (/^(TV|TALVI)-/.test(a) && sp > 0 && pct < 100) {
-    const floor = Math.ceil((sp / 2 + TV_MIN_PROFIT_ + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100));
-    if (!(p >= floor)) return floor;
-  }
-  return p;
-}
-function mpPriceBase_(art, name, sitePrice, pct) {
   if (tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
   if (DR_EST_[String(art || '').trim()] && parseFloat(sitePrice) > 0) return Math.round(parseFloat(sitePrice) * (1 + pct / 100)); // 16.11.2026 рішення Дмитра: нові позиції ДоРечі — сайт ×2, маркетплейси ×2 + комісія
   { const a_ = String(art || '').trim(), sp_ = parseFloat(sitePrice); if ((drIsArt_(a_) || /^(TV|TALVI)-/.test(a_)) && sp_ > 0 && sp_ < 400) return Math.round(sp_ * (1 + pct / 100)); } // 04.11.2026 рішення Дмитра: Talvi і ДоРечі дешевше 400 грн (MagBaby — mbCom_) — ціна сайту + комісія майданчика (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15)
@@ -3067,7 +2810,7 @@ function mpPriceBase_(art, name, sitePrice, pct) {
   if (drIsArt_(art)) return Math.round(parseFloat(sitePrice)); // 01.11.2026 рішення Дмитра: ДоРечі на всіх сайтах = дроп-ціна ×2 (ціна сайту), без надбавки на комісію
   if (/^(TV|TALVI)-/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // 04.11.2026: і Talvi-дроп — ціна сайту (дроп ×2), як на інших маркетплейсах // Talvi 18.10.2026: ціна сайту (як у взуття)
 if (/^4820000\d{6}$/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // Timi Tex 22.10.2026: ціна сайту на всіх маркетплейсах (рішення Дмитра)
-  { const a0 = String(art || '').trim(); if (p1ByArt_()[a0] > 0) return mbFinal_(a0, sitePrice, pct); } // 29.11.2026: MagBaby = РРЦ (Prom, Епіцентр) / РРЦ +20% (Kasta, Rozetka)
+  { const a0 = String(art || '').trim(); if (p1ByArt_()[a0] > 0 || MB_CAB_[a0] > 0) return mbCom_(mbPrice_(a0, sitePrice), pct); } // 02.11.2026: MagBaby = закупка ×2 (і для Епіцентру)
   let p1 = p1ByArt_()[String(art || '').trim()];
   if (!(p1 > 0)) p1 = promBase_(name, sitePrice);
   return p1 > 0 ? Math.round(p1 * (1 + pct / 100)) : null;
@@ -3082,7 +2825,7 @@ function mpPrices_(xml, pct, stats) {
     if (!sp) return all;
     const fromFeed = p1ByArt_()[art] > 0;
     let np = mpPrice_(art, nm, sp, pct);
-    if (/<vendor>(?:<!\[CDATA\[)?\s*MagBaby/.test(body)) np = mbFinal_(art, sp, pct); // 29.11.2026: MagBaby = РРЦ / РРЦ +20%, не нижче беззбиткової
+    if (/<vendor>(?:<!\[CDATA\[)?\s*MagBaby/.test(body)) np = mbCom_(mbPrice_(art, sp), pct); // 02.11.2026: MagBaby = закупка × 2
     // 31.10.2026: MagBaby, якого немає у фіді MagBaby (немає ціни 1), — дешевше 500 грн іде з повною комісією від ціни сайту (раніше йшов по ціні сайту без комісії)
     if (!np && /<vendor>\s*MagBaby\s*<\/vendor>/.test(body) && parseFloat(sp) < TOY_CHEAP_LT) np = Math.round(parseFloat(sp) * (1 + pct / 100));
     if (stats) { stats.total++; if (fromFeed) stats.feed++; else if (np) stats.table++; else stats.none.push(art + ' ' + nm.slice(0, 40)); }
@@ -3206,7 +2949,7 @@ function hsSetupTrigger() {
 // прибираємо, щоб не було дублів. Ця версія drAdd_ замінює попередню (у скрипті діє останнє оголошення функції).
 function drAdd_(xml) {
   xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) { return /<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o) ? '' : o; });
-  try { const dr = drOffers_().offers.map(drOwnPrice_).map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
+  try { const dr = drOffers_().offers.map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
   catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); return xml; }
 }
 // ===== /ДОРЕЧІ → САЙТ =====
@@ -3331,6 +3074,12 @@ function translateRu() {
     if (d && (prIsUa_(d.replace(/<[^>]+>/g, '')) || d === prTag_(body, 'description'))) { const h = prHash_(d); if (!cache.d[h]) descs[h] = d; }
     return '';
   });
+  // 02.12.2026: точний список неперекладеного з фіду Prom (_data/ru-todo.json пише генератор на GitHub)
+  try {
+    const pp = PropertiesService.getScriptProperties();
+    const rt = UrlFetchApp.fetch('https://api.github.com/repos/' + pp.getProperty('GH_REPO') + '/contents/_data/ru-todo.json' + '?ref=' + GH_BRANCH, { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + pp.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } });
+    if (rt.getResponseCode() === 200) { const td = JSON.parse(rt.getContentText('UTF-8')); Object.keys(td.n || {}).forEach(function (k) { if (!cache.n[k]) names[k] = 1; }); Object.keys(td.d || {}).forEach(function (h) { if (!cache.d[h]) descs[h] = td.d[h]; }); }
+  } catch (e) { Logger.log('ru-todo: ' + e.message); }
   let nAdd = 0, dAdd = 0, err = '';
   const nl = Object.keys(names);
   try {
@@ -3341,7 +3090,7 @@ function translateRu() {
       else chunk.forEach(function (k) { const t = LanguageApp.translate(k, 'uk', 'ru'); if (t) { cache.n[k] = t.trim(); nAdd++; } });
     }
     const dl = Object.keys(descs);
-    for (let i = 0; i < dl.length && Date.now() - t0 < 270000; i++) {
+    for (let i = 0; i < dl.length && Date.now() - t0 < 230000; i++) {
       const t = LanguageApp.translate(descs[dl[i]], 'uk', 'ru', { contentType: 'html' });
       if (t) { cache.d[dl[i]] = t; dAdd++; }
     }
@@ -3723,7 +3472,6 @@ function ownEpiVals_(a, ctx, opts) {
 // (оновлюється кожні 2 год), не чекаючи нічного файлу експорту Horoshop. Тільки TALVI-; решта фіду не змінюється.
 const TV_DROP_SHEET_ID = '1ZAh8By5KHTX_YDADrLq9kYtFds8yiW_1GLaPp1TAT3I';
 var TV_DROP_IDS_ = {};
-var TV_KEEP_OOS_ = false; // 26.11.2026: true лише під час збирання Prom (див. tvDropAvail_ / tvPromDropFilter_)
 function tvDropMap_() {
   if (tvDropMap_.m !== undefined) return tvDropMap_.m;
   tvDropMap_.m = null;
@@ -3736,19 +3484,6 @@ function tvDropMap_() {
   } catch (e) { Logger.log('Talvi-дроп: таблиця залишків недоступна: ' + e.message); }
   return tvDropMap_.m;
 }
-// 30.11.2026: виставити наявність і кількість в офері (атрибути — лише у відкривальному тегу).
-function setAvail_(o, on, q) {
-  const i = o.indexOf('>'); let head = o.slice(0, i); const rest = o.slice(i);
-  head = /\savailable="/.test(head) ? head.replace(/\savailable="[^"]*"/, ' available="' + (on ? 'true' : 'false') + '"') : head + ' available="' + (on ? 'true' : 'false') + '"';
-  head = on ? head.replace(/\sin_stock="[^"]*"/, ' in_stock="true"') : head.replace(/\sin_stock="[^"]*"/, '');
-  return head + rest.replace(/<(quantity_in_stock|stock_quantity)>[^<]*<\/\1>/g, function (a, t) { return '<' + t + '>' + (on ? Math.max(1, Math.floor(q) || 1) : 0) + '</' + t + '>'; });
-}
-// 30.11.2026: залишок іграшки Kiddisvit з API (_data/kd-prices.json, поле q). null — даних немає (тоді правила як раніше).
-function kdQty_(art) {
-  kdPrices_();
-  if (!KD_Q_ || Object.keys(KD_Q_).length < 1500) return null;
-  return Object.prototype.hasOwnProperty.call(KD_Q_, art) ? Math.max(0, Number(KD_Q_[art]) || 0) : 0;
-}
 function tvDropAvail_(xml) {
   // 04.11.2026: Google віддає максимум 50 МБ — експорт Horoshop (61 МБ) обрізається посередині офера. Відкидаємо обрізаний хвіст і закриваємо XML.
   if (!TV_SRC_CHUNKED_ && xml.indexOf('</offers>') < 0) { const p = xml.lastIndexOf('</offer>'); if (p > 0) { xml = xml.slice(0, p + 8) + '\n</offers>\n</shop>\n</yml_catalog>\n'; Logger.log('Експорт Horoshop обрізано Google (>50 МБ) — хвіст відкинуто, XML закрито'); } }
@@ -3757,7 +3492,7 @@ function tvDropAvail_(xml) {
   // 04.11.2026: Talvi-дроп не в наявності прибираємо одразу (економія пам'яті на всіх етапах);
   // TV_DROP_MAX_ (якщо задано) — максимум позицій Talvi-дропу, зайве знімаємо цілими моделями (group_id).
   if (!TV_DROP_STATE_) TV_DROP_STATE_ = { g: {}, kept: 0 };
-  const keptGroups = TV_DROP_STATE_.g; let kept = TV_DROP_STATE_.kept, cut = 0, capped = 0, sdOos = 0, sdOn = 0, kdOn = 0, kdOff = 0;
+  const keptGroups = TV_DROP_STATE_.g; let kept = TV_DROP_STATE_.kept, cut = 0, capped = 0, sdOos = 0;
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
     const k = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(TALVI-[^<\]\s]+)/) || [])[1];
     if (!k) {
@@ -3765,10 +3500,6 @@ function tvDropAvail_(xml) {
       const vc_ = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
       const sd_ = vc_ ? sdStock_() : null;
       if (sd_ && Object.prototype.hasOwnProperty.call(sd_, vc_) && sd_[vc_] <= 0 && !/available="false"/.test(o)) { sdOos++; return o.replace(/available="[^"]*"/, 'available="false"'); }
-      // 30.11.2026 (Дмитро): повернення в наявність на маркетплейсах — одразу за даними постачальника/CRM, не чекаючи вивантаження сайту
-      if (sd_ && Object.prototype.hasOwnProperty.call(sd_, vc_) && sd_[vc_] > 0 && !/available="true"/.test(o.slice(0, o.indexOf('>')))) { sdOn++; return setAvail_(o, true, sd_[vc_]); }
-      const c_ = (o.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
-      if (vc_ && TOY_CATS.indexOf(c_) >= 0) { const kq = kdQty_(((o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1] || vc_).trim()); if (kq !== null) { const on_ = kq > 0, was_ = /available="true"/.test(o.slice(0, o.indexOf('>'))); if (on_ !== was_) { if (on_) kdOn++; else kdOff++; } return setAvail_(o, on_, kq); } }
       return o;
     }
     TV_DROP_IDS_[(o.match(/<offer\b[^>]*\bid="([^"]+)"/) || [])[1]] = 1;
@@ -3776,7 +3507,7 @@ function tvDropAvail_(xml) {
     const q = Math.max(map[k] || 0, own_);
     if (own_) o = o.replace(/\s*\((?:під замовлення|под заказ)\)/g, '');
     const price = Number((o.match(/<price>([\d.]+)<\/price>/) || [])[1] || 0);
-    if (!(q > 0 && price > 0)) { cut++; if (TV_KEEP_OOS_ && price > 0) return o.replace(/available="[^"]*"/, 'available="false"'); return ''; } // 26.11.2026: для Prom не прибираємо — далі tvPromDropFilter_ лишає групи, де є хоч один у наявності
+    if (!(q > 0 && price > 0)) { cut++; return ''; }
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || k;
     if (TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_) { capped++; return ''; }
     if (TV_DROP_MAX_ && keptGroups[g] === -1) { capped++; return ''; }
@@ -3786,8 +3517,7 @@ function tvDropAvail_(xml) {
     return o.replace(/available="[^"]*"/, 'available="true"'); // 05.11.2026: у Horoshop для дропу буває available="" (порожньо) — раніше такі позиції лишались «не в наявності»
   });
   TV_DROP_STATE_.kept = kept;
-  if (sdOos || sdOn) Logger.log('CRM: власний склад — немає в наявності ' + sdOos + ', повернуто в наявність ' + sdOn);
-  if (kdOn || kdOff) Logger.log('Kiddisvit (API): увімкнено ' + kdOn + ', знято ' + kdOff + ' відносно сайту');
+  if (sdOos) Logger.log('SalesDrive: власний склад із залишком 0 → немає в наявності: ' + sdOos);
   Logger.log('Talvi-дроп: лишено ' + kept + ', не в наявності прибрано ' + cut + (capped ? ', понад ліміт ' + TV_DROP_MAX_ + ' знято ' + capped : ''));
   return out;
 }
@@ -3836,22 +3566,9 @@ function tvDropAvailTest() {
 // 03.11.2026 (рішення Дмитра): на Prom Talvi-дроп (TALVI-) іде тільки «в наявності» — ліміт тарифу 10 000 позицій.
 function tvPromDropFilter_(xml) {
   let cut = 0;
-  // 26.11.2026: якщо в групі (group_id) є хоч один різновид у наявності — лишаємо ВСІ різновиди групи (решта йде «немає в наявності»).
-  // Інакше головний товар групи на Prom (перший у файлі) зникав із файлу, і Prom відкидав усю групу:
-  // «Основний товар групи різновидів … не відповідає основному товару групи із файлу» (~400 позицій Talvi, 52 моделі).
-  const liveGroups = {};
-  (xml.match(/<offer\b[^>]*>[\s\S]*?<\/offer>/g) || []).forEach(function (o) {
-    if (!/<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/.test(o) || !/available="true"/.test(o)) return;
-    const g = (o.match(/group_id="([^"]+)"/) || [])[1]; if (g) liveGroups[g] = 1;
-  });
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
     if (!/<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/.test(o)) return o;
     if (/available="true"/.test(o)) return o;
-    const gOwn = (o.match(/group_id="([^"]+)"/) || [])[1];
-    if (gOwn && liveGroups[gOwn]) return o;
-    // 25.11.2026: власний склад Talvi (є в залишках CRM) не прибираємо — нехай Prom отримає «немає в наявності»
-    const vcOwn = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], sdOwn = sdStock_();
-    if (vcOwn && sdOwn && Object.prototype.hasOwnProperty.call(sdOwn, vcOwn)) return o;
     cut++; return '';
   });
   Logger.log('Prom: прибрано Talvi-дроп не в наявності: ' + cut);
@@ -4024,7 +3741,6 @@ function srcRes_() { return { getResponseCode: function () { return 200; }, getC
 // Захист: якщо фід MagBaby взято з кешу (без наявності) або правило зняло б > MB_AV_MAX_OFF_ товарів MagBaby — нічого не змінюємо.
 const MB_AV_MAX_OFF_ = 0.5;
 function mbAvail_(xml) {
-  if (typeof MB_STOCK_ !== 'undefined') return mbQtyAvail_(xml); // 29.11.2026: GitHub Actions — кількість з кабінету
   try { p1ByArt_(); } catch (e) { Logger.log('MagBaby наявність: фід недоступний — пропуск'); return xml; }
   const av = MB_AV_;
   if (!av || Object.keys(av).length < MB_MIN_ITEMS) { Logger.log('MagBaby наявність: немає свіжого фіду — пропуск'); return xml; }
@@ -4053,32 +3769,6 @@ function mbAvail_(xml) {
     return '<offer' + attrs.replace(/available="true"/, 'available="false"').replace(/\sin_stock="[^"]*"/, '') + '>' + body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>0</quantity_in_stock>') + '</offer>';
   });
 }
-// 29.11.2026 (рішення Дмитра 28.11): наявність MagBaby на маркетплейсах — за кількістю з кабінету box.magbaby.ua.
-// Кількість > 0 → в наявності (quantity_in_stock = кількість), 0 або товару немає в кабінеті → немає в наявності.
-// Вмикаємо лише картки з фото (правило 18.10.2026). Запобіжники (мало товарів / > 600 зняттів) — у builder/mb-cabinet.js.
-function mbQtyAvail_(xml) {
-  p1ByArt_();
-  const q = MB_QTY_ || {};
-  let on = 0, off = 0, chOn = 0, chOff = 0;
-  const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
-    const vend = (body.match(/<vendor>(?:<!\[CDATA\[)?\s*([^<\]]*)/) || [])[1];
-    if (vend != null && vend.trim() !== '' && !/^magbaby$/i.test(vend.trim())) return all;
-    const art = (body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
-    if (!art || !/^\d{5,12}$/.test(art)) return all;
-    const was = /available="true"/.test(attrs);
-    let n = Number(q[art]) || 0;
-    if (n > 0 && !/<picture>/.test(body)) n = 0;
-    const now = n > 0;
-    if (now) on++; else off++;
-    if (now && !was) chOn++; if (!now && was) chOff++;
-    const a2 = attrs.replace(/\savailable="[^"]*"/, '').replace(/\sin_stock="[^"]*"/, '') + ' available="' + (now ? 'true' : 'false') + '"';
-    const b2 = /<quantity_in_stock>/.test(body) ? body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + n + '</quantity_in_stock>') : body + '<quantity_in_stock>' + n + '</quantity_in_stock>\n';
-    return '<offer' + a2 + '>' + b2 + '</offer>';
-  });
-  Logger.log('MagBaby наявність (кабінет): в наявності ' + on + ', немає ' + off + '; увімкнено ' + chOn + ', знято ' + chOff + ' відносно сайту');
-  return out;
-}
-
 function srcTest() { const x = srcXml_(); Logger.log('офферів ' + (x.match(/<offer\b/g) || []).length + ', Talvi ' + (x.match(/<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/g) || []).length + ', кінець OK ' + /<\/yml_catalog>\s*$/.test(x)); }
 
 // 04.11.2026: службове — вивантажити код цього проєкту в приватну таблицю Talvi (аркуш SRC_dump) для перенесення на GitHub Actions.
@@ -4177,191 +3867,4 @@ function mbPresenceInstall() {
 function drPresenceInstall() {
   ScriptApp.getProjectTriggers().filter(function (t) { return t.getHandlerFunction() === 'drPresenceSync'; }).forEach(function (t) { ScriptApp.deleteTrigger(t); });
   ScriptApp.newTrigger('drPresenceSync').timeBased().everyHours(1).create();
-}
-
-// ================== 24.11.2026: ІГРАШКИ KIDDISVIT (розділ сайту 1170–1181) → Епіцентр ==================
-// Раніше для 1170–1181 не було правил у EPI_RULES, і фід пропускав усі іграшки. Ціна — як і була: дроп Kiddisvit × 2 + 15% (kdMpPrice_).
-// Дані для обов'язкових полів: _data/kd-chars.json (характеристики з карток kiddisvit.ua: країна, матеріал, вік, стать, габарити),
-// назва й опис товару. Бренд — код з довідника Епіцентру (_data/epi-brands.json). Країна — лише з картки Kiddisvit (без вгадування).
-// Якщо обов'язкове поле нічим підтвердити — товар пропускається, причина йде у звіт (як і для одягу).
-// Колір виробника: у Kiddisvit його майже ніде немає → беремо з картки/назви, інакше «різнокольоровий» (рішення 24.11.2026).
-// [категорія сайту, регулярка за назвою (нижній регістр), набір Епіцентру, назва набору, пакування]
-const EPI_TOY_RULES = [
-  ['1171', /./, '768', 'Іграшки для малюків', 'mid'],
-  ['1172', /одяг|взуття|сумк|візоч|візок|столик|ванночк|пляшечк|посуд|аксесуар|меблі|ліжечк|велосипед/, '783', 'Аксесуари для ляльок і пупсів', 'mid'],
-  ['1172', /пупс/, '781', 'Пупси', 'mid'],
-  ['1172', /./, '773', 'Ляльки', 'mid'],
-  ['1173', /./, '779', 'Дитячі ігрові фігурки', 'mid'],
-  ['1174', /р\/к|радіокер|на пульт|gesture|ks drive|off-road|bigfoot|spray|speed|metal/, '784', 'Радіокеровані іграшки', 'big'],
-  ['1174', /автомодел|модель|\b1:\d+/, '782', 'Масштабні моделі', 'mid'],
-  ['1174', /./, '778', 'Іграшкові машинки та техніка', 'mid'],
-  ['1175', /./, '775', "М'які іграшки", 'mid'],
-  ['1176', /./, '771', 'Інтерактивні іграшки', 'mid'],
-  ['1177', /./, '772', 'Конструктори', 'mid'],
-  ['1178', /пластилін|незасихаюч|маса для ліплення|тісто для/, '4904', 'Пластилін', 'mid'],
-  ['1178', /ігровий набір/, '777', 'Дитячі ігрові набори', 'mid'],
-  ['1179', /головоломк|rubik|кубик/, '6469', 'Головоломки', 'small'],
-  ['1179', /гра/, '770', 'Настільні ігри', 'mid'],
-  ['1181', /скарбничк|копилк/, '777', 'Дитячі ігрові набори', 'mid'],
-  ['1181', /фігурк|колекційна іграшка/, '779', 'Дитячі ігрові фігурки', 'mid'],
-  ['1181', /ігровий набір/, '777', 'Дитячі ігрові набори', 'mid'],
-  ['1180', /ігровий набір/, '777', 'Дитячі ігрові набори', 'mid']
-];
-const EPI_TOY_COUNTRY = { 'кнр': 'китай', 'китай': 'китай', "в'єтнам": "в'єтнам", 'вʼєтнам': "в'єтнам", 'японія': 'японія', 'італія': 'італія', 'швеція': 'швеція', 'індонезія': 'індонезія', 'таїланд': 'таїланд', 'тайвань': 'тайвань', 'бангладеш': 'бангладеш', 'україна': 'україна', 'німеччина': 'німеччина', 'польща': 'польща', 'індія': 'індія', 'малайзія': 'малайзія', 'туреччина': 'туреччина', 'іспанія': 'іспанія', 'франція': 'франція', 'чехія': 'чехія', 'данія': 'данія' };
-// Матеріал з картки Kiddisvit → значення довідника (беремо лише ті, що є в довіднику набору)
-const EPI_TOY_MAT = [[/вініл/, ['вініл']], [/полівінілхлорид|пвх|pvc/, ['пвх', 'pvc']], [/abs/, ['abs-пластик']], [/полімер/, ['полімерні матеріали', 'полімер']], [/пластик/, ['пластик']], [/метал|сплав цинку|zinc/, ['метал']], [/поліестер/, ['поліестер']], [/плюш/, ['плюш']], [/текстил|тканин/, ['текстиль', 'тканина']], [/дерев/, ['дерево']], [/картон/, ['картон']], [/папір/, ['папір']], [/силікон/, ['силікон']], [/гум(а|ов)/, ['гума']], [/бавовн/, ['бавовна']], [/комбінов/, ['комбінований']]];
-const EPI_TOY_COLOR = [[/різнокол|мульти|мульті|асорт/, 'різнокольоровий'], [/біл|белый/, 'білий'], [/чорн|черн/, 'чорний'], [/сір|сер(ый|ебр)/, 'сірий'], [/червон|красн/, 'червоний'], [/рожев|розов/, 'рожевий'], [/жовт|желт/, 'жовтий'], [/помаранч|оранж/, 'помаранчевий'], [/зелен/, 'зелений'], [/блакит|голуб/, 'блакитний'], [/син/, 'синій'], [/фіолет|фиолет|бузк/, 'фіолетовий'], [/корич/, 'коричневий'], [/беж/, 'бежевий'], [/срібл|серебр/, 'срібний']];
-
-let KD_CH_ = null, EPI_BR_ = null, EPI_CO_ = null;
-function epiToyGh_(file) { // файли цього ж репозиторію (у run.js читаються з диска)
-  try {
-    const p = PropertiesService.getScriptProperties();
-    const r = UrlFetchApp.fetch('https://api.github.com/repos/' + p.getProperty('GH_REPO') + '/contents/' + file + '?ref=' + GH_BRANCH,
-      { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + p.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } });
-    if (r.getResponseCode() === 200) return JSON.parse(r.getContentText());
-    Logger.log('epiToy: ' + file + ' HTTP ' + r.getResponseCode());
-  } catch (e) { Logger.log('epiToy: ' + file + ' ' + e.message); }
-  return null;
-}
-function kdChars_() { if (!KD_CH_) KD_CH_ = ((epiToyGh_('_data/kd-chars.json') || {}).m) || {}; return KD_CH_; }
-function epiBrands_() { if (!EPI_BR_) EPI_BR_ = ((epiToyGh_('_data/epi-brands.json') || {}).m) || {}; return EPI_BR_; }
-function epiCountries_() { if (!EPI_CO_) EPI_CO_ = epiToyGh_('_data/epi-countries.json') || {}; return EPI_CO_; }
-// Бренди Kiddisvit, яких немає в довіднику Епіцентру під цією назвою (24.11.2026): назва в довіднику
-const EPI_TOY_BRAND_ALIAS = { 'qt bunnies': 'qt pets', 'qt puppies': 'qt pets', 'furreal': 'just play' }; // FurReal випускає Just Play
-function epiToyBrand_(v, nameUa) {
-  const b = epiBrands_(), s = String(v || '').replace(/&amp;/g, '&').toLowerCase().trim();
-  if (s === 'pets & robo alive') return b[/pets alive/i.test(nameUa || '') ? 'pets alive' : 'robo alive'] || null;
-  const cands = [s, s.replace(/[!.]+$/, ''), s.replace(/\s+/g, ' '), s.replace(/'/g, '’'), s.replace(/’/g, "'"), EPI_TOY_BRAND_ALIAS[s] || ''];
-  for (let i = 0; i < cands.length; i++) if (b[cands[i]]) return b[cands[i]];
-  return null;
-}
-function epiToyNum_(s) { const m = String(s || '').replace(',', '.').match(/\d+(\.\d+)?/); return m ? Number(m[0]) : 0; }
-// Висота іграшки, см: габарити іграшки з картки Kiddisvit (останнє число Ш×Д×В), або «(20 см)» у назві, або «розмір фігурки/іграшки … N см» в описі
-function epiToyHeight_(kd, nameUa, descText) {
-  const g = String((kd && kd['Габарити іграшки, см (Ш х Д х В)']) || '');
-  const gm = g.replace(/,/g, '.').match(/[\d.]+/g); if (gm && gm.length >= 3 && Number(gm[2]) > 0) return Math.round(Number(gm[2]) * 10) / 10;
-  const n = nameUa.match(/\((?:[^)]*?,\s*)?(\d+(?:[.,]\d+)?)\s*(?:см|cm)\)/i); if (n) return epiToyNum_(n[1]);
-  const d = String(descText || '').replace(/<[^>]+>/g, ' ').match(/(?:розмір|висота|зріст)[^.;]{0,40}?(\d+(?:[.,]\d+)?)\s*(?:см|cm)/i);
-  return d ? epiToyNum_(d[1]) : 0;
-}
-// Вік: «3 років - 16 років» (картка) або «від N років / місяців» (опис) → значення «від N років»
-function epiToyAge_(kd, descText, opts) {
-  let n = null, mon = false;
-  const k = String((kd && kd['Вік']) || '');
-  let m = k.match(/(\d+)\s*(міс|рок|рік|років)/i);
-  if (!m) m = String(descText || '').replace(/<[^>]+>/g, ' ').match(/від\s+(\d+(?:[,.]5)?)\s*(міс|рок|рік|років)/i);
-  if (!m) return [];
-  n = m[1].replace('.', ','); mon = /міс/i.test(m[2]);
-  const want = mon ? (n === '0' ? ['від народження'] : ['від ' + n + ' місяців', 'від ' + n + ' місяця', 'від ' + n + ' міс.']) : (n === '1' ? ['від 1 року'] : n === '1,5' ? ['від 1,5 року'] : ['від ' + n + ' років', 'від ' + n + ' року']);
-  if (!mon && Number(n) >= 1) want.push('від ' + (Number(n) * 12) + ' місяців');
-  const got = want.filter(function (w) { return opts[w]; }).slice(0, 1);
-  if (got.length) return got;
-  // немає точного значення — найближче менше «від N років» з довідника (ніколи не завищуємо вік)
-  const yrs = Number(mon ? Number(n) / 12 : Number(n.replace(',', '.')));
-  let best = null, bestV = -1;
-  Object.keys(opts).forEach(function (o) { const mm = o.match(/^від\s+(\d+(?:,5)?)\s*(рок|рік|рок|років|місяц)/); if (!mm) return; const v = /місяц/.test(mm[2]) ? Number(mm[1]) / 12 : Number(mm[1].replace(',', '.')); if (v <= yrs && v > bestV) { bestV = v; best = o; } if (o === 'від народження' && bestV < 0) { best = o; bestV = 0; } });
-  return best ? [best] : [];
-}
-function epiToySex_(kd, t) {
-  const s = String((kd && kd['Стать']) || '').toLowerCase();
-  if (/дівч/.test(s)) return 'g'; if (/хлопч/.test(s)) return 'b'; if (/обидв/.test(s)) return 'u';
-  return /для дівчат/.test(t) && !/хлопч/.test(t) ? 'g' : /для хлопч/.test(t) && !/дівч/.test(t) ? 'b' : 'u';
-}
-function epiToyColor_(kd, nl) {
-  const src = String((kd && kd['Колір']) || '').toLowerCase() + ' ' + ((nl.match(/\(([^)]*)\)/g) || []).join(' '));
-  const out = []; EPI_TOY_COLOR.forEach(function (r) { if (r[0].test(src) && out.indexOf(r[1]) < 0) out.push(r[1]); });
-  return out.length > 1 ? ['різнокольоровий'] : out.length ? out : ['різнокольоровий'];
-}
-function epiToyPick_(opts, list) { return list.filter(function (v) { return opts[v]; }); }
-// Значення за ключовими словами назви: [[регулярка, значення довідника], ...] — перше, що є в довіднику
-function epiToyKw_(t, opts, table) { for (let i = 0; i < table.length; i++) if (table[i][0].test(t) && opts[table[i][1]]) return [table[i][1]]; return []; }
-const EPI_TOY_KW = {
-  '11848': [[/сортер/, 'сортери'], [/пірамід/, 'пірамідки'], [/брязкальц/, 'брязкальця'], [/каталк/, 'каталки'], [/стрибун/, 'стрибуни'], [/кубик/, 'кубики'], [/музичн|піаніно/, 'музичні іграшки'], [/інтерактивн/, 'інтерактивні'], [/машинк|баттатомоб/, 'транспорт'], [/картк/, 'навчальні картки'], [/лабіринт/, 'лабіринти'], [/для купання|для ванн/, 'для купання'], [/бізікуб/, 'бізікуб'], [/пазл/, 'пазли'], [/неваляйк/, 'неваляйки'], [/./, 'розвиваючі']],
-  '11927': [[/аніме|anime/, 'аніме'], [/трансформер|screechers/, 'трансформери'], [/dinoster|динозавр|jurassic|dino\b/, 'динозаври'], [/godzilla|kong|монстр/, 'монстри'], [/ігровий набір|набір фігурок|набір ігрових|набір іграшк/, 'набори'], [/funko|tmnt|черепашк|peppa|пеппа|miraculous|леді баг|stitch|стіч|marvel|disney|гаррі поттер|harry potter|star wars|зоряні війни|бетмен|batman|людина-павук|spider|супергеро|minions|міньйон|sonic|соник|shrek|шрек/, 'герої мультфільмів і кіно'], [/fortnite|minecraft|roblox|pokemon|покемон|mario|маріо|game/, 'герої ігор']],
-  '4342': [[/колекційн|pop top|funko|mighty jaxx|monogram|hi toy/, 'колекційні'], [/./, 'ігрові']],
-  '11867': [[/набір/, 'лялькові набори'], [/./, 'ляльки']],
-  '4075': [[/набір|з аксесуар/, 'пупс з аксесуарами'], [/інтерактивн/, 'лялька інтерактивна'], [/./, 'пупс']],
-  '11454': [[/вантажівк|фур/, 'вантажівки'], [/мотоцикл/, 'мотоцикли'], [/автобус/, 'автобуси'], [/пожежн/, 'пожежні машини'], [/поліц/, 'поліцейські машини'], [/трактор/, 'трактори'], [/літак/, 'літаки'], [/позашлях|джип/, 'позашляховик'], [/автомодел|автомоб|модель/, 'автомобілі']],
-  '11949': [[/мотоцикл/, 'мотоцикли'], [/робот/, 'роботи'], [/танк/, 'танки'], [/літак/, 'літаки'], [/квадрокоптер|дрон/, 'квадрокоптери'], [/гелікоптер|вертоліт/, 'гелікоптери'], [/динозавр/, 'динозаври'], [/всюдихід|off-road|bigfoot|позашлях/, 'всюдиходи'], [/./, 'автомобілі']],
-  '11979': [[/bluetooth/, 'bluetooth'], [/wi-?fi/, 'wi-fi'], [/./, 'радіокерування']],
-  '11923': [[/трек/, 'автомобільні треки'], [/паркінг|гараж/, 'паркінги'], [/набір/, 'набори'], [/вантажівк/, 'вантажівки'], [/пожежн/, 'пожежні машини'], [/поліц/, 'поліцейські машини'], [/трансформер/, 'трансформери'], [/./, 'машинки']],
-  '11486': [[/брелок|на підвісі|з кільцем|ланцюжк/, 'брелоки'], [/сумк|рюкзак/, "м'які рюкзачки та сумочки"], [/подушк/, 'подушки'], [/./, 'тварини']],
-  '11485': [[/музичн|співа|звук/, 'з музичним супроводом'], [/./, 'без музичного супроводу']],
-  '11862': [[/електронн/, 'електронні конструктори'], [/румбокс|в капсул/, 'конструктори-румбокси'], [/магнітн/, 'магнітні конструктори'], [/дерев/, "дерев'яні конструктори"], [/сенсорн|м'як/, "м'які конструктори"], [/./, 'пластмасові конструктори']],
-  '4608': [[/космос|космічн|зорян|міжзорян/, 'космос'], [/електрон|схем/, 'наука'], [/робот/, 'роботи'], [/машин|авто/, 'машини'], [/динозавр/, 'динозаври'], [/тварин/, 'тварини'], [/будин|кімнат|румбокс|інтер/, "інтер'єри"], [/поліц/, 'поліція'], [/військ|армі|танк/, 'військові'], [/лицар|замок/, 'лицарі'], [/корабл|пірат/, 'кораблі'], [/комп'ютер|макінтош|retro/, "комп'ютери"], [/рослин|сад|природ/, 'природа']],
-  '50': [[/кубик|rubik/, 'кубик рубік'], [/куля|шар/, 'головоломка-шар'], [/лабіринт/, 'куля-лабіринт'], [/пластилін/, 'пластилін класичний'], [/незасихаюч|повітрян/, 'пластилін повітряний'], [/тісто/, 'тісто для ліплення'], [/слайм|лизун/, 'лизуни (слайми)']],
-  '11900': [[/скарбничк|копилк/, 'скарбнички'], [/сюрприз/, 'фігурки-сюрпризи'], [/слайм/, 'набори для прибирання'], [/кухн/, 'кухонні набори'], [/лікар/, 'набори лікаря'], [/інструмент/, 'набори інструментів'], [/бульбашк/, 'мильні бульбашки'], [/будиночок|будинок/, 'іграшкові будинки'], [/супермаркет|магазин|shopping/, 'супермаркет']],
-  '2479': [[/спорт|м'яч|бій|laser/, 'спортивні набори'], [/навчальн|пізнавальн/, 'навчальні набори'], [/антистрес/, 'антистрес'], [/./, 'розваги']]
-};
-// Обов'язкові поля набору → значення
-function epiToyVals_(a, S, opts, c) {
-  const n = String(a.n).toLowerCase(), code = a.c;
-  if (/^стать/.test(n)) return c.sex === 'b' ? epiToyPick_(opts, ['для хлопчика', 'для хлопчиків']) : c.sex === 'g' ? epiToyPick_(opts, ['для дівчинки', 'для дівчаток']) : epiToyPick_(opts, ['унісекс']);
-  if (/^вік дитини/.test(n)) return epiToyAge_(c.kd, c.desc, opts);
-  if (/^вікова група/.test(n)) return epiToyPick_(opts, ['для дітей']);
-  if (/^вікова категорія/.test(n)) return epiToyPick_(opts, ['діти']);
-  if (code === '78') return epiToyPick_(opts, c.colors).concat(epiToyPick_(opts, ['різнокольоровий', 'мульті', 'мультиколор'])).slice(0, 1);
-  if (code === '12097') return epiToyPick_(opts, c.colors).concat(epiToyPick_(opts, ['різнокольоровий'])).slice(0, 1);
-  if (code === '2481' || code === '52') { const out = []; EPI_TOY_MAT.forEach(function (r) { if (r[0].test(c.mat)) epiToyPick_(opts, r[1]).slice(0, 1).forEach(function (v) { if (out.indexOf(v) < 0) out.push(v); }); }); return out.length > 2 ? epiToyPick_(opts, ['комбінований']).concat(out.slice(0, 2)) : out; }
-  if (code === '11446') { const m = c.nl.match(/1:(\d+)/); return m && opts['1:' + m[1]] ? ['1:' + m[1]] : []; }
-  if (code === '2263') { const h = c.height; if (!h) return []; return epiToyPick_(opts, [h <= 20 ? 'до 20 см' : h <= 30 ? 'від 21 до 30 см' : h <= 50 ? 'від 31 до 50 см' : h <= 100 ? 'від 51 до 100 см' : 'від 100 см і більше']); }
-  if (code === '2450') { return Object.keys(opts).filter(function (o) { return o.length >= 3 && epiWordRx_(o).test(c.nl); }).slice(0, 1); }
-  if (code === '2479' && S === '770') return epiToyKw_(c.t, opts, [[/наук|science/, 'наука'], [/тварин/, 'тварини'], [/космос/, 'космос'], [/./, 'розваги']]);
-  if (code === '11781') return epiToyKw_(c.t, opts, [[/пізнавальн|brainbox|наук/, 'пізнавальні ігри'], [/стратег/, 'стратегічні ігри'], [/./, 'розважальні ігри']]);
-  if (code === '4845') return epiToyKw_(c.t, opts, [[/для одного|1 гравц/, 'для одного'], [/для двох|2 гравц/, 'для двох'], [/./, 'для компанії']]);
-  if (EPI_TOY_KW[code]) return epiToyKw_(c.nl + ' ' + c.vendor, opts, EPI_TOY_KW[code]);
-  // інше: значення, яке дослівно є в назві
-  return Object.keys(opts).filter(function (o) { return o.length >= 4 && c.nl.indexOf(o) > -1 && epiWordRx_(o).test(c.nl); }).slice(0, 2);
-}
-// Повертає { offer } або { skip: причина } або null (немає правила)
-function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
-  const nl = nameUa.toLowerCase();
-  const rule = EPI_TOY_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
-  if (!rule) return null;
-  const S = rule[2], kd = kdChars_()[art] || null;
-  const vendor = epiTag_(body, 'vendor').text.replace(/&amp;/g, '&').trim();
-  const bcode = epiToyBrand_(vendor, nameUa); if (!bcode) return { set: rule, skip: 'бренду немає в довіднику Епіцентру: ' + vendor };
-  if (!kd) return { set: rule, skip: 'немає характеристик з картки Kiddisvit' };
-  const cKey = EPI_TOY_COUNTRY[String(kd['Страна происхождения'] || '').toLowerCase().replace(/[’ʼ]/g, "'").trim()];
-  const cCode = cKey && epiCountries_()[cKey]; if (!cCode) return { set: rule, skip: 'країна: ' + (kd['Страна происхождения'] || 'немає') };
-  const descText = epiTag_(body, 'description_ua').text || epiTag_(body, 'description').text;
-  const t = (nameUa + ' ' + descText.replace(/<[^>]+>/g, ' ')).toLowerCase();
-  const c = { kd: kd, nl: nl, t: t, desc: descText, vendor: vendor.toLowerCase(), sex: epiToySex_(kd, t), colors: epiToyColor_(kd, nl), mat: String(kd['Материал'] || '').toLowerCase(), height: epiToyHeight_(kd, nameUa, descText) };
-  const parts = [], miss = [];
-  let list; try { list = epiSetAttrs_(S); } catch (e) { return { set: rule, skip: 'API: ' + e.message }; }
-  list.forEach(function (a) {
-    if (EPI_SYS.indexOf(a.c) > -1 || !a.r) return;
-    if (a.t === 'float') {
-      let v = 0;
-      if (a.c === '110') v = c.height;
-      else if (a.c === '2271' || a.c === '11447') v = epiToyNum_((nl.match(/(\d+)\s*(?:дет|елемент)/) || [])[1] || (t.match(/(\d+)\s*(?:деталей|детал|елемент)/) || [])[1]);
-      if (v > 0) parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="' + a.c + '">' + v + '</param>'); else miss.push(a.n);
-      return;
-    }
-    if (a.t !== 'select' && a.t !== 'multiselect') { miss.push(a.n); return; }
-    let opts; try { opts = epiOptions_(S, a.c); } catch (e) { miss.push(a.n + ' (API)'); return; }
-    if (a.c === '7313') { const k = epiToyNum_((t.match(/(\d+)\s*(?:деталей|детал|елемент)/) || [])[1]); const v = !k ? '' : k <= 50 ? 'до 50' : k <= 100 ? 'від 51 до 100' : k <= 200 ? 'від 101 до 200' : k <= 400 ? 'від 201 до 400' : k <= 600 ? 'від 401 до 600' : k <= 1000 ? 'від 601 до 1000' : 'від 1001 і більше'; const p = v && epiParam_(a.n, a.c, opts, [v]); if (p) parts.push(p); else miss.push(a.n); return; }
-    const vals = epiToyVals_(a, S, opts, c);
-    const p = vals && vals.length ? epiParam_(a.n, a.c, opts, vals) : null;
-    if (p) parts.push(p); else miss.push(a.n);
-  });
-  if (miss.length) return { set: rule, skip: 'немає даних: ' + miss.join(', '), miss: miss };
-  // габарити упаковки з картки (см → мм); вага — за типом пакування
-  const pk = Object.assign({}, EPI_PACK[rule[4]] || EPI_PACK.mid);
-  const g = String(kd['Габарити упаковки, см (Ш х Д х В)'] || '').replace(/,/g, '.').match(/[\d.]+/g);
-  if (g && g.length >= 3 && g.every(function (x) { return Number(x) > 0; })) { pk.width = Math.round(g[0] * 10); pk.length = Math.round(g[1] * 10); pk.height = Math.round(g[2] * 10); }
-  let measure = ''; try { const mo = epiOptions_(S, 'measure'); const k = Object.keys(mo).filter(function (x) { return /^шт/.test(x); })[0]; if (k) measure = '<param name="Міра виміру" paramcode="measure" valuecode="' + mo[k] + '">' + xmlEsc_(k) + '</param>\n'; } catch (e) {}
-  const pics = (body.match(/<picture>[\s\S]*?<\/picture>/g) || []).slice(0, 15).join('\n');
-  const avail = /available="true"/.test(attrs) ? 'true' : 'false';
-  const desc = epiTag_(body, 'description_ua').raw || epiTag_(body, 'description').raw;
-  const ruN = epiTag_(body, 'name').text.trim();
-  const offer = '<offer id="' + xmlEsc_(art) + '" available="' + avail + '">\n<price>' + price + '</price>\n' +
-    '<category code="' + S + '">' + rule[3] + '</category>\n<attribute_set code="' + S + '">' + rule[3] + '</attribute_set>\n' +
-    '<name lang="ua">' + xmlEsc_(nameUa) + '</name>\n' + (ruN && ruN !== nameUa && !/[іїєґ]/i.test(ruN) ? '<name lang="ru">' + xmlEsc_(ruN) + '</name>\n' : '') + pics + '\n<description lang="ua">' + desc + '</description>\n' +
-    '<vendor code="' + bcode + '">' + xmlEsc_(vendor) + '</vendor>\n<country_of_origin code="' + cCode + '">' + xmlEsc_(cKey.charAt(0).toUpperCase() + cKey.slice(1)) + '</country_of_origin>\n' + measure +
-    '<param name="Мінімальна кратність товару" paramcode="ratio">1</param>\n' +
-    '<param name="Висота" paramcode="height">' + pk.height + '</param>\n<param name="Глибина" paramcode="length">' + pk.length + '</param>\n' +
-    '<param name="Ширина" paramcode="width">' + pk.width + '</param>\n<param name="Вага" paramcode="weight">' + pk.weight + '</param>\n' +
-    parts.join('\n') + '\n</offer>';
-  return { set: rule, offer: offer };
 }
