@@ -3047,7 +3047,19 @@ function mbFinal_(art, sitePrice, pct) {
   if (buy > 0 && pct < 100) { const floor = Math.ceil((buy + MB_MIN_PROFIT_ + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100)); if (p < floor) return floor; }
   return p;
 }
+// 02.12.2026 (Дмитро «Давай»): Talvi на всіх маркетплейсах — заробіток не менше 100 грн після комісії (і на Rozetka — після 20 грн + 2% переказу).
+// Закупка Talvi = ціна сайту ÷ 2 (правило «дроп × 2»; дроп-цін Talvi у збирачі немає).
+const TV_MIN_PROFIT_ = 100;
 function mpPrice_(art, name, sitePrice, pct) {
+  const p = mpPriceBase_(art, name, sitePrice, pct);
+  const a = String(art || '').trim(), sp = parseFloat(sitePrice);
+  if (/^(TV|TALVI)-/.test(a) && sp > 0 && pct < 100) {
+    const floor = Math.ceil((sp / 2 + TV_MIN_PROFIT_ + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100));
+    if (!(p >= floor)) return floor;
+  }
+  return p;
+}
+function mpPriceBase_(art, name, sitePrice, pct) {
   if (tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
   if (DR_EST_[String(art || '').trim()] && parseFloat(sitePrice) > 0) return Math.round(parseFloat(sitePrice) * (1 + pct / 100)); // 16.11.2026 рішення Дмитра: нові позиції ДоРечі — сайт ×2, маркетплейси ×2 + комісія
   { const a_ = String(art || '').trim(), sp_ = parseFloat(sitePrice); if ((drIsArt_(a_) || /^(TV|TALVI)-/.test(a_)) && sp_ > 0 && sp_ < 400) return Math.round(sp_ * (1 + pct / 100)); } // 04.11.2026 рішення Дмитра: Talvi і ДоРечі дешевше 400 грн (MagBaby — mbCom_) — ціна сайту + комісія майданчика (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15)
