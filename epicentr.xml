@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 14:34">
+<yml_catalog date="2026-12-02 15:40">
 <offers>
 <offer id="1076013175" available="false">
 <price>810</price>
@@ -1007,7 +1007,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="1261379879" available="true">
+<offer id="1261379879" available="false">
 <price>492</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -109886,7 +109886,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
 </offer>
-<offer id="2864703342" available="false">
+<offer id="2864703342" available="true">
 <price>731</price>
 <category code="6871">Чоловічки дитячі</category>
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
@@ -154846,7 +154846,7 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="840740" available="true">
+<offer id="840740" available="false">
 <price>1674</price>
 <category code="783">Аксесуари для ляльок і пупсів</category>
 <attribute_set code="783">Аксесуари для ляльок і пупсів</attribute_set>
@@ -160340,6 +160340,33 @@
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
+<offer id="TALVI-03262-83381" available="true">
+<price>520</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Тепла манішка з флісом для малюків «Фрост», рожевий, 46–52 см</name>
+<name lang="ru">Теплая манишка с флисом для малышей «Фрост», розовый, 46–52 см</name>
+<picture>https://letimo.com.ua/content/images/25/71701610947027_+6194f89b24.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/73687148355482_+a807678b59.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Тепла манішка з флісом для малюків  Фрост &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тепла однотонна манішка, яка підійде під будь-який образ&lt;/li&gt;&lt;li&gt;Щільна в'язка + додаткове утеплення шаром флісу по всій грудині&lt;/li&gt;&lt;li&gt;Горловина вив'язана в щільний рубчик, що забезпечує її еластичність (двошарова)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Підійде орієнтовно для діток від 9 міс до 4-5 років&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри: 46 52 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Світла пудра, Коричневий, Малиновий, Пудра, Світлий беж, Чорний, Світлий хакі, Світло-рожевий, Кава, Світло-сірий, Лавандовий, Рожевий, Джинс, Молочний, Блакитний, Сірий, Темно-синій&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Фрост]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,gaslt0maz3oaouua,59474de5123ea">віскоза,поліестер,фліс</param>
+<param name="Розмір" paramcode="2293" valuecode="euxrctrk7w2txbzt">44-50</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
 <offer id="TALVI-03262-87103" available="true">
 <price>520</price>
 <category code="2418">Шарфи і снуди дитячі</category>
@@ -160934,6 +160961,33 @@
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
+<offer id="TALVI-01443-103481" available="true">
+<price>460</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">В'язана бавовняна манішка «Айріс», світло-рожевий, Універсальний</name>
+<name lang="ru">Вязаная хлопчатобумажная манишка «Айрис», светло-розовый, Универсальный.</name>
+<picture>https://letimo.com.ua/content/images/44/89164475746621_+2060a40c76.jpg</picture>
+<picture>https://letimo.com.ua/content/images/44/61761894217480_+2f499a5e91.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана бавовняна манішка  Айріс &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана манішка з м'якої бавовняної пряжі, не кусається, в універсальному розмірі. Підійде дітям від 2-х років та дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50%-бавовна, 50%-ПАН.&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Червоний, Джинс, Антрацит, Лаванда, Хакі, Темно-синій, Блакитний, Кава, Салатовий, Пудра, Небесний, Темний беж, Бежевий, Корал, Лимонний, Світло-сірий, Світло-рожевий, Світлий хакі, Чорний, Світла пудра, Гірчиця, Світлий джинс, Білий, Рожевий, Молочний, Світло-бежевий, Фісташковий, Темно-сірий меланж&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Айріс]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50%-бавовна, 50%-ПАН.</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5129e0">бавовна,вовна</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="b599060b4e53a1c756485836a337b06d">світло-рожевий</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
 <offer id="TALVI-01443-80389" available="true">
 <price>460</price>
 <category code="2418">Шарфи і снуди дитячі</category>
@@ -160985,6 +161039,33 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5129e0">бавовна,вовна</param>
 <param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
 <param name="Колір виробника" paramcode="78" valuecode="ji7xemhv">жовтий</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-01443-85188" available="true">
+<price>460</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">В'язана бавовняна манішка «Айріс», рожевий, Універсальний</name>
+<name lang="ru">Вязаная хлопчатобумажная манишка «Айрис», розовый, Универсальный.</name>
+<picture>https://letimo.com.ua/content/images/1/45714118444111_+3f2cd5fe6d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/1/19426881895687_+e8c09b2738.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана бавовняна манішка  Айріс &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана манішка з м'якої бавовняної пряжі, не кусається, в універсальному розмірі. Підійде дітям від 2-х років та дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50%-бавовна, 50%-ПАН.&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Червоний, Джинс, Антрацит, Лаванда, Хакі, Темно-синій, Блакитний, Кава, Салатовий, Пудра, Небесний, Темний беж, Бежевий, Корал, Лимонний, Світло-сірий, Світло-рожевий, Світлий хакі, Чорний, Світла пудра, Гірчиця, Світлий джинс, Білий, Рожевий, Молочний, Світло-бежевий, Фісташковий, Темно-сірий меланж&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Айріс]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50%-бавовна, 50%-ПАН.</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5129e0">бавовна,вовна</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -161255,87 +161336,6 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
 <param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
 <param name="Колір виробника" paramcode="78" valuecode="596687299a834">темний беж</param>
-<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
-<offer id="TALVI-04551-98651" available="true">
-<price>440</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">В'язана манішка «Юта» unisex, молочний, Універсальний</name>
-<name lang="ru">Вязаная манишка «Юта» unisex, молочный, универсальный.</name>
-<picture>https://letimo.com.ua/content/images/28/55883695142677_+541e3ccb8e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/74602479784696_+67b957454e.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана манішка  Юта  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Темний беж, Світлий хакі, Білий, Джинс, Чорний, (1044) Коричневий, Сірий меланж, Молочний, Світло-рожевий, Пудра, Коричневий, Світлий беж&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Юта]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТ</param>
-<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
-<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
-<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="m1ibfybx">молочний</param>
-<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
-<offer id="TALVI-04551-98650" available="true">
-<price>440</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">В'язана манішка «Юта» unisex, світло-рожевий, Універсальний</name>
-<name lang="ru">Вязаная манишка «Юта» unisex, светло-розовый, универсальный.</name>
-<picture>https://letimo.com.ua/content/images/29/91278581836508_+792654b95f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/32877467721404_+2d1cbe19f6.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана манішка  Юта  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Темний беж, Світлий хакі, Білий, Джинс, Чорний, (1044) Коричневий, Сірий меланж, Молочний, Світло-рожевий, Пудра, Коричневий, Світлий беж&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Юта]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТ</param>
-<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
-<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="b599060b4e53a1c756485836a337b06d">світло-рожевий</param>
-<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
-<offer id="TALVI-04551-98642" available="true">
-<price>440</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">В'язана манішка «Юта» unisex, пудра, Універсальний</name>
-<name lang="ru">Вязаная манишка «Юта» unisex, пудра, Универсальный</name>
-<picture>https://letimo.com.ua/content/images/30/88956617916597_+d5046d189e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/30/38310918399417_+843376636a.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана манішка  Юта  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Темний беж, Світлий хакі, Білий, Джинс, Чорний, (1044) Коричневий, Сірий меланж, Молочний, Світло-рожевий, Пудра, Коричневий, Світлий беж&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Юта]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТ</param>
-<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
-<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="g20kusvhgpe2qitv">пудра</param>
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -171280,37 +171280,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
-<offer id="TALVI-01551-84949" available="true">
-<price>391</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Теплий зимовий комплект «Джулія», гірчиця, 54–58 см</name>
-<name lang="ru">Теплый зимний комплект "Джулия", горчица, 54-58 см.</name>
-<picture>https://letimo.com.ua/content/images/3/38308019469726_+eedbbb8dba.jpg</picture>
-<picture>https://letimo.com.ua/content/images/3/28514224068545_+62f7772469.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Теплий зимовий комплект  Джулія &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Теплий в'язаний комплект з подвійним відворотом&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;Об'ємна в'язка&lt;/li&gt;&lt;li&gt;Підійде підліткам та дорослим жінкам&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 54 58 см&lt;/li&gt;&lt;li&gt;Кольори: SM Темно-сірий, SM Пудра, Гірчиця, Темно-синій, Димок, Помаранчевий, /03 Сірий меланж, Пудра, VEZ Антрацит, Червоний&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Джулія]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">54–58 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b,2dc21f90f9c86ac522d3f3f7b2530f34,2641af6b591685138fc49920adf57cca">54,55,56,57,58</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="ji7xemhv">жовтий</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="bb2cdbcc657af3ddad8c2eed3c72859c">жовтий</param>
 </offer>
 <offer id="TALVI-02431-83977" available="true">
 <price>368</price>
@@ -200650,6 +200619,130 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 </offer>
+<offer id="TALVI-03063-101860" available="true">
+<price>299</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Базова шапка в рубчик «Бейз», сірий, 52–54 см</name>
+<name lang="ru">Базовая шапка в рубчике «Бейз», серый, 52–54 см.</name>
+<picture>https://letimo.com.ua/content/images/41/96366134643172_+a955ea2007.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/85472144719189_+a7d19e5c30.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова шапка в рубчик  Бейз &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована фірмовою нашивкою talvi&lt;/li&gt;&lt;li&gt;Двошарова&lt;/li&gt;&lt;li&gt;Для діток 1-2 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Бейз]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">97% бавовна, 3% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad">бавовна,еластан</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+</offer>
+<offer id="TALVI-03063-104456" available="true">
+<price>299</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Базова шапка в рубчик «Бейз», мокко, 52–54 см</name>
+<name lang="ru">Базовая шапка в рубчике «Бейз», мокко, 52–54 см.</name>
+<picture>https://letimo.com.ua/content/images/42/76526137740594_+cc4a8de11a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/96368569416152_+c4e1bf6cb7.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова шапка в рубчик  Бейз &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована фірмовою нашивкою talvi&lt;/li&gt;&lt;li&gt;Двошарова&lt;/li&gt;&lt;li&gt;Для діток 1-2 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Бейз]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">97% бавовна, 3% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad">бавовна,еластан</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="dbmsjb9hl3vsvafm">мокко</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+</offer>
+<offer id="TALVI-03063-80621" available="true">
+<price>299</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Базова шапка в рубчик «Бейз», l165 темно-синій, 52–54 см</name>
+<name lang="ru">Базовая шапка в рубчике «Бейз», l165 темно-синий, 52–54 см.</name>
+<picture>https://letimo.com.ua/content/images/45/47010675698146_+d1c34be6db.jpg</picture>
+<picture>https://letimo.com.ua/content/images/45/49542704573503_+ef7b8552c6.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова шапка в рубчик  Бейз &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована фірмовою нашивкою talvi&lt;/li&gt;&lt;li&gt;Двошарова&lt;/li&gt;&lt;li&gt;Для діток 1-2 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Бейз]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">97% бавовна, 3% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad">бавовна,еластан</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
+<offer id="TALVI-03063-95857" available="true">
+<price>299</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Базова шапка в рубчик «Бейз», світло-сірий меланж, 52–54 см</name>
+<name lang="ru">Базовая шапка в рубчике «Бейз», светло-серый меланж, 52–54 см.</name>
+<picture>https://letimo.com.ua/content/images/46/91509964770677_+f8a6dbd33c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/46/72670007229873_+5937950899.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова шапка в рубчик  Бейз &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована фірмовою нашивкою talvi&lt;/li&gt;&lt;li&gt;Двошарова&lt;/li&gt;&lt;li&gt;Для діток 1-2 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Бейз]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">97% бавовна, 3% еластан</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad">бавовна,еластан</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="59521b6cc8b32">світло-сірий меланж</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+</offer>
 <offer id="TALVI-02936-83749" available="true">
 <price>299</price>
 <category code="3795">Шапки</category>
@@ -220217,7 +220310,6 @@
 <name lang="ua">Одношарова шапка в рубчик «Тіфані», -1419 персик, 46–48 см</name>
 <name lang="ru">Однослойная шапка в рубчике «Тифани», -1419 персик, 46–48 см.</name>
 <picture>https://letimo.com.ua/content/images/5/72063362755333_+bfd512a3d9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/5/84663718397682_+fe71ae9a36.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Одношарова шапка в рубчик  Тіфані &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапка з бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована нашивкою talvi&lt;/li&gt;&lt;li&gt;Підійде на теплу весну-осінь, або прохолодне літо&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Вік: 1-3 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 38 40 см, 42 44 см, 46 48 см, 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: L168 Чорний, L073 Блакитний, L002 Білий, L036 Світло-рожевий, L135 Темний беж, Таш, Сірий меланж, Темно-синій, L030 Рожевий, Мокко, -0116 М'ята, -0110 Світлий хакі, KZ050 Сірий, L035 Малина, Чорний, Темна пудра, Фіолетово-лавандовий, -1419 Персик, Помаранчевий, -2 Цегляний, L165 Темно-синій, Джинс, L012 Світлий беж, Сірий, L110 Зелений, L003 Молочний, Пудра, KZ050 Джинс, Темна фріза&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Тіфані]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -220279,7 +220371,6 @@
 <name lang="ua">Одношарова шапка в рубчик «Тіфані», l035 малина, 46–48 см</name>
 <name lang="ru">Однослойная шапка в рубчике «Тифани», l035 малина, 46–48 см</name>
 <picture>https://letimo.com.ua/content/images/7/62845369023756_+b998e2a808.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/46392585947508_+9aafd862af.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Одношарова шапка в рубчик  Тіфані &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапка з бавовни в рубчик&lt;/li&gt;&lt;li&gt;Декорована нашивкою talvi&lt;/li&gt;&lt;li&gt;Підійде на теплу весну-осінь, або прохолодне літо&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Вік: 1-3 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 38 40 см, 42 44 см, 46 48 см, 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: L168 Чорний, L073 Блакитний, L002 Білий, L036 Світло-рожевий, L135 Темний беж, Таш, Сірий меланж, Темно-синій, L030 Рожевий, Мокко, -0116 М'ята, -0110 Світлий хакі, KZ050 Сірий, L035 Малина, Чорний, Темна пудра, Фіолетово-лавандовий, -1419 Персик, Помаранчевий, -2 Цегляний, L165 Темно-синій, Джинс, L012 Світлий беж, Сірий, L110 Зелений, L003 Молочний, Пудра, KZ050 Джинс, Темна фріза&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Тіфані]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -223722,7 +223813,6 @@
 <name lang="ua">Шапка базова «Хеппі», яскравий рожевий, 50–58 см</name>
 <name lang="ru">Шапка базовая «Хеппи», яркий розовый, 50–58 см.</name>
 <picture>https://letimo.com.ua/content/images/22/77049197582106_+252a98a180.jpg</picture>
-<picture>https://letimo.com.ua/content/images/22/64497483044930_+86393ca328.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка базова  Хеппі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова в'язана базова шапочка, що підійде під будь який образ&lt;/li&gt;&lt;li&gt;Вив'язана в рубчик, відповідно дуже еластина&lt;/li&gt;&lt;li&gt;Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Підійде орієнтовно діткам від 3-х місяців до 3-х рочків&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 25% еластан, 25% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 42 48 см, 50 58 см&lt;/li&gt;&lt;li&gt;Кольори: Світлий джинс, Антрацит, Яскравий рожевий, Чорний, Білий, Темно-синій, Бежевий, Коричневий, Сірий, Зелений, Блакитний, Рожевий, Світло-бежевий, Індиго, Світлий хакі, Молочний, Світло-сірий, Світла пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Хеппі]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -224278,7 +224368,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Шапка демісезонна «Фейт», індиго, Універсальний</name>
 <name lang="ru">Демисезонная шапка «Фейт», индиго, Универсальный.</name>
-<picture>https://letimo.com.ua/content/images/44/21982385147024_+090ed22aae.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/58967190563943_+271dda0d38.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Фейт &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Подвійна шапочка з м'якої пряжі в універсальному розмірі&lt;/li&gt;&lt;li&gt;Відворот на шапці не пришитий, тож висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;Підійде діткам від 2-х рочків, а також підліткам та дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Блакитний, Світло-сірий, Світлий беж, Гірчичний, Джинс, Світлий жовтий, Бордовий, Індиго, Червоний, Пудра, Темно-сірий, Темно-синій, Світло-рожевий, Кава, Персикова пудра, Малиновий, Чорний, Світлий хакі, М'ята, Помаранчевий, Хакі, Світла пудра, Рожевий, Бежевий, Лавандовий, Зелений, Молочний, Темна пудра, Сірий, Коричневий, Капучіно&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Фейт]]></param>
@@ -224371,7 +224460,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Шапка демісезонна «Фейт», темно-синій, Універсальний</name>
 <name lang="ru">Демисезонная шапка «Фейт», темно-синий, Универсальный.</name>
-<picture>https://letimo.com.ua/content/images/50/90122633371056_+564ee6a7e3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/43863299520344_+5ec8f7ad7c.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Фейт &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Подвійна шапочка з м'якої пряжі в універсальному розмірі&lt;/li&gt;&lt;li&gt;Відворот на шапці не пришитий, тож висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;Підійде діткам від 2-х рочків, а також підліткам та дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Блакитний, Світло-сірий, Світлий беж, Гірчичний, Джинс, Світлий жовтий, Бордовий, Індиго, Червоний, Пудра, Темно-сірий, Темно-синій, Світло-рожевий, Кава, Персикова пудра, Малиновий, Чорний, Світлий хакі, М'ята, Помаранчевий, Хакі, Світла пудра, Рожевий, Бежевий, Лавандовий, Зелений, Молочний, Темна пудра, Сірий, Коричневий, Капучіно&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Фейт]]></param>
@@ -224899,7 +224987,6 @@
 <name lang="ua">Шапка демісезонна «Олівер», джинс, 36–38 см</name>
 <name lang="ru">Демисезонная шапка «Оливер», джинс, 36–38 см</name>
 <picture>https://letimo.com.ua/content/images/33/14916747864367_+d3f0931b5e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/33/95874228717431_+ef92418644.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Олівер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'яка шапочка для найменших із преміальної пряжі&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 36 38 см, 40 42 см&lt;/li&gt;&lt;li&gt;Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олівер]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -225736,7 +225823,6 @@
 <name lang="ua">Шапка для малюків «Огайо», світлий джинс, 36–38 см</name>
 <name lang="ru">Детская шапочка "Ohio", светло-джинсовая, 36–38 см</name>
 <picture>https://letimo.com.ua/content/images/27/52382184739603_+8ac721116f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/45873421380606_+2b5b196cc0.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка для малюків  Огайо &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка з ніжної бавовняної пряжі для малят, має також бавовняну підкладку&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;Низ - 100% бавовна&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх-50% бавовна, 50% ПАН&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 36 38 см, 40 42 см&lt;/li&gt;&lt;li&gt;Кольори: Світлий джинс, Світлий хакі, Хакі, Світла пудра, Фісташковий, Темно-синій, Корал, Гірчиця, Антрацит, Чорний, Пудра, Лаванда, Жовтий, Блакитний&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Огайо]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -228758,7 +228844,6 @@
 <name lang="ua">Шапка одношарова «Гаммі», лаванда, 44–46 см</name>
 <name lang="ru">Шапка однослойная «Гамми», лаванда, 44–46 см</name>
 <picture>https://letimo.com.ua/content/images/38/50235350076499_+2ea96d09af.jpg</picture>
-<picture>https://letimo.com.ua/content/images/38/86167763518121_+bab0f58645.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка одношарова  Гаммі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапочка для малюків з відворотом&lt;/li&gt;&lt;li&gt;Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність&lt;/li&gt;&lt;li&gt;Підійде діткам орієнтовно від 4 до 12 міс&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 44 46 см&lt;/li&gt;&lt;li&gt;Кольори: Хакі, (013) Білий, (289) Сірий меланж, Темний беж, Лаванда, Світла пудра, Пудра, Рожевий, (033) Бежевий, Темна пудра, (106) Рожевий, (006) Чорний, Світло-рожевий, Джинс, (251) Світлий джинс, Блакитний, Світлий беж, (076) Темно-синій, (225) Світлий хакі, (098) Темна пудра, Кава, Сірий меланж, Світло-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Гаммі]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -229160,7 +229245,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Шапка одношарова «Гаммі», світлий беж, 44–46 см</name>
 <name lang="ru">Шапка однослойная «Гамми», светлый беж, 44–46 см</name>
-<picture>https://letimo.com.ua/content/images/1/15000121632939_+a881cd0d1b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/93427465853320_+c2c50c27b4.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка одношарова  Гаммі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапочка для малюків з відворотом&lt;/li&gt;&lt;li&gt;Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність&lt;/li&gt;&lt;li&gt;Підійде діткам орієнтовно від 4 до 12 міс&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 44 46 см&lt;/li&gt;&lt;li&gt;Кольори: Хакі, (013) Білий, (289) Сірий меланж, Темний беж, Лаванда, Світла пудра, Пудра, Рожевий, (033) Бежевий, Темна пудра, (106) Рожевий, (006) Чорний, Світло-рожевий, Джинс, (251) Світлий джинс, Блакитний, Світлий беж, (076) Темно-синій, (225) Світлий хакі, (098) Темна пудра, Кава, Сірий меланж, Світло-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Гаммі]]></param>
@@ -230245,7 +230329,6 @@
 <name lang="ua">Шапка у патріотичному стилі «Божена», -4707 темна м'ята, 50–52 см</name>
 <name lang="ru">Шапка в патриотическом стиле «Божественная», -4707 темная мята, 50–52 см.</name>
 <picture>https://letimo.com.ua/content/images/1/14903632078626_+799976568c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/38381324576294_+0618dcc183.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка у патріотичному стилі  Божена &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка з подвійного трикотажу в рубчик із вишивкою&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: бавовна 97%, лайкра 3%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: -0116 М'ята, -4707 Темна м'ята&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Божена]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -231019,7 +231102,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Шапка у рваному стилі «Лея», світло-жовтий, 54–56 см</name>
 <name lang="ru">Шапка в рваном стиле «Лея», светло-желтый, 54–56 см.</name>
-<picture>https://letimo.com.ua/content/images/43/62267272805481_+c026e8bc97.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/40903123351573_+cda45220d4.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка у рваному стилі  Лея &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Стильна шапка вив'язана з бавовняної пряжі у рваному стилі&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;Підійде діткам орієнтовно на 3-6 рочків&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 50% акрил&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Світлий хакі, Лимонний, Червоний, Світло-жовтий, М'ята, Світло-рожевий, Корал, Лавандовий, Світла пудра, Пудра, (857) Білий, Кава, Бежевий, Світло-бежевий, Чорний, Рожевий, Темно-синій, Гірчиця, Темно-бежевий, Світло-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Лея]]></param>
@@ -234554,7 +234636,6 @@
 <name lang="ua">Шапка з бантиком «Ельфа», білий, 34–36 см</name>
 <name lang="ru">Шапка с бантиком "Эльфа", белый, 34-36 см</name>
 <picture>https://letimo.com.ua/content/images/23/99720233493981_+5c3280831f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/23/86249199207194_+38b7e84593.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з бантиком  Ельфа &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапка з вушками для найменших дівчаток&lt;/li&gt;&lt;li&gt;Виготовлена з двох видів бавовни: основа - бавовна в широкий рубчик; підклад - бавовна гладка&lt;/li&gt;&lt;li&gt;Шапочка двошарова&lt;/li&gt;&lt;li&gt;Декорована мінімалістичним бантиком&lt;/li&gt;&lt;li&gt;Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 95% бавовна, 5% еластан&lt;/li&gt;&lt;li&gt;Вік: 0-1 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 34 36 см, 36 38 см&lt;/li&gt;&lt;li&gt;Кольори: Пудра, Таш, Світлий рожевий, Білий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Ельфа]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -237003,7 +237084,6 @@
 <name lang="ua">Шапка з мереживним бантом «Глорія», персик, 50–52 см</name>
 <name lang="ru">Шапка с кружевным бантом "Глория", персик, 50-52 см</name>
 <picture>https://letimo.com.ua/content/images/24/74879829297994_+ff7c565175.jpg</picture>
-<picture>https://letimo.com.ua/content/images/24/91689372883210_+472af87ac9.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з мереживним бантом  Глорія &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Ніжна двошарова шапочка для дівчат&lt;/li&gt;&lt;li&gt;Декорована бантиком з мереживом&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 95% бавовна, 5% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Персик, Пудра, Мокко, Світло-сірий меланж, Темна фріза, L012 Світлий беж, L003 Молочний, L036 Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Глорія]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -240847,7 +240927,6 @@
 <name lang="ua">Шапка з вушками киці «Багіра», світло-бежевий, 44–48 см</name>
 <name lang="ru">Шапка с ушками киски «Багира», светло-бежевый, 44–48 см.</name>
 <picture>https://letimo.com.ua/content/images/6/25303142844445_+14d1744131.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/34162243218619_+e6469c0cbf.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з вушками киці  Багіра &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Мила шапочка з вушками котика для дівчаток&lt;/li&gt;&lt;li&gt;Декорована нашивкою з екошкіри&lt;/li&gt;&lt;li&gt;Одношарова в'язка, що ж досить щільною + відворот&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;Підійде орієнтовно на вік від 6 міс до 2-х рочків&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 25% еластан, 25% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 44 48 см, 50 54 см&lt;/li&gt;&lt;li&gt;Кольори: Яскравий рожевий, Молочний, Чорний, Рожевий, Білий, Світла пудра, Світло-бежевий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Багіра]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -242067,7 +242146,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Шапка з вушками-вузликами «Флупсі», l168 чорний, 44–48 см</name>
 <name lang="ru">Шапка с ушками-узелками «Флупси», l168 черный, 44–48 см</name>
-<picture>https://letimo.com.ua/content/images/34/16985350889979_+7078aebf55.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/50310301074537_+d284461625.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з вушками-вузликами  Флупсі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Мила одношарова шапочка виготовлена з гладенької бавовни&lt;/li&gt;&lt;li&gt;З відворотом та кумедними вузликами які створюють вушка&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 95% бавовна, 5% еластан&lt;/li&gt;&lt;li&gt;Вік: 3-9 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 40 44 см, 44 48 см&lt;/li&gt;&lt;li&gt;Кольори: L168 Чорний, L035 Малина, L155 Світлий джинс, -3620 Лаванда, L152 Сірий, Сірий меланж, L003 Молочний, L135 Темний беж, L002 Білий, L030 Рожевий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Флупсі]]></param>
@@ -242542,7 +242620,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Шапка з вишивкою «Дерпі», рожевий, 52–58 см</name>
 <name lang="ru">Шапка с вышивкой "Дерпи", розовый, 52-58 см</name>
-<picture>https://letimo.com.ua/content/images/4/81740914958134_+8d9ede11a9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/40503916779959_+129a1e769c.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з вишивкою  Дерпі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Двошарова стильна шапка декорована високоякісною вишивкою&lt;/li&gt;&lt;li&gt;Вив'язана в рубчик, відповідно дуже еластична&lt;/li&gt;&lt;li&gt;З відворотом, який можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Підійде орієнтовно діткам від 4-х років, а також підліткам&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 25% еластан, 25% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 58 см&lt;/li&gt;&lt;li&gt;Кольори: Блакитний, Світлий хакі, Молочний, Світло-сірий, Світла пудра, Чорний, Яскравий рожевий, Коричневий, Сірий, Бежевий, Рожевий, Світло-бежевий, Темно-синій, Білий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Дерпі]]></param>
@@ -247740,7 +247817,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Тепла жіноча шапка «Жанна», світлий беж, 54–58 см</name>
 <name lang="ru">Теплая женская шапка «Жанна», светлый беж, 54–58 см</name>
-<picture>https://letimo.com.ua/content/images/45/91372557934146_+f2243d464c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/48621194207841_+8c82f453fb.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Тепла жіноча шапка  Жанна &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Двошарова жіноча шапка із преміальної пряжі&lt;/li&gt;&lt;li&gt;Декоровона мінімалістичною металевою нашивкою talvi&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 54 58 см&lt;/li&gt;&lt;li&gt;Кольори: Лаванда, Світлий беж, Бежевий, Світла пудра, Темно-синій, Білий, Чорний, Пудра, Кава, Сірий, Темна пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Жанна]]></param>
@@ -247857,37 +247933,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
-</offer>
-<offer id="TALVI-02519-87607" available="true">
-<price>288</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Тепла зимова шапка «Альфа», теракотовый меланж, 50–52 см</name>
-<name lang="ru">Теплая зимняя шапка "Альфа", терракотовый меланж, 50-52 см.</name>
-<picture>https://letimo.com.ua/content/images/10/19971721923418_+43b06f23c4.jpg</picture>
-<picture>https://letimo.com.ua/content/images/10/22732387155966_+8c638e7646.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Тепла зимова шапка  Альфа &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Дитяча зимова шапочка на зав'язках&lt;/li&gt;&lt;li&gt;Утеплена флісом&lt;/li&gt;&lt;li&gt;Вовна - це теплий та м'який матеріал, який дозволяє шкірі голови дихати і не перегріватися, а акрил додає міцності та еластичності, що робить шапку більш зносостійкою та довговічною.&lt;/li&gt;&lt;li&gt;Фліс - це м'який та легкий матеріал, який відводить вологу від тіла та дозволяє шкірі голови дихати, забезпечує додаткове тепло та комфорт&lt;/li&gt;&lt;li&gt;Підійде на 1-2 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - вовна 50%, ПАН 50%, низ - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Теракотовый меланж, Гірчичний, Бузковий меланж, Синьо-червоний меланж, Зелений меланж, Джинсовий меланж, Рожевий меланж, Малиновий меланж&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Альфа]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - вовна 50%, ПАН 50%, низ - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 </offer>
 <offer id="TALVI-03045-88605" available="true">
 <price>345</price>
@@ -248574,7 +248619,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Тоненька шапка «Дісней», l002 білий, 42–44 см</name>
-<picture>https://letimo.com.ua/content/images/2/21247124952580_+f5eeabb3ce.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/13721757244103_+a7799d1cf1.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька шапка  Дісней &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Мила двошарова шапочка для хлопчиків&lt;/li&gt;&lt;li&gt;Виготовлена з гладкої бавовни&lt;/li&gt;&lt;li&gt;Підійде орієнтовно для малюків 4-9 міс&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 95% бавовна, 5% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 42 44 см&lt;/li&gt;&lt;li&gt;Кольори: L168 Чорний, L002 Білий, L003 Молочний, L155 Світлий джинс, Світло-сірий меланж, -1410 Коричневий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Дісней]]></param>
@@ -250404,7 +250448,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Тоненька шапка «Квітуча Лабубу», l036 світло-рожевий, 52–54 см</name>
-<picture>https://letimo.com.ua/content/images/6/13944346031903_+9024c271cf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/86996814600922_+852d88ad7b.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька шапка  Квітуча Лабубу &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Однотонна шапка виготовлена з високоякісної гладенької бавовни&lt;/li&gt;&lt;li&gt;Декорована наліпкою збоку&lt;/li&gt;&lt;li&gt;Двошарова&lt;/li&gt;&lt;li&gt;Для дівчаток 6-9 рочків&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97% бавовна, 3% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: L030 Рожевий, L036 Світло-рожевий, L163 Темно-синій, L003 Молочний, L114 Ментол, -3620 Лаванда, L035 Малина, Темна пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Квітуча Лабубу]]></param>
@@ -251823,7 +251866,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Тоненька в'язана шапка «Елсі», рожевий, 48–50 см</name>
-<picture>https://letimo.com.ua/content/images/41/60582053085502_+e6bee24f1f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/16278473712114_+7a6f3b242e.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька в'язана шапка  Елсі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тоненька, одношарова шапочка для малюків з відворотом&lt;/li&gt;&lt;li&gt;Базова, однотонна, нічого зайвого&lt;/li&gt;&lt;li&gt;Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність&lt;/li&gt;&lt;li&gt;Підійде малюкам від 2-х до 4-х рочків&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 50 см&lt;/li&gt;&lt;li&gt;Кольори: Світла пудра, Пудра, Хакі, Рожевий, Світло-рожевий, (006) Чорний, (251) Світлий джинс, Темний беж, Малиновий, (076) Темно-синій, (225) Світлий хакі, Зелений, Бузок, (098) Темна пудра, Кава, (070) Яскравий рожевий, Світлий беж, (289) Сірий меланж, Лаванда, Яскравий рожевий, (097) Пильний рожевий, Блакитний, (013) Білий, (033) Бежевий, Темна пудра, Джинс, Світлий джинс, (037) Молочний, Світло-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Елсі]]></param>
@@ -257614,7 +257656,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">В'язана шапка з бантиком «Лялечка (фліс)», коричневий, 38–40 см</name>
 <picture>https://letimo.com.ua/content/images/18/31597955788670_+c073f4a367.jpg</picture>
-<picture>https://letimo.com.ua/content/images/18/74818542068762_+66ba25b863.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана шапка з бантиком  Лялечка (фліс) &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Стильна в'язана шапка для дівачаток виготовлена з пряжі преміальної якості&lt;/li&gt;&lt;li&gt;Декорована в'язаним бантиком в тон шапки&lt;/li&gt;&lt;li&gt;Всередені флісовий підклад&lt;/li&gt;&lt;li&gt;Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 0-1 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 36 38 см, 38 40 см, 42 44 см, 46 48 см&lt;/li&gt;&lt;li&gt;Кольори: Пудра, Білий, Світла пудра, Коричневий, Молочний, Чорний, Сірий, Рожевий, Світло-рожевий, Світлий беж, Світло-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Лялечка (фліс)]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -260912,7 +260953,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">В'язана шапка з вишивкою «Мікк», (037) молочний, 50–52 см</name>
-<picture>https://letimo.com.ua/content/images/31/21791331485482_+c678d5ecd8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/16165537944683_+063ab08ffe.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана шапка з вишивкою  Мікк &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова в'язана шапка з надм'якої пряжі для діток&lt;/li&gt;&lt;li&gt;Декорована стильною високоякісною вишивкою Mickey&lt;/li&gt;&lt;li&gt;Одношарова щільна в'язка + відворот&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Орієнтовно для діток від 2-х до 6 рочків&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Хакі, Малиновий, Рожевий, Пудра, (098) Темна пудра, Світлий беж, (076) Темно-синій, Джинс, Світла пудра, Світло-сірий, (289) Сірий меланж, (225) Світлий хакі, Лаванда, (070) Яскравий рожевий, Світло-рожевий, Темний беж, (037) Молочний, (251) Світлий джинс, (006) Чорний&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Мікк]]></param>
@@ -261856,7 +261896,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Жіноча шапка «Надін», (542) сірий меланж, 56–58 см</name>
-<picture>https://letimo.com.ua/content/images/26/82622807256720_+eef959ed23.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/84930501162019_+518daa0f25.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Жіноча шапка  Надін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Стильна однотонна шапка для жінок з відворотом та защіпом позаду&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;Виготовлена з дуже м'якої на дотик пряжі&lt;/li&gt;&lt;li&gt;Двошарова&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% акрил, 28% ПБТ, 22% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 56 58 см&lt;/li&gt;&lt;li&gt;Кольори: Світлий беж, Чорний, Світла пудра, (527) Персикова пудра, (542) Сірий меланж, Кавовий, (591) Молочний, Пудра, (517) Білий, Темна пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Надін]]></param>
@@ -264046,7 +264085,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Зимова шапка «Кейсі», sm пудра, 52–54 см</name>
-<picture>https://letimo.com.ua/content/images/25/30305460331724_+89f6d18c80.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/95522859043411_+feca6aaac5.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка  Кейсі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимова шапочка з трикотажним помпоном&lt;/li&gt;&lt;li&gt;Основа - фактурна в'язка, а відворот вив'язаний в рубчик; утеплена всередені флісом по всій площині&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Для діток 4-8 рочків&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Бузок, Темна пудра, Капучіно, /09 Бордовий, SM Пудра, Світло-сірий меланж&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Кейсі]]></param>
@@ -267400,7 +267438,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Зимова шапка з вишивкою «Капібара», світла пудра, 50–52 см</name>
 <picture>https://letimo.com.ua/content/images/5/40856962709580_+07c59b22cb.jpg</picture>
-<picture>https://letimo.com.ua/content/images/5/87057162695878_+e4ef0c4c8d.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка з вишивкою  Капібара &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапка для дівчаток, виготовлена з теплої та приємної на дотик пряжі&lt;/li&gt;&lt;li&gt;Двошарова в'язка + утеплення флісом по лінії вух&lt;/li&gt;&lt;li&gt;Відворот не закріплений, можна регулювати до межі початку флісової підкладки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 3-5 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Бежевий, Білий, Лаванда, Пудра, Молочний, Світла пудра, Чорний&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Капібара]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -268592,7 +268629,6 @@
 <category code="2418">Шарфи і снуди дитячі</category>
 <attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
 <name lang="ua">М'який в'язаний хомут «Рубчик Віскоза», світлий жовтий, Універсальний</name>
-<picture>https://letimo.com.ua/content/images/45/34489493391728_+2c646439b7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/76930737560171_+38d380e890.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;М'який в'язаний хомут  Рубчик Віскоза &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Демісезонний баф із преміальної пряжі в універсальному розмірі&lt;/li&gt;&lt;li&gt;Підійде як дітям, так і дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза-52%, еластан-26%, нейлон-22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Рубчик Віскоза]]></param>
@@ -268869,31 +268905,6 @@
 <param name="Вид" paramcode="51" valuecode="59474de50bcb8">шарф</param>
 <param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
 <param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
-<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
-<offer id="TALVI-03576-91062" available="true">
-<price>391</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">Шарф «Пухнастик» дитячий, білий, 120*20см см</name>
-<picture>https://letimo.com.ua/content/images/31/22687985853895_+9fe0830c2a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/31/75634857692793_+a251830e17.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шарф  Пухнастик  дитячий&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язаний пухнастий шарфик для діток, легенький, дуже добре тягнеться&lt;/li&gt;&lt;li&gt;Зручний, можна зав'язувати/замотувати як зручно під верхній одяг або поверх нього&lt;/li&gt;&lt;li&gt;Підійде дівчаткам орієнтовно від 1 рочку, а також підліткам&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 100% нейлон&lt;/li&gt;&lt;li&gt;Розміри: 120*20см см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Рожевий, Білий, Світлий беж, Бежевий, Молочний, Коричневий&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Пухнастик]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">100% нейлон</param>
-<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
-<param name="Вид" paramcode="51" valuecode="59474de50bcb8">шарф</param>
-<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -272946,36 +272957,6 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
 </offer>
-<offer id="TALVI-04989-102379" available="true">
-<price>620</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Зимова шапка з хутряним помпоном «Лате», молочний, 46–48 см</name>
-<picture>https://letimo.com.ua/content/images/13/88678220363520_+5011267655.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/37091283700546_+c494ed3a6c.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка з хутряним помпоном  Лате &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимова шапочка для діток&lt;/li&gt;&lt;li&gt;Виготовлена з теплої, м'якої пряжі, на дотик як "кашемір"&lt;/li&gt;&lt;li&gt;Відворот закріплний&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см&lt;/li&gt;&lt;li&gt;Кольори: Світло-сірий, Марсала, Молочний, Світла пудра, Чорний, Сірий меланж, Темно-синій, Бежевий, Білий, Коричневий&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Лате]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5112c1">поліестер,фліс,акрил</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="m1ibfybx">молочний</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
-</offer>
 <offer id="TALVI-04989-102387" available="true">
 <price>620</price>
 <category code="3795">Шапки</category>
@@ -273005,36 +272986,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
-</offer>
-<offer id="TALVI-04989-102381" available="true">
-<price>620</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Зимова шапка з хутряним помпоном «Лате», білий, 46–48 см</name>
-<picture>https://letimo.com.ua/content/images/19/79202639030519_+22baec3b88.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/16733219278344_+8696854329.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка з хутряним помпоном  Лате &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимова шапочка для діток&lt;/li&gt;&lt;li&gt;Виготовлена з теплої, м'якої пряжі, на дотик як "кашемір"&lt;/li&gt;&lt;li&gt;Відворот закріплний&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см&lt;/li&gt;&lt;li&gt;Кольори: Світло-сірий, Марсала, Молочний, Світла пудра, Чорний, Сірий меланж, Темно-синій, Бежевий, Білий, Коричневий&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Лате]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5112c1">поліестер,фліс,акрил</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
 <offer id="TALVI-03224-93598" available="true">
 <price>437</price>
@@ -273340,7 +273291,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Базовий комплект в рубчик «Космо», блакитний, 46–48 см</name>
 <picture>https://letimo.com.ua/content/images/2/88531997014294_+79731e3b62.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/98686047263644_+459c5efc27.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Базовий комплект в рубчик  Космо &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базовий однотонний комплект у широкий рубчик&lt;/li&gt;&lt;li&gt;Підійде під будь який образ, нічого зайвого&lt;/li&gt;&lt;li&gt;Шапка двошарова, з відворотом&lt;/li&gt;&lt;li&gt;Відворот можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;Хомут має подовжену витягнуту форму&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 95% бавовна, 5% еластан&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 48 50 см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Попелястий, Білий, Темна гірчиця, Блакитний, Рожевий, Світла оливка, Бежевий, Бузок, Пудра, Світлий беж, Джинс, Крем, Сірий, Малина, Кава, Темна оливка, Світлий рожевий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Космо]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -275147,6 +275097,35 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 </offer>
+<offer id="TALVI-02565-87593" available="true">
+<price>720</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Комплект з флісом «Освін», бежевий, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/41/29366706860074_+b6123b9557.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/46801316600835_+ce23fb4d64.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Комплект з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий базовий комплект з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Хомут - щільна в'язка в рубчик, без флісу&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+</offer>
 <offer id="TALVI-02565-93726" available="true">
 <price>720</price>
 <category code="3795">Шапки</category>
@@ -275320,6 +275299,93 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
+</offer>
+<offer id="TALVI-02565-89022" available="true">
+<price>720</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Комплект з флісом «Освін», джинсовий меланж, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/50/19140069442440_+8a40aa48fa.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/59970957479439_+56c84e2821.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Комплект з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий базовий комплект з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Хомут - щільна в'язка в рубчик, без флісу&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
+<offer id="TALVI-02565-85285" available="true">
+<price>720</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Комплект з флісом «Освін», блакитний, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/3/21971296557248_+6acf39f8d9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/3/42745013101176_+e43a17ac9c.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Комплект з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий базовий комплект з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Хомут - щільна в'язка в рубчик, без флісу&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="u2rqrf0q">блакитний</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
+</offer>
+<offer id="TALVI-02565-84902" available="true">
+<price>720</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Комплект з флісом «Освін», темно-сірий меланж, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/5/57252104010230_+9ffdda464b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/5/66404447845433_+443c8ae0e6.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Комплект з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий базовий комплект з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Хомут - щільна в'язка в рубчик, без флісу&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 50 см, 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="j8yz5hsaijygc2ev">темно-сірий меланж</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
 <offer id="TALVI-02577-87788" available="true">
 <price>720</price>
@@ -276904,7 +276970,6 @@
 <attribute_set code="805">Светри і кофти дитячі</attribute_set>
 <name lang="ua">Светрик «Монно» unisex, світло-бежевий, 74–80</name>
 <picture>https://letimo.com.ua/content/images/27/76257886789530_+b35f4b6a13.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/24863303931348_+e31c464938.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Светрик  Монно  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання&lt;/li&gt;&lt;li&gt;Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі&lt;/li&gt;&lt;li&gt;Вив язана фактурною в язкою, з еластичними манжетами, низом і горловиною в рубчик&lt;/li&gt;&lt;li&gt;Лаконічний дизайн легко поєднується з будь-яким одягом&lt;/li&gt;&lt;li&gt;Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 50% акрил&lt;/li&gt;&lt;li&gt;Вік: 6-9 міс&lt;/li&gt;&lt;li&gt;Розміри: 74 80, 80 86, 86 92, 92 98, 98 104, 104 110, 110 116, 116 122&lt;/li&gt;&lt;li&gt;Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Монно]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -280657,7 +280722,6 @@
 <attribute_set code="4112">Пледи і покривала дитячі</attribute_set>
 <name lang="ua">Плед в'язаний бавовняний «Малюк», молочний, 80*100см</name>
 <picture>https://letimo.com.ua/content/images/22/56175398367115_+6f0e787149.jpg</picture>
-<picture>https://letimo.com.ua/content/images/22/52654947139956_+956ceda97d.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Плед в'язаний бавовняний  Малюк &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язаний дитячий плед&lt;/li&gt;&lt;li&gt;Плед виготовлений з м'якої бавовняної нитки, яка чудово пропускає повітря, але зберігає тепло&lt;/li&gt;&lt;li&gt;Розмір 80*100 (допустима розбіжність +- 4 см)&lt;/li&gt;&lt;li&gt;Дозволений для немовлят, не викликає роздратування, ніжний до шкіри дитини&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 100% бавовна&lt;/li&gt;&lt;li&gt;Розміри: 80*100см&lt;/li&gt;&lt;li&gt;Кольори: Небесний, Блакитний, Гірчиця, Білий, Темно-сірий меланж, Світла пудра, Темно-бежевий, Світло-бежевий, Молочний, Кава, Пудра, Коричневий, Темно-синій, Бежевий, Світло-сірий, Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Малюк]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -282814,6 +282878,35 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 </offer>
+<offer id="TALVI-02579-94912" available="true">
+<price>460</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з флісом «Освін», джинсовий меланж, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/46/33942209220893_+baa510ca13.jpg</picture>
+<picture>https://letimo.com.ua/content/images/46/62711350296027_+b1c6e2c9c3.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Мила базова шапочка з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Джинсовий меланж, Зелений, Блакитний, Хакі, Світло-сірий меланж, Помаранчевий, Рожевий, Лаванда, Бордо, Темна пудра, Пудра, Чорний, Коричневий, Білий, Світло-рожевий, Малина, Персик, Темно-сірий меланж, Червоний, Гірчиця, Цегляний, Світло-бежевий меланж, Світло-сірий, Світлий хакі, Світлий джинс, Бежевий, Кавовий, Молочний, Темна м'ята, Темно-синій&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
 <offer id="TALVI-02579-89056" available="true">
 <price>460</price>
 <category code="3795">Шапки</category>
@@ -282842,6 +282935,35 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
+</offer>
+<offer id="TALVI-02579-88026" available="true">
+<price>460</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з флісом «Освін», блакитний, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/48/39036487635484_+e24858d282.jpg</picture>
+<picture>https://letimo.com.ua/content/images/48/20113233806787_+28dc08d44d.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Мила базова шапочка з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Джинсовий меланж, Зелений, Блакитний, Хакі, Світло-сірий меланж, Помаранчевий, Рожевий, Лаванда, Бордо, Темна пудра, Пудра, Чорний, Коричневий, Білий, Світло-рожевий, Малина, Персик, Темно-сірий меланж, Червоний, Гірчиця, Цегляний, Світло-бежевий меланж, Світло-сірий, Світлий хакі, Світлий джинс, Бежевий, Кавовий, Молочний, Темна м'ята, Темно-синій&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="u2rqrf0q">блакитний</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
 </offer>
 <offer id="TALVI-02579-94696" available="true">
 <price>460</price>
@@ -283074,6 +283196,35 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
+<offer id="TALVI-02579-89037" available="true">
+<price>460</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з флісом «Освін», темно-сірий меланж, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/9/32283549729796_+d5457d6fa2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/74851565881389_+77a655db76.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з флісом  Освін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Мила базова шапочка з трикотажним помпончиком&lt;/li&gt;&lt;li&gt;Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом&lt;/li&gt;&lt;li&gt;Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Джинсовий меланж, Зелений, Блакитний, Хакі, Світло-сірий меланж, Помаранчевий, Рожевий, Лаванда, Бордо, Темна пудра, Пудра, Чорний, Коричневий, Білий, Світло-рожевий, Малина, Персик, Темно-сірий меланж, Червоний, Гірчиця, Цегляний, Світло-бежевий меланж, Світло-сірий, Світлий хакі, Світлий джинс, Бежевий, Кавовий, Молочний, Темна м'ята, Темно-синій&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Освін]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1,59474de5121ec">фліс,акрил,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="j8yz5hsaijygc2ev">темно-сірий меланж</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
 <offer id="TALVI-02578-88047" available="true">
 <price>460</price>
@@ -283811,7 +283962,6 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Утеплена шапка для новонароджених «Буся», чорний, 34–36 см</name>
 <picture>https://letimo.com.ua/content/images/45/91436645687798_+6a13bfaf15.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/98799416353740_+ded065fcbd.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Утеплена шапка для новонароджених  Буся &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Тепла в'язана шапочка для найменших малюків&lt;/li&gt;&lt;li&gt;Утеплена флісом по всій площині зсередини&lt;/li&gt;&lt;li&gt;Для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю голівки, підійде тим, в кого окружність 34-36 см)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 34 36 см, 38 40 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Рожевий, Світлий беж, Джинс, Світла пудра, Чорний, Молочний, Світло-сірий&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Буся]]></param>
 <vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
@@ -283990,7 +284140,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Зимова шапка для дівчаток «Агнеса», молочний, 52–54 см</name>
-<picture>https://letimo.com.ua/content/images/11/69823620783582_+26efbaabe6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/41548170179700_+df8967fda0.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка для дівчаток  Агнеса &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимова шапка для дівчаток&lt;/li&gt;&lt;li&gt;В'язана + утеплена флісом по свій площині зсередини&lt;/li&gt;&lt;li&gt;Модель декорована об'ємним трикотажним помпоном та витонченим візерунком у вигляді коси&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 3-5 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Бежевий, Білий, Лаванда, Молочний, Світла пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Агнеса]]></param>
@@ -285745,7 +285894,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Зимова шапка для дівчаток «Агнеса», молочний, 50–52 см</name>
-<picture>https://letimo.com.ua/content/images/6/46911596360118_+44ecf12087.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/56519361707451_+a2f1d8b518.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка для дівчаток  Агнеса &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимова шапка для дівчаток&lt;/li&gt;&lt;li&gt;В'язана + утеплена флісом по свій площині зсередини&lt;/li&gt;&lt;li&gt;Модель декорована об'ємним трикотажним помпоном та витонченим візерунком у вигляді коси&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 3-5 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Бежевий, Білий, Лаванда, Молочний, Світла пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Агнеса]]></param>
@@ -285865,7 +286013,6 @@
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Зимова шапка для дівчаток «Агнеса», молочний, 54–56 см</name>
-<picture>https://letimo.com.ua/content/images/16/12646843099203_+7439331949.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/24448913607533_+813add60fe.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Зимова шапка для дівчаток  Агнеса &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимова шапка для дівчаток&lt;/li&gt;&lt;li&gt;В'язана + утеплена флісом по свій площині зсередини&lt;/li&gt;&lt;li&gt;Модель декорована об'ємним трикотажним помпоном та витонченим візерунком у вигляді коси&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 3-5 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Бежевий, Білий, Лаванда, Молочний, Світла пудра&lt;/li&gt;&lt;/ul&gt;</description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Агнеса]]></param>
@@ -285919,36 +286066,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-</offer>
-<offer id="TALVI-02383-104303" available="true">
-<price>600</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Милий шолом з флісом «Тедді», коричневий №14, 52 см</name>
-<picture>https://letimo.com.ua/content/images/25/63817086476619_+2ba9f981f5.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/52130519330832_+0bf6c3dfea.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Милий шолом з флісом  Тедді &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Неймовірно милий зимовий шолом з хутра. Шолом декорован вушками та фірмовою нашивкою Talvi&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - 20% віскоза, 80% поліестер, низ - 100% поліестер&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 см, 48 см, 50 см, 52 см&lt;/li&gt;&lt;li&gt;Кольори: Зелений, Світлий хакі, Білий, Джинс, Рожевий, Персик, Молочний, Коричневий  14, Темна пудра, Бежевий, Світла пудра, Світлий беж, Чорний, Світло-сірий, Білий  1, Малина, Коричневий  35, Хакі, Шоколадний&lt;/li&gt;&lt;/ul&gt;</description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Тедді]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - 20% віскоза, 80% поліестер, низ - 100% поліестер</param>
-<param name="Вид" paramcode="51" valuecode="dvtux1vbuggitmif">шапка-шолом</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de512e74,59474de5123ea">поліестер,віскоза,фліс</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">52 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba">52</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 </offer>
 <offer id="TALVI-02486-81163" available="true">
 <price>600</price>
@@ -288260,7 +288377,7 @@
 <picture>https://dorechi.ua/content/images/48/handmuff_milk-90258742564900_+f8ad83260c.jpg</picture>
 <picture>https://dorechi.ua/content/images/48/handmuff_milk-30200349105637_+a9da53e856.jpg</picture>
 <picture>https://dorechi.ua/content/images/48/handmuff_milk-44661795765486_+fd91dc626c.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Під замовлення&lt;/strong&gt;: товар шиє виробник, відправка орієнтовно через 5 робочих днів після оформлення замовлення.&lt;/p&gt;&lt;p&gt;Молочна муфта на коляску для зимових прогулянок без рукавичок. Рука не лягає на холодну ручку, тож руки не мерзнуть навіть на довгій прогулянці.&lt;/p&gt;&lt;p&gt;Чотиришаровий утеплювач і фліс всередині тримають тепло від +5 до -20 °C.&lt;/p&gt;&lt;p&gt;Підходить до одинарної чи подвійної ручки, з ручним гальмом і без. Муфту можна прати в машині.&lt;/p&gt;</description>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Під замовлення&lt;/strong&gt;: товар шиє виробник, відправка орієнтовно через 15 робочих днів після оформлення замовлення.&lt;/p&gt;&lt;p&gt;Молочна муфта на коляску для зимових прогулянок без рукавичок. Рука не лягає на холодну ручку, тож руки не мерзнуть навіть на довгій прогулянці.&lt;/p&gt;&lt;p&gt;Чотиришаровий утеплювач і фліс всередині тримають тепло від +5 до -20 °C.&lt;/p&gt;&lt;p&gt;Підходить до одинарної чи подвійної ручки, з ручним гальмом і без. Муфту можна прати в машині.&lt;/p&gt;</description>
 <vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>
 <country_of_origin code="ukr">Україна</country_of_origin>
 <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
