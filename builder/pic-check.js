@@ -60,6 +60,12 @@ function writeFeed(f, text) {
 
 const PIC_RX = /[ \t]*<picture>([^<]*)<\/picture>[ \t]*\r?\n?/g;
 
+// 02.12.2026: у Хорошопі частина ОРИГІНАЛІВ фото (особливо ШІ-фото LETIMO у .png) віддає 404,
+// хоча на сайті те саме фото показується зі зменшеної копії /content/images/N/1440x1800l80mc0/ID.ext.
+// Для такого битого фото пробуємо цю копію — якщо вона жива, ставимо її у фід замість оригіналу.
+const FB_RX = /^(https?:\/\/[^/]+\/content\/images\/\d+\/)(\d+)_(?:\+|%2B)[0-9a-f]+\.(png|jpe?g)$/i;
+const fbUrl = (u) => { const m = FB_RX.exec(u); return m ? m[1] + '1440x1800l80mc0/' + m[2] + '.' + m[3].toLowerCase() : null; };
+
 async function checkFeeds(files) {
   files = Array.from(new Set(files)).filter((f) => /\.xml(\.gz)?$/.test(f) && fs.existsSync(f));
   if (!files.length) return;
@@ -88,26 +94,43 @@ async function checkFeeds(files) {
     }
   };
   await Promise.all(Array.from({ length: CONC }, worker));
+  // запасні копії для битих фото (кеш під ключем 'fb:' + url: [1|0, час, запасний url])
+  const fbTodo = [];
+  all.forEach((u) => { const c = cache.u[u]; if (c && c[0] === 0 && fbUrl(u)) { const f = cache.u['fb:' + u]; if (!f || now - f[1] > (f[0] ? OK_TTL : BAD_TTL)) fbTodo.push(u); } });
+  let j = 0, nFb = 0;
+  const fbWorker = async () => {
+    while (j < fbTodo.length && Date.now() - t0 < BUDGET_MS + 60e3) {
+      const u = fbTodo[j++], cand = fbUrl(u);
+      const v = await probe(cand);
+      if (v !== null) { cache.u['fb:' + u] = [v, Date.now(), cand]; if (v) nFb++; }
+    }
+  };
+  await Promise.all(Array.from({ length: CONC }, fbWorker));
+  if (fbTodo.length) console.log('pic-check: запасні копії перевірено ' + Math.min(j, fbTodo.length) + ', живих ' + nFb);
   // прибираємо з кешу фото, яких уже немає в жодному фіді та які старші за 30 днів
-  Object.keys(cache.u).forEach((u) => { if (!all.has(u) && now - cache.u[u][1] > 30 * 864e5) delete cache.u[u]; });
+  Object.keys(cache.u).forEach((u) => { if (!all.has(u.replace(/^fb:/, '')) && now - cache.u[u][1] > 30 * 864e5) delete cache.u[u]; });
   cache.t = Date.now();
   try { fs.mkdirSync(path.dirname(CACHE_F), { recursive: true }); fs.writeFileSync(CACHE_F, JSON.stringify(cache)); } catch (e) { console.log('pic-check: кеш не збережено — ' + e.message); }
   console.log('pic-check: перевірено ' + done + ' з ' + todo.length + ' (биті ' + nBad + ', без відповіді ' + nUnk + ') за ' + Math.round((Date.now() - t0) / 1000) + ' с');
 
   const isBad = (raw) => { const c = cache.u[unesc(raw)]; return !!c && c[0] === 0; };
+  const fbOf = (raw) => { const f = cache.u['fb:' + unesc(raw)]; return f && f[0] === 1 ? f[2] : null; };
   files.forEach((f) => {
-    let removed = 0, offersHit = 0, offersNoPic = 0;
+    let removed = 0, offersHit = 0, offersNoPic = 0, swapped = 0;
     const samples = [];
     const out = texts[f].replace(/<(offer|item)\b[^>]*>[\s\S]*?<\/\1>/g, (o) => {
       let n = 0;
-      const o2 = o.replace(PIC_RX, (p, u) => { if (!isBad(u)) return p; n++; if (samples.length < 5) samples.push(unesc(u)); return ''; });
-      if (!n) return o;
+      let sw = 0;
+      const o2 = o.replace(PIC_RX, (p, u) => { if (!isBad(u)) return p; const fb = fbOf(u); if (fb) { sw++; return p.replace(u, fb.replace(/&/g, '&amp;')); } n++; if (samples.length < 5) samples.push(unesc(u)); return ''; });
+      swapped += sw;
+      if (!n) return sw ? o2 : o;
       removed += n; offersHit++;
       if (!/<picture>/.test(o2)) offersNoPic++;
       return o2;
     });
+    if (swapped) console.log('pic-check: ' + path.basename(f) + ' — замінено битих оригіналів на живі копії: ' + swapped);
+    if (removed || swapped) writeFeed(f, out);
     if (removed) {
-      writeFeed(f, out);
       console.log('pic-check: ' + path.basename(f) + ' — прибрано битих фото ' + removed + ' у ' + offersHit + ' товарах (товари лишились у фіді' + (offersNoPic ? '; без жодного живого фото: ' + offersNoPic : '') + ')');
       samples.forEach((s) => console.log('  бите: ' + s));
     } else console.log('pic-check: ' + path.basename(f) + ' — битих фото немає');
