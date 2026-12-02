@@ -29,4 +29,4 @@ jobs:
         run: |
           git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
           git add _data/epi-brands.json _data/epi-countries.json; git commit -m "Довідник брендів Епіцентру оновлено" || exit 0
-          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs; done
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || { git rebase --abort; git checkout -- . ; git pull --rebase -X theirs; }; done
