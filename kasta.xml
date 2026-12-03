@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 05:08">
+<yml_catalog date="2026-12-03 05:51">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -1334,7 +1334,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="596" available="true">
+   <offer id="596" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11471</categoryId>
 <vendor>MagBaby</vendor>
@@ -1343,7 +1343,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Штани  Triple    зручні дитячі штани на щодень для садочка, прогулянок і дому.</p><h3>Як обрати</h3><ul><li>Розмір обирайте за зростом дитини, а не за віком.</li><li>Колір і розмір   у виборі на сторінці товару.</li><li>Поєднуються з футболками, лонгслівами та світшотами.</li></ul><p><strong>Порада LETIMO:</strong> якщо зріст на межі двох розмірів, беріть більший. Сумніваєтеся   напишіть нам, підкажемо.</p>]]></description_ua>
 <price>702</price>
 <price_old>1170</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/57968792401435_%2B921aeaba63.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/shtany-triple-zeleni-80-9-12-mis-30697479621662_%2B62b9adeacc.png</picture>
 <param name="Колір">зелений</param>
@@ -65410,7 +65410,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3829" available="true">
+   <offer id="3829" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1148</categoryId>
 <vendor>MagBaby</vendor>
@@ -65419,7 +65419,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Піжама  Klood    м'яка бавовняна піжама для спокійного сну й вечірніх казок.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Ґудзики на плечі для легкого вдягання.</li><li>Еластичні манжети з кашкорсе на рукавах і штанцях.</li><li>Легко переться і швидко сохне.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> піжама має сидіти по фігурі   беріть свій розмір за зростом.</p>]]></description_ua>
 <price>1128</price>
 <price_old>1128</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/39556469192479_%2Bc950a968e1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/pizhama-klood-morska-86-12-18-mis.-84428846920390_%2Bcfaf672d85.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/pizhama-klood-morska-86-12-18-mis.-61977437898860_%2B994c5fe224.jpg</picture>
@@ -76970,7 +76970,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Котон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4420" available="true">
+   <offer id="4420" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11472</categoryId>
 <vendor>MagBaby</vendor>
@@ -76979,7 +76979,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Джинси-банани  Jazz  з котону   вільний крій для активних ігор.</p><h3>Що важливо</h3><ul><li>Котон: 100% бавовна.</li><li>Не тиснуть, не сповзають і не натирають.</li><li>Дві передні й дві задні кишені.</li><li>Пояс зі шнурком регулює посадку.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, окремо від світлих речей.</p><p><strong>Порада LETIMO:</strong> джинси добре поєднуються з футболками, світшотами й сорочками.</p>]]></description_ua>
 <price>1152</price>
 <price_old>1152</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/38728685904440_%2Be588c14b59.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/dzhynsovi-shtany-jazz-syni-86-12-18-mis.-81813818582967_%2B1eb87b0625.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/dzhynsovi-shtany-jazz-syni-86-12-18-mis.-70635482203169_%2B209e01afe0.jpg</picture>
@@ -118529,8 +118529,8 @@ SYSTEM "shops.dtd">
 <article>LT2348451</article>
 <name_ua><![CDATA[Інтерактивна іграшка Baby Paws W3 – Малюк Панда]]></name_ua>
 <description_ua><![CDATA[<p>Знайомтеся з милим малюком пандою з колекції Baby Paws! Він любить засинати з пустушкою, не забувайте вкривати його ковдрою. Дістаньте чи вставте пустушку до рота малюкові, щоб почути милі звуки! Навчайтеся турботи через гру!</p><p>Особливості:</p><ul> <li>Милі звуки та реакції, як у справжнього малюка панди під час засинання;</li> <li>TRY ME режим: вставте пустушку до рота малюкові, щоб побачити, як він засинає;</li> <li>Неймовірно м'яке хутро, приємне на дотик; </li> <li>Очі малюка панди відкриваються та закриваються механічно, якщо покласти до рота пустушку;</li> <li>У малюка є персоналізована сумка-ковдра на основі його особистості. Вона м яка та зі зручним ремінцем, щоб ваш улюбленець був завжди з вами;</li> <li>Сумку ковдру можна носити як окремий аксесуар: дістаньте панду з сумки, складіть її та одягніть на плече;</li> <li>Упаковку можна перетворити на ліжечко для улюбленця;</li> <li>Зробіть гру цікавішою з додатком Baby Paws   навчіться піклуватися про свого улюбленця у формі захопливої гри. Додаток українською мовою можна завантажити в Google Play Мarket або App Store.</li></ul><p>Живлення: 2 батарейки типу ААА (входять у комплект).</p><p>До комплекту входить:</p><ul> <li>1 іграшка,</li> <li>1 сумка-ковдра,</li> <li>1 пустушка,</li> <li>інструкція.</li></ul><p>Висота малюка панди (без пакування): 24 см.</p><p>Гра з інтерактивною іграшкою розвиває в дитині уяву, уміння гратися та емоційний розвиток.</p><p>Рекомендовано для дітей віком від 1,5 років.</p>]]></description_ua>
-<price>1914</price>
-<price_old>1914</price_old>
+<price>1595</price>
+<price_old>1595</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/66129823151344_%2Bb417aa6bdf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/97765590936906_%2B6faa2f2b9a.jpg</picture>
