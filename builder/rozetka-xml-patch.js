@@ -52,6 +52,10 @@ function skuById() {
     const id = (attrs.match(/\bid="([^"]+)"/) || [])[1];
     const s = id && sku.get(id);
     if (!s || !kc.has(s)) return all;
+    // Talvi: збірка ставить max(залишок постачальника, власний) — нуль у KeyCRM не означає «немає» (лишається дроп).
+    if (/^TALVI-/i.test(s)) return all;
+    // «Під замовлення» (ДоРечі): збірка тримає в наявності навіть при нулі в CRM.
+    if (/під замовлення/i.test(body)) return all;
     const avail = !/available="false"/.test(attrs);
     const qm = body.match(/<stock_quantity>(\d+)<\/stock_quantity>/);
     const feedQ = avail ? Number(qm ? qm[1] : 1) : 0;
