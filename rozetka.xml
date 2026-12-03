@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 13:08">
+<yml_catalog date="2026-12-03 13:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -14804,7 +14804,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1017" available="false">
+   <offer id="1017" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -14815,7 +14815,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Комбинезон Loony на флисе теплый и практичный вариант для дома, прохладных прогулок и как утеплительный слой под верхнюю одежду.</p><h3> Что важно</h3><ul><li> Тринитка с начесом теплая и мягкая.</li><li> Удлиненные манжеты на рукавах и штанинах: их отворачивают, когда малыш подрастает.</li><li> К комбинезону можно подобрать пинетки.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам комбинезон носится дольше, поэтому можно брать размер без запаса.</p>]]></description>
 <price>1788</price>
 <price_old>1788</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/93679842536553_%2Bf3b64c0b2d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-na-flisi-loony-syzyi-68-3-6-mis-95513062787039_%2B76e2b93c4a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-na-flisi-loony-syzyi-68-3-6-mis-99681302565346_%2B0b51ce0980.jpg</picture>
@@ -19089,7 +19089,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1646" available="false">
+   <offer id="1646" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -19100,7 +19100,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков помогает при приучении к горшку. Это не замена подгузника: малыш чувствует, что мокро, и побыстрее учится проситься.</p><h3> Что важно</h3><ul><li> Четыре слоя: хлопчатобумажная махра к телу, поглотительный слой, махра на мембране и хлопковый трикотаж снаружи.</li><li> Мембрана задерживает влажный пол и мебель остается сухой.</li><li> Без кнопок и липучек: ребенок учится снимать трусики сам.</li><li> Размер по весу: 1611 кг, 2915 кг, 31217 кг.</li></ul><h3> Уход</h3><p> Стирать в стиральной машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно, иначе подтекают трусики. Если требуется полная сухость, лучше выбрать многоразовые подгузники.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/82714024763684_%2Bbc8c8feec8.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">74-98 см</param>
@@ -83305,7 +83305,7 @@ SYSTEM "shops.dtd">
 <param name="Хутряна обробка">True</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3937" available="true">
+   <offer id="3937" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -83316,7 +83316,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Nikola для первой зимы малыша.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер; плотная плащевка от снега, ветра и влаги.</li><li> Утеплитель лебединый биопух, внутри флиса и подкладка.</li><li> Две молнии в ножке.</li><li> Для прогулок в коляске.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в деликатном режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> две молнии облегчают одевание и переодевание.</p>]]></description>
 <price>4062</price>
 <price_old>4062</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/34236510342535_%2B6e7e4f5615.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/kombinezon-nikola-mokko-80-9-12-mis.-26892644930746_%2B294a36ee64.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/kombinezon-nikola-mokko-80-9-12-mis.-90013909013184_%2B63cb42aab8.jpg</picture>
@@ -89013,7 +89013,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4157" available="false">
+   <offer id="4157" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89024,7 +89024,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховая шапка Baloo с тедди теплая зимняя шапка, похожая на медвежонка.</p><h3> Что важно</h3><ul><li> Мех тедди на хлопковой трикотажной подкладке.</li><li> Дополнительный слой теплоизолятора.</li><li> Не парит и не раздражает.</li><li> Для морозных дней.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> подходит к флисовому снуду Ted.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/13313552998278_%2B9b916eda79.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-71577798803710_%2Bdfeb8b4715.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-17333246359033_%2B4bbf788bb9.jpg</picture>
@@ -146861,7 +146861,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7101" available="true">
+   <offer id="7101" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1178</categoryId>
 <vendor>Slime Mart</vendor>
@@ -146872,7 +146872,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Окунись в мир цветной фантазии вместе с SLIME MART ПОНЧИК! Этот игровой набор превращает обычный день в настоящее удивительное приключение!</p><p> ПРИГОТУЙ ЗАМИКСИ! Инновационные слаймовые миксы, из которых можно создать кулинарные шедевры! После создания своего блюда перемешай все и получишь мегаслайм с мегадивы приятной текстурой! Это идеальный микс игры и релаксации!</p><p> УЛЬТРА-РЕАЛИСТИЧЕСКИЕ БЛЮДА: все выглядит так по-настоящему, до мелочей сложно поверить! Следуй рецепту -инструкции или миксуй ингредиенты по собственному вкусу, как настоящий шеф!</p><p> ИНТЕРАКТИВНОЕ КУЛИНАРНОЕ РАЗВЛЕЧЕНИЕ ДЛЯ ЛЮБОГО ВОЗРАСТА! Неважно, ты маленький слайм-сквиш-шеф-повар, или веселый кидалт, исследующий новые антистресс-текстуры: миксуй, складывай слоями, декорируй, смешивай, сжимай и растягивай, делись своими творениями с друзьями. Каждый набор – это новое творчески-кулинарное приключение!</p><p> Особенности набора:</p><ul><li> Создай игрушечный десерт из которого слайм-теста и цветных глазурей.</li><li> Используй форму, чтобы придать своему пончику идеальную форму.</li><li> Украшай декоративным порошком и посыпкой для еще более реалистичного вида.</li><li> Добавь активатор, чтобы слайм имел идеальную консистенцию.</li><li> Все необходимое для создания собственной вкусности уже в наборе!</li><li> Безопасная текстура и приятный на ощупь материал делают игру увлекательной и интересной.</li></ul><p> В набор входит:</p><ul><li> слайм-тесто,</li><li> декоративный порошок для слайма,</li><li> декоративная посыпка,</li><li> форма для пончика,</li><li> клубничная слайм-глазурь,</li><li> шоколадная слайм-глазурь,</li><li> активатор для слайма,</li><li> скатерть,</li><li> кисточка,</li><li> инструкция.</li></ul><p> Игра с наборами SLIME MART развивает воображение и творческие навыки, даря яркие эмоции и вдохновение.</p><p> Рекомендовано для детей от 6 до 99 лет.</p>]]></description>
 <price>972</price>
 <price_old>972</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/26336541648392_%2B301e0cdf3c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/58576345932646_%2B726d69842b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/92724359747576_%2B8a088b973a.jpg</picture>
@@ -155675,7 +155675,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/30/52090851474835_%2B24fbb5a0dd.jpg</picture>
 <param name="Стать дитини">Унісекс</param>
 </offer>
-   <offer id="7530" available="true">
+   <offer id="7530" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>BABY born</vendor>
@@ -155686,7 +155686,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Знакомьтесь с Эммой! Она любит походить на Тедди. Она один из главных персонажей в новом мультсериале, основанном на куклах вселенной BABY Born. Эмма очень любознательна, дружелюбна и активна. Она часто помогает своим друзьям преодолевать трудности и находить решения в разных ситуациях. Благодаря своему оптимизму и желанию помогать, Эмма является положительным примером для детей, смотрящих сериал.</p><p> Особенности:</p><ul><li> нажмите на м какую грудь BABY born и она заплачет;</li><li> нажмите на какой животик куклы, чтобы она сходила на горшок;</li><li> очень удобное и легкое переодевание благодаря подвижным ручкам и ножкам;</li><li> благодаря волшебной пустышке кукла может закрывать и открывать глаза в любом положении;</li><li> налейте воду в тарелочку или горшок, чтобы увидеть магию! Когда вы наливаете воду на вкладыш на тарелке, появляется милый рисунок с едой;</li><li> быстрее высыхание после игр в воде! Вы можете вытащить ногу куклы, чтобы создать большее отверстие и вода быстрее утекла.</li><li> все функции механические, поэтому батарейки не требуются.</li><li> открытая eco-friendly упаковка без применения пластика теперь в ней нет пластиковых окошек, креплений и полиэтиленовых пакетов. Это значит, что она гораздо проще перерабатывается и меньше вредит окружающей среде.</li><li> больше нет каши в комплекте, но ее всегда можно купить по отдельности.</li></ul><p> BABY born с заботой о будущем детях!</p><p> Функции:</p><ul><li> ест;</li><li> п есть из бутылочки;</li><li> плачет настоящими слезами;</li><li> с Эммой можно купаться;</li><li> подвижные ручки и ножки;</li><li> может ходить на горшок;</li><li> открывает и закрывает глаза.</li></ul><p> В комплект входят:</p><ul><li> Кукла 43 см;</li><li> комплект одежды;</li><li> Бутылочка;</li><li> Пустышка;</li><li> Подгузники;</li><li> Тарелка;</li><li> ложка;</li><li> Горшок;</li><li> Браслет дружбы для девочки и куклы,</li><li> Детский альбом с наклейками.</li></ul><p> Игра с такой куклой будет развивать в ребенке воображение, умение играть и эмоциональное развитие.</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>5106</price>
 <price_old>5106</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/30975301221884_%2Bb26b620c76.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/31414899822907_%2Bf601aa2012.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/60694765274860_%2B5af72f8500.jpg</picture>
