@@ -2870,12 +2870,13 @@ function buildEpicentr_(mode, from) {
     const art = epiTag_(body, 'vendorCode').text.trim();
     if (!art) { skip('немає артикула'); return all; }
     const sp = epiTag_(body, 'price').text.trim();
-    const price = (TOY_CATS.indexOf(cat) >= 0 && kdMpPrice_(art, MP_MARKUP.epicentr)) || mpPrice_(art, nameUa, sp, MP_MARKUP.epicentr); // 15.11.2026: іграшки Kiddisvit = дроп × 2 + 15%
+    const price = (TOY_CATS.indexOf(cat) >= 0 && kdMpPrice_(art, MP_MARKUP.epicentr)) || mpPrice_(art, nameUa, sp, MP_MARKUP.epicentr) // 15.11.2026: іграшки Kiddisvit = дроп × 2 + 15%
+      || (/^LETIMO-\d/.test(art) && parseFloat(sp) > 0 ? Math.round(parseFloat(sp) * (1 + MP_MARKUP.epicentr / 100)) : null); // 03.12.2026 рішення Дмитра («Б»): LETIMO на Епіцентрі = ціна сайту + 15% комісії
     if (!price) { rep.noPrice++; skip('немає ціни 1'); return all; }
     const P = epiParams_(body);
     const descText = epiTag_(body, 'description_ua').text || epiTag_(body, 'description').text;
     const t = (nameUa + ' ' + descText.replace(/<[^>]+>/g, ' ')).toLowerCase();
-    const color = String(P['Цвет'] || P['Колір'] || '').trim();
+    const color = String(P['Цвет'] || P['Колір'] || '').trim() || (/^LETIMO-\d/.test(art) ? letimoNameColor_(nameUa) : ''); // 03.12.2026: у LETIMO колір лише в назві («…LETIMO, рожевий, 62 см»)
     const sostav = String(P['Склад'] || '');
     const size = String(P['Розмір'] || '');
     const ctx = { color: color, base: epiBaseColor_(color), t: t, nl: nl, size: size };
@@ -3050,6 +3051,8 @@ function mbFinal_(art, sitePrice, pct) {
 // 02.12.2026 (Дмитро «Давай»): Talvi на всіх маркетплейсах — заробіток не менше 100 грн після комісії (і на Rozetka — після 20 грн + 2% переказу).
 // Закупка Talvi = ціна сайту ÷ 2 (правило «дроп × 2»; дроп-цін Talvi у збирачі немає).
 const TV_MIN_PROFIT_ = 100;
+// 03.12.2026: колір LETIMO з назви — сегмент після бренду: «Ромпер … LETIMO, світлий беж, 62 см» → «світлий беж»
+function letimoNameColor_(n) { const m = String(n || '').match(/LETIMO,\s*([^,]+?),\s*\d/) || String(n || '').match(/,\s*([^,\d]+?),\s*\d[^,]*$/); return m ? m[1].trim() : ''; }
 function mpPrice_(art, name, sitePrice, pct) {
   const p = mpPriceBase_(art, name, sitePrice, pct);
   const a = String(art || '').trim(), sp = parseFloat(sitePrice);
@@ -3506,7 +3509,7 @@ function promEnrich_(xml) {
     // 1) російська назва й опис
     if (prIsUa_(prTag_(body, 'name')) || prTag_(body, 'name') === nameUa) {
       const sp = prSplitName_(nameUa), m = cache.n[sp[0]];
-      if (m) { nameRu = m + prTailRu_(sp[1]); body = body.replace(/<name>[\s\S]*?<\/name>/, '<name>' + prCdata_(nameRu) + '</name>'); st.ruName++; }
+      if (m) { nameRu = String(m).replace(/(^|[^А-Яа-яЁё])[Мм]ужчин(а|ы|ок)(?=[^А-Яа-яЁё]|$)/g, '$1Человечек') + prTailRu_(sp[1]); body = body.replace(/<name>[\s\S]*?<\/name>/, '<name>' + prCdata_(nameRu) + '</name>'); st.ruName++; }
       else if (prIsUa_(sp[0])) todo.n[sp[0]] = 1;
     } else nameRu = prTag_(body, 'name');
     const dRu = prTag_(body, 'description');
