@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 10:38">
+<yml_catalog date="2026-12-03 11:11">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -7369,7 +7369,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Всесезонний</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1552" available="true">
+   <offer id="1552" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -7380,7 +7380,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапочка-колпачок «Tony» из трикотажа «Лакоста» – держит форму, приятна к телу и подходит для ношения круглый год в зависимости от погоды.</p><h3> Что важно</h3><ul><li> 100% хлопок.</li><li> Прочный трикотаж выдерживает много стирок.</li><li> Кожаная нашивка.</li><li> Подходит к человечку «Tony».</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> тонкую хлопчатобумажную шапочку удобно надевать после купания или в прохладной комнате.</p>]]></description>
 <price>198</price>
 <price_old>330</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/68184979967455_%2Bb7cba1df38.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/shapochka-kovpachok-tony-svitlo-lymonna-68-3-6-mis-54492566041245_%2B0ab0de6f38.jpg</picture>
 <param name="Колір">світло-жовтий</param>
@@ -9053,7 +9053,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Всесезонний</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2134" available="true">
+   <offer id="2134" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -9064,7 +9064,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапочка-колпачок «Tony» из трикотажа «Лакоста» – держит форму, приятна к телу и подходит для ношения круглый год в зависимости от погоды.</p><h3> Что важно</h3><ul><li> 100% хлопок.</li><li> Прочный трикотаж выдерживает много стирок.</li><li> Кожаная нашивка.</li><li> Подходит к человечку «Tony».</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> тонкую хлопчатобумажную шапочку удобно надевать после купания или в прохладной комнате.</p>]]></description>
 <price>198</price>
 <price_old>330</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/87831170672796_%2Bba5cf457b0.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">68 (3-6 міс.)</param>
@@ -44297,7 +44297,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Чоловічки, боді, шапочки, слинявчик, царапки, пелюшки: стрейтч-кулірний трикотаж - 95% бавовна, 5% еластан. Кофта, пінетки: триниточний трикотаж з петелею - 70% бавовна, 30% поліестер. Штани-повзуни: м який кашкорсний трикотаж: 95% бавовна, 5% еласта</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2362" available="true">
+   <offer id="2362" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -44308,7 +44308,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка Abel на завязках мягкая шапочка для малыша, которую можно носить круглый год в зависимости от погоды.</p><h3> Что важно</h3><ul><li> Приятная к телу ткань.</li><li> Завязка шапочка не съезжает.</li><li> Можно носить дома после купания или на прогулке.</li><li> Подходит к человечкам в том же стиле.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить разложенной.</p><p> <strong>Совет:</strong> размер выбирайте по обхвату головы малыша.</p>]]></description>
 <price>260</price>
 <price_old>260</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/13/22706601752058_%2Bd6dffb5f4a.jpg</picture>
 <param name="Колір">молочний</param>
 <param name="Розмір">56 (0-1 міс.)</param>
@@ -50568,7 +50568,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Плащевка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2597" available="false">
+   <offer id="2597" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -50579,7 +50579,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний полукомбинезон Polin из плащевки на мембране для раздельного зимнего комплекта.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер; мембрана не промокается и не продувается.</li><li> Наноутеплитель равномерно распределен; от талии к лямкам дополнительно флис.</li><li> Лямки регулируют размер, штрипки держатся на обуви.</li><li> Грязь вытирается влажной губкой.</li></ul><h3> Уход</h3><p> Стирать только при необходимости при 30 °С средством для мембранных тканей, без кондиционера.</p><p> <strong>Совет:</strong> в комплект подходит зимняя куртка-пуфер Brick.</p>]]></description>
 <price>2142</price>
 <price_old>2142</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/48/12417196618251_%2Bff3b1f697b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/napivkombinezon-polin-chornyi-104-3-4-roky-56567680754825_%2B9f767b50ee.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/napivkombinezon-polin-chornyi-104-3-4-roky-46261603113082_%2Bf5cb7d924a.jpg</picture>
@@ -59434,7 +59434,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Інтерлочний трикотаж: 100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2953" available="true">
+   <offer id="2953" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1127</categoryId>
 <vendor>MagBaby</vendor>
@@ -59445,7 +59445,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Растущий набор боу, брюки, слюнявчик и шапочка в одном цвете для новорожденных и малышей, которые начинают ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Боди с двумя рядами кнопок на размер больше, например 62, превращается в 68.</li><li> Брюки с открытой стопой, из них не вылезают ножки.</li><li> Набор в одном тоне.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> благодаря двум рядам кнопок набор носится дольше обычного комплекта.</p>]]></description>
 <price>1066</price>
 <price_old>1066</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/37348059154371_%2B46ea756118.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/zrostaiuchyi-nabir-growing-slonyk-68-3-6-mis.-22498298428323_%2B09ffee1ac6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/zrostaiuchyi-nabir-growing-slonyk-68-3-6-mis.-19422815469387_%2B5b5b5ac4f2.jpg</picture>
@@ -84656,7 +84656,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Плащевка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3983" available="false">
+   <offer id="3983" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -84667,7 +84667,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Marco с ушками на капюшоне.</p><h3> Что важно</h3><ul><li> Плащевая ткань, простеганная прямоугольниками.</li><li> Утеплитель лебединый биопух, внутри флиса.</li><li> Защищает от ветра и влаги.</li><li> Застежка на молнию.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в деликатном режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> под комбинезон надевайте хлопковый слой и флис.</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/97145984037884_%2Bca11a681c2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/kombinezon-marco-korychnevyi-74-6-9-mis.-23644070713374_%2Bc2a3109b95.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/kombinezon-marco-korychnevyi-74-6-9-mis.-28320367921586_%2B31dd9d05e2.jpg</picture>
@@ -88987,7 +88987,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4156" available="false">
+   <offer id="4156" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -88998,7 +88998,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховая шапка Baloo с тедди теплая зимняя шапка, похожая на медвежонка.</p><h3> Что важно</h3><ul><li> Мех тедди на хлопковой трикотажной подкладке.</li><li> Дополнительный слой теплоизолятора.</li><li> Не парит и не раздражает.</li><li> Для морозных дней.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> подходит к флисовому снуду Ted.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/7/63295117174281_%2Bc522bb6813.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/khutriana-shapka-baloo-molochna-38-42-3-6-mis.-31334096954239_%2B26db1daf54.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/khutriana-shapka-baloo-molochna-38-42-3-6-mis.-55420963340417_%2Bd350e9e76f.jpg</picture>
@@ -240880,7 +240880,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 <param name="Країна виробник">Україна</param>
 </offer>
-<offer id="98235352" available="true">
+<offer id="98235352" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>ДоРечі</vendor>
@@ -240890,7 +240890,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рожева муфта на ручку коляски захищає руки від холоду та вітру. Долоня не торкається холодної ручки, а рукавички можна залишити вдома.</p><p>Всередині фліс і чотири шари утеплювача. Муфта розрахована на температуру від +5 до -20 °C.</p><p>Кріпиться на одинарну чи подвійну ручку, підходить для колясок з гальмом. Догляд: машинне прання.</p>]]></description_ua>
 <price>1420</price>
 <price_old>1420</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://dorechi.ua/content/images/45/handmuff_pink-52995358814256_%2Bf8433ce8a0.jpg</picture>
 <picture>https://dorechi.ua/content/images/45/handmuff_pink-85329455688650_%2B5fbbf2baf9.jpg</picture>
 <picture>https://dorechi.ua/content/images/45/handmuff_pink-71027015948154_%2B1e6006a820.jpg</picture>
