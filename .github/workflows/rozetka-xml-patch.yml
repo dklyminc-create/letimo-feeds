@@ -1,0 +1,64 @@
+name: Rozetka — швидке зняття проданого власного складу (XML)
+
+# 03.12.2026: Rozetka забирає прайс 56448 кожні 10 хв, а повний фід збирається раз на 30 хв.
+# Кожні ~5 хв беремо залишки KeyCRM і в опублікованому rozetka.xml лише зменшуємо/вимикаємо
+# товари власного складу, яких уже немає. Прайс лишається типу «Прайс-лист» (картки й ціни з XML як і раніше).
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Лише показати, що буде змінено (1 = так)'
+        required: false
+        default: '0'
+
+concurrency:
+  group: rozetka-xml-patch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Залишки з KeyCRM
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/keycrm-stock.js
+
+      - name: Зняти продане у rozetka.xml
+        env:
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: node builder/rozetka-xml-patch.js
+
+      - name: Опублікувати
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add -- rozetka.xml _data/rz-xml-patch-log.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
+          git commit -qm "actions: rozetka xml patch $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do
+            if git push -q; then exit 0; fi
+            # хтось (збірка фідів) встиг оновити репозиторій — беремо свіжий rozetka.xml і накладаємо зняття ще раз
+            git reset -q --hard HEAD~1
+            git pull -q --rebase
+            node builder/rozetka-xml-patch.js
+            git add -- rozetka.xml _data/rz-xml-patch-log.json 2>/dev/null || true
+            if git diff --cached --quiet; then echo "Після оновлення змін немає"; exit 0; fi
+            git commit -qm "actions: rozetka xml patch $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
+            sleep $((i*5))
+          done
+          exit 1
