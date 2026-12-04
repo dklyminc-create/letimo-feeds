@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 02:08">
+<yml_catalog date="2026-12-04 02:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -6701,7 +6701,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1631" available="true">
+   <offer id="1631" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -6710,7 +6710,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий чоловічок  Bear    практичний утеплювальний шар.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Тримає тепло.</li><li>Зручно вдягати під комбінезон.</li><li>Легко переться.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера.</p><p><strong>Порада LETIMO:</strong> під фліс вдягайте бавовняне боді.</p>]]></description_ua>
 <price>1068</price>
 <price_old>1068</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/32/87154526390801_%2B788514c1d5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-bear-siryi-melanzh-80-9-12-mis-71216112644721_%2Bb323a3c8c5.jpg</picture>
 <param name="Колір">сірий</param>
