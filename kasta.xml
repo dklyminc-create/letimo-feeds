@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 08:24">
+<yml_catalog date="2026-12-04 08:52">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -2767,7 +2767,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="681" available="true">
+   <offer id="681" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -2776,7 +2776,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Боді-гольф  Strip  у рубчик   з довгим рукавом і високою горловиною, практичний нижній шар восени й узимку.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Не задирається і закриває шию від вітру.</li><li>Кнопки знизу та на горловині; комір відвертається вдвічі.</li><li>Силіконова стрічка в плечових швах   не розтягуються.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> боді-гольф замінює шарф для малюків, які не люблять снуди.</p>]]></description_ua>
 <price>588</price>
 <price_old>588</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/32/51378291510577_%2B27b10913c2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/bodi-holfyk-v-rubchyk-strip-molochnyi-62-0-3-mis-83407069116492_%2B7b365cd4fe.jpg</picture>
 <param name="Колір">молочний</param>
