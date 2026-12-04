@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 14:08">
+<yml_catalog date="2026-12-04 14:38">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -390,7 +390,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Сатин: 100% бавовна; підкладка: Бавовняна махра</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="535" available="true">
+   <offer id="535" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -399,7 +399,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муфта-рукавиці для коляски в кольорі  чорний    тепло для рук батьків на зимових прогулянках.</p><h3>Що важливо</h3><ul><li>Роздільні рукавиці   підходять і до прогулянкових колясок із роздільними ручками.</li><li>Теплі всередині.</li><li>Кріпляться на ручки коляски.</li><li>Згодом можна носити як звичайні рукавиці.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C.</p><p><strong>Порада LETIMO:</strong> практичний подарунок молодим батькам на зиму.</p>]]></description_ua>
 <price>828</price>
 <price_old>828</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/28234031353572_%2B3365e9ee99.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/32485622579818_%2Ba85c0ccb4f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/82696728550130_%2Bada27f7fec.jpg</picture>
@@ -2597,7 +2597,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">G-Loft</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="672" available="false">
+   <offer id="672" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -2606,7 +2606,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряний комбінезон  Teddy  у кольорі  коричневий    теплий зимовий комбінезон-ведмежатко.</p><h3>Що важливо</h3><ul><li>Штучне хутро зовні.</li><li>Флісова підкладка.</li><li>Утеплювач G-Loft.</li><li>Для морозних прогулянок.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C, сушити розправленим.</p><p><strong>Порада LETIMO:</strong> під комбінезон вдягайте бавовняний чоловічок і фліс у сильний мороз.</p>]]></description_ua>
 <price>3942</price>
 <price_old>3942</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/54212463667708_%2B66a948c5fb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/khutrianyi-kombinezon-teddy-korychnevyi-68-3-6-mis-12053677112399_%2B841ad4ee20.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/khutrianyi-kombinezon-teddy-korychnevyi-68-3-6-mis-93476373986388_%2B4e6a432a76.jpg</picture>
@@ -6702,7 +6702,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1632" available="true">
+   <offer id="1632" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -6711,7 +6711,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий чоловічок  Bear    практичний утеплювальний шар.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Тримає тепло.</li><li>Зручно вдягати під комбінезон.</li><li>Легко переться.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера.</p><p><strong>Порада LETIMO:</strong> під фліс вдягайте бавовняне боді.</p>]]></description_ua>
 <price>1068</price>
 <price_old>1068</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/45243883784315_%2B98a8915931.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/flisovyi-cholovichok-bear-siryi-melanzh-86-12-18-mis.-61190992786378_%2Bd7a468f5f6.jpg</picture>
 <param name="Колір">сірий</param>
@@ -9686,7 +9686,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Тринитка на флісі; підкладка: Інтерлочний трикотаж</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="863" available="true">
+   <offer id="863" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -9695,7 +9695,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий чоловічок  James    практичний утеплювальний шар під комбінезон.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Зручна посадка.</li><li>Розміри 80 і 86   з відкритою ніжкою.</li><li>Підходить для прохолодного дому й прогулянок.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> під флісовий чоловічок вдягайте бавовняне боді.</p>]]></description_ua>
 <price>1014</price>
 <price_old>1014</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/68764543759247_%2Bab74fae2a0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/flisovyi-cholovichok-james-bezhevyi-62-0-3-mis-63209464215834_%2B385e804b42.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/flisovyi-cholovichok-james-bezhevyi-62-0-3-mis-17634492934452_%2Bb33b9b0a06.jpg</picture>
@@ -72565,7 +72565,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Фліс: 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4157" available="true">
+   <offer id="4157" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -72574,7 +72574,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна шапка  Baloo  з тедді   тепла зимова шапка, схожа на ведмежатко.</p><h3>Що важливо</h3><ul><li>Хутро тедді на бавовняній трикотажній підкладці.</li><li>Додатковий шар утеплювача.</li><li>Не парить і не подразнює.</li><li>Для морозних днів.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> пасує до флісового снуда  Ted .</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/13313552998278_%2B9b916eda79.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-71577798803710_%2Bdfeb8b4715.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-17333246359033_%2B4bbf788bb9.jpg</picture>
@@ -75910,7 +75910,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Полар-фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4370" available="false">
+   <offer id="4370" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -75919,7 +75919,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рукавиці  Mitten    зимові рукавиці, які не промокають і не продувають.</p><h3>Що важливо</h3><ul><li>Плащова тканина на мембрані зовні.</li><li>Усередині   полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Підходять для сніжних ігор.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> візьміть запасну пару на тривалі зимові прогулянки.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/86476586858110_%2Bb4ea089b3d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/rukavytsi-mitten-chorni-3-4-roky-44997403100759_%2B03991ae6ff.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/rukavytsi-mitten-chorni-3-4-roky-49432616305927_%2Ba7c96095b4.jpg</picture>
@@ -75952,7 +75952,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Полар-фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4372" available="false">
+   <offer id="4372" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -75961,7 +75961,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рукавиці  Mitten    зимові рукавиці, які не промокають і не продувають.</p><h3>Що важливо</h3><ul><li>Плащова тканина на мембрані зовні.</li><li>Усередині   полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Підходять для сніжних ігор.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> візьміть запасну пару на тривалі зимові прогулянки.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/91248153319097_%2B3b22dad02c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/rukavytsi-mitten-pudrovi-6-12-mis.-25743736221704_%2B9372aeb1d5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/rukavytsi-mitten-pudrovi-6-12-mis.-97660292394918_%2Bd3d2aaa430.jpg</picture>
@@ -136695,23 +136695,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7878" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3141451</article>
-<name_ua><![CDATA[Тепла манішка з флісом для малюків «Фрост»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Тепла манішка з флісом для малюків  Фрост </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла однотонна манішка, яка підійде під будь-який образ</li><li>Щільна в'язка + додаткове утеплення шаром флісу по всій грудині</li><li>Горловина вив'язана в щільний рубчик, що забезпечує її еластичність (двошарова)</li><li>UNISEX</li><li>Підійде орієнтовно для діток від 9 міс до 4-5 років</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри: 46 52 см</li><li>Кольори: Білий, Світла пудра, Коричневий, Малиновий, Пудра, Світлий беж, Чорний, Світлий хакі, Світло-рожевий, Кава, Світло-сірий, Лавандовий, Рожевий, Джинс, Молочний, Блакитний, Сірий, Темно-синій</li></ul>]]></description_ua>
-<price>520</price>
-<price_old>520</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/29/11916729377338_%2B051eda41e4.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/79110244520183_%2Bd456c5ae81.jpg</picture>
-<param name="Колір">сірий</param>
-<param name="Розмір">52см</param>
-<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="7879" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1122</categoryId>
@@ -178247,6 +178230,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="12441" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3405451</article>
+<name_ua><![CDATA[Шапка для дівчинки з двома помпонами «Олаф» зимова]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка з двома помпонами  Олаф  зимова</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла зимова шапочка, що підійде і для дівчаток, і для хлопчиків</li><li>Декорована милими помпонами з пряжі в колір шапки та стильним нашивним шервоном</li><li>Утеплена флісом по всій площині зсередини</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Вік: 9-12 міс</li><li>Розміри (обхват голови): 44 46 см, 46 48 см, 48 50 см</li><li>Кольори: Персикова пудра, Молочний, Коричневий, Темно-синій, Чорний, Пудра, Світло-сірий, Світлий беж, Бежевий, Темно-сірий</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/42/44223006688601_%2B85c01d6c98.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/88944659314249_%2B037d575f63.jpg</picture>
+<param name="Колір">темно-сірий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="12443" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -195060,23 +195060,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="14318" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3518451-beac1</article>
-<name_ua><![CDATA[Зимова шапка «Рубчик+фліс»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимова шапка  Рубчик+фліс </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова в'язана шапочка з відворотом</li><li>Нічого зайвого, підійде під будь-який одяг</li><li>Відворот не закріплений, можна регулювати до межі початку флісової підкладки</li><li>Шапка утеплена флісом по лінії вух</li><li>Підійде діткам від 2-х рочків (від 48см окружності голівки), а також підліткам та дорослим (з окружністю голови до 56 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): Універсальний</li><li>Кольори: Джинсовий меланж, Темна пудра, Світло-рожевий, Малина, Хакі, Світло-сірий, Чорний, Бежевий, Світлий хакі, Зелений, Блакитний, Рожевий, Темно-синій, Темно-сірий меланж, Помаранчевий, Світло-коричневий, Світлий джинс, Світло-сірий меланж, Світло-бежевий меланж, Персик, Молочний, Білий, Кавовий, Пудра, Гірчиця, Лаванда, Коричневий, Теракот, (MLN) Бордовий меланж, Червоний, Індиго, М'ята, Жовтий</li></ul>]]></description_ua>
-<price>390</price>
-<price_old>390</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/19/46640888150973_%2B9220a0f473.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/38349790682363_%2B831c2159ff.jpg</picture>
-<param name="Колір">темно-сірий</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="14320" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -197049,23 +197032,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="14564" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3529451-14wog</article>
-<name_ua><![CDATA[М'який в'язаний хомут «Рубчик Віскоза»]]></name_ua>
-<description_ua><![CDATA[<p><strong>М'який в'язаний хомут  Рубчик Віскоза </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонний баф із преміальної пряжі в універсальному розмірі</li><li>Підійде як дітям, так і дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%</li><li>Розміри: Універсальний</li><li>Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго</li></ul>]]></description_ua>
-<price>415</price>
-<price_old>415</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/15/59592707615584_%2B05e7349753.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/39374099352754_%2B8bb5d54084.jpg</picture>
-<param name="Колір">сірий</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="14577" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1122</categoryId>
@@ -197300,23 +197266,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/5/15673115976287_%2B1f70f79c95.jpg</picture>
 <picture>https://letimo.com.ua/content/images/5/40540041156615_%2B80d04b26d9.jpg</picture>
 <param name="Колір">бежевий</param>
-<param name="Розмір">56см</param>
-<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер(фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="14606" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3533451-ms2nx</article>
-<name_ua><![CDATA[Теплий хомут для хлопчика з флісом «Карл»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Теплий хомут з флісом  Карл </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут з теплої, приємної на дотик пряжі</li><li>Двошаровий + підклад фліс</li><li>UNISEX</li><li>Чудово підійде на холодну осінь-теплу зиму</li><li>Підійде як для діток від 3-х рочків, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер(фліс)</li><li>Розміри: 48 56 см</li><li>Кольори: Світлий беж, (108) Блакитний, Чорний, Бежевий, (568) Лаванда, Світла пудра, Коричневий, (591) Молочний, (527) Персикова пудра, Білий, Молочний, Кавовий, Марсала, Світло-сірий, Темна пудра, Темно-синій</li></ul>]]></description_ua>
-<price>317</price>
-<price_old>317</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/7/97583389094439_%2B78d95f7836.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/23532633255097_%2B85ecadf95b.jpg</picture>
-<param name="Колір">комбінований</param>
 <param name="Розмір">56см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер(фліс)</param>
 <param name="страна-производитель">Україна</param>
@@ -198222,6 +198171,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="14898" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3546451</article>
+<name_ua><![CDATA[Шолом з вушками «Герман»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шолом з вушками  Герман </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Теплий шолом із кумедними вушками</li><li>Декорований фірмовою нашивкою talvi</li><li>Утеплений по всій площині зсередини</li><li>Підійде на холодну осінь-зиму</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 48 см, 50 52 см</li><li>Кольори: Джинсовий меланж, Темна пудра, Малина, Хакі, Світло-сірий, Червоний, Помаранчевий, (MLN) Бордовий меланж, Блакитний, Рожевий, Лаванда, Світлий джинс, Світло-сірий меланж, Персик, Білий, Пудра, Гірчиця, Світлий хакі, Молочний, Темно-сірий меланж, BORDO Темно-бордовий, Світло-рожевий, Зелений, Темно-синій, Коричневий, Світло-бежевий меланж, Чорний, Бежевий, Кавовий, Хаки</li></ul>]]></description_ua>
+<price>620</price>
+<price_old>620</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/49/78727510342148_%2Bd1f554dd93.jpg</picture>
+<picture>https://letimo.com.ua/content/images/49/1440x1800l80mc0/60670612115325.jpg</picture>
+<param name="Колір">помаранчевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="14899" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -198235,23 +198201,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/50/11568534044225_%2B8644d97b07.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/15860938219767_%2B662bb60706.jpg</picture>
 <param name="Колір">бордовий</param>
-<param name="Розмір">46см</param>
-<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="14901" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3546451</article>
-<name_ua><![CDATA[Шолом з вушками «Герман»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шолом з вушками  Герман </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Теплий шолом із кумедними вушками</li><li>Декорований фірмовою нашивкою talvi</li><li>Утеплений по всій площині зсередини</li><li>Підійде на холодну осінь-зиму</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 48 см, 50 52 см</li><li>Кольори: Джинсовий меланж, Темна пудра, Малина, Хакі, Світло-сірий, Червоний, Помаранчевий, (MLN) Бордовий меланж, Блакитний, Рожевий, Лаванда, Світлий джинс, Світло-сірий меланж, Персик, Білий, Пудра, Гірчиця, Світлий хакі, Молочний, Темно-сірий меланж, BORDO Темно-бордовий, Світло-рожевий, Зелений, Темно-синій, Коричневий, Світло-бежевий меланж, Чорний, Бежевий, Кавовий, Хаки</li></ul>]]></description_ua>
-<price>620</price>
-<price_old>620</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/2/63640370427394_%2B91ba14ba5d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/60557128527497_%2B40ca656f4b.jpg</picture>
-<param name="Колір">рожевий</param>
 <param name="Розмір">46см</param>
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
@@ -198373,6 +198322,23 @@ SYSTEM "shops.dtd">
 <param name="Колір">бордовий</param>
 <param name="Розмір">50-54</param>
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="14949" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3547451</article>
+<name_ua><![CDATA[Теплий шолом з помпонами «Одді»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Теплий шолом з помпонами  Одді </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Теплий зимовий шолом із помпонами. Шолом утеплений флісом</li><li>Для малюків 1-2 роки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - шерсть 50%, акрил 50%, низ - фліс</li><li>Розміри (обхват голови): 46 48 см, 50 52 см</li><li>Кольори: Помаранчевий, Лаванда, Джинсовий меланж, Світло-рожевий, Малина, Світло-сірий, Світло-сірий меланж, Блакитний, Рожевий, Бежевий, Кавовий, Світло-бежевий меланж, Світлий джинс, Пудра, Гірчиця, Світлий хакі</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/50/12146912080432_%2Bb369e586a1.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/42614025983088_%2B9c02455ab9.jpg</picture>
+<param name="Колір">помаранчевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">верх - шерсть 50%, акрил 50%, низ - фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="14965" available="true">
@@ -207486,6 +207452,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="15773" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3578451</article>
+<name_ua><![CDATA[Теплий зимовий шолом «Мімі»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Теплий зимовий шолом  Мімі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимовий шолом з милими вушками, утеплений флісом</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 40 42 см, 44 46 см</li><li>Кольори: Хакі, Темно-сірий меланж, Темно-синій, Лаванда, Темна пудра, Персик, Чорний, Коричневий, Гірчиця, Бежевий, Блакитний, Світло-сірий, Джинсовий меланж, Кавовий, Пудра, Рожевий, Світло-бежевий меланж, Світлий джинс, Світло-рожевий, Світлий хакі, Молочний, Білий, Світло-сірий меланж, Помаранчевий, Малина</li></ul>]]></description_ua>
+<price>660</price>
+<price_old>660</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/24/36135652140587_%2Bcf0ba40a32.jpg</picture>
+<picture>https://letimo.com.ua/content/images/24/26265020904680_%2B79dc25da38.jpg</picture>
+<param name="Колір">темно-синій</param>
+<param name="Розмір">44см</param>
+<param name="Склад">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="15779" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -211967,7 +211950,7 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="94715933" available="false">
+<offer id="94715933" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>ДоРечі</vendor>
@@ -211976,7 +211959,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чорна зимова шапка з м'якої пряжі з мериносом. Розрахована на мороз до -20 °C (від +5 °C).</p><p>Склад пряжі: 30% меринос, 35% віскоза, 25% бавовна, 10% нейлон. Шапка утеплена силіконізованим утеплювачем, підкладка бавовняна. Зав'язки не дають шапці з'їжджати.</p><p>Обхват голови 38-46 см. Пара до чорних снуда і рукавичок з мериносом. Догляд: лише ручне прання, не прасувати.</p>]]></description_ua>
 <price>930</price>
 <price_old>930</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://dorechi.ua/content/images/31/merino-beanie-black-46-29965311462409_%2Bf283907a5e.jpg</picture>
 <picture>https://dorechi.ua/content/images/27/merino-beanie-black-38-70487753575462_%2B5f5731dd25.jpg</picture>
 <picture>https://dorechi.ua/content/images/27/merino-beanie-black-38-59826400998977_%2B4dcfb24c07.jpg</picture>
