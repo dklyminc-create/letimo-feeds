@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 10:53">
+<yml_catalog date="2026-12-04 11:49">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -3163,7 +3163,7 @@ SYSTEM "shops.dtd">
 <param name="Капюшон">Вшитий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="672" available="true">
+   <offer id="672" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -3174,7 +3174,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховой комбинезон Teddy в цвете коричневый теплый зимний комбинезон-медвежонок.</p><h3> Что важно</h3><ul><li> Искусственный мех снаружи.</li><li> Флисовая подкладка.</li><li> Утеплитель G-Loft.</li><li> Для морозных прогулок.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить расправленной.</p><p> <strong>Совет:</strong> под комбинезон надевайте хлопковый человечек и флис в сильный мороз.</p>]]></description>
 <price>3942</price>
 <price_old>3942</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/54212463667708_%2B66a948c5fb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/khutrianyi-kombinezon-teddy-korychnevyi-68-3-6-mis-12053677112399_%2B841ad4ee20.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/khutrianyi-kombinezon-teddy-korychnevyi-68-3-6-mis-93476373986388_%2B4e6a432a76.jpg</picture>
@@ -28798,7 +28798,7 @@ SYSTEM "shops.dtd">
 </offer>
    
    
-   <offer id="1667" available="true">
+   <offer id="1667" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -28809,7 +28809,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Евро пеленка Purl на липучке пеленка-кокон для спокойного сна первых недель.</p><h3> Что важно</h3><ul><li> Застежка: липучка пеленания почти одним движением.</li><li> Мягкие трикотажные ткани.</li><li> Шапочка в комплекте.</li><li> Малыш может двигать ручками и ножками внутри.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> кокон помогает уменьшить рефлекс содрогания во сне.</p>]]></description>
 <price>719</price>
 <price_old>719</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/95583356281261_%2Bd3889c397e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-purl-zhyrafa-0-3-mis-21771821161428_%2B7bbc692fac.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-purl-zhyrafa-0-3-mis-37427595552952_%2B58d40b9b99.jpg</picture>
@@ -58559,7 +58559,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2915" available="true">
+   <offer id="2915" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -58570,7 +58570,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
 <price>1656</price>
 <price_old>1656</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/26145377036705_%2Bb9fd67509b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/cholovichok-scales-molochnyi-74-6-9-mis.-45856544278569_%2Bda4749ea70.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/cholovichok-scales-molochnyi-74-6-9-mis.-82978927070408_%2B7a80a9257f.jpg</picture>
@@ -70414,7 +70414,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4355" available="true">
+   <offer id="4355" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -70425,7 +70425,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
 <price>1656</price>
 <price_old>1656</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/30852352735531_%2B4f1d8afa0e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-92428839801564_%2Be1849f528d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-63118992153756_%2B725c9c062c.jpg</picture>
@@ -93523,7 +93523,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4382" available="true">
+   <offer id="4382" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -93534,7 +93534,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Перчатки Mitten зимние варежки, которые не промокают и не продувают.</p><h3> Что важно</h3><ul><li> Плащевая ткань на мембране снаружи.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Подходят для снежных игр.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> возьмите запасную пару на длительные зимние прогулки.</p>]]></description>
 <price>862</price>
 <price_old>862</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/38912734712991_%2B415befb01f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/rukavytsi-mitten-malynovi-3-4-roky-17032974030167_%2B8209d998eb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/rukavytsi-mitten-malynovi-3-4-roky-34743883138692_%2Becb51bf03d.jpg</picture>
@@ -154651,7 +154651,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7479" available="true">
+   <offer id="7479" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1176</categoryId>
 <vendor>Pets &amp; Robo Alive</vendor>
@@ -154660,9 +154660,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Інтерактивна іграшка Pets Alive – Аксолотль (рожевий) Pets &amp; Robo Alive (7479)]]></name_ua>
 <description_ua><![CDATA[<p>Познайомтесь із милим Аксолотлем, який подарує вам багато радощів і приємних емоцій! Він вміє плавати як справжня амфібія у реальній воді. Лишень занурте іграшку у воду та спостерігайте за її кумедним плаванням. Обирайте свого друга в улюбленому кольорі або ж збирайте усіх для ще більш захопливих ігор!</p><ul> <li>Дизайн іграшки детально відтворює зовнішність справжнього аксолотля: тільце зроблене з пластику, а лапки, зябра і хвостик   з еластичного матеріалу.</li> <li>Чорні оченята й привітна усмішка додають іграшці надзвичайно милого вигляду.</li> <li>За зябрами по обидва боки розташовані два сенсори. Під час контакту з водою або пальцями вони активують водозахисний механізм всередині, який працює на батарейках.</li> <li>Механізм приводить в дію хвостик, який може рухатись у різних варіаціях.</li> <li>Опустіть іграшку у воду й аксолотль відразу ж попливе!</li> <li>Аксолотль здатен рухатися у 5 різних напрямках.</li> <li>Зверніть увагу, що іграшкова амфібія плаває як справжня тваринка, майже по дну, тому враховуйте глибину місткості.</li> <li>Іграшка має режим енергозбереження, який автоматично вмикається приблизно після 4 хвилин. Щоб його деактивувати, вийміть її з води на 5 секунд, стряхніть залишки води і занурте знову.</li> <li>Кольори іграшки в асортименті: рожевий і бірюзовий.</li> <li>Розмір іграшки   9 cm.</li></ul><p>Живлення: 2 батарейки типу AG13 (входять у комплект).</p><p>До набору входить:</p><ul> <li>1 іграшка;</li> <li>інструкція.</li></ul><p>Гра сприяє емоційному розвитку, дає змогу збагатити уявлення, поліпшити креативне і логічне мислення й уміння гратися.</p><p>Рекомендовано для дітей віком від 3 років.</p>]]></description_ua>
 <description><![CDATA[<p>Познакомьтесь с милым Аксолотлем, который подарит вам множество радостей и приятных эмоций! Он умеет плавать как подлинная амфибия в реальной воде. Только окуните игрушку в воду и наблюдайте за ее забавным плаванием. Выбирайте своего друга в любимом цвете или собирайте всех для еще более увлекательных игр!</p><ul><li> Дизайн игрушки подробно воспроизводит внешность настоящего аксолотля: тельце сделано из пластика, а кавычки, жабры и хвостик из эластичного материала.</li><li> Черные глазки и приветливая улыбка придают игрушке очень милый вид.</li><li> За жабрами с обеих сторон расположены два сенсора. При контакте с водой или пальцами они активируют водозащитный механизм внутри работающего на батарейках.</li><li> Механизм приводит в действие хвостик, который может двигаться в разных вариациях.</li><li> Опустите игрушку в воду и аксолотль сразу же поплывет!</li><li> Аксолотль способен двигаться в 5 разных направлениях.</li><li> Обратите внимание, что игрушечная амфибия плавает как настоящее животное, почти по дну, поэтому учитывайте глубину емкости.</li><li> Игрушка имеет режим энергосбережения, который автоматически включается через 4 минуты. Чтобы его деактивировать, извлеките ее из воды на 5 секунд, сотрясите остатки воды и погрузите снова.</li><li> Цвета игрушки в ассортименте: розовый и бирюзовый.</li><li> Размер игрушки 9cm.</li></ul><p> Питание: 2 батарейки типа AG13 (входят в комплект).</p><p> В набор входит:</p><ul><li> 1 игрушка;</li><li> инструкция.</li></ul><p> Игра способствует эмоциональному развитию, позволяет обогатить представления, улучшить креативное и логическое мышление и умение играть.</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
-<price>799</price>
-<price_old>799</price_old>
-<stock_quantity>2</stock_quantity>
+<price>595</price>
+<price_old>595</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/59101241327959_%2Bc4087d15d9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/20342752016754_%2B0f1a4ca371.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/77079407311194_%2Bbfeb0272fe.jpg</picture>
@@ -155508,7 +155508,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7520" available="true">
+   <offer id="7520" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1174</categoryId>
 <vendor>KS Drive</vendor>
@@ -155519,7 +155519,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Автомобиль SPRAY CAR с р/к – SPORT доставит Вашему ребенку много незабываемых впечатлений от динамичной, увлекательной игры!</p><ul><li> Благодаря резиновым шинам автомобиль может преодолевать асфальт, тротуарную плитку и цементное покрытие.</li><li> Мощный магнитный двигатель разработан для обеспечения большей мощности автомобиля.</li><li> Подсветка машинки со всех сторон производит невероятный эффект. Такого гонщика невозможно не заметить!</li><li> Уникальная функция Выхлопная пара сделает игру поинтереснее. Неожиданный сюрприз для других гонщиков! Залейте воду в машинку, нажмите на кнопку на пульте – и создавайте wow-эффект!</li></ul><p> Такие характеристики позволяют автомобилю SPRAY CAR с р/к – SPORT имитировать маневры настоящей машины!</p><p> Модель отвечает Техническому регламенту ограничения использования некоторых опасных веществ в электрическом и электронном оборудовании (утвержденном Постановлением Кабинета Министров Украины от 10 марта 2017 г., 139), разработанном на основе Директивы 2011/65/ЕС Европейского Парламента и Совета (RoHS). Эти игрушки более безопасны для детей и окружающей среды.</p><p> Особенности:</p><ul><li> масштаб – 1:24,</li><li> материал корпуса – пластик,</li><li> радиус действия пульта – 15 м,</li><li> тип привода – задний,</li><li> цвет - розовый,</li><li> время работы – 20 минут (зависит от стиля управления),</li><li> питание – 2 батарейки типа АА для пульта управления (в комплект не входят), 3 батарейки типа АА для машинки (в комплект не входят).</li></ul><p> Машинки на радиоуправлении Sulong Toys позволяют развить у ребенка:</p><ul><li> умение играть,</li><li> восприятие пространства.</li></ul><p> Рекомендовано для детей от 8 лет.</p>]]></description>
 <price>836</price>
 <price_old>836</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/62099771259751_%2Bf28389f50b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/35005391211900_%2Bf7ccd898b6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/76811964924274_%2B64446eb70c.jpg</picture>
