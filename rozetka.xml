@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 16:45">
+<yml_catalog date="2026-12-04 17:11">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -2964,7 +2964,7 @@ SYSTEM "shops.dtd">
 <param name="Застібка">Шнуровка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="662" available="false">
+   <offer id="662" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -2975,7 +2975,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вязаные пинетки из полушерсти тепло для ножек малыша с первых дней.</p><h3> Что важно</h3><ul><li> Состав: 50% акрил, 50% шерсть.</li><li> Теплые и мягкие.</li><li> Для прохладной погоды.</li><li> Красивые для фото и подарка.</li></ul><h3> Уход</h3><p> Нежная ручная стирка при 30 C, сушить разложенными.</p><p> <strong>Совет:</strong> длину стопы мерьте от пятки до пальцев и прибавляйте 1 см.</p><p> <strong>Цвета:</strong> бежевый, молочный, розовый, серый.<br> <strong>Материал:</strong> 50% акрил, 50% шерсть.</p>]]></description>
 <price>735</price>
 <price_old>735</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/13/30024939463697_%2Ba23aaa85bf.jpg</picture>
 <param name="Колір">молочний</param>
 <param name="Розмір">0-6 міс</param>
@@ -2984,7 +2984,7 @@ SYSTEM "shops.dtd">
 <param name="Застібка">Шнуровка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="663" available="false">
+   <offer id="663" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -2995,7 +2995,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вязаные пинетки из полушерсти тепло для ножек малыша с первых дней.</p><h3> Что важно</h3><ul><li> Состав: 50% акрил, 50% шерсть.</li><li> Теплые и мягкие.</li><li> Для прохладной погоды.</li><li> Красивые для фото и подарка.</li></ul><h3> Уход</h3><p> Нежная ручная стирка при 30 C, сушить разложенными.</p><p> <strong>Совет:</strong> длину стопы мерьте от пятки до пальцев и прибавляйте 1 см.</p><p> <strong>Цвета:</strong> бежевый, молочный, розовый, серый.<br> <strong>Материал:</strong> 50% акрил, 50% шерсть.</p>]]></description>
 <price>735</price>
 <price_old>735</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/12614631889125_%2Bbec08aceba.jpg</picture>
 <param name="Колір">молочний</param>
 <param name="Розмір">6-12 міс</param>
@@ -23427,7 +23427,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">поліестер 100%</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1301" available="true">
+   <offer id="1301" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -23438,7 +23438,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Аляска мягкий и лёгкий благодаря искусственному пуху.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер; плотная плащевка.</li><li> Утеплитель искусственный пух и силикон дополнительно флис.</li><li> Опушка на капюшоне.</li><li> Для прохладной зимы.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> подходит к шапке Аляска.</p>]]></description>
 <price>3342</price>
 <price_old>3342</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/33596225452977_%2B34a1450145.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/kombinezon-aliaska-slonova-kistka-80-9-12-mis-26947146560660_%2Bf77e3d850e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/kombinezon-aliaska-slonova-kistka-80-9-12-mis-95610144936260_%2B8977e8f1af.jpg</picture>
@@ -50491,7 +50491,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Плащевка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2594" available="false">
+   <offer id="2594" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -50502,7 +50502,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний полукомбинезон Polin из плащевки на мембране для раздельного зимнего комплекта.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер; мембрана не промокается и не продувается.</li><li> Наноутеплитель равномерно распределен; от талии к лямкам дополнительно флис.</li><li> Лямки регулируют размер, штрипки держатся на обуви.</li><li> Грязь вытирается влажной губкой.</li></ul><h3> Уход</h3><p> Стирать только при необходимости при 30 °С средством для мембранных тканей, без кондиционера.</p><p> <strong>Совет:</strong> в комплект подходит зимняя куртка-пуфер Brick.</p>]]></description>
 <price>2142</price>
 <price_old>2142</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/19045172846533_%2B8df5d99268.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/napivkombinezon-polin-chornyi-86-12-18-mis.-26410796679580_%2Bc07accd67c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/napivkombinezon-polin-chornyi-86-12-18-mis.-53551545448372_%2B567f10e93b.jpg</picture>
