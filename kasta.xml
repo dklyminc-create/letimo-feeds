@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 13:38">
+<yml_catalog date="2026-12-04 14:08">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -390,7 +390,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Сатин: 100% бавовна; підкладка: Бавовняна махра</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="535" available="false">
+   <offer id="535" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -399,7 +399,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муфта-рукавиці для коляски в кольорі  чорний    тепло для рук батьків на зимових прогулянках.</p><h3>Що важливо</h3><ul><li>Роздільні рукавиці   підходять і до прогулянкових колясок із роздільними ручками.</li><li>Теплі всередині.</li><li>Кріпляться на ручки коляски.</li><li>Згодом можна носити як звичайні рукавиці.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C.</p><p><strong>Порада LETIMO:</strong> практичний подарунок молодим батькам на зиму.</p>]]></description_ua>
 <price>828</price>
 <price_old>828</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/28234031353572_%2B3365e9ee99.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/32485622579818_%2Ba85c0ccb4f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/82696728550130_%2Bada27f7fec.jpg</picture>
@@ -619,7 +619,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Сатин: 100% бавовна; підкладка: Бавовняна махра</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="549" available="false">
+   <offer id="549" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -628,7 +628,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чоловічок &laquo;Liam&raquo; з шапочкою з інтерлоку &mdash; базовий сліп для перших місяців.</p>    <h3>Що важливо</h3>    <ul>   <li>Склад: 100% бавовна, інтерлок.</li>   <li>Добре тягнеться.</li>   <li>Шапочка в комплекті.</li>   <li>Для сну й дому.</li>  </ul>    <h3>Догляд</h3>    <p>Прати при 30&ndash;40 &deg;C, сушити природним способом.</p>    <p><strong>Порада LETIMO:</strong> інтерлок однаково гладкий з обох боків.</p>  ]]></description_ua>
 <price>834</price>
 <price_old>834</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/23337891906539_%2Bbc45cb245f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/cholovichok-z-shapochkoiu-liam-svitlo-molochnyi-56-0-1-mis-83161670978398_%2B9c00f731a0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/cholovichok-z-shapochkoiu-liam-svitlo-molochnyi-56-0-1-mis-95046327738049_%2Bdd42ffcaef.jpg</picture>
@@ -9196,7 +9196,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="831" available="false">
+   <offer id="831" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -9205,7 +9205,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий чоловічок  James    практичний утеплювальний шар під комбінезон.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Зручна посадка.</li><li>Розміри 80 і 86   з відкритою ніжкою.</li><li>Підходить для прохолодного дому й прогулянок.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> під флісовий чоловічок вдягайте бавовняне боді.</p>]]></description_ua>
 <price>1014</price>
 <price_old>1014</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/32/68234990575840_%2B62b870a7f1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-james-svitlo-siryi-80-9-12-mis-73914205924874_%2B02370047f7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-james-svitlo-siryi-80-9-12-mis-59434722813396_%2B767aa051c5.jpg</picture>
@@ -10704,7 +10704,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащова тканина: 100% поліестер; підкладка: Підкладочна тканина: 100% поліестер; утеплювач: Силіконізований синтепон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="933" available="false">
+   <offer id="933" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -10713,7 +10713,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Безрозмірна пелюшка  Каспер  на липучках   пелюшка-кокон, яка  росте  разом із малюком: низ зав'язується рухомим вузликом.</p><h3>Що важливо</h3><ul><li>Застібка: липучки.</li><li>Вузлик унизу пересувається в міру росту   не треба купувати кокони різних розмірів.</li><li>У комплекті шапочка.</li><li>Зручно для сну перших місяців.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> кокон допомагає малюку спокійніше спати в перші тижні; стежте, щоб ніжки могли вільно згинатися.</p>]]></description_ua>
 <price>804</price>
 <price_old>804</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/57893762935860_%2B3af6ca5f45.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/35154782520702_%2B4bec0bfc83.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/48503405533781_%2B1026f6f35b.jpg</picture>
@@ -12510,7 +12510,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% Бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1032" available="true">
+   <offer id="1032" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -12519,7 +12519,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Гольф  Strip  з бавовняного рубчика  локшина    альтернатива шарфу для дітей, які його не люблять.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Подвійна горловина закриває шию від вітру.</li><li>Довгий рукав, м'яка еластична тканина.</li><li>Пасує до джинсів, лосин, штанців і сарафана.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> гольф   зручний перший шар під светр або жилетку в холодну пору.</p>]]></description_ua>
 <price>599</price>
 <price_old>599</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/93055536244252_%2B9e57a2361b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/holf-strip-chornyi-86-12-18-mis.-22227963091253_%2Bc60005bf7d.jpg</picture>
 <param name="Колір">чорний</param>
@@ -19373,7 +19373,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">поліестер 100%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1301" available="false">
+   <offer id="1301" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -19382,7 +19382,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимовий комбінезон  Аляска    м'який і легкий завдяки штучному пуху.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер; щільна плащівка.</li><li>Утеплювач   штучний пух і силікон, додатково фліс.</li><li>Опушка на капюшоні.</li><li>Для холодної зими.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> пасує до шапки  Аляска .</p>]]></description_ua>
 <price>3342</price>
 <price_old>3342</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/33596225452977_%2B34a1450145.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/kombinezon-aliaska-slonova-kistka-80-9-12-mis-26947146560660_%2Bf77e3d850e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/kombinezon-aliaska-slonova-kistka-80-9-12-mis-95610144936260_%2B8977e8f1af.jpg</picture>
@@ -20763,7 +20763,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Трикотаж з утепленням капітоне; утеплювач: Силіконізований синтепон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1399" available="false">
+   <offer id="1399" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -20772,7 +20772,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Євро пелюшка  Kappi  світло-рожева на блискавці   тепла пелюшка-кокон із капітону для прохолодної пори.</p><h3>Що важливо</h3><ul><li>Капітон: два шари стьобаного трикотажу з тонким шаром синтепону.</li><li>Застібка: блискавка.</li><li>Шапочка в комплекті.</li><li>Гріє, не перегріваючи.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> утеплений кокон зручний восени й узимку.</p>]]></description_ua>
 <price>714</price>
 <price_old>714</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/59313350801006_%2B1c6d6a482a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/yevro-peliushka-na-blyskavtsi-z-shapochkoiu-kappi-svitlo-rozheva-3-6-mis-56700644312806_%2Bc08e6bf547.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/yevro-peliushka-na-blyskavtsi-z-shapochkoiu-kappi-svitlo-rozheva-3-6-mis-31740941810319_%2Bcc68115f65.jpg</picture>
@@ -50370,7 +50370,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">70% бавовна, 30% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3022" available="false">
+   <offer id="3022" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1110</categoryId>
 <vendor>MagBaby</vendor>
@@ -50379,7 +50379,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Комплект у пологовий  Leon  з боді   комплект на перші дні після народження з легким доступом до пупкової ранки.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, інтерлок.</li><li>Пупкова ранка контактує з повітрям і швидше гоїться; згодом речі носяться як звичайні.</li><li>Боді з вшитими царапками, повзунки, шапочка, царапки.</li><li>Розрахований на перші дні в пологовому.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> якщо пологовий просить боді   обирайте цей комплект.</p>]]></description_ua>
 <price>1038</price>
 <price_old>1038</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/59507895576751_%2B3fbba8199a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/85716746757698_%2B05dcf9a615.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/73311535395869_%2B4850e8ced6.jpg</picture>
@@ -65813,7 +65813,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна (інтерлок)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3849" available="false">
+   <offer id="3849" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1096</categoryId>
 <vendor>MagBaby</vendor>
@@ -65822,7 +65822,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Царапки  Trudy  з інтерлоку   бережуть личко від подряпин у перші тижні.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна (інтерлок).</li><li>М'які й ніжні.</li><li>Вдягайте, коли малюк дряпається.</li><li>Пасують до речей  Trudy .</li></ul><h3>Догляд</h3><p>Прати в мішечку при 30 40  C.</p><p><strong>Порада LETIMO:</strong> покладіть царапки в сумку в пологовий.</p>]]></description_ua>
 <price>190</price>
 <price_old>190</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/26833406440932_%2B5f89e581cb.png</picture>
 <param name="Колір">коричневий</param>
 <param name="Розмір">56см</param>
@@ -69282,7 +69282,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер; підкладка: Фліс та підкладочна тканина; утеплювач: Лебяжий біопух</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3987" available="false">
+   <offer id="3987" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -69291,7 +69291,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимовий комбінезон  Marco  з вушками на капюшоні.</p><h3>Що важливо</h3><ul><li>Плащова тканина, простьобана прямокутниками.</li><li>Утеплювач   лебединий біопух, усередині фліс.</li><li>Захищає від вітру й вологи.</li><li>Застібка на блискавку.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> під комбінезон вдягайте бавовняний шар і фліс.</p>]]></description_ua>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/70216964448634_%2B588b21ea06.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/kombinezon-marco-mokko-74-6-9-mis.-16607982733696_%2B1682649c4c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/kombinezon-marco-mokko-74-6-9-mis.-72537383081700_%2Bbd5593d01f.jpg</picture>
@@ -72565,7 +72565,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Фліс: 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4157" available="false">
+   <offer id="4157" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -72574,7 +72574,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна шапка  Baloo  з тедді   тепла зимова шапка, схожа на ведмежатко.</p><h3>Що важливо</h3><ul><li>Хутро тедді на бавовняній трикотажній підкладці.</li><li>Додатковий шар утеплювача.</li><li>Не парить і не подразнює.</li><li>Для морозних днів.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> пасує до флісового снуда  Ted .</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/13313552998278_%2B9b916eda79.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-71577798803710_%2Bdfeb8b4715.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-shapka-baloo-molochna-42-46-6-12-mis.-17333246359033_%2B4bbf788bb9.jpg</picture>
@@ -77408,7 +77408,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% Бавовна - Кашкорсе</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4441" available="false">
+   <offer id="4441" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -77417,7 +77417,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Гольф  Dario  у кольорі  сизий    мінімалістичний гольф із м'якого кашкорсе з об'ємним рубчиком.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кашкорсе.</li><li>Подовжений рукав з отвором під великий палець   ручки в теплі.</li><li>Декоративні зовнішні шви.</li><li>Делікатно облягає тіло.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> сизий відтінок легко поєднати з джинсами й сірими штанами.</p>]]></description_ua>
 <price>556</price>
 <price_old>556</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/30409136286475_%2B35f90100b0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/holf-dario-syzyi-86-12-18-mis.-69087995221510_%2B5309b25cc0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/holf-dario-syzyi-86-12-18-mis.-76953393320157_%2Bc929789fcf.jpg</picture>
@@ -77427,7 +77427,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% Бавовна - Кашкорсе</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4442" available="false">
+   <offer id="4442" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -77436,7 +77436,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Гольф  Dario  у кольорі  сизий    мінімалістичний гольф із м'якого кашкорсе з об'ємним рубчиком.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кашкорсе.</li><li>Подовжений рукав з отвором під великий палець   ручки в теплі.</li><li>Декоративні зовнішні шви.</li><li>Делікатно облягає тіло.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> сизий відтінок легко поєднати з джинсами й сірими штанами.</p>]]></description_ua>
 <price>556</price>
 <price_old>556</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/50880523906017_%2Bddc200ba86.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/holf-dario-syzyi-92-18-24-mis.-16306175094070_%2Bd2e8be2ae2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/holf-dario-syzyi-92-18-24-mis.-90257578173355_%2B33cc26de24.jpg</picture>
@@ -77465,7 +77465,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% Бавовна - Кашкорсе</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4444" available="false">
+   <offer id="4444" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -77474,7 +77474,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Гольф  Dario  у кольорі  сизий    мінімалістичний гольф із м'якого кашкорсе з об'ємним рубчиком.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кашкорсе.</li><li>Подовжений рукав з отвором під великий палець   ручки в теплі.</li><li>Декоративні зовнішні шви.</li><li>Делікатно облягає тіло.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> сизий відтінок легко поєднати з джинсами й сірими штанами.</p>]]></description_ua>
 <price>556</price>
 <price_old>556</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/94808964621326_%2Bf4478c3fc5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/holf-dario-syzyi-104-3-4-roky-48694722491816_%2B3ed7343906.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/holf-dario-syzyi-104-3-4-roky-47371702299972_%2B9f03a10c3e.jpg</picture>
@@ -105139,16 +105139,16 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="6215" available="true">
+   <offer id="6215" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1174</categoryId>
 <vendor>KS Drive</vendor>
 <article>LT1703451</article>
 <name_ua><![CDATA[Автомобіль KS Drive на р/к - Lamborghini Aventador LP]]></name_ua>
 <description_ua><![CDATA[<p>LAMBORGHINI AVENTADOR   радіокерована ліцензійна копія автомобіля в масштабі 1:24.</p><p>У автомобілів KS DRIVE висока деталізація: робочі фари, робоча пружинна підвіска та якісні шини, виготовлені за ліцензією власника автомобільного бренду.</p><p>Ліцензійні радіокеровані моделі, безперечно, сподобаються юним гонщикам і подарують безліч незабутніх вражень від динамічної, захопливої гри.</p><p>Особливості:</p><ul> <li>масштаб   1:24,</li> <li>матеріал корпусу   пластик,</li> <li>радіус дії пульта   25 m,</li> <li>тип приводу   задній,</li> <li>живлення  2 батарейки типу АА для пульта керування; 3 батарейки типу АА для машинки (до комплекту не входять).</li></ul><p>Гра з машинками на радіокеруванні KS DRIVE дозволяє розвинути у дитини вміння грати, концентрацію уваги та сприйняття простору.</p><p>Рекомендовано для дітей віком від 6 років.</p>]]></description_ua>
-<price>1074</price>
-<price_old>1074</price_old>
-<stock_quantity>2</stock_quantity>
+<price>895</price>
+<price_old>895</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/44545265937024_%2Bd326ae4d79.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/26378648656110_%2B61fffa827c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/33985930493567_%2B41f71650ba.jpg</picture>
@@ -116578,8 +116578,8 @@ SYSTEM "shops.dtd">
 <article>LT2253451</article>
 <name_ua><![CDATA[Сенсорний конструктор Jelly Blox - Барвистий трактор]]></name_ua>
 <description_ua><![CDATA[<p>Нарешті! Революція в світі конструкторів: незвичайний м який сенсорний конструктор, який сподобається як дітям, так і батькам   Jelly Blox! Безпечний, безболісний, бездоганний! Тут ви знайдете різні набори за власними уподобаннями. Обирайте улюблений або ж збирайте усі, щоб поринути у неймовірний світ  желейного  конструктора та втілити усі свої будівельні ідеї. Він такий приємний на дотик, напівпрозорий та з різними цікавинками, що від нього неможливо відірватися! Конструктор Jelly Blox отримав акредитацію MESH (Mental Emotional And Social Health)   всесвітньо відомої незалежної організації, чия місія   допомагати дітям розвивати стійкість через гру, зміцнюючи ключові навички психічного, емоційного та соціального здоров я. Зазначено, що конструктор Jelly Blox допомагає напрацьовувати психічне, емоційне та соціальне здоров я дітей через сенсорно насичену гру, що заохочує до сторітелінгу   створення історій.</p><p>Сенсорний конструктор JELLY BLOX - БАРВИСТИЙ ТРАКТОР   це справжня знахідка для малечі! Адже він дає змогу самостійно скласти милу іграшку   фермера на тракторі, який везе яблучка. Інші конструктори Jelly Blox можна об єднувати між собою, щоб створити ще більш захопливу гру. Наприклад, з конструктором JELLY BLOX - МАШИНКА ВРУМ-ВРУМ! можна скласти ще одну машинку й створити цілу ферму. Фантазуйте!</p><ul> <li>Головна суперперевага цього конструктора   якщо станете на нього босою ногою, то не відчуєте болю, як з пластиковими конструкторами, лише приємний масаж!</li> <li>Ідеальний конструктор для дітей 2-6 років та не менш ідеальний фіджет-антистрес для дітей 2-99 років!</li> <li>Елементи виготовлені з еластичного матеріалу, що дає змогу розтягувати, жмакати, скручувати та згинати їх. Вони мають форму блоків із виступами та заглибинами, завдяки яким можна з єднувати їх між собою.</li> <li>У наборі є два типи деталей: суцільний без наповненням й один з наповненням.</li> <li>Блоки з наповненням надають цікавий тактильний досвід. Це знайомить малюка з текстурами, стимулює розвиток дрібної моторики й надає емоційне розвантаження.</li> <li>Блок з наповненням у вигляді маленьких яблучок схожий на ящик, який фермер везе на тракторі.</li> <li>З таким конструктором можна розігрувати різноманітні сценки або відтворювати сюжети з будь-яких мультфільмів чи мультсеріалів.</li> <li>Завдяки барвистим блокам малюки вивчають різні кольори.</li> <li>Конструктор покращує концентрацію уваги, збагачує уяву й розвиває креативність.</li> <li>Елементи конструктора легко очищати від забруднень! Просто помийте їх у теплій воді температурою 40 градусів з милом.</li> <li>Сенсорний конструктор не містить шкідливих компонентів, зокрема бісфенолу А, ПВХ і фталатів.</li> <li>Можливість TryMe: завдяки напіввідкритому пакованню можна спробувати конструктор на дотик. Пожмакайте його та отримайте море позитивних емоцій!</li></ul><p>У комплект входить:</p><ul> <li>12 м'яких елементів;</li> <li>інструкція.</li></ul><p>Сенсорний конструктор не лише дарує позитивні емоції, але й сприяє розвитку:</p><ul> <li>дрібної моторики;</li> <li>сенсорики;</li> <li>логіки.</li></ul><p>Будуй! Тягни! Стискай!</p><p>Рекомендовано для дітей від 2 років.</p>]]></description_ua>
-<price>896</price>
-<price_old>896</price_old>
+<price>747</price>
+<price_old>747</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/62684068164519_%2Bff85bdd48e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/53044750744938_%2B1c6ba46089.jpg</picture>
@@ -120499,8 +120499,8 @@ SYSTEM "shops.dtd">
 <article>LT2444451</article>
 <name_ua><![CDATA[Лялька-манекен Baby Born серії Pinplay – Яскрава сестричка]]></name_ua>
 <description_ua><![CDATA[<p>Лялька-манекен BABY BORN серії 'Pinplay'   ЯСКРАВА СЕСТРИЧКА створена для тих, хто любить вигадувати нові образи! Довге світле волосся з пастельними веселковими пасмами одразу привертає увагу та дає безліч ідей для зачісок   від ніжних до яскравих і сміливих.</p><p>Його легко розчісувати, заплітати та прикрашати, поєднуючи кольорові пасма між собою. Можна експериментувати зі стилем, додавати аксесуари або завершувати образ макіяжем   кожного разу виходить щось нове.</p><p>Особливості:</p><ul><li>Довге волосся з пастельними веселковими пасмами виглядає яскраво та незвично.</li><li>Ідеально підходить для косичок, хвостиків і креативних зачісок.</li><li>Кольорові пасма можна комбінувати та створювати власні стильні поєднання.</li><li>Аксесуари допомагають швидко змінювати образ і вигадувати нові варіанти.</li><li>Обруч, шпильки та декор легко фіксуються у волоссі.</li><li>Можна створювати макіяж і пробувати себе у ролі візажиста   обирайте відтінки, поєднуйте кольори та створюйте власні образи для ляльки.</li><li>Формат ляльки-манекена зручний для гри та створення зачісок.</li><li>Висота ляльки   27 см.</li></ul><p>В наборі:</p><ul><li>лялька-манекен;</li><li>обруч для волосся;</li><li>сережки;</li><li>гребінець;</li><li>декоративні елементи для прикрашання;</li><li>аксесуари для створення зачісок та маленькі шпильки;</li><li>палетка тіней;</li><li>інструкція.</li></ul><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
-<price>3954</price>
-<price_old>3954</price_old>
+<price>3295</price>
+<price_old>3295</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/7/24998217265417_%2B6b6b7836da.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/93512409957135_%2Bf0a49efb77.jpg</picture>
@@ -132139,8 +132139,8 @@ SYSTEM "shops.dtd">
 <article>LT3008451</article>
 <name_ua><![CDATA[Автомобіль Spray Car на р/к – Sport (рожевий]]></name_ua>
 <description_ua><![CDATA[<p>Автомобіль SPRAY CAR з р/к - SPORT доставить Вашій дитині багато незабутніх вражень від динамічної, захоплюючої гри!</p><ul> <li>Завдяки гумовим шинам автомобіль може долати асфальт, тротуарну плитку та цементне покриття.</li> <li>Потужний магнітний двигун розроблений для забезпечення більшої потужності автомобіля.</li> <li>Підсвітка машинки з усіх сторін створює неймовірний ефект. Такого гонщика неможливо не помітити!</li> <li>Унікальна функція  Вихлопна пара  зробить гру ще цікавіше. Неочікуваний сюрприз для інших гонщиків! Залийте воду в машинку, натисніть на кнопку на пульті - і створюйте wow-ефект!</li></ul><p>Такі характеристики дозволяють автомобілю SPRAY CAR з р/к - SPORT імітувати маневри справжньої машини!</p><p>Модель відповідає Технічному регламенту обмеження використання деяких небезпечних речовин в електричному та електронному обладнанні (затвердженому Постановою Кабінету Міністрів України від 10 березня 2017р.,  139), що розроблений на основі Директиви 2011/65/ЄС Європейського Парламенту та Ради (RoHS). Ці іграшки є більш безпечними для дітей та довкілля.</p><p>Особливості:</p><ul> <li>масштаб - 1:24,</li> <li>матеріал корпусу - пластик,</li> <li>радіус дії пульта - 15 м,</li> <li>тип приводу - задній,</li> <li>колір - рожевий,</li> <li>час роботи - 20 хвилин (залежить від стилю управління),</li> <li>живлення - 2 батарейки типу АА для пульта керування (в комплект не входять), 3 батарейки типу АА для машинки (в комплект не входять).</li></ul><p>Машинки на радіокеруванні Sulong Toys дозволяють розвинути у дитини:</p><ul> <li>вміння грати,</li> <li>сприйняття простору.</li></ul><p>Рекомендовано для дітей віком від 8 років.</p>]]></description_ua>
-<price>836</price>
-<price_old>836</price_old>
+<price>697</price>
+<price_old>697</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/62099771259751_%2Bf28389f50b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/35005391211900_%2Bf7ccd898b6.jpg</picture>
