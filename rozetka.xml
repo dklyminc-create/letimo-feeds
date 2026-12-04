@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 23:22">
+<yml_catalog date="2026-12-04 23:53">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -20840,7 +20840,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2666" available="true">
+   <offer id="2666" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -20851,7 +20851,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Флисовые перчатки Diego греют ручки в прохладную погоду и удобны для малышей с рождения до 4 лет.</p><h3> Что важно</h3><ul><li> Мягкий флис, теплый и лёгкий.</li><li> Размер 1: 0 6 мес (мальчик), 0 12 мес (девочка).</li><li> Размер 2: до 2 лет.</li><li> Размер 3: до 4 лет.</li></ul><h3> Уход</h3><p> Стирать при 30 °C, сушить без батареи.</p><p> <strong>Совет:</strong> возьмите запасную пару на прогулку перчатки быстро намокайте в снегу и лужах.</p>]]></description>
 <price>413</price>
 <price_old>413</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/66230971494365_%2Ba4bef866b3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/flisovi-rukavytsi-diego-chorni-3-91699062313870_%2B07a2572358.jpg</picture>
 <param name="Колір">чорний</param>
