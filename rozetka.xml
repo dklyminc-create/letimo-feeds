@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 20:38">
+<yml_catalog date="2026-12-04 21:18">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -70651,7 +70651,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5495" available="true">
+   <offer id="5495" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -70662,7 +70662,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/50057698493350_%2B55cb7fe289.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">74-98 см</param>
@@ -79343,7 +79343,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3803" available="true">
+   <offer id="3803" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -79354,7 +79354,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Trudy — легкий человечек из перфорированного трикотажа для теплой погоды.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, перфорированный трикотаж – дышит и не парит.</li><li> Молния с двумя бегунками – подгузник меняется без полного раздевания.</li><li> Узор перфорации может отличаться.</li><li> Подходит для сна и прогулок летом.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> для жарких дней это самый легкий вариант человечка.</p>]]></description>
 <price>821</price>
 <price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/24955361919763_%2B04ffd0654c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/cholovichok-trudy-svitlo-molochnyi-74-6-9-mis.-94098770689727_%2Bf5affd766f.jpg</picture>
 <param name="Колір">молочний</param>
@@ -107909,7 +107909,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/60334374972478_%2B6db5c9a2d6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/velvetova-stobana-kurtka-dutta-bezheva-92-18-24-mis.-80872003102216_%2B96c2276a66.jpg</picture>
-<picture>https://letimo.com.ua/content/images/46/velvetova-stobana-kurtka-dutta-bezheva-92-18-24-mis.-51640488382330_%2Bb6a98acffd.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/velvetova-stobana-kurtka-dutta-bezheva-92-18-24-mis.-99608102406747_%2Bbc4800a0db.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/velvetova-stobana-kurtka-dutta-bezheva-92-18-24-mis.-94986544881750_%2B5143422066.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/velvetova-stobana-kurtka-dutta-bezheva-92-18-24-mis.-13291692631422_%2B387b919c1b.jpg</picture>
@@ -117727,7 +117726,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/21144002152486_%2Bb8cc3b9e2e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/suknia-sandra-pylna-troianda-104-3-4-roky-87957435820631_%2Ba0630d1ee7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/21/suknia-sandra-pylna-troianda-104-3-4-roky-42739372518532_%2B0b2022d344.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/suknia-sandra-pylna-troianda-104-3-4-roky-74785990806071_%2B433740fa83.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/suknia-sandra-pylna-troianda-104-3-4-roky-25356498423451_%2Bdf3215ddab.jpg</picture>
 <param name="Колір">пудровий</param>
