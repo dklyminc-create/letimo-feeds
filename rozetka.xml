@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 09:22">
+<yml_catalog date="2026-12-05 09:54">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -69627,7 +69627,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3403" available="true">
+   <offer id="3403" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -69638,7 +69638,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/90305744924581_%2B62c28851dc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/90206743588431_%2B5676fa0f4c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/81265219546436_%2Be1d849f7d2.jpg</picture>
