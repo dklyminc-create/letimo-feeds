@@ -12,7 +12,7 @@ async function get(p) {
   }
 }
 (async () => {
-  for (const p of ["/order/source?limit=50", "/order/status?limit=50", "/order/payment-method?limit=50", "/storages?limit=50"]) {
+  for (const p of (process.env.REF ? ["/order/source?limit=50", "/order/status?limit=50", "/order/payment-method?limit=50"] : [])) {
     const j = await get(p);
     console.log("== " + p);
     (j.data || [j]).forEach((x) => console.log("  " + JSON.stringify(x).slice(0, 200)));
@@ -26,7 +26,7 @@ async function get(p) {
     (j.data || []).forEach((o) => {
       const sku = String(o.sku || "");
       const nm = (o.product && o.product.name) || "";
-      if (sku.startsWith(q) || /дореч/i.test(nm)) console.log("  " + o.id + " | " + sku + " | " + nm + " | " + JSON.stringify(o.properties || []).slice(0, 120) + " | ціна " + o.price + " | закуп " + o.purchased_price + " | к-сть " + o.quantity + " | резерв " + o.in_reserve);
+      if (new RegExp(q, "i").test(sku + " " + nm)) console.log("  " + o.id + " | " + sku + " | " + nm + " | " + JSON.stringify(o.properties || []).slice(0, 120) + " | ціна " + o.price + " | закуп " + o.purchased_price + " | к-сть " + o.quantity + " | резерв " + o.in_reserve);
     });
     page++;
   } while (page <= last);
