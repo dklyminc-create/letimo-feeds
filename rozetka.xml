@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 13:20">
+<yml_catalog date="2026-12-05 13:38">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -149120,7 +149120,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7209" available="true">
+   <offer id="7209" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>L.O.L. Surprise!</vendor>
@@ -149131,7 +149131,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Встречайте стильную новинку серии LOL SURPRISE! OMG Entry — волшебная кукла Китти К, поражающая своим поп-звездным образом и блестящим стилем.</p><ul><li> Кукла имеет 5 точек артикуляции.</li><li> Яркая куколка, стильная одежда и аксессуар!</li><li> У Китти К длинные светло-фиолетовые волосы, собранные в два хвостика – меняйте прически каждый день!</li><li> Высота куклы примерно 25 см.</li></ul><p> Комплектация:</p><ul><li> 1 кукла,</li><li> 5 элементов одежды,</li><li> 1 пара обуви,</li><li> 1 аксессуар,</li><li> 1 расческа.</li></ul><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1554</price>
 <price_old>1554</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/10/46061619745629_%2B0c455c60b0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/56106256523285_%2B5066febfd2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/36315690382257_%2B3993aec8b9.jpg</picture>

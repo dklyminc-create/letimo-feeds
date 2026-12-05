@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 13:20">
+<yml_catalog date="2026-12-05 13:38">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -125736,7 +125736,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7209" available="true">
+   <offer id="7209" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>L.O.L. Surprise!</vendor>
@@ -125745,7 +125745,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зустрічайте стильну новинку серії L.O.L. SURPRISE! O.M.G. Entry &mdash; чарівну ляльку Кітті К, яка вражає своїм поп-зірковим образом та блискучим стилем.</p>  <ul> <li>Лялька має 5 точок артикуляції.</li> <li>Яскрава лялечка, стильний одяг та аксесуар!</li> <li>У Кітті К довге світло-фіолетове волосся, зібране у два хвостики &mdash; змінюйте зачіски щодня!</li> <li>Висота ляльки приблизно 25 см.</li>  </ul>  <p>Комплектація:</p>  <ul> <li>1 лялька,</li> <li>5 елементів одягу,</li> <li>1 пара взуття,</li> <li>1 аксесуар,</li> <li>1 гребінець.</li>  </ul>  <p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
 <price>1554</price>
 <price_old>1554</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/10/46061619745629_%2B0c455c60b0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/56106256523285_%2B5066febfd2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/36315690382257_%2B3993aec8b9.jpg</picture>
