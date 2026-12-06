@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 16:14">
+<yml_catalog date="2026-12-06 16:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -57971,7 +57971,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5492" available="true">
+   <offer id="5492" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57980,7 +57980,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок   легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/68229043976678_%2B70905187df.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">80см</param>
@@ -72682,7 +72682,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Фліс: 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4163" available="false">
+   <offer id="4163" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -72691,7 +72691,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна шапка  Baloo  з тедді   тепла зимова шапка, схожа на ведмежатко.</p><h3>Що важливо</h3><ul><li>Хутро тедді на бавовняній трикотажній підкладці.</li><li>Додатковий шар утеплювача.</li><li>Не парить і не подразнює.</li><li>Для морозних днів.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> пасує до флісового снуда  Ted .</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/19199333738523_%2B66f08d02f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-shapka-baloo-korychneva-46-50-1-2-roky-85397766003709_%2B6a3dc355f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-shapka-baloo-korychneva-46-50-1-2-roky-74313388813846_%2Bf4d5605a6d.jpg</picture>

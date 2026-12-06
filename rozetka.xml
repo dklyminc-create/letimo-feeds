@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 16:14">
+<yml_catalog date="2026-12-06 16:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -70591,7 +70591,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5492" available="true">
+   <offer id="5492" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -70602,7 +70602,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/68229043976678_%2B70905187df.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">74-98 см</param>
@@ -89176,7 +89176,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4163" available="false">
+   <offer id="4163" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89187,7 +89187,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховая шапка Baloo с тедди теплая зимняя шапка, похожая на медвежонка.</p><h3> Что важно</h3><ul><li> Мех тедди на хлопковой трикотажной подкладке.</li><li> Дополнительный слой теплоизолятора.</li><li> Не парит и не раздражает.</li><li> Для морозных дней.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> подходит к флисовому снуду Ted.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/19199333738523_%2B66f08d02f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-shapka-baloo-korychneva-46-50-1-2-roky-85397766003709_%2B6a3dc355f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-shapka-baloo-korychneva-46-50-1-2-roky-74313388813846_%2Bf4d5605a6d.jpg</picture>
