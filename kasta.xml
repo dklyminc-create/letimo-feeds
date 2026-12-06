@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 22:10">
+<yml_catalog date="2026-12-06 23:08">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -81307,7 +81307,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4628" available="true">
+   <offer id="4628" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1110</categoryId>
 <vendor>MagBaby</vendor>
@@ -81316,7 +81316,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Утеплений комплект у пологовий  Cozy  з боді   м'який теплий комплект на перші дні після народження.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Боді та інші речі першого гардеробу.</li><li>Легкий доступ до пупкової ранки   тканина її не торкається.</li><li>Розрахований на перші дні малюка.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> покладіть комплект у сумку в пологовий.</p>]]></description_ua>
 <price>1074</price>
 <price_old>1074</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/22547836245305_%2B7115c560c1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/30295091297702_%2Bb03f78dbf1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/40761116015381_%2B9126f1225c.jpg</picture>

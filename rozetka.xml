@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 22:10">
+<yml_catalog date="2026-12-06 23:08">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -99612,7 +99612,7 @@ SYSTEM "shops.dtd">
 <param name="Кількість предметів">5</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4628" available="true">
+   <offer id="4628" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1110</categoryId>
 <vendor>MagBaby</vendor>
@@ -99623,7 +99623,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Утепленный комплект в роддоме Cozy с боди мягкий теплый комплект на первые дни после рождения.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Боди и другие вещи первого гардероба.</li><li> Легкий доступ к пупочному ранку ткань ее не касается.</li><li> Рассчитан на первые дни малыша.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> положите комплект в сумку в родильный.</p>]]></description>
 <price>1077</price>
 <price_old>1077</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/22547836245305_%2B7115c560c1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/30295091297702_%2Bb03f78dbf1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/40761116015381_%2B9126f1225c.jpg</picture>
