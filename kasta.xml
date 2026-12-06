@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 10:08">
+<yml_catalog date="2026-12-06 10:38">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -46225,7 +46225,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">М'який кашкорсе - 95% бавовна, 5% лайкра</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2834" available="true">
+   <offer id="2834" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11473</categoryId>
 <vendor>MagBaby</vendor>
@@ -46234,7 +46234,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Лосини  Mila  з ніжного кашкорсе   зручна заміна колготкам у садочку й удома.</p><h3>Що важливо</h3><ul><li>Склад: м'який кашкорсе   95% бавовна, 5% лайкра.</li><li>Не колються і добре пропускають повітря.</li><li>Легко вдягаються під сукню.</li><li>Можна придбати окремо або з сукнею  Mila .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> лосини зі шкарпетками доводиться прати рідше, ніж колготки.</p>]]></description_ua>
 <price>575</price>
 <price_old>575</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/24384298252695_%2B09ab55283f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/losyny-mila-persykovi-86-12-18-mis.-91592181876872_%2B8a8c342e54.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/losyny-mila-persykovi-86-12-18-mis.-62305923795342_%2B8a182cb23d.jpg</picture>
@@ -178176,23 +178176,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/26/55799701533180_%2B1279ed3b06.jpg</picture>
 <param name="Колір">темно-синій</param>
 <param name="Розмір">46см</param>
-<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="12441" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3405451</article>
-<name_ua><![CDATA[Шапка для дівчинки з двома помпонами «Олаф» зимова]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка з двома помпонами  Олаф  зимова</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла зимова шапочка, що підійде і для дівчаток, і для хлопчиків</li><li>Декорована милими помпонами з пряжі в колір шапки та стильним нашивним шервоном</li><li>Утеплена флісом по всій площині зсередини</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Вік: 9-12 міс</li><li>Розміри (обхват голови): 44 46 см, 46 48 см, 48 50 см</li><li>Кольори: Персикова пудра, Молочний, Коричневий, Темно-синій, Чорний, Пудра, Світло-сірий, Світлий беж, Бежевий, Темно-сірий</li></ul>]]></description_ua>
-<price>640</price>
-<price_old>640</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/42/44223006688601_%2B85c01d6c98.jpg</picture>
-<picture>https://letimo.com.ua/content/images/42/88944659314249_%2B037d575f63.jpg</picture>
-<param name="Колір">темно-сірий</param>
-<param name="Розмір">48см</param>
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
