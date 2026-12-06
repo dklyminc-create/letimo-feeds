@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 14:52">
+<yml_catalog date="2026-12-06 15:21">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -85807,7 +85807,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">90% бавовна 8% поліамід 2% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4866" available="true">
+   <offer id="4866" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11002</categoryId>
 <vendor>MagBaby</vendor>
@@ -85816,7 +85816,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір шкарпеток  Muzzle    легкі бавовняні шкарпетки на кожен день.</p><h3>Що важливо</h3><ul><li>Склад: 90% бавовна, 8% поліамід, 2% еластан.</li><li>Для теплої пори й міжсезоння.</li><li>М'які.</li><li>Для немовлят і дітей.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити без батареї.</p><p><strong>Порада LETIMO:</strong> шкарпеток зручно мати кілька наборів.</p>]]></description_ua>
 <price>379</price>
 <price_old>379</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/93770164658757_%2B43d5813def.jpg</picture>
 <param name="Колір">рожевий</param>
 <param name="Розмір">19</param>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 14:52">
+<yml_catalog date="2026-12-06 15:21">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -105160,7 +105160,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Зріст">68</param>
 </offer>
-   <offer id="4866" available="true">
+   <offer id="4866" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -105171,7 +105171,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор носков Muzzle легкие хлопчатобумажные носки на каждый день.</p><h3> Что важно</h3><ul><li> Состав: 90% хлопок, 8% полиамид, 2% эластан.</li><li> Для теплой поры и межсезонья.</li><li> Мягкие.</li><li> Для малышей и детей.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить без батареи.</p><p> <strong>Совет:</strong> носков удобно иметь несколько наборов.</p>]]></description>
 <price>429</price>
 <price_old>429</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/93770164658757_%2B43d5813def.jpg</picture>
 <param name="Колір">рожевий</param>
 <param name="Розмір">6-12 міс</param>
