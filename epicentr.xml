@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 12:10">
+<yml_catalog date="2026-12-07 12:50">
 <offers>
 <offer id="1076013175" available="false">
 <price>810</price>
@@ -39529,7 +39529,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2127309722" available="true">
+<offer id="2127309722" available="false">
 <price>495</price>
 <category code="2428">Штани дитячі</category>
 <attribute_set code="2428">Штани дитячі</attribute_set>
@@ -138322,7 +138322,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">28</param>
 </offer>
-<offer id="249641" available="false">
+<offer id="249641" available="true">
 <price>954</price>
 <category code="773">Ляльки</category>
 <attribute_set code="773">Ляльки</attribute_set>
@@ -144674,7 +144674,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
 <param name="Висота" paramcode="110">6</param>
 </offer>
-<offer id="EU580854" available="true">
+<offer id="EU580854" available="false">
 <price>692</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -149151,7 +149151,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
 <param name="Стать дитини" paramcode="2292" valuecode="9e13d69b34048713a16f064ba3babf08">для дівчинки</param>
 </offer>
-<offer id="427735" available="false">
+<offer id="427735" available="true">
 <price>6474</price>
 <category code="773">Ляльки</category>
 <attribute_set code="773">Ляльки</attribute_set>
@@ -174005,6 +174005,68 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 </offer>
+<offer id="TALVI-02599-104821" available="true">
+<price>640</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Зимовий комплект для дівчинки «Шанна», рожевий, 52–56 см</name>
+<name lang="ru">Зимний комплект для девочки "Шанна", розовый, 52-56 см.</name>
+<picture>https://letimo.com.ua/content/images/47/98467645057448_+3c5855e985.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/34132592175686_+e65c3f1de6.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимовий комплект  Шанна &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимовий комплект з пухнастим помпоном&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра, на кнопці, тож його можна зняти за бажанням або для зручності прання&lt;/li&gt;&lt;li&gt;Шапка та хомут утеплені флісом по всій площині всередині&lt;/li&gt;&lt;li&gt;Для діток від 8 років та для дорослих&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Це чудовий варіант для family look на зимні дні&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Зелений, Світло-сірий меланж, Кавовий, Світлий джинс, Блакитний, Хакі, Темно-сірий меланж, Білий, Рожевий, Чорний, Гірчиця, Світло-сірий, Малина, Світлий хакі&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Шанна]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59518e603789c">для дівчаток,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
+<offer id="TALVI-02599-104820" available="true">
+<price>640</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Зимовий комплект «Шанна», білий, 52–56 см</name>
+<name lang="ru">Зимний комплект «Шанна», белый, 52-56 см.</name>
+<picture>https://letimo.com.ua/content/images/49/85515991162936_+c5c8a8a8b7.jpg</picture>
+<picture>https://letimo.com.ua/content/images/49/87674775809849_+c589e55746.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимовий комплект  Шанна &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимовий комплект з пухнастим помпоном&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра, на кнопці, тож його можна зняти за бажанням або для зручності прання&lt;/li&gt;&lt;li&gt;Шапка та хомут утеплені флісом по всій площині всередині&lt;/li&gt;&lt;li&gt;Для діток від 8 років та для дорослих&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Це чудовий варіант для family look на зимні дні&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Зелений, Світло-сірий меланж, Кавовий, Світлий джинс, Блакитний, Хакі, Темно-сірий меланж, Білий, Рожевий, Чорний, Гірчиця, Світло-сірий, Малина, Світлий хакі&lt;/li&gt;&lt;/ul&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Шанна]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+</offer>
 <offer id="TALVI-04817-100838" available="true">
 <price>900</price>
 <category code="3795">Шапки</category>
@@ -185960,6 +186022,31 @@
 <param name="Розмір" paramcode="12036" valuecode="2e9c11d63ea90c829f9e8d6ce2256f16">70х80 см</param>
 <param name="Колір виробника" paramcode="78" valuecode="b599060b4e53a1c756485836a337b06d">світло-рожевий</param>
 <param name="Тип тканини" paramcode="5333" valuecode="20ejc0pemm2sxrlr">віскоза</param>
+</offer>
+<offer id="TALVI-04857-101213" available="true">
+<price>760</price>
+<category code="4112">Пледи і покривала дитячі</category>
+<attribute_set code="4112">Пледи і покривала дитячі</attribute_set>
+<name lang="ua">Утеплений флісом плед «Плюшик», світло-сірий, 100*80см</name>
+<name lang="ru">Утепленный флисом плед «плюшик», светло-серый, 100*80см.</name>
+<picture>https://letimo.com.ua/content/images/43/74911765191261_+e7ea74c65e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/25590880864947_+41dcf5a142.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Утеплений флісом плед  Плюшик &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Неймовірно милий та м'якенький пледик для найменших діток&lt;/li&gt;&lt;li&gt;Основа - тканина тедді, а всередині приємний та теплий фліс&lt;/li&gt;&lt;li&gt;Підійде як для хлопчиків, так і для дівчаток&lt;/li&gt;&lt;li&gt;Розмір: 100 80 см (допустима розбіжність  4 см)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри: 100*80см&lt;/li&gt;&lt;li&gt;Кольори: Світло-сірий, Світла пудра  7, Коричневий  14, Персик, Світлий беж, Темний беж  5, Фріза  8, Світлий хакі  13, Джинс  12, Молочний  2&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Утепленный флисом плед Плюшик</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Невероятно милый и мягкий пледик для самых маленьких детей</li><li> Основа – ткань тедди, а внутри приятный и теплый флис</li><li> Подойдет как для мальчиков, так и для девочек</li><li> Размер: 100 80 см (допустимое расхождение 4 см)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основание – 20% вискоза, 80% полиэстер; подклад – 100% полиэстер (флис)</li><li> Размеры: 100*80см</li><li> Цвета: Светло-серый, Светлая пудра 7, Коричневый 14, Персик, Светлый беж, Темный беж 5, Фриза 8, Светлый хаки 13, Джинс 12, Молочный 2</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Плюшик]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">100</param>
+<param name="Глибина" paramcode="length">400</param>
+<param name="Ширина" paramcode="width">300</param>
+<param name="Вага" paramcode="weight">700</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер (фліс)</param>
+<param name="Тип" paramcode="2418" valuecode="b79520bc8cfc36b93abd42bea672a0e1">плед</param>
+<param name="Розмір" paramcode="12036" valuecode="874325c53edb854bae70e2ae8730e410">80x100 см</param>
+<param name="Колір виробника" paramcode="78" valuecode="695">світло-сірий</param>
+<param name="Тип тканини" paramcode="5333" valuecode="20ejc0pemm2sxrlr,7rqrsee4rywod4cx,d6babc9ef308fa16bba6f4ff2b234ed1">віскоза,поліестер,велсофт</param>
 </offer>
 <offer id="TALVI-04857-101216" available="true">
 <price>760</price>
@@ -206375,6 +206462,38 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
+<offer id="TALVI-03073-82381" available="true">
+<price>410</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Базова в'язана шапка для дівчинки «Калліо», рожевий, 52–58 см</name>
+<name lang="ru">Базовая вязаная шапка для девочки "Каллио", розовый, 52-58 см.</name>
+<picture>https://letimo.com.ua/content/images/44/77741850827132_+ee1a6651aa.jpg</picture>
+<picture>https://letimo.com.ua/content/images/44/29569500977338_+0bda99e68c.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова в'язана шапка  Калліо &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Двошарова базова шапка без декору&lt;/li&gt;&lt;li&gt;Вив'язана в рубчик, відповідно дуже еластична&lt;/li&gt;&lt;li&gt;З відворотом, який можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Підійде орієнтовно діткам від 1 до 4-х років&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 25% еластан, 25% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 52 см, 52 58 см&lt;/li&gt;&lt;li&gt;Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Рожевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Молочний, Світло-сірий, Індиго, Світла пудра, Чорний, Білий, Світлий джинс&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Базовая вязаная шапка Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Двухслойная базовая шапка без декора</li><li> Вывязана в рубчик, соответственно очень эластичная</li><li> С отворотом, который можно регулировать по удобству</li><li> UNISEX</li><li> Подойдет ориентировочно деткам от 1 до 4-х лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры (обхват головы): 46 52 см, 52 58 см</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Розовый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Молочный, Светло-серый, Индиго, Светлая пудра, Черный, Белый, Светлый</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Калліо]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% бавовна, 25% еластан, 25% нейлон</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de511b68">бавовна,еластан,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–58 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b,2dc21f90f9c86ac522d3f3f7b2530f34,2641af6b591685138fc49920adf57cca">52,53,54,55,56,57,58</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59518e603789c">для дівчаток,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 </offer>
 <offer id="TALVI-03079-87174" available="true">
 <price>253</price>
@@ -272951,33 +273070,6 @@
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
-<offer id="TALVI-03576-91074" available="true">
-<price>391</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">Шарф «Пухнастик» дитячий, світлий беж, 120*20см см</name>
-<name lang="ru">Шарф «Пушистик» детский, светлый беж, 120*20см</name>
-<picture>https://letimo.com.ua/content/images/32/66713349771676_+9fa442dcc1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/22258913078280_+4d755a4d3b.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шарф  Пухнастик  дитячий&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язаний пухнастий шарфик для діток, легенький, дуже добре тягнеться&lt;/li&gt;&lt;li&gt;Зручний, можна зав'язувати/замотувати як зручно під верхній одяг або поверх нього&lt;/li&gt;&lt;li&gt;Підійде дівчаткам орієнтовно від 1 рочку, а також підліткам&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 100% нейлон&lt;/li&gt;&lt;li&gt;Розміри: 120*20см см&lt;/li&gt;&lt;li&gt;Кольори: Чорний, Рожевий, Білий, Світлий беж, Бежевий, Молочний, Коричневий&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Шарф Пушистик детский</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный пушистый шарфик для деток, легкий, очень хорошо тянется.</li><li> Удобный, можно завязывать/заматывать как удобно под верхнюю одежду или поверх нее.</li><li> Подойдет девочкам ориентировочно от 1 года, а также подросткам.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% нейлон</li><li> Размеры: 120*20см см</li><li> Цвета: Черный, Розовый, Белый, Светлый беж, Бежевый, Молочный, Коричневый</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Пухнастик]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">100% нейлон</param>
-<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
-<param name="Вид" paramcode="51" valuecode="59474de50bcb8">шарф</param>
-<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="596687299a86c">світлий беж</param>
-<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
 <offer id="TALVI-02533-87397" available="true">
 <price>253</price>
 <category code="2418">Шарфи і снуди дитячі</category>
@@ -273618,34 +273710,6 @@
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
-<offer id="TALVI-02802-84947" available="true">
-<price>345</price>
-<category code="2418">Шарфи і снуди дитячі</category>
-<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">Теплий в'язаний шарф «Сатурн», світлий джинс, 140*20см см</name>
-<name lang="ru">Теплый вязаный шарф «Сатурн», светлый джинс, 140*20см</name>
-<picture>https://letimo.com.ua/content/images/34/58347377619417_+456fed55ab.jpg</picture>
-<picture>https://letimo.com.ua/content/images/34/22329188153705_+c696bf1b42.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Теплий в'язаний шарф  Сатурн &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Довгий, красивий шарф для підлітків та дорослих з напіввовняної пряжі&lt;/li&gt;&lt;li&gt;Розміри: 140*20см&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% вовна, 50% акрил&lt;/li&gt;&lt;li&gt;Розміри: 140*20см см&lt;/li&gt;&lt;li&gt;Кольори: Джинсовий меланж, Світлий хакі, Молочний, Малина, Хакі, Червоний, Світлий джинс, Зелений, Блакитний, Помаранчевий, Кавовий, Пудра, Гірчиця, Темно-сірий меланж, Темна пудра, Світло-рожевий, Світло-сірий, Рожевий, Темно-синій, Лаванда, Коричневий, Білий, Світло-сірий меланж, Світло-бежевий меланж, Персик, Чорний, Бежевий&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Вязаный теплый шарф Сатурн</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Длинный, красивый шарф для подростков и взрослых из полушерстяной пряжи.</li><li> Размеры: 140*20см</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% шерсть, 50% акрил</li><li> Размеры: 140*20см см</li><li> Цвета: Джинсовый меланж, Светлый хаки, Молочный, Малина, Хаки, Красный, Светлый джинс, Зеленый, Голубой, Оранжевый, Кофейный, Пудра, Горчица, Темно-серый меланж, Темная пудра, Светло-розовый, Светло-с, Коричневый, Белый, Светло-серый меланж, Светло-бежевый меланж, Персик, Черный, Бежевый</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Сатурн]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">50% вовна, 50% акрил</param>
-<param name="Базовий колір" paramcode="12097" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
-<param name="Вид" paramcode="51" valuecode="59474de50bcb8">шарф</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5112c1,59474de5129e0">акрил,вовна</param>
-<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="592042665d223">світлий джинс</param>
-<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
-</offer>
 <offer id="TALVI-02802-86257" available="true">
 <price>345</price>
 <category code="2418">Шарфи і снуди дитячі</category>
@@ -273673,13 +273737,13 @@
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e">для хлопчиків</param>
 </offer>
-<offer id="TALVI-02802-87999" available="true">
+<offer id="TALVI-02802-88906" available="true">
 <price>345</price>
 <category code="2418">Шарфи і снуди дитячі</category>
 <attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
-<name lang="ua">Теплий в'язаний шарф «Сатурн», помаранчевий, 140*20см см</name>
-<picture>https://letimo.com.ua/content/images/37/83088327885860_+76249f4080.jpg</picture>
-<picture>https://letimo.com.ua/content/images/37/38733136427589_+8201314fd8.jpg</picture>
+<name lang="ua">Теплий в'язаний шарф «Сатурн», чорний, 140*20см см</name>
+<picture>https://letimo.com.ua/content/images/3/98005473238487_+5b113d9d54.jpg</picture>
+<picture>https://letimo.com.ua/content/images/3/73819054232941_+b333f2b6f4.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Теплий в'язаний шарф  Сатурн &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Довгий, красивий шарф для підлітків та дорослих з напіввовняної пряжі&lt;/li&gt;&lt;li&gt;Розміри: 140*20см&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% вовна, 50% акрил&lt;/li&gt;&lt;li&gt;Розміри: 140*20см см&lt;/li&gt;&lt;li&gt;Кольори: Джинсовий меланж, Світлий хакі, Молочний, Малина, Хакі, Червоний, Світлий джинс, Зелений, Блакитний, Помаранчевий, Кавовий, Пудра, Гірчиця, Темно-сірий меланж, Темна пудра, Світло-рожевий, Світло-сірий, Рожевий, Темно-синій, Лаванда, Коричневий, Білий, Світло-сірий меланж, Світло-бежевий меланж, Персик, Чорний, Бежевий&lt;/li&gt;&lt;/ul&gt;</description>
 <description lang="ru"><![CDATA[<p><strong>Вязаный теплый шарф Сатурн</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Длинный, красивый шарф для подростков и взрослых из полушерстяной пряжи.</li><li> Размеры: 140*20см</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% шерсть, 50% акрил</li><li> Размеры: 140*20см см</li><li> Цвета: Джинсовый меланж, Светлый хаки, Молочный, Малина, Хаки, Красный, Светлый джинс, Зеленый, Голубой, Оранжевый, Кофейный, Пудра, Горчица, Темно-серый меланж, Темная пудра, Светло-розовый, Светло-с, Коричневый, Белый, Светло-серый меланж, Светло-бежевый меланж, Персик, Черный, Бежевый</li></ul>]]></description>
 <param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Сатурн]]></param>
@@ -273692,11 +273756,11 @@
 <param name="Ширина" paramcode="width">100</param>
 <param name="Вага" paramcode="weight">50</param>
 <param lang="ua" paramcode="5123" name="Склад тканини">50% вовна, 50% акрил</param>
-<param name="Базовий колір" paramcode="12097" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+<param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 <param name="Вид" paramcode="51" valuecode="59474de50bcb8">шарф</param>
 <param name="Матеріал" paramcode="52" valuecode="59474de5112c1,59474de5129e0">акрил,вовна</param>
 <param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
-<param name="Колір виробника" paramcode="78" valuecode="lcjfhn4e">помаранчевий</param>
+<param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
 <param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -275170,6 +275234,39 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+</offer>
+<offer id="TALVI-02330-80447" available="true">
+<price>640</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Теплий шолом з помпонами «Одді», кавовий, 50–52 см</name>
+<name lang="ru">Теплый шлем с помпонами "Одди", кофейный, 50-52 см</name>
+<picture>https://letimo.com.ua/content/images/26/66779723286032_+6a78a9a91d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/31910367750743_+b6991fd281.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Теплий шолом з помпонами  Одді &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Теплий зимовий шолом із помпонами. Шолом утеплений флісом&lt;/li&gt;&lt;li&gt;Для малюків 1-2 роки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - шерсть 50%, акрил 50%, низ - фліс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 48 см, 50 52 см&lt;/li&gt;&lt;li&gt;Кольори: Помаранчевий, Лаванда, Джинсовий меланж, Світло-рожевий, Малина, Світло-сірий, Світло-сірий меланж, Блакитний, Рожевий, Бежевий, Кавовий, Світло-бежевий меланж, Світлий джинс, Пудра, Гірчиця, Світлий хакі&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Тёплый шлем с помпонами Одди</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Теплый зимний шлем с помпонами. Шлем утепленный флисом</li><li> Для малышей 1-2 года</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – шерсть 50%, акрил 50%, низ – флис</li><li> Размеры (обхват головы): 46 48 см, 50 52 см</li><li> Цвета: Оранжевый, Лаванда, Джинсовый меланж, Светло-розовый, Малина, Светло-серый, Светло-серый меланж, Голубой, Розовый, Бежевый, Кофейный, Светло-бежевый меланж, Светлый джинс, Пудра, Гир</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Одді]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">верх - шерсть 50%, акрил 50%, низ - фліс</param>
+<param name="Вид" paramcode="51" valuecode="dvtux1vbuggitmif">шапка-шолом</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5123ea,59474de5112c1">фліс,акрил</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Дизайн" paramcode="4826" valuecode="b56c177c63f1c30826745452692fa651">з помпонами</param>
+<param name="Колір виробника" paramcode="78" valuecode="zkpqfywqduirb8ow">кавовий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 </offer>
 <offer id="TALVI-02356-86393" available="true">
 <price>230</price>
