@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 17:40">
+<yml_catalog date="2026-12-07 19:26">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -886,7 +886,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Інтерлок - 100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="554" available="true">
+   <offer id="554" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -897,7 +897,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек «Liam» с шапочкой из интерлока – базовый слеп для первых месяцев.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, интерлок.</li><li> Хорошо тянется.</li><li> Шапочка в комплекте.</li><li> Для сна и дома.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> интерлок одинаково гладкий с обеих сторон.</p>]]></description>
 <price>873</price>
 <price_old>873</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/5/21074591657212_%2B9b71a99368.jpg</picture>
 <picture>https://letimo.com.ua/content/images/5/cholovichok-z-shapochkoiu-liam-siryi-melanzh-68-3-6-mis-100-bavovna-81954596822949_%2B4be5edaa4f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/5/cholovichok-z-shapochkoiu-liam-siryi-melanzh-68-3-6-mis-100-bavovna-42433547899251_%2Baa67abdc41.jpg</picture>
@@ -7147,7 +7147,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1542" available="false">
+   <offer id="1542" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -7158,7 +7158,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Tony из трикотажа лакоста крепок и приятен на ощупь, выдерживает очень много стирок и сохраняет вид.</p><h3> Что важно</h3><ul><li> 100% хлопок, не парит.</li><li> Впереди пуговицы, между ножками кнопки подгузника меняется быстро.</li><li> Кожаная нашивка спереди.</li><li> К человечку подходит шапочка-колпачок Tony.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лакоста плотнее кулера, поэтому этот человечек подходит и для прохладных дней дома.</p>]]></description>
 <price>678</price>
 <price_old>848</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/48807720956409_%2B65f5874e21.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-tony-molochnyi-74-6-9-mis-90821190075040_%2Ba54cd63d10.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-tony-molochnyi-74-6-9-mis-35674017854223_%2B47df953f0d.jpg</picture>
@@ -9826,7 +9826,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Вафельне полотно</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2661" available="false">
+   <offer id="2661" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1155</categoryId>
 <vendor>MagBaby</vendor>
@@ -9837,7 +9837,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вафельный халат «Mary» – мягкий халат для малыша после купания и для домашнего уюта.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Вафельная ткань хорошо впитывает влагу и быстро сохнет.</li><li> Удобно надевать сразу после ванны вместо полотенца.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> с каждой стиркой вафельный хлопок становится более мягким.</p>]]></description>
 <price>2394</price>
 <price_old>2394</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/87025650672564_%2Bcf2d82f9a0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/vafelnyi-khalat-mary-synii-l-xl-67081061517056_%2B03d9253f25.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/vafelnyi-khalat-mary-synii-l-xl-44152065660320_%2Bc6eae88f49.jpg</picture>
@@ -20513,7 +20513,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2430" available="false">
+   <offer id="2430" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -20522,9 +20522,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Флісовий чоловічок "James" MagBaby комбінований 80 см (2430)]]></name_ua>
 <description_ua><![CDATA[<p>Флісовий чоловічок  James    практичний утеплювальний шар під комбінезон.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Зручна посадка.</li><li>Розміри 80 і 86   з відкритою ніжкою.</li><li>Підходить для прохолодного дому й прогулянок.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера, сушити природним способом.</p><p><strong>Порада:</strong> під флісовий чоловічок вдягайте бавовняне боді.</p>]]></description_ua>
 <description><![CDATA[<p>Флисовый человечек James практичный утеплительный слой под комбинезон.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер, мягкий флис.</li><li> Удобная посадка.</li><li> Размеры 80 и 86 с открытой ножкой.</li><li> Подходит для прохладного дома и прогулок.</li></ul><h3> Уход</h3><p> Стирать при 30 °C без кондиционера, сушить естественным способом.</p><p> <strong>Совет:</strong> во флисовый человечек надевайте хлопковое боди.</p>]]></description>
-<price>1014</price>
-<price_old>1014</price_old>
-<stock_quantity>0</stock_quantity>
+<price>1025</price>
+<price_old>1025</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/91612620733992_%2B14a05369f4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/flisovyi-cholovichok-james-sakura-80-9-12-mis.-13606427514694_%2B959b2a238e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/flisovyi-cholovichok-james-sakura-80-9-12-mis.-35805790406660_%2B5d81307705.jpg</picture>
@@ -20538,7 +20538,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2431" available="false">
+   <offer id="2431" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -20547,9 +20547,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Флісовий чоловічок "James" MagBaby комбінований 86 см (2431)]]></name_ua>
 <description_ua><![CDATA[<p>Флісовий чоловічок  James    практичний утеплювальний шар під комбінезон.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Зручна посадка.</li><li>Розміри 80 і 86   з відкритою ніжкою.</li><li>Підходить для прохолодного дому й прогулянок.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера, сушити природним способом.</p><p><strong>Порада:</strong> під флісовий чоловічок вдягайте бавовняне боді.</p>]]></description_ua>
 <description><![CDATA[<p>Флисовый человечек James практичный утеплительный слой под комбинезон.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер, мягкий флис.</li><li> Удобная посадка.</li><li> Размеры 80 и 86 с открытой ножкой.</li><li> Подходит для прохладного дома и прогулок.</li></ul><h3> Уход</h3><p> Стирать при 30 °C без кондиционера, сушить естественным способом.</p><p> <strong>Совет:</strong> во флисовый человечек надевайте хлопковое боди.</p>]]></description>
-<price>1014</price>
-<price_old>1014</price_old>
-<stock_quantity>0</stock_quantity>
+<price>1025</price>
+<price_old>1025</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/32/84061213268700_%2B2dcab17ebc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-james-sakura-86-12-18-mis.-35105791047315_%2Bdd1fb72cbf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-james-sakura-86-12-18-mis.-17513994768472_%2B646f63e226.jpg</picture>
@@ -26490,7 +26490,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1477" available="false">
+   <offer id="1477" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -26501,7 +26501,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/55166289467423_%2B43bbc56405.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/zymova-kurtka-puffer-brick-molochna-104-3-4-roky-57196703468763_%2Bf40323a0e1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/zymova-kurtka-puffer-brick-molochna-104-3-4-roky-22947173267995_%2B3d06d8c456.jpg</picture>
@@ -26516,7 +26516,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1478" available="false">
+   <offer id="1478" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -26527,7 +26527,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/26129267735246_%2Bc86fcd32c3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/zymova-kurtka-puffer-brick-molochna-110-4-5-rokiv-43607566549774_%2Bf0a5da2e01.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/zymova-kurtka-puffer-brick-molochna-110-4-5-rokiv-14942126375937_%2B4d9f38067b.jpg</picture>
@@ -35834,7 +35834,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Льон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1892" available="false">
+   <offer id="1892" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -35845,7 +35845,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор Lilo юбка и топ из жатого льна для лета.</p><h3> Что важно</h3><ul><li> Жат лен, легкий и приятный к телу.</li><li> Юбка ниже колена с резинкой на спинке.</li><li> Топ застегивается на пуговицы спереди.</li><li> Вещи можно носить раздельно.</li></ul><h3> Уход</h3><p> Стирать при 30 C, гладить не обязательно.</p><p> <strong>Совет:</strong> Топ легко сочетать с шортами, а юбку с футболкой.</p>]]></description>
 <price>810</price>
 <price_old>1245</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/53019837406609_%2Bbe6d04a5b1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/komplekt-spidnytsia-ta-top-lilo-rozhevyi-110-4-5-rokiv-75415943457950_%2B0a83f5f934.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/komplekt-spidnytsia-ta-top-lilo-rozhevyi-110-4-5-rokiv-52065380518906_%2B521402504e.jpg</picture>
@@ -35863,7 +35863,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Льон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1893" available="false">
+   <offer id="1893" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -35874,7 +35874,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор Lilo юбка и топ из жатого льна для лета.</p><h3> Что важно</h3><ul><li> Жат лен, легкий и приятный к телу.</li><li> Юбка ниже колена с резинкой на спинке.</li><li> Топ застегивается на пуговицы спереди.</li><li> Вещи можно носить раздельно.</li></ul><h3> Уход</h3><p> Стирать при 30 C, гладить не обязательно.</p><p> <strong>Совет:</strong> Топ легко сочетать с шортами, а юбку с футболкой.</p>]]></description>
 <price>810</price>
 <price_old>1245</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/49742444340647_%2B4f430934c5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/komplekt-spidnytsia-ta-top-lilo-rozhevyi-116-5-6-rokiv-54829705488383_%2Bd53d5057d0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/komplekt-spidnytsia-ta-top-lilo-rozhevyi-116-5-6-rokiv-93033502218509_%2B96e76f2dcb.jpg</picture>
@@ -45185,7 +45185,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Шорти</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3682" available="false">
+   <offer id="3682" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -45196,7 +45196,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка Jade из трикотажа лакоста яркая и удобная, с удлиненной спинкой, закрывающей поясницу, когда ребенок приседает.</p><h3> Что важно</h3><ul><li> 100% дышащий хлопок.</li><li> Спущенный рукав оверсайз.</li><li> Удлиненная спинка.</li><li> Аккуратная отделка горловины и нашивка сбоку.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> вместе с шортами Jade выходит готовый летний комплект.</p>]]></description>
 <price>438</price>
 <price_old>675</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/44689986004394_%2Bb5b508f49e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/futbolka-jade-sira-80-9-12-mis.-14967588768479_%2B08a2a7a209.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/futbolka-jade-sira-80-9-12-mis.-79424227118458_%2B48a29fd738.jpg</picture>
@@ -51046,7 +51046,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2620" available="true">
+   <offer id="2620" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -51057,7 +51057,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Утепленный человечек Beris с красочной вышивкой для демисезона и зимы.</p><h3> Что важно</h3><ul><li> Двунитка из 100% хлопка с начесом.</li><li> Теплый и очень мягкий.</li><li> Не создает парниковый эффект.</li><li> Вышивка.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> подходит и для дома и под комбинезон.</p>]]></description>
 <price>873</price>
 <price_old>873</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/12888298640180_%2B05518ac6eb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/uteplenyi-cholovichok-beris-selezen-68-3-6-mis.-46513156418533_%2B62d59a611c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/uteplenyi-cholovichok-beris-selezen-68-3-6-mis.-76853307046355_%2B72b6b91f55.jpg</picture>
@@ -54039,7 +54039,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2744" available="false">
+   <offer id="2744" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -54048,9 +54048,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[В'язана шапка "Piptic" MagBaby пудровий 34-38 (0-3 міс.) (2744)]]></name_ua>
 <description_ua><![CDATA[<p>В'язана шапка  Piptic    в'язана шапочка на бавовняній підкладці.</p><h3>Що важливо</h3><ul><li>Підкладка зі 100% бавовни   шкіра дихає, голова не перегрівається.</li><li>Повністю закриває вушка і прикриває лобик.</li><li>Легкий текстурний візерунок, не об'ємна.</li><li>Без помпона   зручно під капюшон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеною.</p><p><strong>Порада:</strong> обирайте шапку за обхватом голови.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаная шапка Piptic вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Легкий текстурный узор, не объемный.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
-<price>690</price>
-<price_old>690</price_old>
-<stock_quantity>0</stock_quantity>
+<price>750</price>
+<price_old>750</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/26345014921935_%2B4e4032190b.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">34-38 (0-3 міс.)</param>
@@ -54062,7 +54062,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2745" available="false">
+   <offer id="2745" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -54071,9 +54071,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[В'язана шапка "Piptic" MagBaby пудровий 38-42 (3-6 міс.) (2745)]]></name_ua>
 <description_ua><![CDATA[<p>В'язана шапка  Piptic    в'язана шапочка на бавовняній підкладці.</p><h3>Що важливо</h3><ul><li>Підкладка зі 100% бавовни   шкіра дихає, голова не перегрівається.</li><li>Повністю закриває вушка і прикриває лобик.</li><li>Легкий текстурний візерунок, не об'ємна.</li><li>Без помпона   зручно під капюшон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеною.</p><p><strong>Порада:</strong> обирайте шапку за обхватом голови.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаная шапка Piptic вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Легкий текстурный узор, не объемный.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
-<price>690</price>
-<price_old>690</price_old>
-<stock_quantity>0</stock_quantity>
+<price>750</price>
+<price_old>750</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/33317695770141_%2B94cc1fd387.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">38-42 (3-6 міс.)</param>
@@ -61975,7 +61975,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна, еластан</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3049" available="false">
+   <offer id="3049" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -61984,9 +61984,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Потрійний сет трусиків "Marco" MagBaby темно-бежевий 92 (18-24 міс.) (3049)]]></name_ua>
 <description_ua><![CDATA[<p>Потрійний сет трусиків  Marco  для хлопчиків   три пари трусиків-боксерів з м'якого стрейч-куліру.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: 95% бавовна, 5% еластан.</li><li>Шкіра дихає, без подразнень і перегріву.</li><li>Еластичні й зносостійкі.</li><li>Яскраві кольори.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> трусиків краще мати кілька пар на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Тройной сет трусиков Marco для мальчиков три пары трусиков-боксеров из мягкого стрейч-кулира.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: 95% хлопок, 5% эластан.</li><li> Кожа дышит, без раздражений и перегрева.</li><li> Эластичные и износостойкие.</li><li> Яркие цвета.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> трусиков лучше иметь несколько пар в смену.</p>]]></description>
-<price>816</price>
-<price_old>816</price_old>
-<stock_quantity>0</stock_quantity>
+<price>858</price>
+<price_old>858</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/47569050190495_%2Baabf907a8c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/potriinyi-set-trusykiv-marco-temnyi-tash-92-18-24-mis.-69450893318883_%2Bca1b884162.jpg</picture>
 <param name="Колір">темно-бежевий</param>
@@ -62003,8 +62003,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Потрійний сет трусиків "Marco" MagBaby темно-бежевий 98 (2-3 роки) (3050)]]></name_ua>
 <description_ua><![CDATA[<p>Потрійний сет трусиків  Marco  для хлопчиків   три пари трусиків-боксерів з м'якого стрейч-куліру.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: 95% бавовна, 5% еластан.</li><li>Шкіра дихає, без подразнень і перегріву.</li><li>Еластичні й зносостійкі.</li><li>Яскраві кольори.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> трусиків краще мати кілька пар на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Тройной сет трусиков Marco для мальчиков три пары трусиков-боксеров из мягкого стрейч-кулира.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: 95% хлопок, 5% эластан.</li><li> Кожа дышит, без раздражений и перегрева.</li><li> Эластичные и износостойкие.</li><li> Яркие цвета.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> трусиков лучше иметь несколько пар в смену.</p>]]></description>
-<price>816</price>
-<price_old>816</price_old>
+<price>858</price>
+<price_old>858</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/1/40992965509394_%2B0839c943cb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/potriinyi-set-trusykiv-marco-temnyi-tash-98-2-3-roky-50732440069589_%2B0fbf2e7737.jpg</picture>
@@ -72740,7 +72740,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унісекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3501" available="false">
+   <offer id="3501" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -72749,9 +72749,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Пісочник "Bris" MagBaby темно-бежевий 80 см (3501)]]></name_ua>
 <description_ua><![CDATA[<p>Пісочник  Bris  з короткими рукавами   легка річ для теплих днів і перших спроб повзати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кулір.</li><li>Ґудзики спереду   не тисне на голівку при вдяганні.</li><li>Кнопки між ніжками, без нікелю.</li><li>Кишенька й манжети.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> пісочник   повноцінний образ для прогулянки без додаткових речей.</p>]]></description_ua>
 <description><![CDATA[<p>Песочник Bris с короткими рукавами – легкая вещь для теплых дней и первых попыток ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, кулир.</li><li> Пуговицы спереди не давит на головку при одевании.</li><li> Кнопки между ножками без никеля.</li><li> Карманчики и манжеты.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> песочник – полноценный образ для прогулки без дополнительных вещей.</p>]]></description>
-<price>774</price>
-<price_old>774</price_old>
-<stock_quantity>0</stock_quantity>
+<price>821</price>
+<price_old>821</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/70897828545064_%2Be776f89021.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/70434171425237_%2Bf096ddfbeb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/30466164207023_%2B60f2e42857.jpg</picture>
@@ -72776,8 +72776,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Пісочник "Bris" MagBaby темно-бежевий 86 см (3502)]]></name_ua>
 <description_ua><![CDATA[<p>Пісочник  Bris  з короткими рукавами   легка річ для теплих днів і перших спроб повзати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кулір.</li><li>Ґудзики спереду   не тисне на голівку при вдяганні.</li><li>Кнопки між ніжками, без нікелю.</li><li>Кишенька й манжети.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> пісочник   повноцінний образ для прогулянки без додаткових речей.</p>]]></description_ua>
 <description><![CDATA[<p>Песочник Bris с короткими рукавами – легкая вещь для теплых дней и первых попыток ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, кулир.</li><li> Пуговицы спереди не давит на головку при одевании.</li><li> Кнопки между ножками без никеля.</li><li> Карманчики и манжеты.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> песочник – полноценный образ для прогулки без дополнительных вещей.</p>]]></description>
-<price>774</price>
-<price_old>774</price_old>
+<price>821</price>
+<price_old>821</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/53859191799646_%2Ba93ed96452.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/39096592519064_%2B851b31121f.jpg</picture>
@@ -73024,7 +73024,7 @@ SYSTEM "shops.dtd">
 <param name="Кількість в наборі">1</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3514" available="false">
+   <offer id="3514" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1094</categoryId>
 <vendor>MagBaby</vendor>
@@ -73033,9 +73033,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Слюнявчик з хрестиком для хлопчика MagBaby (3514)]]></name_ua>
 <description_ua><![CDATA[<p>Мусліновий слинявчик із хрестиком для хлопчика   для хрестильного образу.</p><h3>Що важливо</h3><ul><li>Легкий м'який муслін.</li><li>Хрестик.</li><li>Зав'язки   легко зав'язати.</li><li>Пасує до хрестильних наборів.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі.</p><p><strong>Порада:</strong> за 2 3 тижні до свята підготуйте весь хрестильний комплект.</p>]]></description_ua>
 <description><![CDATA[<p>Муслиновый слюнявчик с крестиком для мальчика для крестильного образа.</p><h3> Что важно</h3><ul><li> Легкий мягкий муслин.</li><li> Крестик.</li><li> Завязку легко завязать.</li><li> Подходит к крестильным наборам.</li></ul><h3> Уход</h3><p> Стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника подготовьте весь крестильный комплект.</p>]]></description>
-<price>234</price>
-<price_old>234</price_old>
-<stock_quantity>0</stock_quantity>
+<price>362</price>
+<price_old>362</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/93753444979810_%2Ba22a5aed3c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/91529439964110_%2B84f9973412.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/sliuniavchyk-z-khrestykom-dlia-khlopchyka-23399297749233_%2B8fa2e751d7.jpg</picture>
@@ -81004,7 +81004,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">костюм</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3868" available="false">
+   <offer id="3868" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -81015,7 +81015,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Brice с шапочкой праздничный образ с фраком в клетку и бабочкой.</p><h3> Что важно</h3><ul><li> Фрак в светлой клетке.</li><li> Бабочка и стильная жилетка.</li><li> Шапочка в комплекте.</li><li> Для крестин, выписки и праздников.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника успеете при необходимости обменять размер.</p>]]></description>
 <price>1908</price>
 <price_old>2726</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/81575181742960_%2B4eeba68980.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/cholovichok-z-shapochkoiu-brice-zelena-klitynka-74-6-9-mis.-95382151460498_%2Bba8cef4331.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/cholovichok-z-shapochkoiu-brice-zelena-klitynka-74-6-9-mis.-40288780690614_%2B2cbd22d10c.jpg</picture>
@@ -81032,7 +81032,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">костюм</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3869" available="false">
+   <offer id="3869" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -81043,7 +81043,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Brice с шапочкой праздничный образ с фраком в клетку и бабочкой.</p><h3> Что важно</h3><ul><li> Фрак в светлой клетке.</li><li> Бабочка и стильная жилетка.</li><li> Шапочка в комплекте.</li><li> Для крестин, выписки и праздников.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника успеете при необходимости обменять размер.</p>]]></description>
 <price>1908</price>
 <price_old>2726</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/40638676913749_%2Be03f3a356d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-z-shapochkoiu-brice-zelena-klitynka-80-9-12-mis.-32172669037170_%2B87db4926e8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-z-shapochkoiu-brice-zelena-klitynka-80-9-12-mis.-93544221929495_%2Bdb5141ad0a.jpg</picture>
@@ -87207,7 +87207,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унисекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4074" available="false">
+   <offer id="4074" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -87216,9 +87216,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Штани "Verner" MagBaby чорний 80 см (4074)]]></name_ua>
 <description_ua><![CDATA[<p>Штани  Verner    штани для прогулянок, садочка й дому.</p><h3>Що важливо</h3><ul><li>Футер (тринитка з петлею), 100% бавовна.</li><li>Без начосу   комфортно в приміщенні.</li><li>Еластичний пояс не тисне й не сповзає.</li><li>Пасують до костюма  Verner .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани зручно вдягати під верхній одяг у прохолодну пору.</p>]]></description_ua>
 <description><![CDATA[<p>Брюки Verner брюки для прогулок, садика и дома.</p><h3> Что важно</h3><ul><li> Футер (тринитка с петлей), 100% хлопок.</li><li> Без начеса удобно в помещении.</li><li> Эластичный пояс не давит и не сползает.</li><li> Подходят к костюму Verner.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> брюки удобно одевать под верхнюю одежду в прохладное время.</p>]]></description>
-<price>774</price>
-<price_old>774</price_old>
-<stock_quantity>0</stock_quantity>
+<price>821</price>
+<price_old>821</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/25/69576871435022_%2B761b326f99.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/shtany-verner-chorni-80-9-12-mis.-50925481018133_%2Be99d38aeb2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/shtany-verner-chorni-80-9-12-mis.-89406926467729_%2Bebb96f5548.jpg</picture>
@@ -87233,7 +87233,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унисекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4075" available="false">
+   <offer id="4075" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -87242,9 +87242,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Штани "Verner" MagBaby чорний 86 см (4075)]]></name_ua>
 <description_ua><![CDATA[<p>Штани  Verner    штани для прогулянок, садочка й дому.</p><h3>Що важливо</h3><ul><li>Футер (тринитка з петлею), 100% бавовна.</li><li>Без начосу   комфортно в приміщенні.</li><li>Еластичний пояс не тисне й не сповзає.</li><li>Пасують до костюма  Verner .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани зручно вдягати під верхній одяг у прохолодну пору.</p>]]></description_ua>
 <description><![CDATA[<p>Брюки Verner брюки для прогулок, садика и дома.</p><h3> Что важно</h3><ul><li> Футер (тринитка с петлей), 100% хлопок.</li><li> Без начеса удобно в помещении.</li><li> Эластичный пояс не давит и не сползает.</li><li> Подходят к костюму Verner.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> брюки удобно одевать под верхнюю одежду в прохладное время.</p>]]></description>
-<price>774</price>
-<price_old>774</price_old>
-<stock_quantity>0</stock_quantity>
+<price>821</price>
+<price_old>821</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/35741293241989_%2B21db0de39e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/shtany-verner-chorni-86-12-18-mis.-27077216729268_%2Bcaf5620a1b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/shtany-verner-chorni-86-12-18-mis.-87599111300209_%2B86b9206462.jpg</picture>
@@ -90125,7 +90125,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4201" available="false">
+   <offer id="4201" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -90134,9 +90134,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Шапка-шолом "Yumi" MagBaby сірий 38-42 (3-6 міс.) (4201)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
-<price>936</price>
-<price_old>936</price_old>
-<stock_quantity>0</stock_quantity>
+<price>960</price>
+<price_old>960</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/84642183355820_%2Becd73a422d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/shapka-sholom-yumi-sira-38-42-3-6-mis.-84966699130653_%2Ba0fe05f188.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/shapka-sholom-yumi-sira-38-42-3-6-mis.-36703338483211_%2B079cd10359.jpg</picture>
@@ -90149,7 +90149,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4202" available="false">
+   <offer id="4202" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -90158,9 +90158,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Шапка-шолом "Yumi" MagBaby сірий 42-46 (6-12 міс.) (4202)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
-<price>936</price>
-<price_old>936</price_old>
-<stock_quantity>0</stock_quantity>
+<price>960</price>
+<price_old>960</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/11790761962677_%2B9d6c2ea5a7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/shapka-sholom-yumi-sira-42-46-6-12-mis.-82758029117419_%2Bd3c5c5e4e7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/shapka-sholom-yumi-sira-42-46-6-12-mis.-44098331550792_%2B52645b3e0e.jpg</picture>
@@ -103861,7 +103861,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Денім</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4809" available="false">
+   <offer id="4809" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1141</categoryId>
 <vendor>MagBaby</vendor>
@@ -103870,9 +103870,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Джинсовий сарафан "Isla" MagBaby темно-бежевий 110 см (4809)]]></name_ua>
 <description_ua><![CDATA[<p>Джинсовий сарафан  Isla    на щодень і для гарних фото.</p><h3>Що важливо</h3><ul><li>Щільний, але м'який денім на бавовняній підкладці.</li><li>Кнопки на лямках і з боків   легко вдягати.</li><li>Фурнітура без нікелю.</li><li>Не заважає сідати й гратися.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C окремо від світлих речей.</p><p><strong>Порада:</strong> під сарафан вдягайте футболку, лонгслів чи гольф за погодою.</p>]]></description_ua>
 <description><![CDATA[<p>Джинсовый сарафан Isla на каждый день и для красивых фото.</p><h3> Что важно</h3><ul><li> Плотный, но мягкий деним на хлопковой подкладке.</li><li> Кнопки на лямках и по бокам легко одевать.</li><li> Фурнитура без никеля.</li><li> Не мешает садиться и играть.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C отдельно от светлых вещей.</p><p> <strong>Совет:</strong> под сарафан надевайте футболку, лонгслив или гольф по погоде.</p>]]></description>
-<price>1074</price>
-<price_old>1074</price_old>
-<stock_quantity>0</stock_quantity>
+<price>1077</price>
+<price_old>1077</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/10/87800407926324_%2B744849b816.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/dzhynsovyi-sarafan-isla-temnyi-tash-110-4-5-roky-69793877751494_%2B66c5410443.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/dzhynsovyi-sarafan-isla-temnyi-tash-110-4-5-roky-62503744410560_%2B8f32637d2b.jpg</picture>
@@ -103887,7 +103887,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Денім</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4810" available="false">
+   <offer id="4810" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1141</categoryId>
 <vendor>MagBaby</vendor>
@@ -103896,9 +103896,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Джинсовий сарафан "Isla" MagBaby темно-бежевий 116 см (4810)]]></name_ua>
 <description_ua><![CDATA[<p>Джинсовий сарафан  Isla    на щодень і для гарних фото.</p><h3>Що важливо</h3><ul><li>Щільний, але м'який денім на бавовняній підкладці.</li><li>Кнопки на лямках і з боків   легко вдягати.</li><li>Фурнітура без нікелю.</li><li>Не заважає сідати й гратися.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C окремо від світлих речей.</p><p><strong>Порада:</strong> під сарафан вдягайте футболку, лонгслів чи гольф за погодою.</p>]]></description_ua>
 <description><![CDATA[<p>Джинсовый сарафан Isla на каждый день и для красивых фото.</p><h3> Что важно</h3><ul><li> Плотный, но мягкий деним на хлопковой подкладке.</li><li> Кнопки на лямках и по бокам легко одевать.</li><li> Фурнитура без никеля.</li><li> Не мешает садиться и играть.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C отдельно от светлых вещей.</p><p> <strong>Совет:</strong> под сарафан надевайте футболку, лонгслив или гольф по погоде.</p>]]></description>
-<price>1074</price>
-<price_old>1074</price_old>
-<stock_quantity>0</stock_quantity>
+<price>1077</price>
+<price_old>1077</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/31526655344724_%2Bad0c666ab2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/dzhynsovyi-sarafan-isla-temnyi-tash-116-5-6-roky-19320164240972_%2Bbb7c36bf15.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/dzhynsovyi-sarafan-isla-temnyi-tash-116-5-6-roky-77282139606513_%2B62a7d87d09.jpg</picture>
@@ -110446,7 +110446,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5114" available="false">
+   <offer id="5114" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1144</categoryId>
 <vendor>MagBaby</vendor>
@@ -110455,9 +110455,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Силіконовий прорізувач-рукавичка "Bird" MagBaby бежевий (5114)]]></name_ua>
 <description_ua><![CDATA[<p>Силіконовий прорізувач-рукавичка  Bird    прорізувач у формі пташеня, який вдягається на ручку.</p><h3>Що важливо</h3><ul><li>Зручно тримати маленькими руками.</li><li>Масажує ясна.</li><li>Різні текстури для дослідження.</li><li>Легкий.</li></ul><h3>Догляд</h3><p>Перед першим використанням і після кожного промивайте теплою водою з м'яким засобом, сушіть на повітрі.</p><p><strong>Порада:</strong> використовуйте лише під наглядом дорослих.</p>]]></description_ua>
 <description><![CDATA[<p>Силиконовый прорезыватель-перчатка Bird прорезыватель в форме птенца, который одевается на ручку.</p><h3> Что важно</h3><ul><li> Удобно держать маленькими руками.</li><li> Массирует десну.</li><li> Различные текстуры для исследования.</li><li> Легкий.</li></ul><h3> Уход</h3><p> Перед первым использованием и после каждого промывайте теплой водой с мягким средством, сушите на воздухе.</p><p> <strong>Совет:</strong> используйте только под наблюдением взрослых.</p>]]></description>
-<price>294</price>
-<price_old>294</price_old>
-<stock_quantity>0</stock_quantity>
+<price>413</price>
+<price_old>413</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/94009089925240_%2B967c699f4c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/59604194144292_%2Be3069a1e33.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/33702288910375_%2B190bf52366.jpg</picture>
@@ -111345,7 +111345,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5160" available="false">
+   <offer id="5160" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -111354,9 +111354,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Чоловічок "Honey" MagBaby кавовий 62 см (5160)]]></name_ua>
 <description_ua><![CDATA[<p>Чоловічок  Honey    легкий чоловічок із перфорованого трикотажу для теплої погоди.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, перфорований трикотаж   дихає і не парить.</li><li>Ніжний трикотаж, приємний до шкіри.</li><li>Візерунок перфорації може відрізнятися.</li><li>Підходить для сну й прогулянок улітку.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> для спекотних днів це найлегший варіант чоловічка.</p>]]></description_ua>
 <description><![CDATA[<p>Человечек Honey легкий человечек из перфорированного трикотажа для теплой погоды.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, перфорированный трикотаж дышит и не парит.</li><li> Нежный трикотаж, приятный коже.</li><li> Узор перфорации может отличаться.</li><li> Подходит для сна и прогулок летом.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> для жарких дней это самый легкий вариант человечка.</p>]]></description>
-<price>918</price>
-<price_old>918</price_old>
-<stock_quantity>0</stock_quantity>
+<price>943</price>
+<price_old>943</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/44329019602459_%2Bd634189090.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/cholovichok-honey-mokko-62-0-3-mis.-32499435287762_%2Be40950bede.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/cholovichok-honey-mokko-62-0-3-mis.-26088290751756_%2B97673008a4.jpg</picture>
@@ -111370,7 +111370,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5161" available="false">
+   <offer id="5161" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -111379,9 +111379,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Чоловічок "Honey" MagBaby кавовий 68 см (5161)]]></name_ua>
 <description_ua><![CDATA[<p>Чоловічок  Honey    легкий чоловічок із перфорованого трикотажу для теплої погоди.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, перфорований трикотаж   дихає і не парить.</li><li>Ніжний трикотаж, приємний до шкіри.</li><li>Візерунок перфорації може відрізнятися.</li><li>Підходить для сну й прогулянок улітку.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> для спекотних днів це найлегший варіант чоловічка.</p>]]></description_ua>
 <description><![CDATA[<p>Человечек Honey легкий человечек из перфорированного трикотажа для теплой погоды.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, перфорированный трикотаж дышит и не парит.</li><li> Нежный трикотаж, приятный коже.</li><li> Узор перфорации может отличаться.</li><li> Подходит для сна и прогулок летом.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> для жарких дней это самый легкий вариант человечка.</p>]]></description>
-<price>918</price>
-<price_old>918</price_old>
-<stock_quantity>0</stock_quantity>
+<price>943</price>
+<price_old>943</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/41141985851442_%2B62bf43ac8a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/cholovichok-honey-mokko-68-3-6-mis.-98503050316981_%2Bf13f7253f9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/cholovichok-honey-mokko-68-3-6-mis.-42710959670516_%2B3170c97d49.jpg</picture>
@@ -111658,7 +111658,7 @@ SYSTEM "shops.dtd">
 <param name="Довжина рукава">Без рукава</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5176" available="false">
+   <offer id="5176" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -111667,9 +111667,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Боді "Honey" MagBaby сіро-голубий 68 см (5176)]]></name_ua>
 <description_ua><![CDATA[<p>Боді  Honey  з рюшами з ажурної тканини  трансферлі    для спекотних днів і свят.</p><h3>Що важливо</h3><ul><li>Легка ажурна бавовняна тканина.</li><li>Анатомічні лекала, не створює складок.</li><li>Кнопки без нікелю.</li><li>Підходить для чутливої шкіри.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> святкове боді гарно виглядає на літніх фото.</p>]]></description_ua>
 <description><![CDATA[<p>Боди Honey с рюшами из ажурной ткани трансферли для жарких дней и праздников.</p><h3> Что важно</h3><ul><li> Легкая ажурная хлопчатобумажная ткань.</li><li> Анатомические лекала, не создающие складок.</li><li> Кнопки без никеля.</li><li> Подходит для чувствительной кожи.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> праздничное боди красиво смотрится на летних фото.</p>]]></description>
-<price>594</price>
-<price_old>594</price_old>
-<stock_quantity>0</stock_quantity>
+<price>669</price>
+<price_old>669</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/28844880960166_%2Bc4ec5033f7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/bodi-honey-syzyi-68-3-6-mis.-48661198612396_%2B9d03820733.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/bodi-honey-syzyi-68-3-6-mis.-21695544168921_%2B459056e259.jpg</picture>
@@ -111685,7 +111685,7 @@ SYSTEM "shops.dtd">
 <param name="Довжина рукава">Без рукава</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5177" available="false">
+   <offer id="5177" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -111694,9 +111694,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Боді "Honey" MagBaby сіро-голубий 74 см (5177)]]></name_ua>
 <description_ua><![CDATA[<p>Боді  Honey  з рюшами з ажурної тканини  трансферлі    для спекотних днів і свят.</p><h3>Що важливо</h3><ul><li>Легка ажурна бавовняна тканина.</li><li>Анатомічні лекала, не створює складок.</li><li>Кнопки без нікелю.</li><li>Підходить для чутливої шкіри.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> святкове боді гарно виглядає на літніх фото.</p>]]></description_ua>
 <description><![CDATA[<p>Боди Honey с рюшами из ажурной ткани трансферли для жарких дней и праздников.</p><h3> Что важно</h3><ul><li> Легкая ажурная хлопчатобумажная ткань.</li><li> Анатомические лекала, не создающие складок.</li><li> Кнопки без никеля.</li><li> Подходит для чувствительной кожи.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> праздничное боди красиво смотрится на летних фото.</p>]]></description>
-<price>594</price>
-<price_old>594</price_old>
-<stock_quantity>0</stock_quantity>
+<price>669</price>
+<price_old>669</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/82222999327911_%2B53ac5357a8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/bodi-honey-syzyi-74-6-9-mis.-13464345777019_%2Bb461474bed.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/bodi-honey-syzyi-74-6-9-mis.-21232035631214_%2B85fdb9bbf3.jpg</picture>
@@ -115676,7 +115676,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5332" available="false">
+   <offer id="5332" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1116</categoryId>
 <vendor>MagBaby</vendor>
@@ -115685,9 +115685,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Велосипедки "Maya" MagBaby чорний 110 см (5332)]]></name_ua>
 <description_ua><![CDATA[<p>Велосипедки  Maya  для дівчаток   еластичні й щільні, для майданчика, прогулянок і танців.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір у рубчик, приємний до тіла.</li><li>Не просвічуються і добре тримають форму.</li><li>М'яка гумка не тисне й не сповзає.</li><li>Пасують до футболок, світшотів і топів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> велосипедки сидять по фігурі, тому обирайте свій розмір без запасу.</p>]]></description_ua>
 <description><![CDATA[<p>Велосипедки Maya для девочек эластичны и плотны, для площадки, прогулок и танцев.</p><h3> Что важно</h3><ul><li> Стрейч-кулир в рубчике, приятный к телу.</li><li> Не просвечиваются и хорошо держат форму.</li><li> Мягкая резинка не давит и не сползает.</li><li> Подходят к футболкам, свитшотам и топам.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> велосипеды сидят по фигуре, поэтому выбирайте свой размер без запаса.</p>]]></description>
-<price>414</price>
-<price_old>414</price_old>
-<stock_quantity>0</stock_quantity>
+<price>515</price>
+<price_old>515</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/74119543039797_%2B7f162894f9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/velosypedky-maya-chorni-110-4-5-roky-53055484636769_%2B7b71c9b68b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/velosypedky-maya-chorni-110-4-5-roky-53579927533712_%2B1fdeb5c654.jpg</picture>
@@ -118350,7 +118350,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Літо</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5473" available="false">
+   <offer id="5473" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -118359,9 +118359,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Basic" MagBaby чорний 104 см (5473)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Basic    базова літня футболка на кожен день.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Легка, тримає форму, не парить.</li><li>Шов горловини не натирає і розтягується.</li><li>Базові кольори легко поєднуються.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> футболок улітку краще мати кілька на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Basic базовая летняя футболка на каждый день.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Легкая, держащая форму, не парит.</li><li> Шов горловины не натирает и растягивается.</li><li> Базовые цвета легко совмещаются.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> футболок летом лучше иметь несколько в смену.</p>]]></description>
-<price>390</price>
-<price_old>390</price_old>
-<stock_quantity>0</stock_quantity>
+<price>494</price>
+<price_old>494</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/24/68672804458297_%2Bfafbb1d254.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/futbolka-basic-chorna-104-3-4-roky-69070526368166_%2Bbdf6019e01.jpg</picture>
 <param name="Колір">чорний</param>
@@ -118885,7 +118885,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Футболка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5526" available="false">
+   <offer id="5526" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -118894,9 +118894,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Joe" MagBaby чорний 98 см (5526)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Joe    лаконічна база на кожен день із декоративними швами та делікатною вишивкою. Підходить і для садочка, і для поїздок, і для прогулянок.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, тримає форму після прання.</li><li>Оверсайз крій для активних ігор.</li><li>М'яка кругла горловина.</li><li>Легко поєднується з шортами та велосипедками.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом, за потреби прасувати при середній температурі.</p><p><strong>Порада:</strong> футболка повномірна, тож беріть свій розмір за зростом. Сумніваєтеся   напишіть нам, підкажемо.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Joe - лаконичная база на каждый день с декоративными швами и деликатной вышивкой. Подходит и для садика, и для поездок, и для прогулок.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, держит форму после стирки.</li><li> Оверсайз покрой для активных игр.</li><li> Мягкая круглая горловина.</li><li> Легко сочетается с шортами и велосипедами.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом, при необходимости гладить при средней температуре.</p><p> <strong>Совет:</strong> футболка полномерная, поэтому берите свой размер по росту. Сомневаетесь напишите нам, подскажем.</p>]]></description>
-<price>534</price>
-<price_old>534</price_old>
-<stock_quantity>0</stock_quantity>
+<price>617</price>
+<price_old>617</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/57663317892677_%2Bd68d538689.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-joe-chorna-98-2-3-roky-59152660430329_%2Bc8e0df0220.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-joe-chorna-98-2-3-roky-55627091590546_%2Bc486ba5c45.jpg</picture>
@@ -127342,7 +127342,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6155" available="true">
+   <offer id="6155" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1175</categoryId>
 <vendor>L.O.L. Surprise!</vendor>
@@ -127353,7 +127353,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Погрузитесь в волшебную атмосферу пушистого маскарада вместе с LOL SURPRISE! Здесь каждый герой это яркий образ, настроение и маленькая история, которую хочется придумывать снова и снова. От фантазийных созданий до стильных персонажей каждый готов удивить своим видом и деталями. Распаковка становится настоящим праздником, где каждый сюрприз придает еще больше магии!</p><p> Особенности:</p><ul><li> 7 сюрпризов внутри открывайте их один за другим и находите новые детали образа;</li><li> пушистые персонажи в ярких маскарадных костюмах;</li><li> м какое тело и отчетливое детализированное лицо;</li><li> движущиеся элементы придают игре динамики и позволяют изменять образ;</li><li> стильные аксессуары для создания собственных модных лугов;</li><li> удобный подвес берите игрушку с собой и прикрепляйте к рюкзаку или сумке;</li><li> упаковку с подсказками попробуйте угадать, кто внутри;</li><li> в серии 6 уникальных персонажей соберите всех и создайте собственный пушистый маскарад!</li></ul><p> В комплект входит:</p><ul><li> 1 игрушка;</li><li> аксессуары;</li><li> инструкция.</li></ul><p> Игра развивает воображение, вдохновляет на творчество и открывает множество сценариев для игры.</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1554</price>
 <price_old>1554</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/23745596891452_%2Bbbee39aaa8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/13254477625358_%2B228772df14.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/81062212082728_%2B1fbb2b780d.jpg</picture>
@@ -131277,7 +131277,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6341" available="true">
+   <offer id="6341" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1178</categoryId>
 <vendor>SES Creative</vendor>
@@ -131288,7 +131288,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Где живет мишка? А коровка? А где ночью спит сова? Помогите малышам узнать среду обитания животных с помощью SES Creative Где живут животные?</p><ul><li> Включает 6 карточек с изображениями домов животных, 18 бумажных животных и клей.</li><li> Набор изготовлен из безопасных, удобных для детей материалов.</li><li> В наборе специальный уникальный пальчиковый клей, абсолютно безопасный для малышей с 1 года! Самые молодые художники смогут наносить его пальчиками, открывая для себя его волшебные свойства.</li><li> Поощряет обучение и мелкую моторику, когда дети подбирают животных в среду их существования.</li><li> Идеально подходит для игр и раннего обучения, привлекая малышей к занятиям о животных.</li></ul><p> SES. Открывай таланты!</p><p> Рекомендовано для детей от 1 года.</p>]]></description>
 <price>693</price>
 <price_old>693</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/49427847254244_%2Ba00a5ccbc9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/51834257541907_%2Ba39606a300.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/82899085094093_%2B9aced1109f.jpg</picture>
@@ -131819,7 +131819,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6368" available="true">
+   <offer id="6368" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1171</categoryId>
 <vendor>Paw Patrol</vendor>
@@ -131828,9 +131828,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Розвивальна іграшка Paw Patrol - Барвистий Ліхтарик (6368)]]></name_ua>
 <description_ua><![CDATA[<p>Уперед до нових пригод разом із відважною командою Щенячого патруля! Розвивальна іграшка PAW PATROL - БАРВИСТИЙ ЛІХТАРИК перетворює кожну гру на справжнє світлове шоу   з яскравими кольорами та веселими ефектами. Досліджуйте кімнату, вирушайте у власні рятувальні місії чи створюйте чарівну атмосферу перед сном. Ліхтарик не лише розважає, а й допомагає розвивати уяву, увагу та творчість дитини.</p><ul> <li>Натисніть на червону кнопку з логотипом Щенячий патруль на ручці, щоб почути гавкіт песика. Вона також дає змогу змінювати режим освітлення: постійне або миготливе.</li> <li>Крутіть поворотний елемент на ліхтарику, щоб випробувати усі 6 світлових та звукових спецефектів відповідно до кожного песика з команди.</li> <li>Під час режиму Маршала ліхтарик світиться червоним кольором і видає звуки пожежної машини.</li> <li>Кремез   жовтий колір і звуки будівельних машин.</li> <li>Зума   помаранчевий колір і звуки катера на воді.</li> <li>Рокі   зелений колір і звуки сміттєвоза.</li> <li>Гончик   синій колір і звуки поліцейської машини.</li> <li>Скай   рожевий колір і звуки гелікоптера.</li> <li>Завдяки ручці ліхтарик зручно тримати в руках і носити з собою будь-де.</li> <li>Іграшка знайомить малюка з кольорами та сприяє розвитку асоціативного сприйняття.</li> <li>Безпечна гра завдяки особливому дизайну з гладкою поверхнею та округлими краями.</li> <li>Червоний перемикач на лівій бічній стороні дає змогу не лише вимкнути іграшку, а й налаштувати зручний рівень гучності.</li> <li>Розмір іграшки: 17 см.</li></ul><p>Живлення: 3 батарейки типу ААА (входять у комплект).</p><p>У комплект входить:</p><ul> <li>1 іграшковий ліхтарик;</li> <li>інструкція.</li></ul><p>Іграшка не лише дарує приємні емоції, але й розширює кругозір, збагачує уяву та сприяє емоційному розвитку.</p><p>Рекомендовано для дітей від 1 року.</p>]]></description_ua>
 <description><![CDATA[<p>Вперед к новым приключениям вместе с отважной командой Щенячьего патруля! Развивающая игрушка PAW PATROL - красочный фонарик превращает каждую игру в настоящее световое шоу с яркими цветами и веселыми эффектами. Исследуйте комнату, отправляйтесь в собственные спасательные миссии или создавайте волшебную атмосферу перед сном. Фонарик не только развлекает, но и помогает развивать воображение, внимание и творчество ребенка.</p><ul><li> Нажмите на красную кнопку с логотипом Щенячий патруль на ручке, чтобы услышать лай собачки. Она также позволяет изменять режим освещения: постоянное или мигающее.</li><li> Вращайте поворотный элемент на фонарике, чтобы испытать все 6 световых и звуковых спецэффектов в соответствии с каждой собачкой из команды.</li><li> Во время режима Маршала фонарик горит красным цветом и издает звуки пожарной машины.</li><li> Кремоз желтый цвет и звуки строительных машин.</li><li> Зума оранжевый цвет и звуки катера на воде.</li><li> Роки зеленый цвет и звуки мусоровоза.</li><li> Гонка синий цвет и звуки полицейской машины.</li><li> Скай розовый цвет и звуки вертолета.</li><li> Благодаря ручке фонарик удобно держать в руках и носить с собой где угодно.</li><li> Игрушка знакомит малыша с цветом и способствует развитию ассоциативного восприятия.</li><li> Безопасная игра благодаря особому дизайну с гладкой поверхностью и округлыми краями.</li><li> Красный переключатель на левой боковой стороне позволяет не только отключить игрушку, но и настроить удобный уровень громкости.</li><li> Размер игрушки: 17 см.</li></ul><p> Питание: 3 батарейки типа ААА (входят в комплект).</p><p> В комплект входит:</p><ul><li> 1 игрушечный фонарик;</li><li> инструкция.</li></ul><p> Игрушка не только дарит приятные эмоции, но и расширяет кругозор, обогащает воображение и способствует эмоциональному развитию.</p><p> Рекомендовано для детей в возрасте от 1 года.</p>]]></description>
-<price>1098</price>
-<price_old>1098</price_old>
-<stock_quantity>2</stock_quantity>
+<price>1296</price>
+<price_old>1296</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/45639147447603_%2B6f28a96665.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/92929848208371_%2B0dd17df1ad.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/48612792321936_%2B10abd58880.jpg</picture>
@@ -136335,7 +136335,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6590" available="true">
+   <offer id="6590" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>Bratz</vendor>
@@ -136344,9 +136344,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Ігровий набір Bratz серії Stylin' – Ясмін (6590)]]></name_ua>
 <description_ua><![CDATA[<p>BRATZ Stylin'   стиль, який об єднує! У серії Stylin' легендарні дівчата Bratz повертаються, щоб надихати на творчість і самовираження. У кожному наборі   футболка для дівчинки, яка повторює стиль і принт футболки ляльки. Її можна змінити на власний смак: обрізати, додати аксесуари чи носити як є. Bratz   це не просто мода, це спосіб проявити себе.</p><p>Ясмін   витончена, креативна та завжди в тренді. Її образ поєднує модні силуети, фактури та яскраві деталі. Довге пряме волосся, стильна зачіска та аксесуари створюють завершений образ, який надихає на експерименти. Вона вміє поєднувати класику з сучасністю   і запрошує тебе зробити те саме.</p><p>Особливості:</p><ul> <li>Футболка для дівчинки з таким самим принтом і стилем, як у ляльки.</li> <li>Повна артикуляція ляльки.</li> <li>Довге пряме волосся, стильна зачіска.</li> <li>Яскравий образ і аксесуари, що підкреслюють індивідуальність.</li> <li>Висота ляльки   приблизно 25 см.</li></ul><p>Комплектація:</p><ul> <li>1 лялька,</li> <li>комплект одягу,</li> <li>пара взуття,</li> <li>сумка,</li> <li>окуляри,</li> <li>гребінець,</li> <li>футболка для дівчинки (розмір XL).</li></ul><p>Рекомендовано для дітей від 6 років.</p>]]></description_ua>
 <description><![CDATA[<p>BRATZ Stylin&#39; стиль, который объединяет! В серии Stylin&#39; легендарные девушки Bratz возвращаются, чтобы вдохновлять творчество и самовыражение. В каждом наборе футболка для девочки, которая повторяет стиль и принт футболки куклы. Ее можно изменить по своему вкусу: обрезать, добавить аксессуары или носить как есть. Bratz это не просто мода, это способ проявить себя.</p><p> Ясмин утонченная, креативная и всегда в тренде. Ее образ совмещает модные силуэты, фактуры и яркие детали. Длинные прямые волосы, стильная прическа и аксессуары создают завершенный образ, вдохновляющий эксперименты. Она умеет совмещать классику с современностью и приглашает тебя сделать то же самое.</p><p> Особенности:</p><ul><li> Футболка для девочки с таким же принтом и стилем, как у куклы.</li><li> Полная артикуляция куклы.</li><li> Длинные прямые волосы, стильная прическа.</li><li> Яркий образ и аксессуары, подчеркивающие индивидуальность.</li><li> Высота куклы примерно 25 см.</li></ul><p> Комплектация:</p><ul><li> 1 кукла,</li><li> комплект одежды,</li><li> пара обуви,</li><li> сумка,</li><li> очки,</li><li> расческа,</li><li> футболка для девочки (размер XL).</li></ul><p> Рекомендовано для детей от 6 лет.</p>]]></description>
-<price>2994</price>
-<price_old>2994</price_old>
-<stock_quantity>2</stock_quantity>
+<price>2495</price>
+<price_old>2495</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/41/47292112073517_%2Be6b2553770.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/83332072269992_%2B4ca48ae609.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/40386806326020_%2Becda6c561c.jpg</picture>
@@ -137243,8 +137243,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Пухнаста сумка-гаманець Nebulous Stars - Стелла (6632)]]></name_ua>
 <description_ua><![CDATA[<p>Запрошуємо вас до Всесвіту Туманних зірок, де народжуються всі зорі! Ви познайомитеся з космічним островом, що поєднує в собі естетику, добробут і позитивні цінності. Там живуть зірки різного походження   води, лісу, морозу та космосу. Кожна з них має свою неповторну індивідуальність і історію, улюблені творчі захоплення та цінності. Долучайтеся до магії творчості та релаксації. Приєднуйтеся до космічних мандрів світом зірок!</p><p>Будьте стильними, як Зоряні дівчата, з пухнастою сумкою-гаманцем NEBULOUS STARS   СТЕЛЛА! Цей милий та компактний аксесуар стане яскравим доповненням до образу юної модниці. Створений у вигляді чарівної Стелли, гаманець поєднує в собі ніжність, функціональність і стиль.</p><ul> <li>Деталізований дизайн відтворює вигляд Стелли   космічної улюблениці Зоряної дівчини Небулії, що надає сумочці унікального характеру.</li> <li>Приємний і м який на дотик матеріал сумочки робить її ще більш затишною.</li> <li>Регульований ремінець дозволяє підлаштувати довжину сумочки під ріст дитини.</li> <li>Компактна, але містка   ідеально підходить для зберігання дрібних речей: монет, ключів або маленьких скарбів.</li> <li>Розмір сумочки-гаманця   12,5*10*3 см.</li></ul><p>У комплект входить:</p><ul> <li>1 сумка-гаманець.</li></ul><p>Nebulous Stars   творчість, фентезі, релакс...</p><p>Рекомендовано для дітей віком від 7 років.</p>]]></description_ua>
 <description><![CDATA[<p>Приглашаем вас во Вселенную Туманных звезд, где рождаются все звезды! Вы познакомитесь с космическим островом, сочетающим в себе эстетику, благополучие и положительные ценности. Там живут звезды разного происхождения воды, леса, мороза и космоса. Каждый из них имеет свою неповторимую индивидуальность и историю, любимые творческие увлечения и ценности. Приобщайтесь к магии творчества и релаксации. Присоединяйтесь к космическим странствиям по миру звезд!</p><p> Будьте стильными, как Звездные девушки, с пушистой сумкой-кошельком NEBULOUS STARS СТЕЛЛА! Этот милый и компактный аксессуар станет ярким дополнением образа юной модницы. Созданный в виде очаровательной Стеллы, кошелек сочетает в себе нежность, функциональность и стиль.</p><ul><li> Подробный дизайн воспроизводит вид Стеллы космической любимицы Звездной девушки Небулии, придающей сумочке уникальный характер.</li><li> Приятный и мягкий на ощупь материал сумочки делает ее еще более уютной.</li><li> Регулируемый ремешок позволяет подстроить длину сумочки под рост ребенка.</li><li> Компактная, но вместительная идеально подходит для хранения мелких вещей: монет, ключей или маленьких сокровищ.</li><li> Размер сумочки-кошелька 12,5*10*3 см.</li></ul><p> В комплект входит:</p><ul><li> 1 сумка-кошелек.</li></ul><p> Nebulous Stars творчество, фэнтези, релакс...</p><p> Рекомендовано для детей от 7 лет.</p>]]></description>
-<price>885</price>
-<price_old>885</price_old>
+<price>675</price>
+<price_old>675</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/99021154092852_%2B70710de183.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/84726223843638_%2B57d44bd711.jpg</picture>
@@ -137520,8 +137520,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Інтерактивний ігровий набір Baby Paws серії Just Born — Цуценя (6646)]]></name_ua>
 <description_ua><![CDATA[<p>Познайомтеся з милим цуценям Baby Paws серії Just Born! Піклуйтеся про свого маленького улюбленця, навчайтеся розуміти його потреби та даруйте йому свою увагу.  Годуйте  цуценя з пляшечки, доглядайте за пухнастим хутром,  лікуйте  його та вкладайте відпочивати. А сумка-капсула зі світловими та звуковими ефектами підкаже, чого потребує ваш улюбленець саме зараз!</p><ul><li>Натисніть на кнопку-сердечко на сумці-капсулі, щоб активувати гру;</li><li>Світлові індикатори покажуть, чого потребує цуценя саме зараз;</li><li>Пляшечка допоможе  нагодувати  улюбленця;</li><li>Пустушка  заспокоїть  маленького друга;</li><li>Розчісуйте пухнасте хутро цуценяти гребінцем та піклуйтеся про охайний вигляд улюбленця;</li><li>Іграшковий шприц дозволить погратися в турботливого ветеринара та  полікувати  цуценя;</li><li>Маска для сну допоможе підготувати улюбленця до відпочинку;</li><li>Милі звуки та реакції роблять гру ще цікавішою та допомагають зрозуміти потреби цуценяти;</li><li>Сумка-капсула стане затишним місцем для відпочинку та зручною переноскою для улюбленця;</li><li>М'який і приємний на дотик матеріал;</li><li>Іграшка автоматично переходить у режим енергозбереження приблизно через 20 секунд бездіяльності;</li><li>Живлення: 2 батарейки типу AAA (входять до комплекту).</li></ul><p>Розмір улюбленця без капсули приблизно 10 см.</p><ul><li>1 іграшка-цуценя;</li><li>1 сумка-капсула;</li><li>1 пустушка;</li><li>1 пляшечка;</li><li>1 гребінець;</li><li>1 маска для сну;</li><li>1 іграшковий шприц;</li><li>інструкція.</li></ul><p>Гра з інтерактивним набором BABY PAWS розвиває уяву, емоційний інтелект, навички сюжетно-рольової гри та навчає дитину турботливо ставитися до домашніх улюбленців.</p><p>Рекомендовано для дітей віком від 3 років.</p>]]></description_ua>
 <description><![CDATA[<p>Познакомьтесь с милым щенком Baby Paws серии Just Born! Заботьтесь о своем маленьком любимце, учитесь понимать его потребности и извините его. Кормите щенка из бутылочки, ухаживайте за пушистым мехом, лечите его и вкладывайте отдыхать. А сумка-капсула со световыми и звуковыми эффектами подскажет, в чем нуждается ваш любимец именно сейчас!</p><ul><li> Нажмите на кнопку-сердце на сумке-капсуле, чтобы активировать игру;</li><li> Световые индикаторы покажут, в чем нуждается щенок именно сейчас;</li><li> Бутылочка поможет накормить любимца;</li><li> Пустышка успокоит маленького друга;</li><li> Расчесывайте пушистый мех щенка расческой и заботьтесь об опрятном виде любимца;</li><li> Игрушечный шприц позволит поиграть в заботливого ветеринара и полечить щенка;</li><li> Маска для сна поможет подготовить любимца к отдыху;</li><li> Милые звуки и реакции делают игру еще более интересной и помогают понять потребности щенка;</li><li> Сумка-капсула станет уютным местом отдыха и удобной переноской для любимца;</li><li> Мягкий и приятный на ощупь материал;</li><li> Игрушка автоматически переходит в режим энергосбережения примерно через 20 секунд бездействия;</li><li> Питание: 2 батарейки типа AAA (входят в комплект).</li></ul><p> Размер любимца без капсулы примерно 10 см.</p><ul><li> 1 игрушка-щенок;</li><li> 1 сумка-капсула;</li><li> 1 пустышка;</li><li> 1 бутылочка;</li><li> 1 расческа;</li><li> 1 маска для сна;</li><li> 1 игрушечный шприц;</li><li> инструкция.</li></ul><p> Игра с интерактивным набором BABY PAWS развивает воображение, эмоциональный интеллект, навыки сюжетно-ролевой игры и учит ребенка заботливо относиться к домашним питомцам.</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
-<price>1554</price>
-<price_old>1554</price_old>
+<price>1918</price>
+<price_old>1918</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/97993419001814_%2B319fb777a2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/85354762832326_%2B91e304c83f.jpg</picture>
@@ -142477,7 +142477,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6885" available="false">
+   <offer id="6885" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -142486,9 +142486,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Ігрова фігурка Funko POP! серії Дім Дракона S4 - Деймон Тарґарієн з мечем (6885)]]></name_ua>
 <description_ua><![CDATA[<p>Вінілова ігрова фігурка FUNKO POP! серії  Дім Дракона  S4 - ДЕЙМОН ТАРҐАРІЄН З МЕЧЕМ стане чудовим подарунком як для колекціонерів, так і для шанувальників серіалу  Дім Дракона . Деймон Тарґарієн   харизматичний і небезпечний принц, який став головним полководцем у війні за престол своєї дружини Рейніри. У серіалі він майстерно володіє Темною Сестрою   стародавнім мечем із валірійської сталі, що належав ще Вісеньї, сестрі Ейґона Завойовника. Цікаво, що цей витончений та легкий клинок ідеально підходить до швидкого стилю бою Деймона, роблячи його майже непереможним дуелянтом. Саме завдяки Темній Сестрі принц здійснив свій найвідоміший подвиг, довівши, що в його жилах тече справжня кров дракона.</p><ul> <li>Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.</li> <li>Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!</li> <li>Колекційна фігурка сподобається як дітям, так і дорослим.</li></ul><p>Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.</p><p>Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).</p><p>Створіть власну колекцію Funko POP!</p><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
 <description><![CDATA[<p>Виниловая игровая фигурка FUNKO POP! серии Дом Дракона S4 - ДЕЙМОН ТАРГАРИЕН С МЕЧЕМ станет отличным подарком как для коллекционеров, так и для поклонников сериала Дом Дракона. Деймон Таргариен харизматичный и опасный принц, ставший главным полководцем в войне за престол своей жены Рейниры. В сериале он мастерски владеет Темной Сестрой древним мечом из валирийской стали, принадлежавшей еще Висеньи, сестре Эйгона Завоевателя. Интересно, что этот изящный и легкий клинок идеально подходит к быстрому стилю боя Дэймона, делая его почти непобедимым дуэлянтом. Именно благодаря Темной Сестре принц совершил свой известнейший подвиг, доказав, что в его жилах течет настоящая кровь дракона.</p><ul><li> Дизайн фигурки выполнен в японском аниме-стиле чиби персонажи с маленьким туловищем, большой головой и необычайно милым видом.</li><li> Фигурка очень детализирована, что делает игровой процесс более увлекательным!</li><li> Коллекционная фигурка понравится как детям, так и взрослым.</li></ul><p> Игровая фигурка Funko POP! способствует развитию воображения, умению решетки и эмоциональному развитию.</p><p> Размер фигурки примерно 9,6 см (в зависимости от аксессуаров).</p><p> Создайте собственную коллекцию Funko POP!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
-<price>945</price>
-<price_old>945</price_old>
-<stock_quantity>0</stock_quantity>
+<price>1173</price>
+<price_old>1173</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/71072096563581_%2B1e78b02579.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/80440603564573_%2B67c515b011.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/22585281283032_%2Bcad1e4d015.jpg</picture>
@@ -145956,8 +145956,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Інтерактивна іграшка Furreal серії Poop-A-Lots – Кінг Чарльз Спанієль (7053)]]></name_ua>
 <description_ua><![CDATA[<p>Вітаємо Вас у світі інтерактивних улюбленців Furreal! Тут кожен знайде собі друга, про якого так весело піклуватися!</p><p>Інтерактивна іграшка FURREAL серії 'Poop-A-Lots'   КІНГ ЧАРЛЬЗ СПАНІЄЛЬ   милий друг для всієї родини. Зберіть його повідець та рушайте на прогулянку! Кінг Чарльз Спанієль навчить Вас відповідального піклування за улюбленцем у формі гри. Погодуйте його, вигуляйте, а потім приберіть за ним! Починайте цікаву гру з веселим песиком!</p><ul> <li>Кінг Чарльз Спанієль обожнює смакувати ласощами, погодуйте його!</li> <li>Після годування ваш улюбленець любить гуляти на повідку, але не забудьте захопити з собою совочок! Бо Кінг Чарльз Спанієль вчиться ходити до туалету, і як реальне цуценя, потребує піклування та вчасного прибирання за ним.</li> <li>Висота іграшки приблизно 19 см.</li> <li> Ласощі  можна зберігати в совочку для прибирання, який зручно кріпиться до ручки повідця.</li> <li>Песик краще їздить на плоских поверхнях, уникайте килимів і трави.</li></ul><p>До набору входить:</p><ul> <li>1 інтерактивна іграшка,</li> <li>Повідець,</li> <li>Совочок для прибирання,</li> <li>Ласощі.</li></ul><p>Рекомендовано для дітей від 4 років.</p>]]></description_ua>
 <description><![CDATA[<p>Поздравляем Вас в мире интерактивных любимцев Furreal! Здесь каждый найдет себе друга, о котором так весело заботиться!</p><p> Интерактивная игрушка FURREAL серии &#39;Poop-A-Lots&#39; КИНГ ЧАРЛЬЗ СПАНИЕЛЬ милый друг для всей семьи. Соберите его поводок и отправьтесь на прогулку! Кинг Чарльз Спаниель научит Вас ответственной заботе о любимце в форме игры. Покормите его, выгуляйте, а потом уберите за ним! Начинайте интересную игру с веселой собачкой!</p><ul><li> Кинг Чарльз Спаниель обожает смаковать лакомством, покормите его!</li><li> После кормления ваш любимец любит гулять на поводке, но не забудьте увлечь с собой совочек! Ибо Кинг Чарльз Спаниель учится ходить в туалет, и как реальный щенок, нуждается в заботе и своевременной уборке за ним.</li><li> Высота игрушки примерно 19 см.</li><li> Лакомство можно хранить в совочке для уборки, которая удобно крепится к ручке поводка.</li><li> Песик лучше ездит на плоских поверхностях, избегайте ковров и трав.</li></ul><p> В набор входит:</p><ul><li> 1 интерактивная игрушка,</li><li> Поводок,</li><li> Совочек для уборки,</li><li> Лакомство.</li></ul><p> Рекомендовано для детей от 4 лет.</p>]]></description>
-<price>2274</price>
-<price_old>2274</price_old>
+<price>1895</price>
+<price_old>1895</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/89326523798208_%2B9e774b5fae.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/69583030803489_%2B2e11b557f6.jpg</picture>
@@ -151429,7 +151429,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7319" available="true">
+   <offer id="7319" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -151440,7 +151440,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Виниловая игровая фигурка FUNKO POP! NOOKS серии &#39;Удивительные чудеса&#39; - ВИЛЛ В ОБРАТНОМ МИРЕ станет отличным подарком как для коллекционеров, так и для поклонников сериала Удивительные чудеса . Фигурка представлена ​​в виде Вилла Байерса, оказавшегося в Обратном мире темном, жутком измерении, отражающем реальность в искаженной форме. Создайте свою удивительную коллекцию героев с серией фигурок Удивительные чудеса!</p><p> Дизайн фигурки выполнен в японском аниме-стиле чиби персонажи с маленьким туловищем, большой головой и необычайно милым видом.</p><p> Фигурка очень детализирована, что делает игровой процесс более увлекательным!</p><p> Коллекционная фигурка понравится как детям, так и взрослым.</p><p> Игровая фигурка Funko POP! способствует развитию воображения, умению решетки и эмоциональному развитию.</p><p> Размер фигурки около 9 см (в зависимости от аксессуаров).</p><p> Создайте собственную коллекцию Funko POP!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1914</price>
 <price_old>1914</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/78758042432283_%2B491f5ec357.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/84140246315370_%2B7dd4d8ca3d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/66815257138416_%2B2a2e6100ab.jpg</picture>
@@ -155685,7 +155685,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/30/52090851474835_%2B24fbb5a0dd.jpg</picture>
 <param name="Стать дитини">Унісекс</param>
 </offer>
-   <offer id="7530" available="true">
+   <offer id="7530" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>BABY born</vendor>
@@ -155696,7 +155696,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Знакомьтесь с Эммой! Она любит походить на Тедди. Она один из главных персонажей в новом мультсериале, основанном на куклах вселенной BABY Born. Эмма очень любознательна, дружелюбна и активна. Она часто помогает своим друзьям преодолевать трудности и находить решения в разных ситуациях. Благодаря своему оптимизму и желанию помогать, Эмма является положительным примером для детей, смотрящих сериал.</p><p> Особенности:</p><ul><li> нажмите на м какую грудь BABY born и она заплачет;</li><li> нажмите на какой животик куклы, чтобы она сходила на горшок;</li><li> очень удобное и легкое переодевание благодаря подвижным ручкам и ножкам;</li><li> благодаря волшебной пустышке кукла может закрывать и открывать глаза в любом положении;</li><li> налейте воду в тарелочку или горшок, чтобы увидеть магию! Когда вы наливаете воду на вкладыш на тарелке, появляется милый рисунок с едой;</li><li> быстрее высыхание после игр в воде! Вы можете вытащить ногу куклы, чтобы создать большее отверстие и вода быстрее утекла.</li><li> все функции механические, поэтому батарейки не требуются.</li><li> открытая eco-friendly упаковка без применения пластика теперь в ней нет пластиковых окошек, креплений и полиэтиленовых пакетов. Это значит, что она гораздо проще перерабатывается и меньше вредит окружающей среде.</li><li> больше нет каши в комплекте, но ее всегда можно купить по отдельности.</li></ul><p> BABY born с заботой о будущем детях!</p><p> Функции:</p><ul><li> ест;</li><li> п есть из бутылочки;</li><li> плачет настоящими слезами;</li><li> с Эммой можно купаться;</li><li> подвижные ручки и ножки;</li><li> может ходить на горшок;</li><li> открывает и закрывает глаза.</li></ul><p> В комплект входят:</p><ul><li> Кукла 43 см;</li><li> комплект одежды;</li><li> Бутылочка;</li><li> Пустышка;</li><li> Подгузники;</li><li> Тарелка;</li><li> ложка;</li><li> Горшок;</li><li> Браслет дружбы для девочки и куклы,</li><li> Детский альбом с наклейками.</li></ul><p> Игра с такой куклой будет развивать в ребенке воображение, умение играть и эмоциональное развитие.</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>5106</price>
 <price_old>5106</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/30975301221884_%2Bb26b620c76.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/31414899822907_%2Bf601aa2012.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/60694765274860_%2B5af72f8500.jpg</picture>
@@ -155964,8 +155964,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Інтерактивна іграшка Robo Alive – Робоакула (сірий) Pets &amp; Robo Alive (7542)]]></name_ua>
 <description_ua><![CDATA[<p>Інтерактивна іграшка ROBO ALIVE S1   РОБОАКУЛА   весела водна розвага для дітей!</p><p>Яскрава робоакула створена для активних ігор у воді. Просто опустіть її у воду   і вона почне рухатися, імітуючи плавання справжньої акули. Чудово підходить для ванни або басейну.</p><p>Особливості:</p><ul><li>при потраплянні у воду акула починає плавати;</li><li>рухається у воді у 5 напрямках;</li><li>підходить для ігор у ванній та басейні;</li><li>динамічний рух робить гру більш захопливою;</li><li>яскравий дизайн привертає увагу дитини;</li></ul><p>Колір акули: сірий.</p><p>Розміри: 10*3,5*3 см.</p><p>Живлення: 2 батарейки типу LR44 (входять в комплект).</p><p>У наборі:</p><ul><li>1 іграшка;</li><li>інструкція.</li></ul><p>Рекомендовано для дітей віком від 3 років.</p>]]></description_ua>
 <description><![CDATA[<p>Интерактивная игрушка ROBO ALIVE S1 РАБОАКУЛА веселое водное развлечение для детей!</p><p> Яркая робоакула предназначена для активных игр в воде. Просто погрузите ее в воду и она начнет двигаться, имитируя плавание настоящей акулы. Прекрасно подходит для ванны или бассейна.</p><p> Особенности:</p><ul><li> при попадании в воду акула начинает плавать;</li><li> двигается в воде в 5 направлениях;</li><li> подходит для игр в ванной и бассейне;</li><li> динамическое движение делает игру более увлекательной;</li><li> яркий дизайн привлекает внимание ребенка;</li></ul><p> Цвет акулы: серый.</p><p> Размеры: 10*3,5*3 см.</p><p> Питание: 2 батарейки типа LR44 (входят в комплект).</p><p> В наборе:</p><ul><li> 1 игрушка;</li><li> инструкция.</li></ul><p> Рекомендовано для детей от 3 лет.</p>]]></description>
-<price>1120</price>
-<price_old>1120</price_old>
+<price>895</price>
+<price_old>895</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/45751965079657_%2B52b9fe0e61.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/65160644911921_%2B7da43e3abb.jpg</picture>
@@ -160640,23 +160640,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/17836889557812_%2Befe2228afc.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008190">Синій</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">50%-бавовна, 50%-ПАН.</param>
-</offer>
-   <offer id="7929" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3146451-1e3pk</article>
-<name><![CDATA[Вязаная хлопчатобумажная манишка «Айрис» Talvi комбинированный Универсальный (7929)]]></name>
-<name_ua><![CDATA[В'язана бавовняна манішка «Айріс» Talvi комбінований Універсальний (7929)]]></name_ua>
-<description_ua><![CDATA[<p><strong>В'язана бавовняна манішка  Айріс </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана манішка з м'якої бавовняної пряжі, не кусається, в універсальному розмірі. Підійде дітям від 2-х років та дорослим.</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50%-бавовна, 50%-ПАН.</li><li>Розміри: Універсальний</li><li>Кольори: Червоний, Джинс, Антрацит, Лаванда, Хакі, Темно-синій, Блакитний, Кава, Салатовий, Пудра, Небесний, Темний беж, Бежевий, Корал, Лимонний, Світло-сірий, Світло-рожевий, Світлий хакі, Чорний, Світла пудра, Гірчиця, Світлий джинс, Білий, Рожевий, Молочний, Світло-бежевий, Фісташковий, Темно-сірий меланж</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Вязаная хлопчатобумажная манишка Айрис</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная манишка из мягкой хлопковой пряжи, не кусающаяся, в универсальном размере. Подойдет детям от 2-х лет и взрослым.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50%-хлопок, 50%-ПАН.</li><li> Размеры: Универсальный</li><li> Цвета: Красный, Джинс, Антрацит, Лаванда, Хаки, Темно-синий, Голубой, Кофе, Салатовый, Пудра, Небесный, Темный беж, Бежевый, Коралл, Лимонный, Светло-серый, Светло-розовый, Светлый хаки, Черный, Светлая пудра, Гир Розовый, Молочный, Светло-бежевый, Фисташковый, Темно-серый меланж.</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>477</price>
-<price_old>477</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/30/61918404751102_%2Bb0fe6077e8.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">50%-бавовна, 50%-ПАН.</param>
 </offer>
@@ -169539,7 +169522,7 @@ SYSTEM "shops.dtd">
 <price>520</price>
 <price_old>520</price_old>
 <stock_quantity>1</stock_quantity>
-<picture>https://letimo.com.ua/content/images/29/1440x1800l80mc0/69016451073853.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/69016451073853_%2Bb560b11d08.jpg</picture>
 <param name="Колір">фіолетовий</param>
 <param name="Розмір">98–104</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
@@ -181963,31 +181946,13 @@ SYSTEM "shops.dtd">
 <param name="Склад">97% бавовна, 3% еластан</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 </offer>
-   <offer id="10099" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3275451-16e17</article>
-<name><![CDATA[Хлопковая шапка для девочки «Цветочная мечта» Talvi розовый 40–42 см (10099)]]></name>
-<name_ua><![CDATA[Бавовняна шапка для дівчинки «Квіткова мрія» Talvi рожевий 40–42 см (10099)]]></name_ua>
-<description_ua><![CDATA[<p><strong>Бавовняна шапка  Квіткова мрія </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з пришивними квітами для найменших дівчаток</li><li>Виготовлена з двох видів бавовни: основа - бавовна в широкий рубчик; підклад - бавовна гладка</li><li>Шапочка двошарова</li><li>Підійде орієнтовно для дівчат 3-6 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см</li><li>Кольори: Світлий рожевий, Рожевий, Крем, Світлий беж, Білий</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Хлопковая шапка Цветочная мечта</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапка с пришивными цветами для самых маленьких девочек.</li><li> Изготовлена ​​из двух видов хлопка: основа – хлопок в широкий рубчик; подклад - хлопок гладкий</li><li> Шапочка двухслойная</li><li> Подойдет ориентировочно для девушек 3-6 мес</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 95% хлопок, 5% эластан.</li><li> Размеры (обхват головы): 40 42 см, 42 44 см, 44 46 см</li><li> Цвета: Светлый розовый, Розовый, Крем, Светлый беж, Белый</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>423</price>
-<price_old>423</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/50/63760219371756_%2B621eba867f.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
-<param name="Розмір">40–42 см</param>
-<param name="Склад">95% бавовна, 5% еластан</param>
-<param name="Окружність голови" paramid="232291" valueid="3518599, 3518611">40, 42</param>
-</offer>
    <offer id="10100" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3275451</article>
-<name><![CDATA[Хлопковая шапка для девочки «Цветочная мечта» Talvi розовый 40–42 см (10100)]]></name>
-<name_ua><![CDATA[Бавовняна шапка для дівчинки «Квіткова мрія» Talvi рожевий 40–42 см (10100)]]></name_ua>
+<name><![CDATA[Хлопковая шапка для девочки «Цветочная мечта» Talvi розовый 40–42 см]]></name>
+<name_ua><![CDATA[Бавовняна шапка для дівчинки «Квіткова мрія» Talvi рожевий 40–42 см]]></name_ua>
 <description_ua><![CDATA[<p><strong>Бавовняна шапка  Квіткова мрія </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з пришивними квітами для найменших дівчаток</li><li>Виготовлена з двох видів бавовни: основа - бавовна в широкий рубчик; підклад - бавовна гладка</li><li>Шапочка двошарова</li><li>Підійде орієнтовно для дівчат 3-6 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см</li><li>Кольори: Світлий рожевий, Рожевий, Крем, Світлий беж, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Хлопковая шапка Цветочная мечта</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапка с пришивными цветами для самых маленьких девочек.</li><li> Изготовлена ​​из двух видов хлопка: основа – хлопок в широкий рубчик; подклад - хлопок гладкий</li><li> Шапочка двухслойная</li><li> Подойдет ориентировочно для девушек 3-6 мес</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 95% хлопок, 5% эластан.</li><li> Размеры (обхват головы): 40 42 см, 42 44 см, 44 46 см</li><li> Цвета: Светлый розовый, Розовый, Крем, Светлый беж, Белый</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>423</price>
@@ -182031,24 +181996,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/61929765883733_%2B1804ef8ac3.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
-<param name="Розмір">42–44 см</param>
-<param name="Склад">95% бавовна, 5% еластан</param>
-<param name="Окружність голови" paramid="232291" valueid="3518611, 3518623">42, 44</param>
-</offer>
-   <offer id="10106" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3275451-1988j</article>
-<name><![CDATA[Хлопковая шапка для девочки «Цветочная мечта» Talvi бежевый 42–44 см]]></name>
-<name_ua><![CDATA[Бавовняна шапка для дівчинки «Квіткова мрія» Talvi бежевий 42–44 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Бавовняна шапка  Квіткова мрія </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з пришивними квітами для найменших дівчаток</li><li>Виготовлена з двох видів бавовни: основа - бавовна в широкий рубчик; підклад - бавовна гладка</li><li>Шапочка двошарова</li><li>Підійде орієнтовно для дівчат 3-6 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см</li><li>Кольори: Світлий рожевий, Рожевий, Крем, Світлий беж, Білий</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Хлопковая шапка Цветочная мечта</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапка с пришивными цветами для самых маленьких девочек.</li><li> Изготовлена ​​из двух видов хлопка: основа – хлопок в широкий рубчик; подклад - хлопок гладкий</li><li> Шапочка двухслойная</li><li> Подойдет ориентировочно для девушек 3-6 мес</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 95% хлопок, 5% эластан.</li><li> Размеры (обхват головы): 40 42 см, 42 44 см, 44 46 см</li><li> Цвета: Светлый розовый, Розовый, Крем, Светлый беж, Белый</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>423</price>
-<price_old>423</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/7/66352945203823_%2Bf9b7461ab4.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
 <param name="Розмір">42–44 см</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="Окружність голови" paramid="232291" valueid="3518611, 3518623">42, 44</param>
@@ -185841,24 +185788,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/25766388309395_%2Bd972f3496c.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
-<param name="Розмір">46–52 см</param>
-<param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
-<param name="Окружність голови" paramid="232291" valueid="3518635, 3518671">46, 52</param>
-</offer>
-   <offer id="10567" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3288451</article>
-<name><![CDATA[Базовая вязаная шапка «Каллио» Talvi бежевый 46–52 см]]></name>
-<name_ua><![CDATA[Базова в'язана шапка «Калліо» Talvi бежевий 46–52 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Базова в'язана шапка  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Двошарова базова шапка без декору</li><li>Вив'язана в рубчик, відповідно дуже еластична</li><li>З відворотом, який можна регулювати за зручністю</li><li>UNISEX</li><li>Підійде орієнтовно діткам від 1 до 4-х років</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри (обхват голови): 46 52 см, 52 58 см</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Рожевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Молочний, Світло-сірий, Індиго, Світла пудра, Чорний, Білий, Світлий джинс</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Базовая вязаная шапка Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Двухслойная базовая шапка без декора</li><li> Вывязана в рубчик, соответственно очень эластичная</li><li> С отворотом, который можно регулировать по удобству</li><li> UNISEX</li><li> Подойдет ориентировочно деткам от 1 до 4-х лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры (обхват головы): 46 52 см, 52 58 см</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Розовый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Молочный, Светло-серый, Индиго, Светлая пудра, Черный, Белый, Светлый</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>443</price>
-<price_old>443</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/18/84592128482673_%2Bec3c8eb7fe.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
 <param name="Розмір">46–52 см</param>
 <param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518635, 3518671">46, 52</param>
@@ -192033,24 +191962,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/37489634367996_%2B590e256e2f.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
-<param name="Розмір">38–40 см</param>
-<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
-<param name="Окружність голови" paramid="232291" valueid="3518587, 3518599">38, 40</param>
-</offer>
-   <offer id="11096" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3309451-ms2nx</article>
-<name><![CDATA[Демисезонная шапка для девочки «Пэт» unisex Talvi комбинированный 38–40 см]]></name>
-<name_ua><![CDATA[Демісезонна шапка для дівчинки «Пет» unisex Talvi комбінований 38–40 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Демісезонна шапка  Пет  unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана шапочка для малюків з преміальної пряжі</li><li>Тепла щільна в'язка + підклад бавовна</li><li>З відворотом, що закріплений (додає в зоні вушок третій шар)</li><li>Декорована стильним пришивним шевроном</li><li>Підійде орієнтовно для малюків 1-3 міс (зверніть увагу - дітки можуть народжуватися одразу з такою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</li><li>Вік: 1-3 міс</li><li>Розміри (обхват голови): 38 40 см, 42 44 см</li><li>Кольори: Світло-рожевий, Світла пудра, Світлий хакі, Сірий, Чорний, Світло-сірий, Блакитний</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Демисезонная шапка Пэт unisex</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная шапочка для малышей из премиальной пряжи.</li><li> Теплая плотная вязка + подклад хлопок</li><li> С закрепленным отворотом (прибавляет в зоне ушек третий слой)</li><li> Декорирована стильным пришивным шевроном</li><li> Подойдет ориентировочно для малышей 1-3 мес (обратите внимание – детки могут рождаться сразу с такой окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 52% вискоза, 26% эластан, 22% нейлон; подклад – 95% хлопок, 5% эластан</li><li> Возраст: 1-3 мес</li><li> Размеры (обхват головы): 38 40 см, 42 44 см</li><li> Цвета: Светло-розовый, Светлая пудра, Светлый хаки, Серый, Черный, Светло-серый, Голубой</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>477</price>
-<price_old>477</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/47/52437077803958_%2Bc7a6f97be8.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
 <param name="Розмір">38–40 см</param>
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
 <param name="Окружність голови" paramid="232291" valueid="3518587, 3518599">38, 40</param>
@@ -213670,24 +213581,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
 <param name="Окружність голови" paramid="232291" valueid="3518647, 3518659">48, 50</param>
 </offer>
-   <offer id="13593" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3477451-rv8b1</article>
-<name><![CDATA[Тоненькая вязаная шапка «Элси» Talvi бежевый 48–50 см (13593)]]></name>
-<name_ua><![CDATA[Тоненька в'язана шапка «Елсі» Talvi бежевий 48–50 см (13593)]]></name_ua>
-<description_ua><![CDATA[<p><strong>Тоненька в'язана шапка  Елсі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тоненька, одношарова шапочка для малюків з відворотом</li><li>Базова, однотонна, нічого зайвого</li><li>Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність</li><li>Підійде малюкам від 2-х до 4-х рочків</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 50 см</li><li>Кольори: Світла пудра, Пудра, Хакі, Рожевий, Світло-рожевий, (006) Чорний, (251) Світлий джинс, Темний беж, Малиновий, (076) Темно-синій, (225) Світлий хакі, Зелений, Бузок, (098) Темна пудра, Кава, (070) Яскравий рожевий, Світлий беж, (289) Сірий меланж, Лаванда, Яскравий рожевий, (097) Пильний рожевий, Блакитний, (013) Білий, (033) Бежевий, Темна пудра, Джинс, Світлий джинс, (037) Молочний, Світло-сірий</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Тоненькая вязаная шапка Элси</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Тоненькая, однослойная шапочка для малышей с отворотом</li><li> Базовая, однотонная, ничего лишнего</li><li> Отворот не закреплен, благодаря чему высоту (глубину) шапки можно регулировать за удобство</li><li> Подойдет малышам от 2-х до 4-х лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 50 см</li><li> Цвета: Светлая пудра, Пудра, Хаки, Розовый, Светло-розовый, (006) Черный, (251) Светлый джинс, Темный беж, Малиновый, (076) Темно-синий, (225) Светлый хаки, Зеленый, Сирень, Сирень, (098) Темный Светлый беж, (289) Серый меланж, Лаванда, Яркий розовый, (097) Бдительный розовый, Голубой, (013) Белый, (033) Бежевый, Темная пудра, Джинс, Светлый джинс, (037) Молочный, Свет</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>341</price>
-<price_old>341</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/44/90639916122426_%2Bfd66d42379.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
-<param name="Розмір">48–50 см</param>
-<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
-<param name="Окружність голови" paramid="232291" valueid="3518647, 3518659">48, 50</param>
-</offer>
    <offer id="13594" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -223560,23 +223453,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">Універсальний</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 </offer>
-   <offer id="14577" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3530451</article>
-<name><![CDATA[Пушистый хомут с флисом «Флаффи» Talvi бежевый Универсальный]]></name>
-<name_ua><![CDATA[Пухнастий хомут з флісом «Флаффі» Talvi бежевий Універсальний]]></name_ua>
-<description_ua><![CDATA[<p><strong>Пухнастий хомут з флісом  Флаффі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'який теплий в'язаний хомут виготовлений з пухнастої пряжі</li><li>Всередені утеплений флісом</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 100% нейлон; підклад - 100% поліестер (фліс)</li><li>Розміри: Універсальний</li><li>Кольори: Чорний, Рожевий, Білий, Світлий беж, Коричневий, Молочний, Бежевий</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Пушистый хомут с флисом Флаффи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкий теплый вязаный хомут изготовлен из пушистой пряжи.</li><li> Внутри утепленный флисом</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 100% нейлон; подклад – 100% полиэстер (флис)</li><li> Размеры: Универсальный</li><li> Цвета: Черный, Розовый, Белый, Светлый беж, Коричневый, Молочный, Бежевый</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>436</price>
-<price_old>436</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/28/57798138073469_%2B94fe466e66.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">основа - 100% нейлон; підклад - 100% поліестер (фліс)</param>
-</offer>
    <offer id="14586" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1122</categoryId>
@@ -224325,30 +224201,13 @@ SYSTEM "shops.dtd">
 <param name="Розмір">Універсальний</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 </offer>
-   <offer id="14745" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3539451</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi серый Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi сірий Універсальний]]></name_ua>
-<description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>354</price>
-<price_old>354</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/46/33000071931312_%2Bc4f379e89a.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
-</offer>
    <offer id="14746" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi темно-синий Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi темно-синій Універсальний]]></name_ua>
+<name><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi темно-синій Універсальний]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi темно-синій Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -224364,8 +224223,8 @@ SYSTEM "shops.dtd">
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi бежевый Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi бежевий Універсальний]]></name_ua>
+<name><![CDATA[Вязаный двухслойный хомут «Каллио», бежевый]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi бежевий Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -224381,8 +224240,8 @@ SYSTEM "shops.dtd">
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi зеленый Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi зелений Універсальний]]></name_ua>
+<name><![CDATA[Вязаный двухслойный хомут «Каллио», зеленый]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi зелений Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -224398,8 +224257,8 @@ SYSTEM "shops.dtd">
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi голубой Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi блакитний Універсальний]]></name_ua>
+<name><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi блакитний Універсальний]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi блакитний Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -224415,8 +224274,8 @@ SYSTEM "shops.dtd">
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451-1gika</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi хаки Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi хакі Універсальний]]></name_ua>
+<name><![CDATA[Вязаный двухслойный хомут «Каллио», светлый хаки]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi хакі Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -224432,8 +224291,8 @@ SYSTEM "shops.dtd">
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi индиго Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi індиго Універсальний]]></name_ua>
+<name><![CDATA[Вязаный двухслойный хомут «Каллио», индиго]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi індиго Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -224449,8 +224308,8 @@ SYSTEM "shops.dtd">
 <categoryId>1122</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3539451-1t1r2</article>
-<name><![CDATA[Вязаный двухслойный хомут «Каллио» Talvi комбинированный Универсальный]]></name>
-<name_ua><![CDATA[В'язаний двошаровий хомут «Калліо» Talvi комбінований Універсальний]]></name_ua>
+<name><![CDATA[Вязаный двухслойный хомут «Каллио», светлый джинс]]></name>
+<name_ua><![CDATA[В'язаний двошаровий хомут для хлопчика «Калліо» Talvi комбінований Універсальний]]></name_ua>
 <description_ua><![CDATA[<p><strong>В'язаний двошаровий хомут  Калліо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний хомут</li><li>Двошаровий</li><li>UNISEX</li><li>Чудово підійде на будь яку пору року, від початку прохолодної осені до теплої весни</li><li>Підійде як для діток від 1 рочку, так і для підлітків та дорослих</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Антрацит, Яскравий рожевий, Коричневий, Сірий, Темно-синій, Бежевий, Світло-бежевий, Зелений, Блакитний, Світлий хакі, Світло-сірий, Індиго, Чорний, Світлий джинс, Рожевий, Молочний, Світла пудра, Білий</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Вязаный двухслойный хомут Каллио</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный хомут</li><li> Двухслойный</li><li> UNISEX</li><li> Прекрасно подойдет на любое время года, от начала прохладной осени до теплой весны</li><li> Подойдет как для детей от 1 года, так и для подростков и взрослых</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры: Универсальный</li><li> Цвета: Антрацит, Яркий розовый, Коричневый, Серый, Темно-синий, Бежевый, Светло-бежевый, Зеленый, Голубой, Светлый хаки, Светло-серый, Индиго, Черный, Светлый джинс, Розовый, Молочный, Светлая пудра</li></ul><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
 <price>354</price>
@@ -235523,7 +235382,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Сатин - 100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2617" available="false">
+   <offer id="2617" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
@@ -235532,9 +235391,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2617)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
-<price>774</price>
-<price_old>774</price_old>
-<stock_quantity>0</stock_quantity>
+<price>821</price>
+<price_old>821</price_old>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/80349401872625_%2B5168db4d63.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/27553010814211_%2Baaac867609.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/57716360062904_%2Bb4dfe48102.jpg</picture>
