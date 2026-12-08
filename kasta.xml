@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 10:22">
+<yml_catalog date="2026-12-08 10:50">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -1066,7 +1066,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">70% бавовна, 30% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="578" available="false">
+   <offer id="578" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -1075,7 +1075,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муфта-рукавиці для коляски в кольорі  слонова кістка    тепло для рук батьків на зимових прогулянках.</p><h3>Що важливо</h3><ul><li>Роздільні рукавиці   підходять і до прогулянкових колясок із роздільними ручками.</li><li>Теплі всередині.</li><li>Кріпляться на ручки коляски.</li><li>Згодом можна носити як звичайні рукавиці.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C.</p><p><strong>Порада LETIMO:</strong> практичний подарунок молодим батькам на зиму.</p>]]></description_ua>
 <price>828</price>
 <price_old>828</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/28848473532739_%2B051e5d2078.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Плащівка; підкладка: Фліс; утеплювач: Силіконізований синтепон</param>
@@ -104101,7 +104101,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="6166" available="true">
+   <offer id="6166" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1177</categoryId>
 <vendor>DOKA</vendor>
@@ -104110,7 +104110,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Конструктор електронний DOKA  118 СХЕМ  відкриває дитині світ, де звичайні електронні компоненти перетворюються на ліхтарики, сигналізації, сирени та інші цікаві пристрої!</p><p>Тут кожен експеримент   це можливість не просто зібрати схему, а зрозуміти принцип її роботи. Конструктор дозволяє дитині своїми руками створювати світлові і звукові сигналізації, ліхтарик з трьома режимами, допоможе в знайомстві з логічними елементами, вивченні транзистора, регулюванні яскравості і гучності.</p><p>Завдяки оригінальному способу з'єднання деталей ви зможете швидко створювати різноманітні схеми без використання паяння.</p><p>За допомогою конструктора можна зібрати такі схеми:</p><ul> <li>ліхтарик;</li> <li>резистор як обмежувач струму;</li> <li>лампи при паралельному і послідовному з'єднаннях;</li> <li>резистор і реостат при паралельному і послідовному з'єднаннях;</li> <li>тестер електропровідності;</li> <li>звук і світло;</li> <li>одночасне регулювання яскравості і гучності;</li> <li>сирена з підсилювачем;</li> <li>сигналізація на замикання і розмикання;</li> <li>миготливі світлодіод і лампа;</li> <li>логічні елементи 'І', 'АБО', 'І-НЕ', 'АБО-НЕ';</li> <li>шунтування та багато інших.</li></ul><p>У комплект входить:</p><ul> <li>елементи конструктора;</li> <li>монтажна плата;</li> <li>інструкція.</li></ul><p>Дізнайтеся більше в інструкції! Вона допоможе зібрати 118 електросхем. Крок за кроком дитина зможе на практиці освоїти ази управління світлом, звуком і електрикою.</p><p>Електронний конструктор розвиває в дитині:</p><ul> <li>дрібну моторику;</li> <li>увагу;</li> <li>логіку;</li> <li>пам'ять;</li> <li>математичні поняття.</li></ul><p>Живлення: батарейки 3хАА (не входять до комплекту).</p><p>DOKA схвалено Міністерством освіти і науки України для використання в освітньому процесі. Адже з DOKA навчання   це не лише теорія, а справжні експерименти, відкриття та власноруч створені електронні схеми.</p><p>Рекомендовано для дітей віком від 8 років.</p>]]></description_ua>
 <price>1674</price>
 <price_old>1674</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/57162368730786_%2B5cac81c58a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/36867663624843_%2Be5d4a931b4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/61788769224912_%2B3bec05a045.jpg</picture>
@@ -205005,6 +205005,23 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="15600" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3574451</article>
+<name_ua><![CDATA[Шапка з флісом «Освін»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка з флісом  Освін </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Мила базова шапочка з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Состав: верх   шерсть 50%, акрил 50%, низ   100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Джинсовий меланж, Зелений, Блакитний, Хакі, Світло-сірий меланж, Помаранчевий, Рожевий, Лаванда, Бордо, Темна пудра, Пудра, Чорний, Коричневий, Білий, Світло-рожевий, Малина, Персик, Темно-сірий меланж, Червоний, Гірчиця, Цегляний, Світло-бежевий меланж, Світло-сірий, Світлий хакі, Світлий джинс, Бежевий, Кавовий, Молочний, Темна м'ята, Темно-синій</li></ul>]]></description_ua>
+<price>460</price>
+<price_old>460</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/1/71530632752818_%2Bd7f2351eef.jpg</picture>
+<picture>https://letimo.com.ua/content/images/1/57109477055738_%2B269611a017.jpg</picture>
+<param name="Колір">помаранчевий</param>
+<param name="Розмір">50-54</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="15601" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -207397,6 +207414,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/15/45908740648163_%2Bc133b056f0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/15263022459834_%2B8d9380cff2.jpg</picture>
 <param name="Колір">бордовий</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15870" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3580451-ms2nx</article>
+<name_ua><![CDATA[Теплий зимовий шолом з помпонами «Фінн»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Теплий зимовий шолом з помпонами  Фінн </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний зимовий шолом для діток</li><li>Виготовлений з теплої, приємної на дотик пряжі</li><li>Утеплений флісом по всій площині зсередини</li><li>Однотонний, базовий, декорований двома пухнастими помпонами</li><li>Помпони виготовлені з високоякісного штучного хутра</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 48 см, 48 50 см, 50 52 см</li><li>Кольори: Марсала, (568) Лаванда, Світла пудра, Бежевий, (517) Білий, (542) Сірий меланж, Пудра, (591) Молочний, Чорний, (108) Блакитний</li></ul>]]></description_ua>
+<price>600</price>
+<price_old>600</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/21/29291574016603_%2Bda2269b995.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/84163438549837_%2Be6918652a2.jpg</picture>
+<param name="Колір">комбінований</param>
 <param name="Розмір">50-54</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
