@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-08 14:38">
+<yml_catalog date="2026-12-08 15:11">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -28676,7 +28676,7 @@ SYSTEM "shops.dtd">
 <param name="Кількість в наборі">1</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1660" available="false">
+   <offer id="1660" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -28687,7 +28687,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Евро пеленка Purl на молнии пеленка-кокон для спокойного сна первых недель.</p><h3> Что важно</h3><ul><li> Застежка: молния пеленания почти одним движением.</li><li> Мягкие трикотажные ткани.</li><li> Шапочка в комплекте.</li><li> Малыш может двигать ручками и ножками внутри.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> кокон помогает уменьшить рефлекс содрогания во сне.</p>]]></description>
 <price>750</price>
 <price_old>750</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/58122773998967_%2B3a62677ce1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/yevro-peliushka-na-blyskavtsi-z-shapochkoiu-purl-zaichyk-3-6-mis-46547943629374_%2B9a89b5272f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/yevro-peliushka-na-blyskavtsi-z-shapochkoiu-purl-zaichyk-3-6-mis-89398943515721_%2B64bc3e543c.jpg</picture>
@@ -40696,7 +40696,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Всесезонний</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2112" available="false">
+   <offer id="2112" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -40707,7 +40707,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка Emeri на завязках тонкая хлопчатобумажная шапочка на круглый год.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Завязки фиксируют шапочку.</li><li> Приятная к телу.</li><li> Подходит к человечку Emeri.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> удобная дома после купания.</p>]]></description>
 <price>255</price>
 <price_old>255</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/13/79025461061192_%2B42fc07f1b1.jpg</picture>
 <param name="Колір">айворі</param>
 <param name="Розмір">62 (0-3 міс.)</param>
@@ -62805,7 +62805,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унисекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3087" available="false">
+   <offer id="3087" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1092</categoryId>
 <vendor>MagBaby</vendor>
@@ -62816,7 +62816,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Платок овечки на розовом маленький хлопковый платок для ухода за малышом.</p><h3> Что важно</h3><ul><li> Натуральный хлопок, хорошо впитывающий влагу.</li><li> Как салфетка во время кормления и после срыгивания.</li><li> Компактно удобно при подмывании.</li><li> Быстро сохнет.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> платок удобно иметь несколько держите один возле места кормления.</p>]]></description>
 <price>245</price>
 <price_old>245</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/16453471501410_%2Bb5c476afca.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Сатин: 100% бавовна</param>
@@ -89906,7 +89906,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4192" available="false">
+   <offer id="4192" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89917,7 +89917,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/63308519803746_%2B0c5b18407e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/shapka-sholom-yumi-molochna-42-46-6-12-mis.-69930707252071_%2B5457318675.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/shapka-sholom-yumi-molochna-42-46-6-12-mis.-41472907226965_%2Ba8e7742710.jpg</picture>
@@ -90271,7 +90271,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4207" available="false">
+   <offer id="4207" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -90282,7 +90282,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/99326019969318_%2B102ca6aa8c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/shapka-sholom-yumi-korychneva-42-46-6-12-mis.-43814534247491_%2Bc973fba3f6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/shapka-sholom-yumi-korychneva-42-46-6-12-mis.-92017550173374_%2Ba4512f14f9.jpg</picture>
@@ -93623,7 +93623,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4386" available="false">
+   <offer id="4386" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -93634,7 +93634,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Пинетки-сапожки Buff с меховой отделкой для первых зим.</p><h3> Что важно</h3><ul><li> Плащевая ткань снаружи, искусственный мех.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Завязываются.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> удобны в коляске зимой.</p><p> <strong>Цвета:</strong> молочный, коричневый, черный.<br> <strong>Материал:</strong> 100% полиэстер.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/29594603996141_%2Bd91bad240b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/pinetky-chobitky-buff-korychnevi-0-6-mis.-46695365244696_%2Bb207e1f0a3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/pinetky-chobitky-buff-korychnevi-0-6-mis.-24306358100945_%2Ba9a56076d2.jpg</picture>
