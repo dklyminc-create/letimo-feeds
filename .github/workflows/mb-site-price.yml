@@ -1,0 +1,35 @@
+name: MagBaby — ціни на сайті (мінімум 100 грн прибутку)
+# 08.12.2026: ціна сайту = max(РРЦ, закупка з кабінету + 100), вгору до 5 грн. Разом із фідами (тік) і вручну.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_data/tick.txt', '_diag/mb-site-price.run', '_data/mb-site-price-live.txt']
+permissions:
+  contents: write
+concurrency:
+  group: mb-site-price
+  cancel-in-progress: false
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Ціни MagBaby на сайті
+        env:
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+        run: node builder/mb-site-price.js | tee _diag/mb-site-price.log
+      - name: Зберегти
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/mb-site-price.log _diag/mb-site-price-plan.json
+          [ -f _data/mb-site-price-log.json ] && git add _data/mb-site-price-log.json
+          git commit -m "actions: magbaby site prices $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
