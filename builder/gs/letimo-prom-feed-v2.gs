@@ -1530,7 +1530,7 @@ function dropQtyProm_(xml) {
 function buildFeed_() {
   const res = srcRes_(); // 04.11.2026: читання експорту шматками
   if (res.getResponseCode() !== 200) throw new Error('Horoshop feed HTTP ' + res.getResponseCode());
-  const xml = promOwnSale_(toysPromPrice_(addExtra_(mpPrices_(drAdd_(res.getContentText('UTF-8')), MP_PCT_))));
+  const xml = shafaFloor_(promOwnSale_(toysPromPrice_(addExtra_(mpPrices_(drAdd_(res.getContentText('UTF-8')), MP_PCT_))))); // 08.12.2026: + мінімум 100 грн чистими на Шафі
   const conv = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     return convertOffer_(attrs, body);
   });
@@ -3093,6 +3093,7 @@ function mpPrices_(xml, pct, stats) {
                 body.match(/<name>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/name>/) || [])[1] || '';
     const sp = (body.match(/<price>([\d.]+)<\/price>/) || [])[1];
     if (!sp) return all;
+    SITE_P_[art] = parseFloat(sp); // 08.12.2026: ціна сайту — для мінімуму Шафи (shafaFloor_)
     const fromFeed = p1ByArt_()[art] > 0;
     let np = mpPrice_(art, nm, sp, pct);
     if (/<vendor>(?:<!\[CDATA\[)?\s*MagBaby/.test(body)) np = mbFinal_(art, sp, pct); // 29.11.2026: MagBaby = РРЦ / РРЦ +20%, не нижче беззбиткової
@@ -3107,6 +3108,50 @@ function mpPrices_(xml, pct, stats) {
   });
 }
 
+
+// ===== ШАФА (08.12.2026, рішення Дмитра «міняй щоб було не менше 100 грн») =====
+// Шафа бере ціни з Prom, тож на Prom ціна не нижча за ту, з якої після комісії Шафи лишається закупка + 100 грн.
+// Комісія Шафи (дитячий одяг): до 500 грн — 20%, 501–1000 — 17%, від 1001 — 13% (макс. 500 грн), мінімум 30 грн із замовлення від 100 грн.
+// Плату за переказ коштів на Шафі платить покупець — не враховуємо.
+// Закупка: MagBaby — кабінет (MB_BUY_); Kiddisvit — дроп × KD_COST_K; Talvi і ДоРечі — ціна сайту ÷ 2; Timi Tex — накладна №ФОП-000167 (SHAFA_TT_COST_).
+var SITE_P_ = {};
+const SHAFA_MIN_PROFIT_ = 100;
+const SHAFA_TT_COST_ = {"4820000300384":224,"4820000299572":226,"4820000272414":226,"4820000273305":226,"4820000271332":185,"4820000255318":214,"4820000301954":329,"4820000301961":368,"4820000260930":125,"4820000255127":161,"4820000255028":196,"4820000260640":125,"4820000260763":161,"4820000260701":196,"4820000291057":125,"4820000291002":161,"4820000273794":221,"4820000275736":221,"4820000295086":221,"4820000263313":221,"4820000263320":221,"4820000273787":221,"4820000275699":221,"4820000273701":221,"4820000275934":221,"4820000286848":228,"4820000291712":228,"4820000287074":228,"4820000293778":228,"4820000286831":228,"4820000294270":228,"4820000291729":228,"4820000273763":297,"4820000291781":297,"4820000295109":297,"4820000263870":297,"4820000291705":297,"4820000273817":297,"4820000294041":297,"4820000298407":238,"4820000309172":238,"4820000311892":238,"4820000311885":238,"4820000311922":238,"4820000312929":238,"4820000052023":214,"4820000052030":214,"4820000301817":214,"4820000273732":259,"4820000275927":259,"4820000263351":259,"4820000276337":259,"4820000293754":259,"4820000291996":259,"4820000299213":214,"4820000298018":214,"4820000294089":214,"4820000285476":135,"4820000285506":139,"4820000285490":139,"4820000309776":176,"4820000309783":179,"4820000309790":190,"4820000280761":116,"4820000280815":116,"4820000280853":116,"4820000280785":116,"4820000279895":116,"4820000279987":116,"4820000280808":116,"4820000280846":116,"4820000280884":116,"4820000301336":284,"4820000301381":284,"4820000290647":284,"4820000311809":284};
+function shafaComm_(p) {
+  const r = p <= 500 ? 0.20 : p <= 1000 ? 0.17 : 0.13;
+  let c = Math.min(500, p * r);
+  return p >= 100 ? Math.max(c, 30) : Math.max(c, 20);
+}
+function shafaCost_(art, body) {
+  const a = String(art || '').trim();
+  if (MB_BUY_[a] > 0) return MB_BUY_[a];
+  if (SHAFA_TT_COST_[a] > 0) return SHAFA_TT_COST_[a];
+  const kd = kdPrices_()[a];
+  if (kd && kd[1] > 0) return kd[1] * KD_COST_K;
+  if ((/^(TV|TALVI)-/.test(a) || drIsArt_(a)) && SITE_P_[a] > 0) return SITE_P_[a] / 2;
+  return 0;
+}
+function shafaFloor_(xml) {
+  let n = 0;
+  xml = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
+    const art = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim();
+    const p = Number((body.match(/<price>([\d.]+)<\/price>/) || [])[1]);
+    if (!art || !(p > 0)) return all;
+    const cost = shafaCost_(art, body);
+    if (!(cost > 0)) return all;
+    let np = Math.ceil(p);
+    while (np - shafaComm_(np) - cost < SHAFA_MIN_PROFIT_ && np < p * 3 + 1000) np++;
+    if (np <= p) return all;
+    n++;
+    const op = Number((body.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1]);
+    body = body.replace(/<price>[\d.]+<\/price>/, '<price>' + np + '</price>');
+    if (op > 0) body = op > np ? body : body.replace(/\s*<oldprice>[^<]*<\/oldprice>/, '');
+    return '<offer' + attrs + '>' + body + '</offer>';
+  });
+  Logger.log('Шафа: ціну піднято до мінімуму 100 грн чистими — ' + n + ' товарам');
+  return xml;
+}
+// ===== /ШАФА =====
 // f=mpreport — покриття цінами 1: скільки з фіду MagBaby, скільки з таблиці, скільки без ціни 1
 function mpReport_() {
   const xml = UrlFetchApp.fetch(SRC, { muteHttpExceptions: true }).getContentText('UTF-8');
