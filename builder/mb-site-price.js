@@ -36,12 +36,19 @@ const ttl = (p) => { const t = p.title; return String(t && typeof t === "object"
     else if (j.status !== "EMPTY") throw new Error("Horoshop export: " + j.status);
   }
   console.log("Поля товару в API: " + (sample || []).join(","));
+  // разове повернення: ціни, які запис 08.12 12:57 ЗНИЗИВ (було > стало), повертаємо на «було»
+  const RESTORE = {};
+  try { const L = JSON.parse(fs.readFileSync(path.join(DATA, "mb-site-price-log.json"), "utf8")); (L[0] && L[0].at < "2026-12-08T11:00:00Z" ? L[0].changes : []).forEach(([a, was, now]) => { if (was > now) RESTORE[a] = was; }); } catch (e) {}
+  console.log("До повернення (знижені 08.12): " + Object.keys(RESTORE).length);
   const upd = []; let up = 0, down = 0, inStockLow = 0;
   cur.forEach((c, a) => {
     const [rrp, q, buy] = items[a];
     if (q > 0 && rrp - buy < MIN_PROFIT) inStockLow++;
     const np = target(rrp, buy);
-    if (Math.abs(c.price - np) >= 1) { upd.push({ article: a, was: c.price, price: np, rrp, buy, q, title: c.title.slice(0, 60) }); if (np > c.price) up++; else down++; }
+    // 08.12.2026 13:01 Дмитро: «нижче РРЦ не став, вище можна» — ціну лише піднімаємо; дорожчі за формулу не чіпаємо.
+    let want = np;
+    if (RESTORE[a] && RESTORE[a] > want) want = RESTORE[a]; // разово: повернути ціни, знижені о 12:57
+    if (want - c.price >= 1) { upd.push({ article: a, was: c.price, price: want, rrp, buy, q, title: c.title.slice(0, 60) }); if (want > c.price) up++; else down++; }
   });
   console.log("MagBaby на сайті знайдено: " + cur.size + " з " + arts.length + "; у наявності з РРЦ − закупка < 100: " + inStockLow);
   console.log("Змінити ціну: " + upd.length + " (вгору " + up + ", вниз " + down + ")");
