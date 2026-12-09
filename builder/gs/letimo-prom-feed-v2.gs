@@ -1982,7 +1982,7 @@ function kastaOffer_(attrs, body, nameMap) {
   o += '<description_ua>' + (desc.indexOf('<![CDATA[') === 0 ? desc : '<![CDATA[' + desc + ']]>') + '</description_ua>\n';
   o += '<price>' + price + '</price>\n';
   o += '<price_old>' + (old && parseFloat(old) > parseFloat(price) ? old : price) + '</price_old>\n';
-  o += '<stock_quantity>' + (avail ? (isOwnStock_((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], body) ? STOCK_QTY : DROP_QTY_MIN_) : 0) + '</stock_quantity>\n'; // 29.11.2026: дроп — 2 шт
+  o += '<stock_quantity>' + (avail ? (isOwnStock_((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], body) ? (TV_OWN_ALIAS_[((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim()] ? Math.max(1, tvOwnQty_(((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim())) : STOCK_QTY) : DROP_QTY_MIN_) : 0) + '</stock_quantity>\n'; // 29.11.2026: дроп — 2 шт; 09.12.2026: вушанки власного складу — реальна кількість з KeyCRM
 
   o += pics.slice(0, 20).join('\n') + '\n';
   if (col) o += '<param name="Колір">' + xmlEsc_(kastaColor_(col)) + '</param>\n';
@@ -3847,11 +3847,13 @@ function tvDropAvail_(xml) {
     const price = Number((o.match(/<price>([\d.]+)<\/price>/) || [])[1] || 0);
     if (!(q > 0 && price > 0)) { cut++; if (TV_KEEP_OOS_ && price > 0) return o.replace(/available="[^"]*"/, 'available="false"'); return ''; } // 26.11.2026: для Prom не прибираємо — далі tvPromDropFilter_ лишає групи, де є хоч один у наявності
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || k;
-    if (TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_) { capped++; return ''; }
-    if (TV_DROP_MAX_ && keptGroups[g] === -1) { capped++; return ''; }
+    // 09.12.2026: власний склад Talvi (вушанки тощо) — ліміт Talvi-дропу на нього не діє
+    if (!own_ && TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_) { capped++; return ''; }
+    if (!own_ && TV_DROP_MAX_ && keptGroups[g] === -1) { capped++; return ''; }
     keptGroups[g] = 1; kept++;
     // 04.11.2026: для маркетплейсів — опис Talvi без «Як обрати розмір» і FAQ (на сайті повний)
     o = o.replace(/<h3>(?:Як обрати розмір|Часті запитання)<\/h3>[\s\S]*?(?=\]\]>|<\/description)/g, '');
+    if (TV_OWN_ALIAS_[k]) return setAvail_(o, true, q); // 09.12.2026: вушанки власного складу — кількість з KeyCRM
     return o.replace(/available="[^"]*"/, 'available="true"'); // 05.11.2026: у Horoshop для дропу буває available="" (порожньо) — раніше такі позиції лишались «не в наявності»
   });
   TV_DROP_STATE_.kept = kept;
@@ -4051,9 +4053,10 @@ function tvCapChars_(xml, maxChars) {
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || ('a' + ((o.match(/<article>([^<-]+)/) || [])[1] || id));
     if (!seen[g]) { seen[g] = { g: g, len: 0, n: 0 }; groups.push(seen[g]); }
     seen[g].len += o.length; seen[g].n++;
+    if (tvOwnQty_(((o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim()) > 0) seen[g].own = 1; // 09.12.2026: групи з власним складом не знімаємо
   });
   let over = xml.length - maxChars; const drop = {}; let models = 0, cnt = 0;
-  for (let i = groups.length - 1; i >= 0 && over > 0; i--) { drop[groups[i].g] = 1; over -= groups[i].len; models++; cnt += groups[i].n; }
+  for (let i = groups.length - 1; i >= 0 && over > 0; i--) { if (groups[i].own) continue; drop[groups[i].g] = 1; over -= groups[i].len; models++; cnt += groups[i].n; }
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
     const id = (o.match(/<offer\b[^>]*\bid="(?:rzid_)?([^"]+)"/) || [])[1];
     const isDrop = (id && TV_DROP_IDS_[id]) || /<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/.test(o);
