@@ -4294,6 +4294,8 @@ function epiToyGh_(file) { // файли цього ж репозиторію (�
 }
 function kdChars_() { if (!KD_CH_) KD_CH_ = ((epiToyGh_('_data/kd-chars.json') || {}).m) || {}; return KD_CH_; }
 function epiBrands_() { if (!EPI_BR_) EPI_BR_ = ((epiToyGh_('_data/epi-brands.json') || {}).m) || {}; return EPI_BR_; }
+let EPI_TS_ = null;
+function epiToyCardSets_() { if (!EPI_TS_) EPI_TS_ = ((epiToyGh_('_data/epi-toy-sets.json') || {}).m) || {}; return EPI_TS_; }
 function epiCountries_() { if (!EPI_CO_) EPI_CO_ = epiToyGh_('_data/epi-countries.json') || {}; return EPI_CO_; }
 // Бренди Kiddisvit, яких немає в довіднику Епіцентру під цією назвою (24.11.2026): назва в довіднику
 const EPI_TOY_BRAND_ALIAS = { 'qt bunnies': 'qt pets', 'qt puppies': 'qt pets', 'furreal': 'just play' }; // FurReal випускає Just Play
@@ -4385,8 +4387,10 @@ function epiToyVals_(a, S, opts, c) {
 // Повертає { offer } або { skip: причина } або null (немає правила)
 function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
   const nl = nameUa.toLowerCase();
-  const rule = EPI_TOY_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
+  let rule = EPI_TOY_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
   if (!rule) return null;
+  // 09.12.2026: якщо Епіцентр тримає картку в іншому наборі — заповнюємо саме його (_data/epi-toy-sets.json)
+  const cs = epiToyCardSets_()[art]; if (cs) rule = [rule[0], rule[1], cs[0], cs[1], rule[4]];
   const S = rule[2], kd = kdChars_()[art] || null;
   const vendor = epiTag_(body, 'vendor').text.replace(/&amp;/g, '&').trim();
   const bcode = epiToyBrand_(vendor, nameUa); if (!bcode) return { set: rule, skip: 'бренду немає в довіднику Епіцентру: ' + vendor };
