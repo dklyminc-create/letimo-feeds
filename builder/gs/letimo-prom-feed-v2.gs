@@ -1493,7 +1493,7 @@ function convertOffer_(attrs, body) {
   }
   if (/available="true"/.test(attrs)) {
     if (!/in_stock=/.test(attrs)) attrs += ' in_stock="true"';
-    if (body.indexOf('<quantity_in_stock>') < 0 && add.indexOf('<quantity_in_stock>') < 0) add += '<quantity_in_stock>' + STOCK_QTY + '</quantity_in_stock>\n';
+    if (body.indexOf('<quantity_in_stock>') < 0 && add.indexOf('<quantity_in_stock>') < 0) { const vcQ = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim(); add += '<quantity_in_stock>' + (TV_OWN_ALIAS_[vcQ] ? Math.max(1, tvOwnQty_(vcQ)) : STOCK_QTY) + '</quantity_in_stock>\n'; } // 09.12.2026: вушанки власного складу — кількість з KeyCRM
   }
   return '<offer' + attrs + '>' + body + add + '</offer>';
 }
