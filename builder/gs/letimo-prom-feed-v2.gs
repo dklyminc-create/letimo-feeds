@@ -3073,7 +3073,7 @@ function mpPrice_(art, name, sitePrice, pct) {
   return p;
 }
 function mpPriceBase_(art, name, sitePrice, pct) {
-  if (tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
+  if (!TV_OWN_ALIAS_[String(art || '').trim()] && tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
   if (DR_EST_[String(art || '').trim()] && parseFloat(sitePrice) > 0) return Math.round(parseFloat(sitePrice) * (1 + pct / 100)); // 16.11.2026 рішення Дмитра: нові позиції ДоРечі — сайт ×2, маркетплейси ×2 + комісія
   { const a_ = String(art || '').trim(), sp_ = parseFloat(sitePrice); if ((drIsArt_(a_) || /^(TV|TALVI)-/.test(a_)) && sp_ > 0 && sp_ < 400) return Math.round(sp_ * (1 + pct / 100)); } // 04.11.2026 рішення Дмитра: Talvi і ДоРечі дешевше 400 грн (MagBaby — mbCom_) — ціна сайту + комісія майданчика (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15)
   if (drIsArt_(art) && DR_OWN_.indexOf(String(art).trim()) >= 0) return DR_OWN_PRICE_[String(art).trim()] || Math.round(parseFloat(sitePrice)); // 31.10.2026: ДоРечі з власного складу (рах. №754) — РРЦ без комісії на всіх маркетплейсах (рішення Дмитра)
@@ -3889,9 +3889,14 @@ function sdStock_() {
   } catch (e) { Logger.log('SalesDrive YML недоступний: ' + e.message); }
   return sdStock_.m;
 }
+// 09.12.2026 (Дмитро): шапки-вушанки Talvi власного складу (накл. №51823) — у KeyCRM під своїми артикулами TV-…,
+// а на сайті/маркетплейсах продаються з дропової картки «Вушанка» (TALVI-02403-…). Наявність і кількість — з KeyCRM, ціни як були.
+const TV_OWN_ALIAS_ = { 'TALVI-02403-84964': 'TV-VUSHANKA-SVSIRYI-5458', 'TALVI-02403-84674': 'TV-VUSHANKA-MOL-5458' };
 function tvOwnQty_(k) {
-  if (!Object.prototype.hasOwnProperty.call(TV_OWN_EXTRA_, k)) return 0;
+  const al = TV_OWN_ALIAS_[k];
+  if (!al && !Object.prototype.hasOwnProperty.call(TV_OWN_EXTRA_, k)) return 0;
   const m = sdStock_();
+  if (al) return m && Object.prototype.hasOwnProperty.call(m, al) ? m[al] : 0;
   return m && Object.prototype.hasOwnProperty.call(m, k) ? m[k] : TV_OWN_EXTRA_[k];
 }
 function tvDropAvailTest() {
