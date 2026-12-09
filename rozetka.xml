@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 10:42">
+<yml_catalog date="2026-12-09 11:26">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -105,7 +105,7 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="514" available="true">
+   <offer id="514" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -116,7 +116,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Велюровый человечек «Tim» — сдержанный монохромный человечек из мягкого хлопка.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, мягкий вельвет.</li><li> Теплый и гибкий.</li><li> Кнопки спереди.</li><li> Подходит к велюровому комбинезону «Tim».</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> такой человечек хорошо смотрится на фото из выписки.</p>]]></description>
 <price>964</price>
 <price_old>964</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/14172399490599_%2Bd17ea71255.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/veliurovyi-cholovichok-tim-molochnyi-62-0-3-mis-24354511541309_%2B4e8857a680.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/veliurovyi-cholovichok-tim-molochnyi-62-0-3-mis-29568933938106_%2Bfb1c106e16.jpg</picture>
@@ -10602,7 +10602,7 @@ SYSTEM "shops.dtd">
 <param name="Зовнішні шви">Так</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5666" available="true">
+   <offer id="5666" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -10613,7 +10613,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Велюровая шапка Tim мягкая шапочка из вельвета без помпона.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, вельветовый трикотаж.</li><li> Полностью закрывает ушки.</li><li> Одна сплошная завязка развязывается одним движением.</li><li> Удобна под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
 <price>566</price>
 <price_old>566</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/68909148513801_%2B06b7e6e3ab.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/veliurova-shapka-tim-syza-34-38-0-3-mis.-14757796961502_%2Be02b5fc33b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/veliurova-shapka-tim-syza-34-38-0-3-mis.-75553409062890_%2Bcaf38a3e17.jpg</picture>
@@ -27921,7 +27921,7 @@ SYSTEM "shops.dtd">
 <param name="Кількість предметів">2</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1603" available="true">
+   <offer id="1603" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1127</categoryId>
 <vendor>MagBaby</vendor>
@@ -27932,7 +27932,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор «Natural» – боди с длинным рукавом и штанишки с манжетами. Универсальная база: на выписку, крестины, прогулку, дома или нижний слой.</p><h3> Что важно</h3><ul><li> Мягкий хлопок с фактурой «лапша».</li><li> Горловина боди расстегивается на пуговицы.</li><li> Пуговицы под натуральное дерево на штанишках.</li><li> Монохромный сдержанный дизайн.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в деликатном режиме, сушить расправленным.</p><p> <strong>Совет:</strong> такой набор в молочном или песочном цвете хорошо смотрится на фото из выписки и крестин.</p>]]></description>
 <price>939</price>
 <price_old>939</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/69227290218866_%2B2466f2a079.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/nabir-bodi-z-losynamy-natural-syzyi-80-9-12-mis-32379185414960_%2B4f8d8f21bd.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/nabir-bodi-z-losynamy-natural-syzyi-80-9-12-mis-97725107695955_%2Babacc46d00.jpg</picture>
@@ -70631,7 +70631,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5494" available="true">
+   <offer id="5494" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -70642,7 +70642,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/27203388758617_%2Ba961724989.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">62-80 см</param>
@@ -89531,7 +89531,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4177" available="true">
+   <offer id="4177" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89542,7 +89542,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Флисовая шапка «Ted» с ушками — теплая шапочка на весну и осень, плотно закрывающая ушки и лобик.</p><h3> Что важно</h3><ul><li> Флис на хлопковой подкладке.</li><li> Застежка на липучке регулирует объем.</li><li> Отлично защищает от ветра.</li><li> Ушки, которые нравятся малышам.</li></ul><h3> Уход</h3><p> Стирать при 30 °C, сушить разложенной.</p><p> <strong>Совет:</strong> липучка позволяет носить шапку дольше, когда головка растет.</p>]]></description>
 <price>841</price>
 <price_old>841</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/87701826072776_%2B86d8102e2e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/flisova-shapka-ted-sira-42-46-6-12-mis.-79635443552574_%2B16495ef063.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/flisova-shapka-ted-sira-42-46-6-12-mis.-67503270882819_%2Be7cfee8a13.jpg</picture>
@@ -89906,7 +89906,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4192" available="true">
+   <offer id="4192" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -89917,7 +89917,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/63308519803746_%2B0c5b18407e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/shapka-sholom-yumi-molochna-42-46-6-12-mis.-69930707252071_%2B5457318675.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/shapka-sholom-yumi-molochna-42-46-6-12-mis.-41472907226965_%2Ba8e7742710.jpg</picture>
@@ -234521,7 +234521,7 @@ SYSTEM "shops.dtd">
 <param name="Ортопедичні властивості">Так</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="522" available="true">
+   <offer id="522" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1112</categoryId>
 <vendor>MagBaby</vendor>
@@ -234532,7 +234532,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Подушка для новорожденных Классик мягкая хлопковая подушечка с углублением для головки.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Углубленная середина.</li><li> Не парит.</li><li> Нежная окраска.</li></ul><h3> Уход</h3><p> Стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> используйте под наблюдением взрослых; можно ли малышу спать на подушке, посоветуйтесь с педиатром.</p>]]></description>
 <price>233</price>
 <price_old>233</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/71578060899813_%2B3323479261.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">-</param>
