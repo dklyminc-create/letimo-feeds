@@ -61,6 +61,9 @@ jobs:
           if [ -s _data/keycrm-stock.yml ]; then export SD_YML_URL="file://$GITHUB_WORKSPACE/_data/keycrm-stock.yml"; echo "Залишки власного складу: KeyCRM"; else echo "Залишки власного складу: SalesDrive (запасне)"; fi
           node --max-old-space-size=6144 builder/run.js epicentr
 
+      - name: Набори карток Епіцентру (09.12.2026 — картки, які Епіцентр тримає в іншому наборі, ніж фід)
+        run: node builder/epi-card-overrides.js
+
       - name: Наявність на Епіцентрі через API (одразу, не чекаючи нічного імпорту)
         continue-on-error: true
         env:
