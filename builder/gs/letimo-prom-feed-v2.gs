@@ -4385,12 +4385,19 @@ function epiToyVals_(a, S, opts, c) {
   return Object.keys(opts).filter(function (o) { return o.length >= 4 && c.nl.indexOf(o) > -1 && epiWordRx_(o).test(c.nl); }).slice(0, 2);
 }
 // Повертає { offer } або { skip: причина } або null (немає правила)
-function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
+function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr, forceRule) {
   const nl = nameUa.toLowerCase();
   let rule = EPI_TOY_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
   if (!rule) return null;
   // 09.12.2026: якщо Епіцентр тримає картку в іншому наборі — заповнюємо саме його (_data/epi-toy-sets.json)
-  const cs = epiToyCardSets_()[art]; if (cs) rule = [rule[0], rule[1], cs[0], cs[1], rule[4]];
+  const cs = epiToyCardSets_()[art];
+  if (cs && !epiToyOffer_.inner) { // спершу набір картки; не вдалося заповнити — як раніше, щоб товар не випав із фіду (і не став «немає в наявності»)
+    epiToyOffer_.inner = true;
+    let r1; try { r1 = epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr, [rule[0], rule[1], cs[0], cs[1], rule[4]]); } finally { epiToyOffer_.inner = false; }
+    if (r1 && r1.offer) return r1;
+    Logger.log('epiToy набір картки ' + cs[0] + ' (' + art + '): ' + (r1 && r1.skip) + ' → лишаю набір ' + rule[2]);
+  }
+  if (forceRule) rule = forceRule;
   const S = rule[2], kd = kdChars_()[art] || null;
   const vendor = epiTag_(body, 'vendor').text.replace(/&amp;/g, '&').trim();
   const bcode = epiToyBrand_(vendor, nameUa); if (!bcode) return { set: rule, skip: 'бренду немає в довіднику Епіцентру: ' + vendor };
