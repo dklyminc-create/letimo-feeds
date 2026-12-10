@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 08:10">
+<yml_catalog date="2026-12-10 08:53">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -241493,7 +241493,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">14 (0-18м)</param>
 <param name="Країна виробник">Україна</param>
 </offer>
-<offer id="91871952" available="false">
+<offer id="91871952" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>ДоРечі</vendor>
@@ -241503,7 +241503,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Білі зимові пінетки для дітей від народження до 18 місяців. Довжина підошви 14 см. Пінетки бережуть ніжки в теплі на зимових прогулянках.</p><p>Верх із мембранної тканини, всередині утеплювач Hollowsoft 200 і фліс Polar. Пінетки розраховані на температуру від +5 до -10 °C. Резинка тримає їх на ніжці, тож вони не загубляться.</p><p>Догляд: делікатне машинне прання при 40 °C, сушіння в барабані на низькій температурі; без відбілювачів, хімчистки і прасування.</p>]]></description_ua>
 <price>819</price>
 <price_old>819</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://dorechi.ua/content/images/27/pinetky_white_15-39159020615321_%2B1bb2346bff.jpg</picture>
 <picture>https://dorechi.ua/content/images/27/pinetky_white_15-45398626750411_%2Bf75930098b.jpg</picture>
 <picture>https://dorechi.ua/content/images/27/pinetky_white_15-59875035256184_%2B08a5cdf0d7.jpg</picture>
