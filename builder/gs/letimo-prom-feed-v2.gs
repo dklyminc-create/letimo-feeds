@@ -4193,10 +4193,13 @@ function drPresenceSync() {
   const nFeed = Object.keys(inFeed).length;
   if (nFeed < 50) { Logger.log('ДоРечі: замало товарів у фіді (' + nFeed + '), пропуск'); return; }
   const own = DR_OWN_PRICE_ || {};
+  // 10.12.2026: власний склад з KeyCRM (_data/keycrm-skus.json, пише GitHub keycrm-stock.js) не чіпаємо — його наявність веде KeyCRM → сайт (раніше DR-2085, DR-2118 щогодини обнулялись).
+  const kc = {};
+  try { const p_ = PropertiesService.getScriptProperties(); const r_ = UrlFetchApp.fetch('https://api.github.com/repos/' + p_.getProperty('GH_REPO') + '/contents/_data/keycrm-skus.json?ref=' + GH_BRANCH, { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + p_.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } }); if (r_.getResponseCode() === 200) (JSON.parse(r_.getContentText()).own || []).forEach(function (a) { kc[String(a).trim()] = 1; }); Logger.log('keycrm-skus: ' + Object.keys(kc).length); } catch (e) { Logger.log('keycrm-skus: ' + e.message); }
   const want = {}, site = {};
   srcXml_().replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     const m = body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/);
-    if (!m || own[m[1]]) return all;
+    if (!m || own[m[1]] || kc[m[1]]) return all;
     want[m[1]] = inFeed[m[1].toUpperCase()] ? 'В наявності' : 'Немає в наявності';
     site[m[1]] = /available="true"/.test(attrs) ? 'В наявності' : 'Немає в наявності';
     return all;
