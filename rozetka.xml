@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 21:54">
+<yml_catalog date="2026-12-10 22:12">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -14121,7 +14121,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="991" available="true">
+   <offer id="991" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -14132,7 +14132,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка «Roomy» — классическая базовая футболка из 100% хлопка, сочетающаяся почти со всем в детском шкафу.</p><h3> Что важно</h3><ul><li> 100% дышащий хлопок.</li><li> V-образная горловина.</li><li> Простой крой без лишних деталей.</li><li> Подходит к шортам, брюкам и комплектам.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> базовых футболок летом нужно 4–5 — возьмите несколько цветов и образы будут складываться сами.</p>]]></description>
 <price>354</price>
 <price_old>354</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/35733503348628_%2Bccadbc944a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/futbolka-roomy-molochna-68-3-6-mis-50442923235111_%2B8dde836269.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/futbolka-roomy-molochna-68-3-6-mis-82974825496896_%2B2515c3b5be.jpg</picture>
