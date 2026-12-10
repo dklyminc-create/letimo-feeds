@@ -1493,7 +1493,7 @@ function convertOffer_(attrs, body) {
   }
   if (/available="true"/.test(attrs)) {
     if (!/in_stock=/.test(attrs)) attrs += ' in_stock="true"';
-    if (body.indexOf('<quantity_in_stock>') < 0 && add.indexOf('<quantity_in_stock>') < 0) { const vcQ = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim(); add += '<quantity_in_stock>' + (TV_OWN_ALIAS_[vcQ] ? Math.max(1, tvOwnQty_(vcQ)) : STOCK_QTY) + '</quantity_in_stock>\n'; } // 09.12.2026: вушанки власного складу — кількість з KeyCRM
+    if (body.indexOf('<quantity_in_stock>') < 0 && add.indexOf('<quantity_in_stock>') < 0) add += '<quantity_in_stock>' + STOCK_QTY + '</quantity_in_stock>\n';
   }
   return '<offer' + attrs + '>' + body + add + '</offer>';
 }
@@ -1530,7 +1530,7 @@ function dropQtyProm_(xml) {
 function buildFeed_() {
   const res = srcRes_(); // 04.11.2026: читання експорту шматками
   if (res.getResponseCode() !== 200) throw new Error('Horoshop feed HTTP ' + res.getResponseCode());
-  const xml = shafaFloor_(promOwnSale_(toysPromPrice_(addExtra_(mpPrices_(drAdd_(res.getContentText('UTF-8')), MP_PCT_))))); // 08.12.2026: + мінімум 100 грн чистими на Шафі
+  const xml = promOwnSale_(toysPromPrice_(addExtra_(mpPrices_(drAdd_(res.getContentText('UTF-8')), MP_PCT_))));
   const conv = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     return convertOffer_(attrs, body);
   });
@@ -1982,7 +1982,7 @@ function kastaOffer_(attrs, body, nameMap) {
   o += '<description_ua>' + (desc.indexOf('<![CDATA[') === 0 ? desc : '<![CDATA[' + desc + ']]>') + '</description_ua>\n';
   o += '<price>' + price + '</price>\n';
   o += '<price_old>' + (old && parseFloat(old) > parseFloat(price) ? old : price) + '</price_old>\n';
-  o += '<stock_quantity>' + (avail ? (isOwnStock_((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], body) ? (TV_OWN_ALIAS_[((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim()] ? Math.max(1, tvOwnQty_(((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim())) : STOCK_QTY) : DROP_QTY_MIN_) : 0) + '</stock_quantity>\n'; // 29.11.2026: дроп — 2 шт; 09.12.2026: вушанки власного складу — реальна кількість з KeyCRM
+  o += '<stock_quantity>' + (avail ? (isOwnStock_((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], body) ? STOCK_QTY : DROP_QTY_MIN_) : 0) + '</stock_quantity>\n'; // 29.11.2026: дроп — 2 шт
 
   o += pics.slice(0, 20).join('\n') + '\n';
   if (col) o += '<param name="Колір">' + xmlEsc_(kastaColor_(col)) + '</param>\n';
@@ -2527,8 +2527,7 @@ const EPI_BASE = [
 ];
 function epiBaseColor_(c) { const s = String(c || '').toLowerCase(); for (let i = 0; i < EPI_BASE.length; i++) if (EPI_BASE[i][0].test(s)) return EPI_BASE[i][1]; return ''; }
 
-const EPI_MAT = [[/тедді|teddy/, 'плюш'], [/трикотаж\S* з начос|футер/, 'футер'], [/бавовн|котон/, 'бавовна'], // 06.12.2026: LETIMO — «тедді» = плюш, «трикотаж з начосом» = футер (у наборі «Чоловічки» немає «трикотаж»)
-   [/інтерлок/, 'інтерлок'], [/ажурн\S* кулір/, 'ажурний кулір'], [/кулір/, 'кулір'], [/муслін/, 'муслін'], [/рібан/, 'рібана'], [/двонит|двохнит/, 'двохнитка'], [/тринит/, 'тринитка'], [/еластан|лайкр|спандекс/, 'еластан'], [/поліестер/, 'поліестер'], [/віскоз/, 'віскоза'], [/ластик/, 'ластик'], [/супрем/, 'супрем'], [/байк/, 'байка'], [/сатин/, 'сатин'], [/фліс/, 'фліс'], [/велюр/, 'велюр'], [/вельвет/, 'вельвет'], [/льон|льнян/, 'льон'], [/(?<!ба)вовн/, 'вовна'], [/акрил/, 'акрил'], [/плащов/, 'плащівка'], [/джинс|денім/, 'джинс'], [/силікон/, 'силікон'], [/бамбук/, 'бамбук'], [/махр/, 'махра'], [/трикотаж/, 'трикотаж'], [/шерп/, 'шерпа'], [/нейлон/, 'нейлон'], [/поліамід/, 'поліамід']];
+const EPI_MAT = [[/бавовн|котон/, 'бавовна'], [/інтерлок/, 'інтерлок'], [/ажурн\S* кулір/, 'ажурний кулір'], [/кулір/, 'кулір'], [/футер/, 'футер'], [/муслін/, 'муслін'], [/рібан/, 'рібана'], [/двонит|двохнит/, 'двохнитка'], [/тринит/, 'тринитка'], [/еластан|лайкр|спандекс/, 'еластан'], [/поліестер/, 'поліестер'], [/віскоз/, 'віскоза'], [/ластик/, 'ластик'], [/супрем/, 'супрем'], [/байк/, 'байка'], [/сатин/, 'сатин'], [/фліс/, 'фліс'], [/велюр/, 'велюр'], [/вельвет/, 'вельвет'], [/льон|льнян/, 'льон'], [/(?<!ба)вовн/, 'вовна'], [/акрил/, 'акрил'], [/плащов/, 'плащівка'], [/джинс|денім/, 'джинс'], [/силікон/, 'силікон'], [/бамбук/, 'бамбук'], [/махр/, 'махра'], [/трикотаж/, 'трикотаж'], [/шерп/, 'шерпа'], [/нейлон/, 'нейлон'], [/поліамід/, 'поліамід']];
 
 function epiParam_(name, code, opts, values) {
   const codes = [], vals = [];
@@ -2769,23 +2768,14 @@ function epiDiagOwn() {
 // Чепчики, пов'язки, косинки, бандани лишаються в 166.
 function epiHatRule_(rule, nl) {
   if (!rule || rule[2] !== '166') return rule;
-  if (/пов.?яз|чалм/.test(nl) && !/чепчик|косинк|бандан/.test(nl)) return [rule[0], rule[1], '6467', 'Пов\'язки на голову', rule[4]]; // 06.12.2026: пов'язки на Епіцентрі живуть у наборі «Пов'язки на голову» (6467), а не «Головні убори для новонароджених»
-  if (/чепчик|косинк|бандан/.test(nl)) return rule;
+  if (/чепчик|пов.?яз|косинк|бандан|чалм/.test(nl)) return rule;
   if (/панам/.test(nl)) return [rule[0], rule[1], '7345', 'Панамки', rule[4]];
   return [rule[0], rule[1], '3795', 'Шапки', rule[4]];
 }
 function epiHatVals_(a, S, ctx, opts, size) {
-  if (S !== '3795' && S !== '7345' && S !== '6467') return null;
+  if (S !== '3795' && S !== '7345') return null;
   const c = String(a.c), nl = ctx.nl || '';
   const pick = function (list) { const o = []; list.forEach(function (v) { v = String(v || '').toLowerCase().trim(); if (v && opts[v] && o.indexOf(v) < 0) o.push(v); }); return o; };
-  if (S === '6467') { // 06.12.2026: «Пов'язки на голову» — обов'язкові поля набору
-    if (c === '5575') return pick(['one size']);
-    if (c === '1625') return pick(['повсякденний']);
-    if (c === '51') return pick(/чалм|тюрбан/.test(nl) ? ['чалма'] : /мультипов/.test(nl) ? ["мультипов'язка"] : ["пов'язка"]);
-    if (c === '10899') return pick(/в.язан/.test(nl) ? ['в’язані'] : /широк|плюш|пухнаст|об.ємн|тюрбан|чалм/.test(nl) ? ['широкі'] : ['тонкі']);
-    if (c === '2469') return pick(['дитячі']);
-    if (c === '52') return pick(ctx.mats || []).slice(0, 3);
-  }
   if (c === '8076' || c === '1854') return pick(['one size']);
   if (c === '4777') return pick(['для повсякденного використання']);
   if (c === '51' && S === '3795') {
@@ -2880,13 +2870,12 @@ function buildEpicentr_(mode, from) {
     const art = epiTag_(body, 'vendorCode').text.trim();
     if (!art) { skip('немає артикула'); return all; }
     const sp = epiTag_(body, 'price').text.trim();
-    const price = (TOY_CATS.indexOf(cat) >= 0 && kdMpPrice_(art, MP_MARKUP.epicentr)) || mpPrice_(art, nameUa, sp, MP_MARKUP.epicentr) // 15.11.2026: іграшки Kiddisvit = дроп × 2 + 15%
-      || (/^LETIMO-\d/.test(art) && parseFloat(sp) > 0 ? Math.round(parseFloat(sp) * (1 + MP_MARKUP.epicentr / 100)) : null); // 03.12.2026 рішення Дмитра («Б»): LETIMO на Епіцентрі = ціна сайту + 15% комісії
+    const price = (TOY_CATS.indexOf(cat) >= 0 && kdMpPrice_(art, MP_MARKUP.epicentr)) || mpPrice_(art, nameUa, sp, MP_MARKUP.epicentr); // 15.11.2026: іграшки Kiddisvit = дроп × 2 + 15%
     if (!price) { rep.noPrice++; skip('немає ціни 1'); return all; }
     const P = epiParams_(body);
     const descText = epiTag_(body, 'description_ua').text || epiTag_(body, 'description').text;
     const t = (nameUa + ' ' + descText.replace(/<[^>]+>/g, ' ')).toLowerCase();
-    const color = String(P['Цвет'] || P['Колір'] || '').trim() || (/^LETIMO-\d/.test(art) ? letimoNameColor_(nameUa) : ''); // 03.12.2026: у LETIMO колір лише в назві («…LETIMO, рожевий, 62 см»)
+    const color = String(P['Цвет'] || P['Колір'] || '').trim();
     const sostav = String(P['Склад'] || '');
     const size = String(P['Розмір'] || '');
     const ctx = { color: color, base: epiBaseColor_(color), t: t, nl: nl, size: size };
@@ -3061,8 +3050,6 @@ function mbFinal_(art, sitePrice, pct) {
 // 02.12.2026 (Дмитро «Давай»): Talvi на всіх маркетплейсах — заробіток не менше 100 грн після комісії (і на Rozetka — після 20 грн + 2% переказу).
 // Закупка Talvi = ціна сайту ÷ 2 (правило «дроп × 2»; дроп-цін Talvi у збирачі немає).
 const TV_MIN_PROFIT_ = 100;
-// 03.12.2026: колір LETIMO з назви — сегмент після бренду: «Ромпер … LETIMO, світлий беж, 62 см» → «світлий беж»
-function letimoNameColor_(n) { const m = String(n || '').match(/LETIMO,\s*([^,]+?),\s*\d/) || String(n || '').match(/,\s*([^,\d]+?),\s*\d[^,]*$/); return m ? m[1].trim() : ''; }
 function mpPrice_(art, name, sitePrice, pct) {
   const p = mpPriceBase_(art, name, sitePrice, pct);
   const a = String(art || '').trim(), sp = parseFloat(sitePrice);
@@ -3073,7 +3060,7 @@ function mpPrice_(art, name, sitePrice, pct) {
   return p;
 }
 function mpPriceBase_(art, name, sitePrice, pct) {
-  if (!TV_OWN_ALIAS_[String(art || '').trim()] && tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
+  if (tvOwnQty_(String(art || '').trim()) > 0) { const sp0 = parseFloat(sitePrice); if (sp0 > 0) return Math.round(sp0 * (1 + pct / 100)); } // 12.11.2026 рішення Дмитра: шапки Talvi з поставки №50582 — ціна сайту (дроп ×2) + комісія майданчика
   if (DR_EST_[String(art || '').trim()] && parseFloat(sitePrice) > 0) return Math.round(parseFloat(sitePrice) * (1 + pct / 100)); // 16.11.2026 рішення Дмитра: нові позиції ДоРечі — сайт ×2, маркетплейси ×2 + комісія
   { const a_ = String(art || '').trim(), sp_ = parseFloat(sitePrice); if ((drIsArt_(a_) || /^(TV|TALVI)-/.test(a_)) && sp_ > 0 && sp_ < 400) return Math.round(sp_ * (1 + pct / 100)); } // 04.11.2026 рішення Дмитра: Talvi і ДоРечі дешевше 400 грн (MagBaby — mbCom_) — ціна сайту + комісія майданчика (Prom 18, Kasta 22, Rozetka 24,5, Епіцентр 15)
   if (drIsArt_(art) && DR_OWN_.indexOf(String(art).trim()) >= 0) return DR_OWN_PRICE_[String(art).trim()] || Math.round(parseFloat(sitePrice)); // 31.10.2026: ДоРечі з власного складу (рах. №754) — РРЦ без комісії на всіх маркетплейсах (рішення Дмитра)
@@ -3093,7 +3080,6 @@ function mpPrices_(xml, pct, stats) {
                 body.match(/<name>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/name>/) || [])[1] || '';
     const sp = (body.match(/<price>([\d.]+)<\/price>/) || [])[1];
     if (!sp) return all;
-    SITE_P_[art] = parseFloat(sp); // 08.12.2026: ціна сайту — для мінімуму Шафи (shafaFloor_)
     const fromFeed = p1ByArt_()[art] > 0;
     let np = mpPrice_(art, nm, sp, pct);
     if (/<vendor>(?:<!\[CDATA\[)?\s*MagBaby/.test(body)) np = mbFinal_(art, sp, pct); // 29.11.2026: MagBaby = РРЦ / РРЦ +20%, не нижче беззбиткової
@@ -3108,50 +3094,6 @@ function mpPrices_(xml, pct, stats) {
   });
 }
 
-
-// ===== ШАФА (08.12.2026, рішення Дмитра «міняй щоб було не менше 100 грн») =====
-// Шафа бере ціни з Prom, тож на Prom ціна не нижча за ту, з якої після комісії Шафи лишається закупка + 100 грн.
-// Комісія Шафи (дитячий одяг): до 500 грн — 20%, 501–1000 — 17%, від 1001 — 13% (макс. 500 грн), мінімум 30 грн із замовлення від 100 грн.
-// Плату за переказ коштів на Шафі платить покупець — не враховуємо.
-// Закупка: MagBaby — кабінет (MB_BUY_); Kiddisvit — дроп × KD_COST_K; Talvi і ДоРечі — ціна сайту ÷ 2; Timi Tex — накладна №ФОП-000167 (SHAFA_TT_COST_).
-var SITE_P_ = {};
-const SHAFA_MIN_PROFIT_ = 100;
-const SHAFA_TT_COST_ = {"4820000300384":224,"4820000299572":226,"4820000272414":226,"4820000273305":226,"4820000271332":185,"4820000255318":214,"4820000301954":329,"4820000301961":368,"4820000260930":125,"4820000255127":161,"4820000255028":196,"4820000260640":125,"4820000260763":161,"4820000260701":196,"4820000291057":125,"4820000291002":161,"4820000273794":221,"4820000275736":221,"4820000295086":221,"4820000263313":221,"4820000263320":221,"4820000273787":221,"4820000275699":221,"4820000273701":221,"4820000275934":221,"4820000286848":228,"4820000291712":228,"4820000287074":228,"4820000293778":228,"4820000286831":228,"4820000294270":228,"4820000291729":228,"4820000273763":297,"4820000291781":297,"4820000295109":297,"4820000263870":297,"4820000291705":297,"4820000273817":297,"4820000294041":297,"4820000298407":238,"4820000309172":238,"4820000311892":238,"4820000311885":238,"4820000311922":238,"4820000312929":238,"4820000052023":214,"4820000052030":214,"4820000301817":214,"4820000273732":259,"4820000275927":259,"4820000263351":259,"4820000276337":259,"4820000293754":259,"4820000291996":259,"4820000299213":214,"4820000298018":214,"4820000294089":214,"4820000285476":135,"4820000285506":139,"4820000285490":139,"4820000309776":176,"4820000309783":179,"4820000309790":190,"4820000280761":116,"4820000280815":116,"4820000280853":116,"4820000280785":116,"4820000279895":116,"4820000279987":116,"4820000280808":116,"4820000280846":116,"4820000280884":116,"4820000301336":284,"4820000301381":284,"4820000290647":284,"4820000311809":284};
-function shafaComm_(p) {
-  const r = p <= 500 ? 0.20 : p <= 1000 ? 0.17 : 0.13;
-  let c = Math.min(500, p * r);
-  return p >= 100 ? Math.max(c, 30) : Math.max(c, 20);
-}
-function shafaCost_(art, body) {
-  const a = String(art || '').trim();
-  if (MB_BUY_[a] > 0) return MB_BUY_[a];
-  if (SHAFA_TT_COST_[a] > 0) return SHAFA_TT_COST_[a];
-  const kd = kdPrices_()[a];
-  if (kd && kd[1] > 0) return kd[1] * KD_COST_K;
-  if ((/^(TV|TALVI)-/.test(a) || drIsArt_(a)) && SITE_P_[a] > 0) return SITE_P_[a] / 2;
-  return 0;
-}
-function shafaFloor_(xml) {
-  let n = 0;
-  xml = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
-    const art = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim();
-    const p = Number((body.match(/<price>([\d.]+)<\/price>/) || [])[1]);
-    if (!art || !(p > 0)) return all;
-    const cost = shafaCost_(art, body);
-    if (!(cost > 0)) return all;
-    let np = Math.ceil(p);
-    while (np - shafaComm_(np) - cost < SHAFA_MIN_PROFIT_ && np < p * 3 + 1000) np++;
-    if (np <= p) return all;
-    n++;
-    const op = Number((body.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1]);
-    body = body.replace(/<price>[\d.]+<\/price>/, '<price>' + np + '</price>');
-    if (op > 0) body = op > np ? body : body.replace(/\s*<oldprice>[^<]*<\/oldprice>/, '');
-    return '<offer' + attrs + '>' + body + '</offer>';
-  });
-  Logger.log('Шафа: ціну піднято до мінімуму 100 грн чистими — ' + n + ' товарам');
-  return xml;
-}
-// ===== /ШАФА =====
 // f=mpreport — покриття цінами 1: скільки з фіду MagBaby, скільки з таблиці, скільки без ціни 1
 function mpReport_() {
   const xml = UrlFetchApp.fetch(SRC, { muteHttpExceptions: true }).getContentText('UTF-8');
@@ -3564,7 +3506,7 @@ function promEnrich_(xml) {
     // 1) російська назва й опис
     if (prIsUa_(prTag_(body, 'name')) || prTag_(body, 'name') === nameUa) {
       const sp = prSplitName_(nameUa), m = cache.n[sp[0]];
-      if (m) { nameRu = String(m).replace(/(^|[^А-Яа-яЁё])[Мм]ужчин(а|ы|ок)(?=[^А-Яа-яЁё]|$)/g, '$1Человечек') + prTailRu_(sp[1]); body = body.replace(/<name>[\s\S]*?<\/name>/, '<name>' + prCdata_(nameRu) + '</name>'); st.ruName++; }
+      if (m) { nameRu = m + prTailRu_(sp[1]); body = body.replace(/<name>[\s\S]*?<\/name>/, '<name>' + prCdata_(nameRu) + '</name>'); st.ruName++; }
       else if (prIsUa_(sp[0])) todo.n[sp[0]] = 1;
     } else nameRu = prTag_(body, 'name');
     const dRu = prTag_(body, 'description');
@@ -3847,13 +3789,11 @@ function tvDropAvail_(xml) {
     const price = Number((o.match(/<price>([\d.]+)<\/price>/) || [])[1] || 0);
     if (!(q > 0 && price > 0)) { cut++; if (TV_KEEP_OOS_ && price > 0) return o.replace(/available="[^"]*"/, 'available="false"'); return ''; } // 26.11.2026: для Prom не прибираємо — далі tvPromDropFilter_ лишає групи, де є хоч один у наявності
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || k;
-    // 09.12.2026: власний склад Talvi (вушанки тощо) — ліміт Talvi-дропу на нього не діє
-    if (!own_ && TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_) { capped++; return ''; }
-    if (!own_ && TV_DROP_MAX_ && keptGroups[g] === -1) { capped++; return ''; }
+    if (TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_) { capped++; return ''; }
+    if (TV_DROP_MAX_ && keptGroups[g] === -1) { capped++; return ''; }
     keptGroups[g] = 1; kept++;
     // 04.11.2026: для маркетплейсів — опис Talvi без «Як обрати розмір» і FAQ (на сайті повний)
     o = o.replace(/<h3>(?:Як обрати розмір|Часті запитання)<\/h3>[\s\S]*?(?=\]\]>|<\/description)/g, '');
-    if (TV_OWN_ALIAS_[k]) return setAvail_(o, true, q); // 09.12.2026: вушанки власного складу — кількість з KeyCRM
     return o.replace(/available="[^"]*"/, 'available="true"'); // 05.11.2026: у Horoshop для дропу буває available="" (порожньо) — раніше такі позиції лишались «не в наявності»
   });
   TV_DROP_STATE_.kept = kept;
@@ -3891,14 +3831,9 @@ function sdStock_() {
   } catch (e) { Logger.log('SalesDrive YML недоступний: ' + e.message); }
   return sdStock_.m;
 }
-// 09.12.2026 (Дмитро): шапки-вушанки Talvi власного складу (накл. №51823) — у KeyCRM під своїми артикулами TV-…,
-// а на сайті/маркетплейсах продаються з дропової картки «Вушанка» (TALVI-02403-…). Наявність і кількість — з KeyCRM, ціни як були.
-const TV_OWN_ALIAS_ = { 'TALVI-02403-84964': 'TV-VUSHANKA-SVSIRYI-5458', 'TALVI-02403-84674': 'TV-VUSHANKA-MOL-5458' };
 function tvOwnQty_(k) {
-  const al = TV_OWN_ALIAS_[k];
-  if (!al && !Object.prototype.hasOwnProperty.call(TV_OWN_EXTRA_, k)) return 0;
+  if (!Object.prototype.hasOwnProperty.call(TV_OWN_EXTRA_, k)) return 0;
   const m = sdStock_();
-  if (al) return m && Object.prototype.hasOwnProperty.call(m, al) ? m[al] : 0;
   return m && Object.prototype.hasOwnProperty.call(m, k) ? m[k] : TV_OWN_EXTRA_[k];
 }
 function tvDropAvailTest() {
@@ -4053,10 +3988,9 @@ function tvCapChars_(xml, maxChars) {
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || ('a' + ((o.match(/<article>([^<-]+)/) || [])[1] || id));
     if (!seen[g]) { seen[g] = { g: g, len: 0, n: 0 }; groups.push(seen[g]); }
     seen[g].len += o.length; seen[g].n++;
-    if (tvOwnQty_(((o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').trim()) > 0) seen[g].own = 1; // 09.12.2026: групи з власним складом не знімаємо
   });
   let over = xml.length - maxChars; const drop = {}; let models = 0, cnt = 0;
-  for (let i = groups.length - 1; i >= 0 && over > 0; i--) { if (groups[i].own) continue; drop[groups[i].g] = 1; over -= groups[i].len; models++; cnt += groups[i].n; }
+  for (let i = groups.length - 1; i >= 0 && over > 0; i--) { drop[groups[i].g] = 1; over -= groups[i].len; models++; cnt += groups[i].n; }
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
     const id = (o.match(/<offer\b[^>]*\bid="(?:rzid_)?([^"]+)"/) || [])[1];
     const isDrop = (id && TV_DROP_IDS_[id]) || /<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/.test(o);
@@ -4305,8 +4239,6 @@ function epiToyGh_(file) { // файли цього ж репозиторію (�
 }
 function kdChars_() { if (!KD_CH_) KD_CH_ = ((epiToyGh_('_data/kd-chars.json') || {}).m) || {}; return KD_CH_; }
 function epiBrands_() { if (!EPI_BR_) EPI_BR_ = ((epiToyGh_('_data/epi-brands.json') || {}).m) || {}; return EPI_BR_; }
-let EPI_TS_ = null;
-function epiToyCardSets_() { if (!EPI_TS_) EPI_TS_ = ((epiToyGh_('_data/epi-toy-sets.json') || {}).m) || {}; return EPI_TS_; }
 function epiCountries_() { if (!EPI_CO_) EPI_CO_ = epiToyGh_('_data/epi-countries.json') || {}; return EPI_CO_; }
 // Бренди Kiddisvit, яких немає в довіднику Епіцентру під цією назвою (24.11.2026): назва в довіднику
 const EPI_TOY_BRAND_ALIAS = { 'qt bunnies': 'qt pets', 'qt puppies': 'qt pets', 'furreal': 'just play' }; // FurReal випускає Just Play
@@ -4396,19 +4328,10 @@ function epiToyVals_(a, S, opts, c) {
   return Object.keys(opts).filter(function (o) { return o.length >= 4 && c.nl.indexOf(o) > -1 && epiWordRx_(o).test(c.nl); }).slice(0, 2);
 }
 // Повертає { offer } або { skip: причина } або null (немає правила)
-function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr, forceRule) {
+function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
   const nl = nameUa.toLowerCase();
-  let rule = EPI_TOY_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
+  const rule = EPI_TOY_RULES.filter(function (r) { return r[0] === cat && r[1].test(nl); })[0];
   if (!rule) return null;
-  // 09.12.2026: якщо Епіцентр тримає картку в іншому наборі — заповнюємо саме його (_data/epi-toy-sets.json)
-  const cs = epiToyCardSets_()[art];
-  if (cs && !epiToyOffer_.inner) { // спершу набір картки; не вдалося заповнити — як раніше, щоб товар не випав із фіду (і не став «немає в наявності»)
-    epiToyOffer_.inner = true;
-    let r1; try { r1 = epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr, [rule[0], rule[1], cs[0], cs[1], rule[4]]); } finally { epiToyOffer_.inner = false; }
-    if (r1 && r1.offer) return r1;
-    Logger.log('epiToy набір картки ' + cs[0] + ' (' + art + '): ' + (r1 && r1.skip) + ' → лишаю набір ' + rule[2]);
-  }
-  if (forceRule) rule = forceRule;
   const S = rule[2], kd = kdChars_()[art] || null;
   const vendor = epiTag_(body, 'vendor').text.replace(/&amp;/g, '&').trim();
   const bcode = epiToyBrand_(vendor, nameUa); if (!bcode) return { set: rule, skip: 'бренду немає в довіднику Епіцентру: ' + vendor };
