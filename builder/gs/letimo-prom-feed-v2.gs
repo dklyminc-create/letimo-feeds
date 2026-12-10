@@ -3768,6 +3768,9 @@ function tvDropAvail_(xml) {
   // 04.11.2026: Talvi-дроп не в наявності прибираємо одразу (економія пам'яті на всіх етапах);
   // TV_DROP_MAX_ (якщо задано) — максимум позицій Talvi-дропу, зайве знімаємо цілими моделями (group_id).
   if (!TV_DROP_STATE_) TV_DROP_STATE_ = { g: {}, kept: 0 };
+  // 10.12.2026 (Дмитро): моделі, де є власний склад (KeyCRM), — завжди на маркетплейсах, поза лімітами Talvi-дропу
+  const sdmK_ = sdStock_();
+  if (sdmK_) (xml.match(/<offer\b[^>]*>[\s\S]*?<\/offer>/g) || []).forEach(function (o) { const kk = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(TALVI-[^<\]\s]+)/) || [])[1]; if (kk && (Number(sdmK_[kk]) || 0) > 0) TV_OWN_GROUPS_[(o.match(/group_id="([^"]+)"/) || [])[1] || kk] = 1; });
   const keptGroups = TV_DROP_STATE_.g; let kept = TV_DROP_STATE_.kept, cut = 0, capped = 0, sdOos = 0, sdOn = 0, kdOn = 0, kdOff = 0;
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
     const k = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(TALVI-[^<\]\s]+)/) || [])[1];
@@ -3783,14 +3786,14 @@ function tvDropAvail_(xml) {
       return o;
     }
     TV_DROP_IDS_[(o.match(/<offer\b[^>]*\bid="([^"]+)"/) || [])[1]] = 1;
-    const own_ = tvOwnQty_(k); // 12.11.2026: власний склад Talvi (накл. №50582) поверх нульового залишку Talvi-дропу
+    const own_ = (sdmK_ && Object.prototype.hasOwnProperty.call(sdmK_, k)) ? Math.max(0, Number(sdmK_[k]) || 0) : tvOwnQty_(k); // 10.12.2026: будь-який TALVI- з KeyCRM (не лише TV_OWN_EXTRA_); // 12.11.2026: власний склад Talvi (накл. №50582) поверх нульового залишку Talvi-дропу
     const q = Math.max(map[k] || 0, own_);
     if (own_) o = o.replace(/\s*\((?:під замовлення|под заказ)\)/g, '');
     const price = Number((o.match(/<price>([\d.]+)<\/price>/) || [])[1] || 0);
     if (!(q > 0 && price > 0)) { cut++; if (TV_KEEP_OOS_ && price > 0) return o.replace(/available="[^"]*"/, 'available="false"'); return ''; } // 26.11.2026: для Prom не прибираємо — далі tvPromDropFilter_ лишає групи, де є хоч один у наявності
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || k;
-    if (TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_) { capped++; return ''; }
-    if (TV_DROP_MAX_ && keptGroups[g] === -1) { capped++; return ''; }
+    if (TV_DROP_MAX_ && !keptGroups[g] && kept >= TV_DROP_MAX_ && !TV_OWN_GROUPS_[g]) { capped++; return ''; }
+    if (TV_DROP_MAX_ && keptGroups[g] === -1 && !TV_OWN_GROUPS_[g]) { capped++; return ''; }
     keptGroups[g] = 1; kept++;
     // 04.11.2026: для маркетплейсів — опис Talvi без «Як обрати розмір» і FAQ (на сайті повний)
     o = o.replace(/<h3>(?:Як обрати розмір|Часті запитання)<\/h3>[\s\S]*?(?=\]\]>|<\/description)/g, '');
@@ -3803,6 +3806,7 @@ function tvDropAvail_(xml) {
   return out;
 }
 var TV_DROP_MAX_ = 0;
+var TV_OWN_GROUPS_ = {}; // 10.12.2026: моделі Talvi з власним складом (KeyCRM) — не знімаємо лімітами Prom
 // 12.11.2026: шапки Talvi власного складу (накл. №50582 від 02.11.2026), яких немає в залишках Talvi-дропу — артикул TALVI- картки на сайті → кількість у нас
 var TV_OWN_EXTRA_ = {"TALVI-03187-82075":2,"TALVI-03253-82420":3,"TALVI-03476-89682":3,"TALVI-03601-91237":4,"TALVI-03603-91227":3,"TALVI-03628-91330":5,"TALVI-03645-91490":5,"TALVI-03645-91493":5,"TALVI-03644-91503":2,"TALVI-03644-91506":5,"TALVI-03647-91531":4,"TALVI-04209-95931":3,"TALVI-04209-95924":5,"TALVI-04955-102030":4,"TALVI-04969-102184":4,"TALVI-04969-102182":4,"TALVI-04969-102187":4,
   // ті самі поставки, що вже були в залишках Talvi-дропу (рішення Дмитра 12.11.2026: теж ×2 + комісія)
@@ -3875,6 +3879,7 @@ function tvPromDropFilter_(xml) {
   (out.match(/<offer\b[^>]*>[\s\S]*?<\/offer>/g) || []).forEach(function (o) {
     if (!/<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/.test(o)) return;
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || o.slice(0, 60);
+    if (TV_OWN_GROUPS_[g]) return; // 10.12.2026: власний склад не знімаємо
     if (!seen[g]) { seen[g] = { g: g, n: 0 }; groups.push(seen[g]); }
     seen[g].n++;
   });
@@ -3986,6 +3991,7 @@ function tvCapChars_(xml, maxChars) {
     const isDrop = (id && TV_DROP_IDS_[id]) || /<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-/.test(o);
     if (!isDrop) return;
     const g = (o.match(/group_id="([^"]+)"/) || [])[1] || ('a' + ((o.match(/<article>([^<-]+)/) || [])[1] || id));
+    if (TV_OWN_GROUPS_[g]) return; // 10.12.2026: власний склад не знімаємо
     if (!seen[g]) { seen[g] = { g: g, len: 0, n: 0 }; groups.push(seen[g]); }
     seen[g].len += o.length; seen[g].n++;
   });
