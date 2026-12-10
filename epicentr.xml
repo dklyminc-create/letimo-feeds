@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 18:25">
+<yml_catalog date="2026-12-10 18:42">
 <offers>
 <offer id="1076013175" available="false">
 <price>810</price>
@@ -49307,7 +49307,7 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="2329033530" available="true">
+<offer id="2329033530" available="false">
 <price>460</price>
 <category code="798">Футболки дитячі</category>
 <attribute_set code="798">Футболки дитячі</attribute_set>
@@ -146410,7 +146410,7 @@
 <param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 <param name="Тип" paramcode="11900" valuecode="c0a0b15a667ba810cd23bca3ece799a5">набори для прибирання</param>
 </offer>
-<offer id="927667IM" available="true">
+<offer id="927667IM" available="false">
 <price>1914</price>
 <category code="771">Інтерактивні іграшки</category>
 <attribute_set code="771">Інтерактивні іграшки</attribute_set>
@@ -150665,28 +150665,6 @@
 <param name="Вік дитини" paramcode="2289" valuecode="1686ee243823e5970deb530733dbed5c">від 8 років</param>
 <param name="Колір виробника" paramcode="78" valuecode="roiaf3xb">синій</param>
 </offer>
-<offer id="595632" available="false">
-<price>1554</price>
-<category code="773">Ляльки</category>
-<attribute_set code="773">Ляльки</attribute_set>
-<name lang="ua">Лялька L.O.L. Surprise! серії O.M.G. Entry – Кітті К</name>
-<picture>https://letimo.com.ua/content/images/10/46061619745629_+0c455c60b0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/10/56106256523285_+5066febfd2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/10/36315690382257_+3993aec8b9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/10/82998238478169_+892cf2e74f.jpg</picture>
-<description lang="ua">&lt;p&gt;Зустрічайте стильну новинку серії L.O.L. SURPRISE! O.M.G. Entry &amp;mdash; чарівну ляльку Кітті К, яка вражає своїм поп-зірковим образом та блискучим стилем.&lt;/p&gt;  &lt;ul&gt; &lt;li&gt;Лялька має 5 точок артикуляції.&lt;/li&gt; &lt;li&gt;Яскрава лялечка, стильний одяг та аксесуар!&lt;/li&gt; &lt;li&gt;У Кітті К довге світло-фіолетове волосся, зібране у два хвостики &amp;mdash; змінюйте зачіски щодня!&lt;/li&gt; &lt;li&gt;Висота ляльки приблизно 25 см.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;Комплектація:&lt;/p&gt;  &lt;ul&gt; &lt;li&gt;1 лялька,&lt;/li&gt; &lt;li&gt;5 елементів одягу,&lt;/li&gt; &lt;li&gt;1 пара взуття,&lt;/li&gt; &lt;li&gt;1 аксесуар,&lt;/li&gt; &lt;li&gt;1 гребінець.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="tt6jsxe3msw46zzr">L.O.L. Surprise!</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">270</param>
-<param name="Глибина" paramcode="length">150</param>
-<param name="Ширина" paramcode="width">60</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Тип" paramcode="11867" valuecode="9fc17560b3b374036ba64cb4651eb86a">ляльки</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Висота" paramcode="110">25</param>
-</offer>
 <offer id="93204" available="true">
 <price>1854</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -151213,6 +151191,29 @@
 <param name="Вид" paramcode="11848" valuecode="0638459965e9d8caa4b0f755ee19828a">розвиваючі</param>
 <param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
 <param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
+</offer>
+<offer id="95688" available="true">
+<price>534</price>
+<category code="779">Дитячі ігрові фігурки</category>
+<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
+<name lang="ua">Ігрова фігурка на кліпсі Funko POP! серії Кейпоп-мисливиці на демонів - Зої</name>
+<picture>https://letimo.com.ua/content/images/21/64481643575211_+d212047fb9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/74922885140455_+8212620591.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/74526464412354_+e410f9b0f0.jpg</picture>
+<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка на кліпсі FUNKO POP! серії  Кейпоп-мисливиці на демонів  - ЗОЇ стане чудовим подарунком як для колекціонерів, так і для шанувальників мультфільму  Кейпоп-мисливиці на демонів ! Зої   реперка та наймолодша учасниця жіночого гурту  Hunter/X , що вдень підкорює серця фанатів потужними виступами, а вночі таємно бореться із темними силами. Зої життєрадісна, весела та енергійна, з нею легко ладнати і приємно спілкуватися. Вона дуже любить своїх подруг Румі та Міру і завджи демонструє свою любов до шанувальників. Поповніть свою колекцію цією милю фігуркою Зої!&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захопливим!&lt;/li&gt; &lt;li&gt;За допомогою кліпси фігурку можна причепити на рюкзак, ключі та брати з собою куди завгодно.&lt;/li&gt; &lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Розмір фігурки приблизно 3,8 см (залежно від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
+<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
+<country_of_origin code="vnm">В'єтнам</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">70</param>
+<param name="Глибина" paramcode="length">40</param>
+<param name="Ширина" paramcode="width">40</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Висота" paramcode="110">3.8</param>
+<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
+<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
 <offer id="86430" available="true">
 <price>1134</price>
@@ -154961,33 +154962,6 @@
 <param name="Висота" paramcode="height">150</param>
 <param name="Глибина" paramcode="length">110</param>
 <param name="Ширина" paramcode="width">80</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
-</offer>
-<offer id="49933" available="false">
-<price>1134</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова фігурка Funko Pop! серії Мандалорець - Малюк із чашкою</name>
-<picture>https://letimo.com.ua/content/images/1/50198177945190_+b1550b72c1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/20753043122257_+7ab1bb9a8b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/17730986930955_+fb0649adf7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/12755593534500_+971f4851e8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/53881424184076_+4c6806baf8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/13210677915114_+f79f28f612.jpg</picture>
-<picture>https://letimo.com.ua/content/images/1/26333289101484_+8dcfeee7da.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка з тремтячою головою FUNKO POP! - Малюк стане чудовим подарунком для любителів серіалу  Мандалорець  від творців 'Зоряних Війн'.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Голова фігурки прикріплена таким чином, що при русі вона кумедно трясеться. &lt;/li&gt;&lt;li&gt;Дизайн фігурки виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою. &lt;/li&gt;&lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим! &lt;/li&gt;&lt;li&gt;Ігрова фігурка сподобається як дітям, так і дорослим. &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вміння грати і емоційного інтелекту.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 cm (в залежності від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="vnm">В'єтнам</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">110</param>
-<param name="Глибина" paramcode="length">160</param>
-<param name="Ширина" paramcode="width">90</param>
 <param name="Вага" paramcode="weight">250</param>
 <param name="Висота" paramcode="110">9.6</param>
 <param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
