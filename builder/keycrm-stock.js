@@ -57,6 +57,12 @@ async function getPage(page) {
   x += "</offers></shop></yml_catalog>\n";
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, x);
+  // 10.12.2026: список артикулів власного складу (є в KeyCRM) — для Apps Script drPresenceSync(): ці артикули ДоРечі
+  // синхронізація постачальника не чіпає (їх наявність веде KeyCRM → builder/site-own-presence.js). Пишемо лише при зміні.
+  const SKUS = path.join(__dirname, "..", "_data", "keycrm-skus.json");
+  const skus = JSON.stringify({ own: [...stock.keys()].sort() });
+  let prevSkus = ""; try { prevSkus = fs.readFileSync(SKUS, "utf8"); } catch (e) {}
+  if (prevSkus !== skus) fs.writeFileSync(SKUS, skus);
   const sum = [...stock.values()].reduce((a, b) => a + b, 0);
   console.log("KeyCRM: залишки " + stock.size + " артикулів (рядків " + rows + "), доступно всього " + sum + " шт → " + path.relative(process.cwd(), OUT));
 })().catch((e) => { console.log("KeyCRM недоступний: " + e.message + " — лишається старе джерело залишків"); try { fs.unlinkSync(OUT); } catch (_) {} });
