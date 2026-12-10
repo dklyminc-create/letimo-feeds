@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 23:11">
+<yml_catalog date="2026-12-10 23:55">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -48600,7 +48600,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Вязання</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2525" available="true">
+   <offer id="2525" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -48611,7 +48611,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вязаная шапка Neo на трикотаже вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Одна сплошная завязка развязывается одним движением.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
 <price>760</price>
 <price_old>760</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/71788601404300_%2Be896e582fe.jpg</picture>
 <param name="Колір">сірий</param>
 <param name="Розмір">42-46 (6-12 міс.)</param>
