@@ -46,6 +46,11 @@ async function getPage(page) {
     if (page <= last) await sleep(1100); // ліміт KeyCRM: 60 запитів/хв
   } while (page <= last && page <= 60);
 
+  // 10.12.2026: псевдоніми — артикул у KeyCRM не збігається з артикулом картки на сайті (а в KeyCRM вже є продажі, артикул не змінити).
+  // Залишок дублюємо під артикул сайту, щоб наявність на сайті й маркетплейсах ішла з KeyCRM, а не з дроп-синхронізації Talvi.
+  const ALIAS = { "TV-VUSHANKA-MOL-5458": "TALVI-02403-84674", "TV-VUSHANKA-SVSIRYI-5458": "TALVI-02403-84964" };
+  Object.keys(ALIAS).forEach((k) => { if (stock.has(k) && !stock.has(ALIAS[k])) stock.set(ALIAS[k], stock.get(k)); });
+
   if (stock.size < MIN_OFFERS) { console.log("KeyCRM: замало позицій (" + stock.size + ") — файл не записую"); return; }
   let x = '<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog><shop><offers>\n';
   stock.forEach((q, sku) => { x += "<offer><vendorCode>" + esc(sku) + "</vendorCode><quantity_in_stock>" + q + "</quantity_in_stock></offer>\n"; });
