@@ -50,6 +50,8 @@ async function getPage(page) {
   // Залишок дублюємо під артикул сайту, щоб наявність на сайті й маркетплейсах ішла з KeyCRM, а не з дроп-синхронізації Talvi.
   const ALIAS = { "TV-VUSHANKA-MOL-5458": "TALVI-02403-84674", "TV-VUSHANKA-SVSIRYI-5458": "TALVI-02403-84964" };
   Object.keys(ALIAS).forEach((k) => { if (stock.has(k) && !stock.has(ALIAS[k])) stock.set(ALIAS[k], stock.get(k)); });
+  // 11.12.2026: MagBaby власного складу — у KeyCRM «MB-<артикул>», на сайті просто «<артикул>» (Oliver, Nord). Без псевдоніма наявність ішла з дропу MagBaby.
+  [...stock.keys()].forEach((k) => { const m = /^MB-(\d{6,})$/.exec(k); if (m && !stock.has(m[1])) stock.set(m[1], stock.get(k)); });
 
   if (stock.size < MIN_OFFERS) { console.log("KeyCRM: замало позицій (" + stock.size + ") — файл не записую"); return; }
   let x = '<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog><shop><offers>\n';
