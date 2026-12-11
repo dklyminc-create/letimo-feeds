@@ -1,0 +1,30 @@
+name: Сайт — додати рукавиці Talvi «Плюшик» (разово)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_diag/hs-add-pliushyk.run"]
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Додати
+        env:
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+        run: node builder/hs-add-pliushyk.js
+      - name: Зберегти лог
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/hs-add-pliushyk.json || true
+          git commit -m "diag: hs add pliushyk" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
