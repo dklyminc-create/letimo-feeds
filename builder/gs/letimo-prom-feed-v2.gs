@@ -3204,10 +3204,58 @@ function hsSetupTrigger() {
 }
 // Маркетплейси: товари ДоРечі беремо напряму від постачальника (drOffers_), а їхні копії з фіду сайту (артикули DR-…)
 // прибираємо, щоб не було дублів. Ця версія drAdd_ замінює попередню (у скрипті діє останнє оголошення функції).
+// 11.12.2026 (Дмитро): власний склад ДоРечі (є в KeyCRM) на маркетплейсах — за залишком KeyCRM, а не постачальника.
+// Раніше: (1) копії з сайту прибирались, а наявність ішла з фіду ДоРечі — товар, що лежить у бутику, показувався «немає»;
+// (2) у фіді ДоРечі лише товари в наявності — коли постачальник розпродав модель (Аполло Мамонт), наш власний товар зникав з усіх маркетплейсів.
+// Тепер: KeyCRM > 0 — «в наявності» з реальною кількістю (без «під замовлення»); товар, якого немає у фіді ДоРечі, але є в KeyCRM, —
+// відновлюємо з картки сайту з тим самим id (90000000 + хеш артикула) і group_id, що були на маркетплейсах (картки не дублюються).
+// KeyCRM = 0 — лишаємо як каже постачальник (можна продати дропом).
+const DR_OWN_GROUP_ = {"DR-2119-80": "88899585", "DR-2118-80": "85405076", "DR-2118-86": "85405076", "DR-1842-F": "87145306", "DR-2083": "80363846", "DR-2084": "80571980", "DR-2085": "86322038", "DR-2086": "84179871", "DR-1891-80": "83019833", "DR-1891-86": "83019833", "DR-1891-92": "83019833", "DR-2076-74": "80373070", "DR-2076-80": "80373070", "DR-2076-86": "80373070", "DR-2076-92": "80373070", "DR-1818-F": "86444570", "DR-2009-38": "80181441", "DR-2009-40": "80181441", "DR-2009-42": "80181441", "DR-2066-38": "87915976", "DR-2066-40": "87915976", "DR-2066-42": "87915976", "DR-2066-44": "87915976", "DR-1908-15": "86538444", "DR-2030": "88240020"};
+function drModel_(vc) { const m = String(vc).match(/^(DR-\d+)(?:-\d{2,3})?(-[A-Z][A-Z0-9-]*)?$/); return m ? m[1] + (m[2] || '') : String(vc); }
+function drOwnQ_(sd, vc) { return sd && Object.prototype.hasOwnProperty.call(sd, vc) ? Math.max(0, Math.floor(Number(sd[vc]) || 0)) : null; }
+function drOwnOn_(o, q) {
+  o = setAvail_(o, true, q);
+  if (!/<quantity_in_stock>/.test(o)) o = o.replace(/<\/offer>\s*$/, '<quantity_in_stock>' + q + '</quantity_in_stock>\n</offer>');
+  return o.replace(/\s*\((?:під замовлення|под заказ)\)/g, '').replace(/<p><strong>Під замовлення<\/strong>:[\s\S]*?<\/p>/g, '');
+}
+function drOwnRestore_(o, vc, q, grp, ids) {
+  let id = 90000000 + drHash_(vc); while (ids[id]) id++; ids[id] = 1;
+  const g = grp[drModel_(vc)] || DR_OWN_GROUP_[vc] || String(80000000 + drHash_(drModel_(vc)));
+  const i = o.indexOf('>');
+  let body = o.slice(i + 1).replace(/<\/offer>\s*$/, '');
+  body = body.replace(/<(quantity_in_stock|stock_quantity)>[^<]*<\/\1>\s*/g, '');
+  if (/<vendor>/.test(body)) body = body.replace(/<vendor>[\s\S]*?<\/vendor>/, '<vendor>' + DR_VENDOR + '</vendor>');
+  else body = body.replace(/(<vendorCode>[\s\S]*?<\/vendorCode>)/, '$1\n<vendor>' + DR_VENDOR + '</vendor>');
+  return drOwnPrice_('<offer id="' + id + '" group_id="' + g + '" available="true">' + body + '<quantity_in_stock>' + q + '</quantity_in_stock>\n</offer>');
+}
 function drAdd_(xml) {
-  xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) { return /<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o) ? '' : o; });
-  try { const dr = drOffers_().offers.map(drOwnPrice_).map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
-  catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); return xml; }
+  const sd = sdStock_();
+  const site = {}; // копії ДоРечі з сайту — для відновлення власного складу
+  xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) {
+    const m = o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/);
+    if (!m) return o;
+    if (drOwnQ_(sd, m[1]) > 0) site[m[1]] = o.trim();
+    return '';
+  });
+  const seen = {}, grp = {}, ids = {}; let on = 0;
+  let dr = [];
+  try {
+    dr = drOffers_().offers.map(drOwnPrice_).map(drMtoMark_).map(function (o) {
+      const vc = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
+      const id = (o.match(/^<offer\b[^>]*\bid="(\d+)"/) || [])[1]; if (id) ids[id] = 1;
+      const g = (o.match(/^<offer\b[^>]*group_id="(\d+)"/) || [])[1];
+      if (!vc) return o;
+      seen[vc] = 1; if (g && !grp[drModel_(vc)]) grp[drModel_(vc)] = g;
+      const q = drOwnQ_(sd, vc);
+      if (q > 0) { on++; return drOwnOn_(o, q); }
+      return o;
+    });
+    Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length);
+  } catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); dr = []; }
+  const extra = Object.keys(site).filter(function (vc) { return !seen[vc]; }).map(function (vc) { return drOwnRestore_(site[vc], vc, drOwnQ_(sd, vc), grp, ids); });
+  Logger.log('ДоРечі власний склад (KeyCRM): в наявності ' + on + ', відновлено відсутніх у постачальника ' + extra.length + (extra.length ? ' (' + Object.keys(site).filter(function (vc) { return !seen[vc]; }).join(', ') + ')' : ''));
+  const all = dr.concat(extra);
+  return all.length ? xml.replace('</offers>', all.join('\n') + '\n</offers>') : xml;
 }
 // ===== /ДОРЕЧІ → САЙТ =====
 // ===== ДОРЕЧІ → файл для ручного імпорту на сайт (09.10.2026) =====
