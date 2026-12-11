@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-11 15:38">
+<yml_catalog date="2026-12-11 16:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -39023,7 +39023,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Водонепроникна плащівка: 100% поліестер; підкладка: Фліс та плащова тканина: 100% поліестер; утеплювач: Холософт</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2447" available="true">
+   <offer id="2447" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -39032,7 +39032,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Термокомбінезон  Nord    зимовий комбінезон із водонепроникної плащової тканини.</p><h3>Що важливо</h3><ul><li>Водонепроникна плащівка, бруд витирається ганчіркою.</li><li>Посилені коліна й сідниці   для гірок і снігу.</li><li>Для активних зимових прогулянок.</li><li>Утеплений для холодної пори.</li></ul><h3>Догляд</h3><p>Протирайте вологою губкою; прати за потреби при 30  C засобом для мембранних тканин.</p><p><strong>Порада LETIMO:</strong> під термокомбінезон вдягайте бавовняний нижній шар і фліс.</p>]]></description_ua>
 <price>5940</price>
 <price_old>5940</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/48/18817232329324_%2B7e5b22733f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/termokombinezon-nord-malynovyi-104-3-4-roky-17149873675105_%2B7ef03a831d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/termokombinezon-nord-malynovyi-104-3-4-roky-87273718832470_%2Bc6e7419f7d.jpg</picture>
@@ -65797,7 +65797,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Фатин та мереживо: 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3848" available="true">
+   <offer id="3848" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1096</categoryId>
 <vendor>MagBaby</vendor>
@@ -65806,7 +65806,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Царапки  Trudy  з інтерлоку   бережуть личко від подряпин у перші тижні.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна (інтерлок).</li><li>М'які й ніжні.</li><li>Вдягайте, коли малюк дряпається.</li><li>Пасують до речей  Trudy .</li></ul><h3>Догляд</h3><p>Прати в мішечку при 30 40  C.</p><p><strong>Порада LETIMO:</strong> покладіть царапки в сумку в пологовий.</p>]]></description_ua>
 <price>190</price>
 <price_old>190</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/49/90140917640825_%2B3051796c91.png</picture>
 <param name="Колір">молочний</param>
 <param name="Розмір">56см</param>
@@ -72682,7 +72682,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Фліс: 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4163" available="false">
+   <offer id="4163" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -72691,7 +72691,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна шапка  Baloo  з тедді   тепла зимова шапка, схожа на ведмежатко.</p><h3>Що важливо</h3><ul><li>Хутро тедді на бавовняній трикотажній підкладці.</li><li>Додатковий шар утеплювача.</li><li>Не парить і не подразнює.</li><li>Для морозних днів.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> пасує до флісового снуда  Ted .</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/19199333738523_%2B66f08d02f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-shapka-baloo-korychneva-46-50-1-2-roky-85397766003709_%2B6a3dc355f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-shapka-baloo-korychneva-46-50-1-2-roky-74313388813846_%2Bf4d5605a6d.jpg</picture>
@@ -73193,7 +73193,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4191" available="true">
+   <offer id="4191" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -73202,7 +73202,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <price>936</price>
 <price_old>936</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/21234917603618_%2Bdcb8e6f4c1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/shapka-sholom-yumi-molochna-38-42-3-6-mis.-26388207893100_%2B8149422bda.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/shapka-sholom-yumi-molochna-38-42-3-6-mis.-11540292169390_%2B26b4446617.jpg</picture>
@@ -76078,7 +76078,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Полар-фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4378" available="false">
+   <offer id="4378" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -76087,7 +76087,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рукавиці  Mitten    зимові рукавиці, які не промокають і не продувають.</p><h3>Що важливо</h3><ul><li>Плащова тканина на мембрані зовні.</li><li>Усередині   полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Підходять для сніжних ігор.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> візьміть запасну пару на тривалі зимові прогулянки.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/82990380998572_%2B2ff5d0483c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/rukavytsi-mitten-mokko-3-4-roky-82378835557120_%2Bf1482f57bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/rukavytsi-mitten-mokko-3-4-roky-12720979962602_%2B5b9d7e0f77.jpg</picture>
@@ -144039,6 +144039,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="8775" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3191451</article>
+<name_ua><![CDATA[Зимовий комплект для дівчат для дівчинки «Лорі»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Зимовий комплект для дівчат  Лорі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Теплий зимовий комплект для дівчаток</li><li>Щільна в'язка + утеплення флісом по всій площині зсередини (і шапка, і хомут)</li><li>Шапка декорована стильним шевроном з екошкіри</li><li>Відворот на шапці закріплений</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри (обхват голови): 52 54 см</li><li>Кольори: Світло-рожевий, Рожевий, Лавандовий, Світлий беж, Коричневий, Молочний, Малиновий, Сірий, Чорний, Пудра</li></ul>]]></description_ua>
+<price>830</price>
+<price_old>830</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/26/42638261443272_%2B71449f87cc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/86766170757144_%2B12295971be.jpg</picture>
+<param name="Колір">чорний</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="8776" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -144311,23 +144328,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="8822" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3194451-1t1r2</article>
-<name_ua><![CDATA[Зимовий комплект «Рубчик+фліс»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимовий комплект  Рубчик+фліс </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базовий комплект для дітей та дорослих в універсальному розмірі</li><li>Шапка утеплена флісом по лінії вух</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): Універсальний</li><li>Кольори: Білий, Пудра, Гірчиця, Коричневий, Темна пудра, Світло-рожевий, Світло-сірий, Чорний, Світло-коричневий, (MLN) Бордовий меланж, Блакитний, Рожевий, Темно-синій, Темно-сірий меланж, М'ята, Світлий джинс, Світло-сірий меланж, Світло-бежевий меланж, Персик, Молочний, Червоний, Теракот, Кавовий, Світлий хакі, Жовтий, Лаванда, Малина, Хакі, Бежевий, Зелений, Помаранчевий</li></ul>]]></description_ua>
-<price>520</price>
-<price_old>520</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/23/86535822759875_%2Bc6d14cb5f0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/23/62876716840942_%2B5b2885a122.jpg</picture>
-<param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="8824" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -144426,6 +144426,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/47/98467645057448_%2B3c5855e985.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/34132592175686_%2Be65c3f1de6.jpg</picture>
 <param name="Колір">рожевий</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="8847" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3195451</article>
+<name_ua><![CDATA[Зимовий комплект «Шанна»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Зимовий комплект  Шанна </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимовий комплект з пухнастим помпоном</li><li>Помпон виготовлений з високоякісного штучного хутра, на кнопці, тож його можна зняти за бажанням або для зручності прання</li><li>Шапка та хомут утеплені флісом по всій площині всередині</li><li>Для діток від 8 років та для дорослих</li><li>UNISEX</li><li>Це чудовий варіант для family look на зимні дні</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 52 56 см</li><li>Кольори: Зелений, Світло-сірий меланж, Кавовий, Світлий джинс, Блакитний, Хакі, Темно-сірий меланж, Білий, Рожевий, Чорний, Гірчиця, Світло-сірий, Малина, Світлий хакі</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/48/32026044767080_%2B2695c7791d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/48/54770102543434_%2Bf4c492af83.jpg</picture>
+<param name="Колір">чорний</param>
 <param name="Розмір">50-54</param>
 <param name="Склад">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
@@ -150705,23 +150722,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">комбінований</param>
 <param name="Розмір">100*80см</param>
 <param name="Склад">основа - 20% віскоза, 80% поліестер; підклад - 100% бавовна</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="9435" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1108</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3232451</article>
-<name_ua><![CDATA[Плед з візерунком для немовлят «Шарлі»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Плед з візерунком для немовлят  Шарлі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Дуже м'який плед для новонароджених малюків люксової якості</li><li>Буде зручним у використанні як вдома, та і на прогулянках теплою весною або осінню/прохолодним літом</li><li>UNISEX</li><li>Розмір 70*80 (допустима розбіжність +- 4 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 52% віскоза, 26% еластан, 22% нейлон</li><li>Розміри: 70*80см</li><li>Кольори: Білий, Сірий, Рожевий, Світло-рожевий, Кава, Світла пудра, Блакитний</li></ul>]]></description_ua>
-<price>580</price>
-<price_old>580</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/20432962408356_%2B4ff7b817dc.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/36427245255120_%2Bf4d7b6b3fa.jpg</picture>
-<param name="Колір">білий</param>
-<param name="Розмір">70*80см</param>
-<param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="9436" available="true">
@@ -162097,6 +162097,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="10613" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3289451</article>
+<name_ua><![CDATA[Базова в'язана шапка «Малібу»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова в'язана шапка  Малібу </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна в'язана шапка з відворотом</li><li>Відворот закріплений</li><li>Підійде орієнтовно діткам від 3 міс до рочку</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 25% еластан, 25% нейлон</li><li>Розміри (обхват голови): 40 46 см, 46 52 см, 52 58 см</li><li>Кольори: Антрацит, Світла пудра, Чорний, Світло-сірий, Яскравий рожевий, Коричневий, Світлий джинс, Блакитний, Рожевий, Сірий, Темно-синій, Індиго, Світлий хакі, Зелений, Білий, Молочний, Бежевий, Світло-бежевий</li></ul>]]></description_ua>
+<price>270</price>
+<price_old>270</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/14/67209766283517_%2B4680ec3f43.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/31610701511707_%2B8d5cd32bbc.jpg</picture>
+<param name="Колір">молочний</param>
+<param name="Розмір">40см</param>
+<param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="10614" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -172586,6 +172603,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="11690" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3349451-fhtee</article>
+<name_ua><![CDATA[Шапка базова «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка базова  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенька в'язана шапка для діток</li><li>Декорована фірмовим шевроном talvi</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см, 52 56 см</li><li>Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий</li></ul>]]></description_ua>
+<price>400</price>
+<price_old>400</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/41/26897676223129_%2Bca1a853de3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/60168049338005_%2B9c4e204c75.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="11695" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -178094,12 +178128,29 @@ SYSTEM "shops.dtd">
 <param name="Склад">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="12328" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3399451</article>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
+<price>250</price>
+<price_old>250</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/29/32102728596502_%2B2b582f16fc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/58212276268925_%2B419e996956.jpg</picture>
+<param name="Колір">темно-синій</param>
+<param name="Розмір">54см</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="12329" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -178116,7 +178167,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451-cb6c7</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -178133,7 +178184,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -178150,7 +178201,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451-ms2nx</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -178162,12 +178213,29 @@ SYSTEM "shops.dtd">
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="12333" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3399451-h5nwe</article>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
+<price>250</price>
+<price_old>250</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/34/70325081039379_%2B32f3c71a52.jpg</picture>
+<picture>https://letimo.com.ua/content/images/34/45367138048639_%2B59bd67c17b.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">54см</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="12334" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451-gzdxy</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -178184,7 +178252,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -178201,7 +178269,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3399451</article>
-<name_ua><![CDATA[Шапка в'язана зимова «Олені»]]></name_ua>
+<name_ua><![CDATA[Шапка в'язана зимова для хлопчика «Олені»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка в'язана зимова  Олені </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний</li><li>настрій та комфорт взимку</li><li>Утеплена флісом по всій площі</li><li>Помпон на кнопці, тож можна</li><li>відстібнути за бажанням або для прання</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>UNISEX</li><li>Колір помпону/оленів може відрізнятися від представлених на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</li><li>Розміри (обхват голови): 50 52 см, 54 56 см</li><li>Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний</li></ul>]]></description_ua>
 <price>250</price>
 <price_old>250</price_old>
@@ -189671,6 +189739,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="13711" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3483451</article>
+<name_ua><![CDATA[В'язана демісезонна шапка для дівчинки «Купер»]]></name_ua>
+<description_ua><![CDATA[<p><strong>В'язана демісезонна шапка  Купер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана шапка з м'якої бавовняної пряжі</li><li>Базова, підійде під все, величезна палітра відтінків</li><li>Шапка декорована фірмовою нашивкою з екошкіри, двошарова, з відворотом</li><li>Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність.</li><li>Підійде орієнтовно на 1-5 рочків</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Розміри (обхват голови): 46 50 см, 52 56 см</li><li>Кольори: Рожевий, Небесний, Блакитний, Чорний, Світла пудра, Гірчиця, Хакі, Світло-бежевий, (857) Білий, Джинс, Антрацит, Пудра, Молочний, Червоний, Темно-синій, Корал, Світло-сірий, Лавандовий, Світлий хакі, Світло-рожевий, Бежевий, Кавовий, Світлий джинс, Темно-бежевий, Темно-сірий меланж, Світло-жовтий, Білий</li></ul>]]></description_ua>
+<price>460</price>
+<price_old>460</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/62953912906242_%2Bef3670a6c3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/49471373444451_%2B5a817bed78.jpg</picture>
+<param name="Колір">чорний</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">50% бавовна, 50% акрил</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="13712" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -197214,6 +197299,23 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/1/98272051167257_%2Bf4cd5be525.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/44428788995506_%2B828dc3ff35.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">Універсальний</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="14551" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1122</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3529451-h5nwe</article>
+<name_ua><![CDATA[М'який в'язаний хомут «Рубчик Віскоза»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'який в'язаний хомут  Рубчик Віскоза </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонний баф із преміальної пряжі в універсальному розмірі</li><li>Підійде як дітям, так і дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%</li><li>Розміри: Універсальний</li><li>Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/2/73787233866823_%2Ba9963ee4a4.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/51554894970368_%2B16cc39c2dc.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
@@ -210239,6 +210341,488 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/44/61826287809173_%2B7b1b4d122c.jpg</picture>
 <param name="Колір">червоний</param>
 <param name="Розмір">6–24 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15994" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/45/43636037430800_%2B079f674eeb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/45/48746358920290_%2B235f22f5e4.jpg</picture>
+<picture>https://letimo.com.ua/content/images/45/43253230505807_%2B10b069108c.jpg</picture>
+<param name="Колір">коричневий</param>
+<param name="Розмір">0-12 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15995" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/46/49223124283847_%2B33a5237695.jpg</picture>
+<picture>https://letimo.com.ua/content/images/46/66002340439324_%2Ba276769df7.jpg</picture>
+<picture>https://letimo.com.ua/content/images/46/55308387971975_%2Bac20b5b3af.jpg</picture>
+<param name="Колір">молочний</param>
+<param name="Розмір">0-12 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15996" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451-ms2nx</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/47/79750916424171_%2B147ecab080.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/78320384517134_%2Bbda52adf83.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/11664990023004_%2Bff4d320ad1.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">0-12 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15997" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451-1988j</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/48/96374204834919_%2B0816b09e66.jpg</picture>
+<picture>https://letimo.com.ua/content/images/48/61598445923108_%2B020fcf79b9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/48/71530957881790_%2B0091f019bd.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">0-12 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15998" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451-rv8b1</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/49/58261125574291_%2B53a8314594.jpg</picture>
+<picture>https://letimo.com.ua/content/images/49/75619699393573_%2Ba96a2d152b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/49/81358279431850_%2B14ac346e3e.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">0-12 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15999" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/50/94921214268696_%2B3e78be8810.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/13650770656925_%2B5651f2f4cf.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/53691674057868_%2Bb0606f1f70.jpg</picture>
+<param name="Колір">коричневий</param>
+<param name="Розмір">1-3 роки</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16000" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451-rv8b1</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/1/22828631329863_%2Bcae220758d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/1/13782000729955_%2Be4c050449d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/1/51973078502202_%2Ba9edc8ab0b.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">1-3 роки</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16001" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/2/59641741592232_%2B2bd58705cf.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/75454877755138_%2B3076a48106.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/54805184578243_%2B364bf2c10f.jpg</picture>
+<param name="Колір">коричневий</param>
+<param name="Розмір">3-6 років</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16002" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1088</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3672451-rv8b1</article>
+<name_ua><![CDATA[Рукавиці Talvi «Плюшик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'які плюшеві рукавиці, в яких маленьким ручкам тепло навіть у мороз.</strong></p> <p>Рукавиці Talvi  Плюшик  пошиті з пухнастої тканини тедді, а всередині   теплий фліс. Однопала модель без пальчиків: малюку легко вдягати, а тепло не виходить. М'яка резинка на зап'ястку тримає рукавичку на руці й не дає снігу потрапити всередину.</p> <ul><li><strong>Верх:</strong> тедді   80% поліестер, 20% віскоза</li><li><strong>Підкладка:</strong> фліс, 100% поліестер</li><li><strong>Сезон:</strong> осінь, зима, демісезон</li><li><strong>Розміри:</strong> 0 12 міс, 1 3 роки, 3 6 років</li><li><strong>Для кого:</strong> унісекс   для дівчаток і хлопчиків</li><li><strong>Виробник:</strong> Talvi, Україна</li></ul> <p>Пасують до шапок і шоломів Talvi   легко зібрати теплий комплект на зиму. В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>394</price>
+<price_old>415</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/3/42989305098175_%2Bd74a0844d8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/3/73038716016289_%2Bd629d383ac.jpg</picture>
+<picture>https://letimo.com.ua/content/images/3/78232376589474_%2B38a266ccc5.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">3-6 років</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16003" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1130</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT3673451</article>
+<name_ua><![CDATA[Новорічне боді для малюка з довгим рукавом і горлом «Гноми + потяг»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Святкове червоне боді, в якому малюк   головна прикраса новорічного вечора.</strong></p> <p>Боді з довгим рукавом і високим коміром-гольфом прикрашене принтом: веселі гноми їдуть на червоному паровозику з сердечками й подарунками. Кнопки на плечі допомагають легко вдягнути боді через голову, а кнопки знизу   швидко перевдягнути малюка.</p> <ul><li><strong>Колір:</strong> червоний</li><li><strong>Фасон:</strong> довгий рукав, комір-гольф</li><li><strong>Застібка:</strong> кнопки на плечі та між ніжками</li><li><strong>Вік:</strong> 3 24 міс</li><li><strong>Привід:</strong> Новий рік, Різдво, святкова фотосесія</li></ul> <p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>288</price>
+<price_old>288</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/4/1440x1800l80mc0/65294534810372.png</picture>
+<param name="Колір">червоний</param>
+<param name="Розмір">3–24 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16004" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3663451-1hbni</article>
+<name_ua><![CDATA[Костюм утеплений з ґудзиками LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Декоративні ґудзики</strong> на світшоті   акуратний акцент.</li>  <li><strong>Манжети на рукавах і внизу</strong> тримають тепло.</li>  <li><strong>Штани на резинці</strong> з кишенями і ґудзиками-акцентами.</li>  <li><strong>Манжети внизу штанів</strong>   не задираються.</li>  </ul>  <p><strong>Колір:</strong> пісочно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>68</td><td>63 68</td><td>3 6 міс</td></tr><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>832</price>
+<price_old>832</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/5/1440x1800l80mc0/38186822659073.png</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">68см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16005" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3663451-1hbni</article>
+<name_ua><![CDATA[Костюм утеплений з ґудзиками LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Декоративні ґудзики</strong> на світшоті   акуратний акцент.</li>  <li><strong>Манжети на рукавах і внизу</strong> тримають тепло.</li>  <li><strong>Штани на резинці</strong> з кишенями і ґудзиками-акцентами.</li>  <li><strong>Манжети внизу штанів</strong>   не задираються.</li>  </ul>  <p><strong>Колір:</strong> пісочно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>68</td><td>63 68</td><td>3 6 міс</td></tr><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>851</price>
+<price_old>851</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/80573672487326.png</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">74см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16006" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3663451-1hbni</article>
+<name_ua><![CDATA[Костюм утеплений з ґудзиками LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Декоративні ґудзики</strong> на світшоті   акуратний акцент.</li>  <li><strong>Манжети на рукавах і внизу</strong> тримають тепло.</li>  <li><strong>Штани на резинці</strong> з кишенями і ґудзиками-акцентами.</li>  <li><strong>Манжети внизу штанів</strong>   не задираються.</li>  </ul>  <p><strong>Колір:</strong> пісочно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>68</td><td>63 68</td><td>3 6 міс</td></tr><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>869</price>
+<price_old>869</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/7/1440x1800l80mc0/60703505127193.png</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">80см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16007" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3663451-1hbni</article>
+<name_ua><![CDATA[Костюм утеплений з ґудзиками LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Декоративні ґудзики</strong> на світшоті   акуратний акцент.</li>  <li><strong>Манжети на рукавах і внизу</strong> тримають тепло.</li>  <li><strong>Штани на резинці</strong> з кишенями і ґудзиками-акцентами.</li>  <li><strong>Манжети внизу штанів</strong>   не задираються.</li>  </ul>  <p><strong>Колір:</strong> пісочно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>68</td><td>63 68</td><td>3 6 міс</td></tr><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>897</price>
+<price_old>897</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/8/1440x1800l80mc0/76952082247085.png</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">86см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16013" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3651451-1hbni</article>
+<name_ua><![CDATA[Ромпер утеплений без капюшона з відкритою ніжкою LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений ромпер LETIMO з відкритою ніжкою   для малюків, які вже активно повзають і стають на ніжки. Тримає тепло і не сковує рухів.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Комір-стійка в рубчик</strong> м'яко прилягає до шиї.</li>  <li><strong>Діагональна блискавка</strong>   швидко вдягнути і переодягнути.</li>  <li><strong>Манжети на рукавах і ніжках</strong> тримають посадку, не задираються.</li>  <li><strong>Відкриті ніжки</strong>   зручно носити зі шкарпетками чи пінетками.</li>  </ul>  <p><strong>Колір:</strong> карамельно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr><tr><td>92</td><td>87 92</td><td>1,5 2 роки</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>470</price>
+<price_old>470</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/14/70977908428463_%2B91d9dea699.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">74см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16014" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3651451-1hbni</article>
+<name_ua><![CDATA[Ромпер утеплений без капюшона з відкритою ніжкою LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений ромпер LETIMO з відкритою ніжкою   для малюків, які вже активно повзають і стають на ніжки. Тримає тепло і не сковує рухів.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Комір-стійка в рубчик</strong> м'яко прилягає до шиї.</li>  <li><strong>Діагональна блискавка</strong>   швидко вдягнути і переодягнути.</li>  <li><strong>Манжети на рукавах і ніжках</strong> тримають посадку, не задираються.</li>  <li><strong>Відкриті ніжки</strong>   зручно носити зі шкарпетками чи пінетками.</li>  </ul>  <p><strong>Колір:</strong> карамельно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr><tr><td>92</td><td>87 92</td><td>1,5 2 роки</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>575</price>
+<price_old>575</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/15/40234153477849_%2Bf4544ec34a.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">80см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16015" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3651451-1hbni</article>
+<name_ua><![CDATA[Ромпер утеплений без капюшона з відкритою ніжкою LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений ромпер LETIMO з відкритою ніжкою   для малюків, які вже активно повзають і стають на ніжки. Тримає тепло і не сковує рухів.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Комір-стійка в рубчик</strong> м'яко прилягає до шиї.</li>  <li><strong>Діагональна блискавка</strong>   швидко вдягнути і переодягнути.</li>  <li><strong>Манжети на рукавах і ніжках</strong> тримають посадку, не задираються.</li>  <li><strong>Відкриті ніжки</strong>   зручно носити зі шкарпетками чи пінетками.</li>  </ul>  <p><strong>Колір:</strong> карамельно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr><tr><td>92</td><td>87 92</td><td>1,5 2 роки</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>567</price>
+<price_old>567</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/16/80495447420846_%2B26099514d1.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">86см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16016" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3651451-1hbni</article>
+<name_ua><![CDATA[Ромпер утеплений без капюшона з відкритою ніжкою LETIMO]]></name_ua>
+<description_ua><![CDATA[<p>Утеплений ромпер LETIMO з відкритою ніжкою   для малюків, які вже активно повзають і стають на ніжки. Тримає тепло і не сковує рухів.</p>  <ul>  <li><strong>Тканина:</strong> щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.</li>  <li><strong>Комір-стійка в рубчик</strong> м'яко прилягає до шиї.</li>  <li><strong>Діагональна блискавка</strong>   швидко вдягнути і переодягнути.</li>  <li><strong>Манжети на рукавах і ніжках</strong> тримають посадку, не задираються.</li>  <li><strong>Відкриті ніжки</strong>   зручно носити зі шкарпетками чи пінетками.</li>  </ul>  <p><strong>Колір:</strong> карамельно-бежевий.</p>  <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p>  <h3>Таблиця розмірів</h3>  <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>74</td><td>69 74</td><td>6 9 міс</td></tr><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr><tr><td>92</td><td>87 92</td><td>1,5 2 роки</td></tr></tbody></table>  <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p>  <h3>Часті запитання</h3>  <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p>  <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p>  <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.</p>]]></description_ua>
+<price>624</price>
+<price_old>624</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/17/66996336029693_%2B457e450408.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">92см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16008" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1130</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT3674451</article>
+<name_ua><![CDATA[Боді з довгим рукавом Findik «Ведмедик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Боді з довгим рукавом і веселим ведмедиком, який ласує медом.</strong></p><p>Бавовняне боді Findik з яскравим принтом ведмедика з горщиком меду. Широкий виріз-конверт на плечах   боді легко вдягати через голову, а кнопки знизу дозволяють швидко перевдягнути малюка.</p><ul><li><strong>Фасон:</strong> довгий рукав, виріз-конверт</li><li><strong>Застібка:</strong> кнопки між ніжками</li><li><strong>Вік:</strong> 3 18 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>202</price>
+<price_old>202</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/9/41544335386490_%2B9cebcebf5b.jpg</picture>
+<param name="Колір">рожевий</param>
+<param name="Розмір">3–18 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16009" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1130</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT3674451</article>
+<name_ua><![CDATA[Боді з довгим рукавом Findik «Ведмедик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Боді з довгим рукавом і веселим ведмедиком, який ласує медом.</strong></p><p>Бавовняне боді Findik з яскравим принтом ведмедика з горщиком меду. Широкий виріз-конверт на плечах   боді легко вдягати через голову, а кнопки знизу дозволяють швидко перевдягнути малюка.</p><ul><li><strong>Фасон:</strong> довгий рукав, виріз-конверт</li><li><strong>Застібка:</strong> кнопки між ніжками</li><li><strong>Вік:</strong> 3 18 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>202</price>
+<price_old>202</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/10/78842991382672_%2B7150cac4d9.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">3–18 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16010" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1130</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT3675451</article>
+<name_ua><![CDATA[Боді з довгим рукавом Findik «One»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Ніжне боді з написом  One    для першого дня народження або щоденних фото.</strong></p><p>Бавовняне боді Findik персикового кольору з написом  One  і сердечком. Виріз-конверт на плечах і кнопки знизу   вдягати й перевдягати легко.</p><ul><li><strong>Фасон:</strong> довгий рукав, виріз-конверт</li><li><strong>Застібка:</strong> кнопки між ніжками</li><li><strong>Вік:</strong> 3 18 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>198</price>
+<price_old>198</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/11/77464568801835_%2B71eefe4efa.jpg</picture>
+<param name="Колір">персиковий</param>
+<param name="Розмір">3–18 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16011" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1130</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT3676451</article>
+<name_ua><![CDATA[Боді з довгим рукавом і горлом однотонне]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базове тепле боді з горлом   під светр, комбінезон чи просто на кожен день.</strong></p><p>Однотонне боді коричневого відтінку з високим коміром-гольфом і манжетами на рукавах. Кнопки на плечі допомагають легко вдягти боді через голову, а кнопки знизу   швидко перевдягнути малюка.</p><ul><li><strong>Фасон:</strong> довгий рукав, комір-гольф, манжети</li><li><strong>Застібка:</strong> кнопки на плечі та між ніжками</li><li><strong>Вік:</strong> 6 24 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>312</price>
+<price_old>312</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/70092656248192_%2B91c73fc224.jpg</picture>
+<param name="Колір">коричневий</param>
+<param name="Розмір">6–24 міс</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16012" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1130</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT3677451</article>
+<name_ua><![CDATA[Боді з довгим рукавом і горлом однотонне]]></name_ua>
+<description_ua><![CDATA[<p><strong>Яскраве базове боді з горлом гірчичного кольору   тепло й стильно щодня.</strong></p><p>Однотонне боді з високим коміром-гольфом і довгим рукавом. Кнопки на плечі допомагають легко вдягти боді через голову, а кнопки знизу   швидко перевдягнути малюка.</p><ul><li><strong>Фасон:</strong> довгий рукав, комір-гольф</li><li><strong>Застібка:</strong> кнопки на плечі та між ніжками</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>234</price>
+<price_old>234</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/13/78723803856327_%2B904444bce8.jpg</picture>
+<param name="Колір">гірчичний</param>
+<param name="Розмір">-</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16017" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1135</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3678451-1hbni</article>
+<name_ua><![CDATA[Комбінезон демісезонний з плащівки LETIMO]]></name_ua>
+<description_ua><![CDATA[<p><strong>Легкий стьобаний комбінезон для прогулянок у прохолодну погоду   весна та осінь.</strong></p><p>Комбінезон LETIMO з плащової тканини: верх захищає від вітру й мряки, а стьобка хвилями тримає форму. Капюшон з вушками, довга блискавка від горловини до ніжки   малюка легко вдягати. Ніжки закриті, на рукавах   трикотажні манжети, які не пускають холод.</p><ul><li><strong>Тканина верху:</strong> плащівка</li><li><strong>Сезон:</strong> демісезон   весна, осінь</li><li><strong>Застібка:</strong> блискавка</li><li><strong>Капюшон:</strong> з вушками</li><li><strong>Розміри:</strong> 62, 68, 74 см</li><li><strong>Виробник:</strong> LETIMO, Україна</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>1063</price>
+<price_old>1063</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/18/89577104170030_%2B9031777fa3.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">62см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16018" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1135</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3678451-1hbni</article>
+<name_ua><![CDATA[Комбінезон демісезонний з плащівки LETIMO]]></name_ua>
+<description_ua><![CDATA[<p><strong>Легкий стьобаний комбінезон для прогулянок у прохолодну погоду   весна та осінь.</strong></p><p>Комбінезон LETIMO з плащової тканини: верх захищає від вітру й мряки, а стьобка хвилями тримає форму. Капюшон з вушками, довга блискавка від горловини до ніжки   малюка легко вдягати. Ніжки закриті, на рукавах   трикотажні манжети, які не пускають холод.</p><ul><li><strong>Тканина верху:</strong> плащівка</li><li><strong>Сезон:</strong> демісезон   весна, осінь</li><li><strong>Застібка:</strong> блискавка</li><li><strong>Капюшон:</strong> з вушками</li><li><strong>Розміри:</strong> 62, 68, 74 см</li><li><strong>Виробник:</strong> LETIMO, Україна</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>1098</price>
+<price_old>1098</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/19/36916709454895_%2B6dc999f7ab.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">68см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16019" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1135</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3678451-1hbni</article>
+<name_ua><![CDATA[Комбінезон демісезонний з плащівки LETIMO]]></name_ua>
+<description_ua><![CDATA[<p><strong>Легкий стьобаний комбінезон для прогулянок у прохолодну погоду   весна та осінь.</strong></p><p>Комбінезон LETIMO з плащової тканини: верх захищає від вітру й мряки, а стьобка хвилями тримає форму. Капюшон з вушками, довга блискавка від горловини до ніжки   малюка легко вдягати. Ніжки закриті, на рукавах   трикотажні манжети, які не пускають холод.</p><ul><li><strong>Тканина верху:</strong> плащівка</li><li><strong>Сезон:</strong> демісезон   весна, осінь</li><li><strong>Застібка:</strong> блискавка</li><li><strong>Капюшон:</strong> з вушками</li><li><strong>Розміри:</strong> 62, 68, 74 см</li><li><strong>Виробник:</strong> LETIMO, Україна</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>1113</price>
+<price_old>1113</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/20/43737008651000_%2B14967b335b.jpg</picture>
+<param name="Колір">темно-коричневий</param>
+<param name="Розмір">74см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16020" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1135</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3678451</article>
+<name_ua><![CDATA[Комбінезон демісезонний з плащівки LETIMO]]></name_ua>
+<description_ua><![CDATA[<p><strong>Легкий стьобаний комбінезон для прогулянок у прохолодну погоду   весна та осінь.</strong></p><p>Комбінезон LETIMO з плащової тканини: верх захищає від вітру й мряки, а стьобка хвилями тримає форму. Капюшон з вушками, довга блискавка від горловини до ніжки   малюка легко вдягати. Ніжки закриті, на рукавах   трикотажні манжети, які не пускають холод.</p><ul><li><strong>Тканина верху:</strong> плащівка</li><li><strong>Сезон:</strong> демісезон   весна, осінь</li><li><strong>Застібка:</strong> блискавка</li><li><strong>Капюшон:</strong> з вушками</li><li><strong>Розміри:</strong> 62, 68, 74 см</li><li><strong>Виробник:</strong> LETIMO, Україна</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>1063</price>
+<price_old>1063</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/21/61938184308359_%2Bb4f0ffd6aa.jpg</picture>
+<param name="Колір">молочний</param>
+<param name="Розмір">62см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16021" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1135</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3678451</article>
+<name_ua><![CDATA[Комбінезон демісезонний з плащівки LETIMO]]></name_ua>
+<description_ua><![CDATA[<p><strong>Легкий стьобаний комбінезон для прогулянок у прохолодну погоду   весна та осінь.</strong></p><p>Комбінезон LETIMO з плащової тканини: верх захищає від вітру й мряки, а стьобка хвилями тримає форму. Капюшон з вушками, довга блискавка від горловини до ніжки   малюка легко вдягати. Ніжки закриті, на рукавах   трикотажні манжети, які не пускають холод.</p><ul><li><strong>Тканина верху:</strong> плащівка</li><li><strong>Сезон:</strong> демісезон   весна, осінь</li><li><strong>Застібка:</strong> блискавка</li><li><strong>Капюшон:</strong> з вушками</li><li><strong>Розміри:</strong> 62, 68, 74 см</li><li><strong>Виробник:</strong> LETIMO, Україна</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>1098</price>
+<price_old>1098</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/76009443108104.jpg</picture>
+<param name="Колір">молочний</param>
+<param name="Розмір">68см</param>
+
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16022" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1135</categoryId>
+<vendor>LETIMO</vendor>
+<article>LT3678451</article>
+<name_ua><![CDATA[Комбінезон демісезонний з плащівки LETIMO]]></name_ua>
+<description_ua><![CDATA[<p><strong>Легкий стьобаний комбінезон для прогулянок у прохолодну погоду   весна та осінь.</strong></p><p>Комбінезон LETIMO з плащової тканини: верх захищає від вітру й мряки, а стьобка хвилями тримає форму. Капюшон з вушками, довга блискавка від горловини до ніжки   малюка легко вдягати. Ніжки закриті, на рукавах   трикотажні манжети, які не пускають холод.</p><ul><li><strong>Тканина верху:</strong> плащівка</li><li><strong>Сезон:</strong> демісезон   весна, осінь</li><li><strong>Застібка:</strong> блискавка</li><li><strong>Капюшон:</strong> з вушками</li><li><strong>Розміри:</strong> 62, 68, 74 см</li><li><strong>Виробник:</strong> LETIMO, Україна</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
+<price>1113</price>
+<price_old>1113</price_old>
+<stock_quantity>1</stock_quantity>
+<picture>https://letimo.com.ua/content/images/23/86140928186108_%2B96b655adcd.jpg</picture>
+<param name="Колір">молочний</param>
+<param name="Розмір">74см</param>
 
 <param name="страна-производитель">Україна</param>
 </offer>
