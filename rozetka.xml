@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-11 20:08">
+<yml_catalog date="2026-12-11 21:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -9279,6 +9279,24 @@ SYSTEM "shops.dtd">
 <param name="Склад">95% бавовна 5% еластан</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="2283" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT111451-1ikzg</article>
+<name><![CDATA[Шапка ''Emoji'', Морская MagBaby 50-54 (2283)]]></name>
+<name_ua><![CDATA[Шапка ''Emoji'' MagBaby морської хвилі 50-54 (2283)]]></name_ua>
+<description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
+<description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
+<price>617</price>
+<price_old>617</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/34/67723469031840_%2B943513a5e6.jpg</picture>
+<param name="Колір">морської хвилі</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">95% бавовна 5% еластан</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="2284" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -9297,38 +9315,20 @@ SYSTEM "shops.dtd">
 <param name="Склад">95% бавовна 5% еластан</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2288" available="true">
+   <offer id="2285" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
-<article>LT111451-rv8nj</article>
-<name><![CDATA[Шапка ''Emoji'', Темный таш MagBaby 38-42 (3-6 мес.) (2288)]]></name>
-<name_ua><![CDATA[Шапка ''Emoji'' MagBaby темно-бежевий 38-42 (3-6 міс.) (2288)]]></name_ua>
+<article>LT111451</article>
+<name><![CDATA[Шапка ''Emoji'', Персиковая. MagBaby 42-46 (6-12 мес.) (2285)]]></name>
+<name_ua><![CDATA[Шапка ''Emoji'' MagBaby персиковий 42-46 (6-12 міс.) (2285)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
 <price>617</price>
 <price_old>617</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/39/19021735430782_%2Ba0be5011de.jpg</picture>
-<param name="Колір">темно-бежевий</param>
-<param name="Розмір">38-42 (3-6 міс.)</param>
-<param name="Склад">95% бавовна 5% еластан</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2289" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT111451-rv8nj</article>
-<name><![CDATA[Шапка ''Emoji'', Темный таш MagBaby 42-46 (6-12 мес.) (2289)]]></name>
-<name_ua><![CDATA[Шапка ''Emoji'' MagBaby темно-бежевий 42-46 (6-12 міс.) (2289)]]></name_ua>
-<description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
-<description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
-<price>617</price>
-<price_old>617</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/40/89921359259995_%2B3147020eb4.jpg</picture>
-<param name="Колір">темно-бежевий</param>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/36/88191685587067_%2B811dfcbb3c.jpg</picture>
+<param name="Колір">персиковий</param>
 <param name="Розмір">42-46 (6-12 міс.)</param>
 <param name="Склад">95% бавовна 5% еластан</param>
 <param name="Країна-виробник товару">Україна</param>
@@ -19720,42 +19720,6 @@ SYSTEM "shops.dtd">
 <param name="Кількість в наборі">1</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2283" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT111451-1ikzg</article>
-<name><![CDATA[Шапка ''Emoji'', Морская MagBaby 50-54 (2283)]]></name>
-<name_ua><![CDATA[Шапка ''Emoji'' MagBaby морської хвилі 50-54 (2283)]]></name_ua>
-<description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
-<description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
-<price>617</price>
-<price_old>617</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/34/67723469031840_%2B943513a5e6.jpg</picture>
-<param name="Колір">морської хвилі</param>
-<param name="Розмір">50-54</param>
-<param name="Склад">95% бавовна 5% еластан</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2285" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT111451</article>
-<name><![CDATA[Шапка ''Emoji'', Персиковая. MagBaby 42-46 (6-12 мес.) (2285)]]></name>
-<name_ua><![CDATA[Шапка ''Emoji'' MagBaby персиковий 42-46 (6-12 міс.) (2285)]]></name_ua>
-<description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
-<description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
-<price>617</price>
-<price_old>617</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/88191685587067_%2B811dfcbb3c.jpg</picture>
-<param name="Колір">персиковий</param>
-<param name="Розмір">42-46 (6-12 міс.)</param>
-<param name="Склад">95% бавовна 5% еластан</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
    <offer id="2286" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -19789,6 +19753,42 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/72467437399904_%2Ba02364e590.jpg</picture>
 <param name="Колір">персиковий</param>
 <param name="Розмір">50-54</param>
+<param name="Склад">95% бавовна 5% еластан</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2288" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT111451-rv8nj</article>
+<name><![CDATA[Шапка ''Emoji'', Темный таш MagBaby 38-42 (3-6 мес.) (2288)]]></name>
+<name_ua><![CDATA[Шапка ''Emoji'' MagBaby темно-бежевий 38-42 (3-6 міс.) (2288)]]></name_ua>
+<description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
+<description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
+<price>617</price>
+<price_old>617</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/39/19021735430782_%2Ba0be5011de.jpg</picture>
+<param name="Колір">темно-бежевий</param>
+<param name="Розмір">38-42 (3-6 міс.)</param>
+<param name="Склад">95% бавовна 5% еластан</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2289" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT111451-rv8nj</article>
+<name><![CDATA[Шапка ''Emoji'', Темный таш MagBaby 42-46 (6-12 мес.) (2289)]]></name>
+<name_ua><![CDATA[Шапка ''Emoji'' MagBaby темно-бежевий 42-46 (6-12 міс.) (2289)]]></name_ua>
+<description_ua><![CDATA[<p>Шапка  Emoji    демісезонна шапочка з вишивкою-емоцією для прохолодної осені й весни.</p><h3>Що важливо</h3><ul><li>Склад: 95% бавовна, 5% лайкра.</li><li>Бавовняна рібана у 2 шари.</li><li>Регульований підворот: шапку можна підігнати по голові й закрити вушка.</li><li>Яскрава вишивка, яка подобається дітям.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною, щоб шапка не розтягнулася.</p><p><strong>Порада:</strong> розмір шапки обирайте за обхватом голови   так точніше, ніж за віком.</p>]]></description_ua>
+<description><![CDATA[<p>Шапка Emoji демисезонная шапочка с вышивкой-эмоцией для прохладной осени и весны.</p><h3> Что важно</h3><ul><li> Состав: 95% хлопок, 5% лайкра.</li><li> Хлопковая рыба в 2 слоя.</li><li> Регулируемый подворот: шапку можно подогнать по голове и закрыть ушки.</li><li> Яркая вышивка, которая нравится детям.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной, чтобы шапка не растянулась.</p><p> <strong>Совет:</strong> размер шапки выбирайте по обхвату головы так точнее, чем по возрасту.</p>]]></description>
+<price>617</price>
+<price_old>617</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/40/89921359259995_%2B3147020eb4.jpg</picture>
+<param name="Колір">темно-бежевий</param>
+<param name="Розмір">42-46 (6-12 міс.)</param>
 <param name="Склад">95% бавовна 5% еластан</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
@@ -21108,7 +21108,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3396" available="true">
+   <offer id="3396" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -21119,7 +21119,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков помогает при приучении к горшку. Это не замена подгузника: малыш чувствует, что мокро, и побыстрее учится проситься.</p><h3> Что важно</h3><ul><li> Четыре слоя: хлопчатобумажная махра к телу, поглотительный слой, махра на мембране и хлопковый трикотаж снаружи.</li><li> Мембрана задерживает влажный пол и мебель остается сухой.</li><li> Без кнопок и липучек: ребенок учится снимать трусики сам.</li><li> Размер по весу: 1611 кг, 2915 кг, 31217 кг.</li></ul><h3> Уход</h3><p> Стирать в стиральной машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно, иначе подтекают трусики. Если требуется полная сухость, лучше выбрать многоразовые подгузники.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/84411210730008_%2B1dd03552bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/60910338393019_%2B16b03cb663.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/92676634670944_%2B763efff39b.jpg</picture>
@@ -31929,6 +31929,72 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Плащівка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="1806" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT410451</article>
+<name><![CDATA[Костюм "Marti", бежевый MagBaby 62 см (1806)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby бежевий 62 см (1806)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
+<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
+<price>954</price>
+<price_old>954</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/7/99146508558864_%2B4fffa07d2c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/7/kostium-marti-bezhevyi-62-0-3-mis-32966652533652_%2B18ee7aa819.jpg</picture>
+<picture>https://letimo.com.ua/content/images/7/kostium-marti-bezhevyi-62-0-3-mis-88126965928589_%2Badf0af7c42.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">62см</param>
+<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Стать">Унисекс</param>
+<param name="Вид виробу">костюм</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="1807" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT410451</article>
+<name><![CDATA[Костюм "Marti", бежевый MagBaby 68 см (1807)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby бежевий 68 см (1807)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
+<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
+<price>954</price>
+<price_old>954</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/8/33964813125455_%2Bd202e6a4b8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/8/kostium-marti-bezhevyi-68-3-6-mis-90313854971681_%2B99c2256eff.jpg</picture>
+<picture>https://letimo.com.ua/content/images/8/kostium-marti-bezhevyi-68-3-6-mis-52821689883665_%2B2e1d528dcc.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">68см</param>
+<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Стать">Унисекс</param>
+<param name="Вид виробу">костюм</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="1808" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT410451</article>
+<name><![CDATA[Костюм "Marti", бежевый MagBaby 74 см (1808)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby бежевий 74 см (1808)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
+<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
+<price>954</price>
+<price_old>954</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/9/23451354662591_%2B3acd40b471.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/kostium-marti-bezhevyi-74-6-9-mis-17347957510352_%2Baa6072960b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/kostium-marti-bezhevyi-74-6-9-mis-48200160423920_%2Be0edb2ef18.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">74см</param>
+<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Стать">Унисекс</param>
+<param name="Вид виробу">костюм</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="1809" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
@@ -31951,108 +32017,29 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">костюм</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1811" available="false">
+   <offer id="1810" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT410451-h6kir</article>
-<name><![CDATA[Костюм "Marti", сизый MagBaby 68 см (1811)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 68 см (1811)]]></name_ua>
+<name><![CDATA[Костюм "Marti", сизый MagBaby 62 см (1810)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 62 см (1810)]]></name_ua>
 <description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
 <description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
 <price>954</price>
 <price_old>954</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/12/34874539899931_%2Bf603684629.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-65402746460182_%2Bd16d56b51e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-82768737571274_%2B7df852b4b2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-32047721690835_%2Bb3d6a71b53.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-37520694146840_%2B3722075dce.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-96123740090561_%2B31aeca4e8d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-51198732233451_%2B2f4968a045.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-44946858680843_%2B19bb210f3e.jpg</picture>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/11/60988326773559_%2B3c8140d533.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-23163654354573_%2B02e8223103.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-95448098364483_%2B8a5275e1e1.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-69119738179546_%2Becbe0171db.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-17205297943900_%2Bb881a1fcd1.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-61636642779687_%2Bf58298ea7e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-88558542550445_%2B3bbdea3e63.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-35474030820484_%2B05ec4383c5.jpg</picture>
 <param name="Колір">сіро-голубий</param>
-<param name="Розмір">68см</param>
+<param name="Розмір">62см</param>
 <param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="1812" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT410451-h6kir</article>
-<name><![CDATA[Костюм "Marti", сизый MagBaby 74 см (1812)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 74 см (1812)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
-<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
-<price>954</price>
-<price_old>954</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/13/68779255718116_%2Bacea0b4d8d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-95178548352899_%2B0a32f429b6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-91770673003694_%2B200fc885cf.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-54627487323120_%2Beb352aff5b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-19989565340684_%2Bc0ddef0b46.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-51101378050683_%2B0bf2225732.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-37265568603294_%2B35c96cdb4f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-15356096136574_%2B768cc4b9b8.jpg</picture>
-<param name="Колір">сіро-голубий</param>
-<param name="Розмір">74см</param>
-<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="1813" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT410451-h6kir</article>
-<name><![CDATA[Костюм "Marti", сизый MagBaby 80 см (1813)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 80 см (1813)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
-<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
-<price>954</price>
-<price_old>954</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/14/84739170519618_%2B592fe642e8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-76661154462064_%2B5f0c2b4711.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-44040381634772_%2B4de1d90003.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-52426167019207_%2Baa0cabdbd0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-69685727327007_%2B4a8a8b41ad.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-12790437710525_%2Bf84a89c00a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-98835024160881_%2B5208b70bf0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-57692465704229_%2B46424e939b.jpg</picture>
-<param name="Колір">сіро-голубий</param>
-<param name="Розмір">80см</param>
-<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="1814" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT410451</article>
-<name><![CDATA[Костюм "Marti", лавандовый MagBaby 86 см (1814)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby лавандовий 86 см (1814)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
-<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
-<price>1140</price>
-<price_old>1425</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/15/68841524530516_%2B67251ac59f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-92877458047925_%2Bfe5cdefe37.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-39902108815972_%2B194ab29d2f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-97684250825405_%2B4eff62dc29.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-67544453390497_%2Bd292114b45.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-40484696970844_%2B1d6a0d2900.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-56086737834769_%2B988acd5e58.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-78745174373310_%2B581e0a8b87.jpg</picture>
-<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-42588305337271_%2Bd7ba57590f.jpg</picture>
-<param name="Колір">лавандовий</param>
-<param name="Розмір">86см</param>
-<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Сезон">всесезон</param>
-<param name="Стать">Унисекс</param>
-<param name="Вид виробу">костюм</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
    <offer id="2368" available="true">
@@ -33748,95 +33735,108 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1806" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT410451</article>
-<name><![CDATA[Костюм "Marti", бежевый MagBaby 62 см (1806)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby бежевий 62 см (1806)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
-<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
-<price>954</price>
-<price_old>954</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/7/99146508558864_%2B4fffa07d2c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/kostium-marti-bezhevyi-62-0-3-mis-32966652533652_%2B18ee7aa819.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/kostium-marti-bezhevyi-62-0-3-mis-88126965928589_%2Badf0af7c42.jpg</picture>
-<param name="Колір">бежевий</param>
-<param name="Розмір">62см</param>
-<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Стать">Унисекс</param>
-<param name="Вид виробу">костюм</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="1807" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT410451</article>
-<name><![CDATA[Костюм "Marti", бежевый MagBaby 68 см (1807)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby бежевий 68 см (1807)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
-<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
-<price>954</price>
-<price_old>954</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/8/33964813125455_%2Bd202e6a4b8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/8/kostium-marti-bezhevyi-68-3-6-mis-90313854971681_%2B99c2256eff.jpg</picture>
-<picture>https://letimo.com.ua/content/images/8/kostium-marti-bezhevyi-68-3-6-mis-52821689883665_%2B2e1d528dcc.jpg</picture>
-<param name="Колір">бежевий</param>
-<param name="Розмір">68см</param>
-<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Стать">Унисекс</param>
-<param name="Вид виробу">костюм</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="1808" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT410451</article>
-<name><![CDATA[Костюм "Marti", бежевый MagBaby 74 см (1808)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby бежевий 74 см (1808)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
-<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
-<price>954</price>
-<price_old>954</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/9/23451354662591_%2B3acd40b471.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/kostium-marti-bezhevyi-74-6-9-mis-17347957510352_%2Baa6072960b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/kostium-marti-bezhevyi-74-6-9-mis-48200160423920_%2Be0edb2ef18.jpg</picture>
-<param name="Колір">бежевий</param>
-<param name="Розмір">74см</param>
-<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
-<param name="Стать">Унисекс</param>
-<param name="Вид виробу">костюм</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="1810" available="true">
+   <offer id="1811" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT410451-h6kir</article>
-<name><![CDATA[Костюм "Marti", сизый MagBaby 62 см (1810)]]></name>
-<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 62 см (1810)]]></name_ua>
+<name><![CDATA[Костюм "Marti", сизый MagBaby 68 см (1811)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 68 см (1811)]]></name_ua>
 <description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
 <description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
 <price>954</price>
 <price_old>954</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/11/60988326773559_%2B3c8140d533.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-23163654354573_%2B02e8223103.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-95448098364483_%2B8a5275e1e1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-69119738179546_%2Becbe0171db.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-17205297943900_%2Bb881a1fcd1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-61636642779687_%2Bf58298ea7e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-88558542550445_%2B3bbdea3e63.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-35474030820484_%2B05ec4383c5.jpg</picture>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/34874539899931_%2Bf603684629.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-65402746460182_%2Bd16d56b51e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-82768737571274_%2B7df852b4b2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-32047721690835_%2Bb3d6a71b53.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-37520694146840_%2B3722075dce.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-96123740090561_%2B31aeca4e8d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-51198732233451_%2B2f4968a045.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/kostium-marti-syzyi-68-3-6-mis-44946858680843_%2B19bb210f3e.jpg</picture>
 <param name="Колір">сіро-голубий</param>
-<param name="Розмір">62см</param>
+<param name="Розмір">68см</param>
 <param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="1812" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT410451-h6kir</article>
+<name><![CDATA[Костюм "Marti", сизый MagBaby 74 см (1812)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 74 см (1812)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
+<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
+<price>954</price>
+<price_old>954</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/13/68779255718116_%2Bacea0b4d8d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-95178548352899_%2B0a32f429b6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-91770673003694_%2B200fc885cf.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-54627487323120_%2Beb352aff5b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-19989565340684_%2Bc0ddef0b46.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-51101378050683_%2B0bf2225732.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-37265568603294_%2B35c96cdb4f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/kostium-marti-syzyi-74-6-9-mis-15356096136574_%2B768cc4b9b8.jpg</picture>
+<param name="Колір">сіро-голубий</param>
+<param name="Розмір">74см</param>
+<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="1813" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT410451-h6kir</article>
+<name><![CDATA[Костюм "Marti", сизый MagBaby 80 см (1813)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby сіро-голубий 80 см (1813)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
+<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
+<price>954</price>
+<price_old>954</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/14/84739170519618_%2B592fe642e8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-76661154462064_%2B5f0c2b4711.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-44040381634772_%2B4de1d90003.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-52426167019207_%2Baa0cabdbd0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-69685727327007_%2B4a8a8b41ad.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-12790437710525_%2Bf84a89c00a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-98835024160881_%2B5208b70bf0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/kostium-marti-syzyi-80-9-12-mis-57692465704229_%2B46424e939b.jpg</picture>
+<param name="Колір">сіро-голубий</param>
+<param name="Розмір">80см</param>
+<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="1814" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT410451</article>
+<name><![CDATA[Костюм "Marti", лавандовый MagBaby 86 см (1814)]]></name>
+<name_ua><![CDATA[Костюм "Marti" MagBaby лавандовий 86 см (1814)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм &laquo;Marti&raquo; з вафельного трикотажу &mdash; для дому, прогулянок і фотосесій.</p>    <h3>Що важливо</h3>    <ul>   <li>Бавовняний вафельний трикотаж, не парить.</li>   <li>Кофта з V-горловиною і розрізами по боках.</li>   <li>Штани зручного крою.</li>   <li>Можна носити речі окремо.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> вафельна фактура гарно виглядає на домашніх фото.</p>  ]]></description_ua>
+<description><![CDATA[<p>Костюм «Marti» из вафельного трикотажа – для дома, прогулок и фотосессий.</p><h3> Что важно</h3><ul><li> Хлопковый вафельный трикотаж, не парящий.</li><li> Кофта с V-горловиной и разрезами по бокам.</li><li> Брюки удобного кроя.</li><li> Можно носить вещи по отдельности.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> вафельная фактура хорошо смотрится на домашних фото.</p>]]></description>
+<price>1140</price>
+<price_old>1425</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/15/68841524530516_%2B67251ac59f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-92877458047925_%2Bfe5cdefe37.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-39902108815972_%2B194ab29d2f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-97684250825405_%2B4eff62dc29.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-67544453390497_%2Bd292114b45.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-40484696970844_%2B1d6a0d2900.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-56086737834769_%2B988acd5e58.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-78745174373310_%2B581e0a8b87.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/kostium-marti-lavandovyi-86-12-18-mes.-42588305337271_%2Bd7ba57590f.jpg</picture>
+<param name="Колір">лавандовий</param>
+<param name="Розмір">86см</param>
+<param name="Склад">Вафельний трикотаж: 100% бавовна</param>
+<param name="Сезон">всесезон</param>
+<param name="Стать">Унисекс</param>
+<param name="Вид виробу">костюм</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
    <offer id="1815" available="false">
@@ -43916,6 +43916,44 @@ SYSTEM "shops.dtd">
 <param name="Розмір">86см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="2261" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451-1ikzg</article>
+<name><![CDATA[Лонгслив "Direct", Морской MagBaby 92 см (2261)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby морської хвилі 92 см (2261)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/34367023951074_%2B3596b5c329.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/lonhsliv-direct-morskyi-92-18-24-mis.-28935545313486_%2B99815cec82.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/lonhsliv-direct-morskyi-92-18-24-mis.-37335586293795_%2B4272785497.jpg</picture>
+<param name="Колір">морської хвилі</param>
+<param name="Розмір">92см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2262" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451-1ikzg</article>
+<name><![CDATA[Лонгслив "Direct", Морской MagBaby 98 см (2262)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby морської хвилі 98 см (2262)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/13/14575431602185_%2B38177ebfff.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/lonhsliv-direct-morskyi-98-2-3-roky-17542585425794_%2B634f206631.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/lonhsliv-direct-morskyi-98-2-3-roky-77855611900906_%2Bd3f0995a7c.jpg</picture>
+<param name="Колір">морської хвилі</param>
+<param name="Розмір">98см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="2263" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
@@ -43992,6 +44030,82 @@ SYSTEM "shops.dtd">
 <param name="Розмір">80см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="2267" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451-18n4s</article>
+<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 86 см (2267)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 86 см (2267)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>414</price>
+<price_old>552</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/18/46837762608793_%2Beba9ac5244.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/lonhsliv-direct-ametystovyi-86-12-18-mis.-16978309597055_%2B7d4612cefb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/lonhsliv-direct-ametystovyi-86-12-18-mis.-15265905588519_%2B09828d7690.jpg</picture>
+<param name="Колір">ліловий</param>
+<param name="Розмір">86см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2268" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451-18n4s</article>
+<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 92 см (2268)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 92 см (2268)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>414</price>
+<price_old>552</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/19/43681386414630_%2Bd4a92a5d27.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/lonhsliv-direct-ametystovyi-92-18-24-mis.-69954883472306_%2B18cb00152a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/lonhsliv-direct-ametystovyi-92-18-24-mis.-59245757839963_%2Bd08bd4e64a.jpg</picture>
+<param name="Колір">ліловий</param>
+<param name="Розмір">92см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2269" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451-18n4s</article>
+<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 98 см (2269)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 98 см (2269)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>414</price>
+<price_old>552</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/20/76907672287115_%2B3f9208d06a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/20/lonhsliv-direct-ametystovyi-98-2-3-roky-15628800836599_%2B1a039767f2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/20/lonhsliv-direct-ametystovyi-98-2-3-roky-97304931187479_%2B7d92c1036e.jpg</picture>
+<param name="Колір">ліловий</param>
+<param name="Розмір">98см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2270" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451-18n4s</article>
+<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 104 см (2270)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 104 см (2270)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>552</price>
+<price_old>552</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/21/17848458746455_%2B7ca85a4e9a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/lonhsliv-direct-ametystovyi-104-3-4-roky-22183501081930_%2Bb48dbc64c1.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/lonhsliv-direct-ametystovyi-104-3-4-roky-31369133001219_%2B3134035f4b.jpg</picture>
+<param name="Колір">ліловий</param>
+<param name="Розмір">104см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="2271" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
@@ -44047,120 +44161,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/24/lonhsliv-direct-chornyi-80-9-12-mis.-75313786958335_%2B0843cf5ed0.jpg</picture>
 <param name="Колір">чорний</param>
 <param name="Розмір">80см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2274" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451</article>
-<name><![CDATA[Лонгслив "Direct", Черный MagBaby 86 см (2274)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 86 см (2274)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/25/55515257174096_%2B32ff70fb2a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/lonhsliv-direct-chornyi-86-12-18-mis.-13774258007233_%2B312c55e565.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/lonhsliv-direct-chornyi-86-12-18-mis.-82197735849226_%2Bcd56a0e055.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">86см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2275" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451</article>
-<name><![CDATA[Лонгслив "Direct", Черный MagBaby 92 см (2275)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 92 см (2275)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/26/59424583505168_%2B2ab28d42aa.jpg</picture>
-<picture>https://letimo.com.ua/content/images/26/lonhsliv-direct-chornyi-92-18-24-mis.-27535535542733_%2B5d52c28d7b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/26/lonhsliv-direct-chornyi-92-18-24-mis.-43318093123009_%2B8317871675.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">92см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2276" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451</article>
-<name><![CDATA[Лонгслив "Direct", Черный MagBaby 98 см (2276)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 98 см (2276)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/27/73338568789999_%2B214f4fd2a4.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/lonhsliv-direct-chornyi-98-2-3-roky-99539750087318_%2Be3493f305e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/lonhsliv-direct-chornyi-98-2-3-roky-18438464570365_%2B2f47bc65b5.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">98см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2277" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451</article>
-<name><![CDATA[Лонгслив "Direct", Черный MagBaby 104 см (2277)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 104 см (2277)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/28/34747198448970_%2B576cbdac6c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/lonhsliv-direct-chornyi-104-3-4-roky-68285031400176_%2Bdbaa929c6a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/lonhsliv-direct-chornyi-104-3-4-roky-13768030603269_%2B62fbdb54af.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">104см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2278" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451</article>
-<name><![CDATA[Лонгслив "Direct", Черный MagBaby 110 см (2278)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 110 см (2278)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/29/89107830702824_%2Bc6b51f7df0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/lonhsliv-direct-chornyi-110-4-5-roky-19859976933032_%2B0917d36b06.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/lonhsliv-direct-chornyi-110-4-5-roky-75768381673638_%2B931ad62abb.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">110см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2279" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451</article>
-<name><![CDATA[Лонгслив "Direct", Черный MagBaby 116 см (2279)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 116 см (2279)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/30/47903693733482_%2B9c66be69f7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/30/lonhsliv-direct-chornyi-116-5-6-roky-26296947872018_%2Bfba3f0f421.jpg</picture>
-<picture>https://letimo.com.ua/content/images/30/lonhsliv-direct-chornyi-116-5-6-roky-30267881526859_%2B88f1e29d57.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">116см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
    <offer id="2348" available="true">
@@ -45367,118 +45367,118 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Трикотаж</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2261" available="false">
+   <offer id="2274" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
-<article>LT510451-1ikzg</article>
-<name><![CDATA[Лонгслив "Direct", Морской MagBaby 92 см (2261)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby морської хвилі 92 см (2261)]]></name_ua>
+<article>LT510451</article>
+<name><![CDATA[Лонгслив "Direct", Черный MagBaby 86 см (2274)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 86 см (2274)]]></name_ua>
 <description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
 <description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/12/34367023951074_%2B3596b5c329.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/lonhsliv-direct-morskyi-92-18-24-mis.-28935545313486_%2B99815cec82.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/lonhsliv-direct-morskyi-92-18-24-mis.-37335586293795_%2B4272785497.jpg</picture>
-<param name="Колір">морської хвилі</param>
-<param name="Розмір">92см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2262" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451-1ikzg</article>
-<name><![CDATA[Лонгслив "Direct", Морской MagBaby 98 см (2262)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby морської хвилі 98 см (2262)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>633</price>
-<price_old>633</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/13/14575431602185_%2B38177ebfff.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/lonhsliv-direct-morskyi-98-2-3-roky-17542585425794_%2B634f206631.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/lonhsliv-direct-morskyi-98-2-3-roky-77855611900906_%2Bd3f0995a7c.jpg</picture>
-<param name="Колір">морської хвилі</param>
-<param name="Розмір">98см</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2267" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1124</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT510451-18n4s</article>
-<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 86 см (2267)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 86 см (2267)]]></name_ua>
-<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
-<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>414</price>
-<price_old>552</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/18/46837762608793_%2Beba9ac5244.jpg</picture>
-<picture>https://letimo.com.ua/content/images/18/lonhsliv-direct-ametystovyi-86-12-18-mis.-16978309597055_%2B7d4612cefb.jpg</picture>
-<picture>https://letimo.com.ua/content/images/18/lonhsliv-direct-ametystovyi-86-12-18-mis.-15265905588519_%2B09828d7690.jpg</picture>
-<param name="Колір">ліловий</param>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/25/55515257174096_%2B32ff70fb2a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/lonhsliv-direct-chornyi-86-12-18-mis.-13774258007233_%2B312c55e565.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/lonhsliv-direct-chornyi-86-12-18-mis.-82197735849226_%2Bcd56a0e055.jpg</picture>
+<param name="Колір">чорний</param>
 <param name="Розмір">86см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2268" available="false">
+   <offer id="2275" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
-<article>LT510451-18n4s</article>
-<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 92 см (2268)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 92 см (2268)]]></name_ua>
+<article>LT510451</article>
+<name><![CDATA[Лонгслив "Direct", Черный MagBaby 92 см (2275)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 92 см (2275)]]></name_ua>
 <description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
 <description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>414</price>
-<price_old>552</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/19/43681386414630_%2Bd4a92a5d27.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/lonhsliv-direct-ametystovyi-92-18-24-mis.-69954883472306_%2B18cb00152a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/lonhsliv-direct-ametystovyi-92-18-24-mis.-59245757839963_%2Bd08bd4e64a.jpg</picture>
-<param name="Колір">ліловий</param>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/26/59424583505168_%2B2ab28d42aa.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/lonhsliv-direct-chornyi-92-18-24-mis.-27535535542733_%2B5d52c28d7b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/lonhsliv-direct-chornyi-92-18-24-mis.-43318093123009_%2B8317871675.jpg</picture>
+<param name="Колір">чорний</param>
 <param name="Розмір">92см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2269" available="false">
+   <offer id="2276" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
-<article>LT510451-18n4s</article>
-<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 98 см (2269)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 98 см (2269)]]></name_ua>
+<article>LT510451</article>
+<name><![CDATA[Лонгслив "Direct", Черный MagBaby 98 см (2276)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 98 см (2276)]]></name_ua>
 <description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
 <description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>414</price>
-<price_old>552</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/20/76907672287115_%2B3f9208d06a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/20/lonhsliv-direct-ametystovyi-98-2-3-roky-15628800836599_%2B1a039767f2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/20/lonhsliv-direct-ametystovyi-98-2-3-roky-97304931187479_%2B7d92c1036e.jpg</picture>
-<param name="Колір">ліловий</param>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/27/73338568789999_%2B214f4fd2a4.jpg</picture>
+<picture>https://letimo.com.ua/content/images/27/lonhsliv-direct-chornyi-98-2-3-roky-99539750087318_%2Be3493f305e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/27/lonhsliv-direct-chornyi-98-2-3-roky-18438464570365_%2B2f47bc65b5.jpg</picture>
+<param name="Колір">чорний</param>
 <param name="Розмір">98см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2270" available="false">
+   <offer id="2277" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
-<article>LT510451-18n4s</article>
-<name><![CDATA[Лонгслив "Direct", Аметистовый MagBaby 104 см (2270)]]></name>
-<name_ua><![CDATA[Лонгслів "Direct" MagBaby ліловий 104 см (2270)]]></name_ua>
+<article>LT510451</article>
+<name><![CDATA[Лонгслив "Direct", Черный MagBaby 104 см (2277)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 104 см (2277)]]></name_ua>
 <description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
 <description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
-<price>552</price>
-<price_old>552</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/21/17848458746455_%2B7ca85a4e9a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/21/lonhsliv-direct-ametystovyi-104-3-4-roky-22183501081930_%2Bb48dbc64c1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/21/lonhsliv-direct-ametystovyi-104-3-4-roky-31369133001219_%2B3134035f4b.jpg</picture>
-<param name="Колір">ліловий</param>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/28/34747198448970_%2B576cbdac6c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/lonhsliv-direct-chornyi-104-3-4-roky-68285031400176_%2Bdbaa929c6a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/lonhsliv-direct-chornyi-104-3-4-roky-13768030603269_%2B62fbdb54af.jpg</picture>
+<param name="Колір">чорний</param>
 <param name="Розмір">104см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2278" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451</article>
+<name><![CDATA[Лонгслив "Direct", Черный MagBaby 110 см (2278)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 110 см (2278)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/29/89107830702824_%2Bc6b51f7df0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/lonhsliv-direct-chornyi-110-4-5-roky-19859976933032_%2B0917d36b06.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/lonhsliv-direct-chornyi-110-4-5-roky-75768381673638_%2B931ad62abb.jpg</picture>
+<param name="Колір">чорний</param>
+<param name="Розмір">110см</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="2279" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1124</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT510451</article>
+<name><![CDATA[Лонгслив "Direct", Черный MagBaby 116 см (2279)]]></name>
+<name_ua><![CDATA[Лонгслів "Direct" MagBaby чорний 116 см (2279)]]></name_ua>
+<description_ua><![CDATA[<p>Лонгслів  Direct  з принтом тварин   базова річ на цілий рік.</p><h3>Що важливо</h3><ul><li>Кулір із натуральної бавовни: тонкий, але не просвічується.</li><li>V-подібний виріз горловини.</li><li>Бічні розрізи для комфорту.</li><li>Тримає форму після прання.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> лонгслів зручно вдягати як перший шар під светр чи жилетку.</p>]]></description_ua>
+<description><![CDATA[<p>Лонгслив Direct с принтом животных базовая вещь на круглый год.</p><h3> Что важно</h3><ul><li> Кулир из натурального хлопка: тонкий, но не просвечивающийся.</li><li> V-образный вырез горловины.</li><li> Боковые разрезы для комфорта.</li><li> Держит форму после стирки.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лонгслив удобно одевать как первый слой под свитер или жилетку.</p>]]></description>
+<price>633</price>
+<price_old>633</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/30/47903693733482_%2B9c66be69f7.jpg</picture>
+<picture>https://letimo.com.ua/content/images/30/lonhsliv-direct-chornyi-116-5-6-roky-26296947872018_%2Bfba3f0f421.jpg</picture>
+<picture>https://letimo.com.ua/content/images/30/lonhsliv-direct-chornyi-116-5-6-roky-30267881526859_%2B88f1e29d57.jpg</picture>
+<param name="Колір">чорний</param>
+<param name="Розмір">116см</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
    <offer id="2296" available="true">
@@ -58018,6 +58018,34 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="2905" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT670451</article>
+<name><![CDATA[Человечек "Scales", Графитовый MagBaby 62 см (2905)]]></name>
+<name_ua><![CDATA[Чоловічок "Scales" MagBaby графітовий 62 см (2905)]]></name_ua>
+<description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
+<description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
+<price>1656</price>
+<price_old>1656</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/6/42662436397661_%2B314ef5db32.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-85919073873952_%2Bf0e0985f08.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-97182475458044_%2Bd395867dea.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-22166749737378_%2Bf44843f990.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-71061076777615_%2B6eada44522.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-71074411840691_%2B8de686bad3.jpg</picture>
+<param name="Колір">графітовий</param>
+<param name="Розмір">62см</param>
+<param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
+<param name="Вид виробу">Чоловічок</param>
+<param name="Стать">Унісекс</param>
+<param name="Тип тканини">Трикотаж</param>
+<param name="Сезон">Всесезонний</param>
+<param name="Фасон рукава">Довгий</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="2906" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
@@ -58074,6 +58102,35 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="2908" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT670451</article>
+<name><![CDATA[Человечек "Scales" MagBaby бежевый 56 см (2908)]]></name>
+<name_ua><![CDATA[Чоловічок "Scales" MagBaby бежевий 56 см (2908)]]></name_ua>
+<description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
+<description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
+<price>1656</price>
+<price_old>1656</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/9/65906272739637_%2B3191bd2a68.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-27482557334475_%2B152ae8d1f8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-72056191567153_%2B438c3d8428.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-47452934753404_%2B258917b19b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-20310150300538_%2B777cbb915c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-63779913876781_%2Bc5f2104fab.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-51925283802425_%2B34a34100ad.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">56см</param>
+<param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
+<param name="Вид виробу">Чоловічок</param>
+<param name="Стать">Унісекс</param>
+<param name="Тип тканини">Трикотаж</param>
+<param name="Сезон">Всесезонний</param>
+<param name="Фасон рукава">Довгий</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="2909" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
@@ -58103,55 +58160,27 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2911" available="false">
+   <offer id="2910" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT670451</article>
-<name><![CDATA[Человечек "Scales" MagBaby бежевый 74 см (2911)]]></name>
-<name_ua><![CDATA[Чоловічок "Scales" MagBaby бежевий 74 см (2911)]]></name_ua>
+<name><![CDATA[Человечек "Scales" MagBaby бежевый 68 см (2910)]]></name>
+<name_ua><![CDATA[Чоловічок "Scales" MagBaby бежевий 68 см (2910)]]></name_ua>
 <description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
 <price>1656</price>
 <price_old>1656</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/12/42214611291765_%2B7959164fb1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-99554722997439_%2Bad568231e8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-29839276553944_%2B1eedd124e3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-32854009571660_%2B7315cabc08.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-66097070982241_%2B7b1d767d9c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-38930159161666_%2B51dbb2e821.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-75731014768279_%2B5dc0de603f.jpg</picture>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/11/17328006368660_%2B5bfec15670.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-25797765482322_%2B80b0f6ef57.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-35447243966232_%2B88c0ef7fa3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-40793226459149_%2Bf4914dfffd.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-54560219941979_%2B2858c4dd26.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-38325289800832_%2Bce87ade32b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-99712449125058_%2Bb06f67d475.jpg</picture>
 <param name="Колір">бежевий</param>
-<param name="Розмір">74см</param>
-<param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
-<param name="Вид виробу">Чоловічок</param>
-<param name="Стать">Унісекс</param>
-<param name="Тип тканини">Трикотаж</param>
-<param name="Сезон">Всесезонний</param>
-<param name="Фасон рукава">Довгий</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2912" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1163</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT670451</article>
-<name><![CDATA[Человечек "Scales", Молочный MagBaby 56 см (2912)]]></name>
-<name_ua><![CDATA[Чоловічок "Scales" MagBaby молочний 56 см (2912)]]></name_ua>
-<description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
-<description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
-<price>1656</price>
-<price_old>1656</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/13/49287728684781_%2B9017753a5b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-70751740100960_%2B516227f605.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-71943031322343_%2Bf6ca653aeb.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-44822550926117_%2B2020fed359.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-92486848993524_%2Be7142fd3b0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-79764182482393_%2B90d84788c5.jpg</picture>
-<param name="Колір">молочний</param>
-<param name="Розмір">56см</param>
+<param name="Розмір">68см</param>
 <param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
 <param name="Вид виробу">Чоловічок</param>
 <param name="Стать">Унісекс</param>
@@ -58393,33 +58422,6 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Хлопок</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4355" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1163</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT670451</article>
-<name><![CDATA[Человечек "Scales" MagBaby серый 74 см (4355)]]></name>
-<name_ua><![CDATA[Чоловічок "Scales" MagBaby сірий 74 см (4355)]]></name_ua>
-<description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
-<description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
-<price>1656</price>
-<price_old>1656</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/6/30852352735531_%2B4f1d8afa0e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-92428839801564_%2Be1849f528d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-63118992153756_%2B725c9c062c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-84026346401594_%2B089354103f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-84558666752063_%2B4063d4307c.jpg</picture>
-<param name="Колір">сірий</param>
-<param name="Розмір">74см</param>
-<param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
-<param name="Вид виробу">Чоловічок</param>
-<param name="Стать">Унісекс</param>
-<param name="Тип тканини">Трикотаж</param>
-<param name="Сезон">Всесезонний</param>
-<param name="Фасон рукава">Довгий</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
    <offer id="4474" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1108</categoryId>
@@ -58444,26 +58446,27 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Хлопок</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2905" available="true">
+   <offer id="2911" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT670451</article>
-<name><![CDATA[Человечек "Scales", Графитовый MagBaby 62 см (2905)]]></name>
-<name_ua><![CDATA[Чоловічок "Scales" MagBaby графітовий 62 см (2905)]]></name_ua>
+<name><![CDATA[Человечек "Scales" MagBaby бежевый 74 см (2911)]]></name>
+<name_ua><![CDATA[Чоловічок "Scales" MagBaby бежевий 74 см (2911)]]></name_ua>
 <description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
 <price>1656</price>
 <price_old>1656</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/6/42662436397661_%2B314ef5db32.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-85919073873952_%2Bf0e0985f08.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-97182475458044_%2Bd395867dea.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-22166749737378_%2Bf44843f990.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-71061076777615_%2B6eada44522.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-hrafitovyi-62-0-3-mis.-71074411840691_%2B8de686bad3.jpg</picture>
-<param name="Колір">графітовий</param>
-<param name="Розмір">62см</param>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/42214611291765_%2B7959164fb1.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-99554722997439_%2Bad568231e8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-29839276553944_%2B1eedd124e3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-32854009571660_%2B7315cabc08.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-66097070982241_%2B7b1d767d9c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-38930159161666_%2B51dbb2e821.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/cholovichok-scales-bezhevyi-74-6-9-mis.-75731014768279_%2B5dc0de603f.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">74см</param>
 <param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
 <param name="Вид виробу">Чоловічок</param>
 <param name="Стать">Унісекс</param>
@@ -58472,56 +58475,26 @@ SYSTEM "shops.dtd">
 <param name="Фасон рукава">Довгий</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2908" available="true">
+   <offer id="2912" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT670451</article>
-<name><![CDATA[Человечек "Scales" MagBaby бежевый 56 см (2908)]]></name>
-<name_ua><![CDATA[Чоловічок "Scales" MagBaby бежевий 56 см (2908)]]></name_ua>
+<name><![CDATA[Человечек "Scales", Молочный MagBaby 56 см (2912)]]></name>
+<name_ua><![CDATA[Чоловічок "Scales" MagBaby молочний 56 см (2912)]]></name_ua>
 <description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
 <price>1656</price>
 <price_old>1656</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/9/65906272739637_%2B3191bd2a68.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-27482557334475_%2B152ae8d1f8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-72056191567153_%2B438c3d8428.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-47452934753404_%2B258917b19b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-20310150300538_%2B777cbb915c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-63779913876781_%2Bc5f2104fab.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/cholovichok-scales-bezhevyi-56-0-1-mis.-51925283802425_%2B34a34100ad.jpg</picture>
-<param name="Колір">бежевий</param>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/13/49287728684781_%2B9017753a5b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-70751740100960_%2B516227f605.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-71943031322343_%2Bf6ca653aeb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-44822550926117_%2B2020fed359.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-92486848993524_%2Be7142fd3b0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/cholovichok-scales-molochnyi-56-0-1-mis.-79764182482393_%2B90d84788c5.jpg</picture>
+<param name="Колір">молочний</param>
 <param name="Розмір">56см</param>
-<param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
-<param name="Вид виробу">Чоловічок</param>
-<param name="Стать">Унісекс</param>
-<param name="Тип тканини">Трикотаж</param>
-<param name="Сезон">Всесезонний</param>
-<param name="Фасон рукава">Довгий</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="2910" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1163</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT670451</article>
-<name><![CDATA[Человечек "Scales" MagBaby бежевый 68 см (2910)]]></name>
-<name_ua><![CDATA[Чоловічок "Scales" MagBaby бежевий 68 см (2910)]]></name_ua>
-<description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
-<description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
-<price>1656</price>
-<price_old>1656</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/11/17328006368660_%2B5bfec15670.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-25797765482322_%2B80b0f6ef57.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-35447243966232_%2B88c0ef7fa3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-40793226459149_%2Bf4914dfffd.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-54560219941979_%2B2858c4dd26.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-38325289800832_%2Bce87ade32b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/cholovichok-scales-bezhevyi-68-3-6-mis.-99712449125058_%2Bb06f67d475.jpg</picture>
-<param name="Колір">бежевий</param>
-<param name="Розмір">68см</param>
 <param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
 <param name="Вид виробу">Чоловічок</param>
 <param name="Стать">Унісекс</param>
@@ -70433,6 +70406,33 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/5/cholovichok-scales-siryi-68-3-6-mis.-50957591293637_%2B94456434c6.jpg</picture>
 <param name="Колір">сірий</param>
 <param name="Розмір">68см</param>
+<param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
+<param name="Вид виробу">Чоловічок</param>
+<param name="Стать">Унісекс</param>
+<param name="Тип тканини">Трикотаж</param>
+<param name="Сезон">Всесезонний</param>
+<param name="Фасон рукава">Довгий</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="4355" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1163</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT670451</article>
+<name><![CDATA[Человечек "Scales" MagBaby серый 74 см (4355)]]></name>
+<name_ua><![CDATA[Чоловічок "Scales" MagBaby сірий 74 см (4355)]]></name_ua>
+<description_ua><![CDATA[<p>В'язаний чоловічок  Scales    другий шар одягу або самостійний образ.</p><h3>Що важливо</h3><ul><li>Бавовна з акрилом: дихає й тримає форму після прання.</li><li>Текстурна в'язка і шкіряна нашивка.</li><li>Подовжені манжети підгортаються під зріст.</li><li>Можна носити під комбінезон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеним.</p><p><strong>Порада:</strong> завдяки подовженим манжетам чоловічок носиться довше.</p>]]></description_ua>
+<description><![CDATA[<p>Вязаный человечек Scales второй слой одежды или самостоятельный образ.</p><h3> Что важно</h3><ul><li> Хлопок с акрилом: дышит и держит форму после стирки.</li><li> Текстурная вязкая и кожаная нашивка.</li><li> Удлиненные манжеты окучиваются под рост.</li><li> Можно носить под комбинезон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенным.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам человечек носится дольше.</p>]]></description>
+<price>1656</price>
+<price_old>1656</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/6/30852352735531_%2B4f1d8afa0e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-92428839801564_%2Be1849f528d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-63118992153756_%2B725c9c062c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-84026346401594_%2B089354103f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/cholovichok-scales-siryi-74-6-9-mis.-84558666752063_%2B4063d4307c.jpg</picture>
+<param name="Колір">сірий</param>
+<param name="Розмір">74см</param>
 <param name="Склад">100% бавовна, двонитка з великою петлею всередині</param>
 <param name="Вид виробу">Чоловічок</param>
 <param name="Стать">Унісекс</param>
@@ -82548,6 +82548,32 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унісекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
+   <offer id="3927" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT910451-tgrrm</article>
+<name><![CDATA[Костюм с начесом "Spunky", Сапфировый. MagBaby 110 см (3927)]]></name>
+<name_ua><![CDATA[Костюм з начосом "Spunky" MagBaby синій 110 см (3927)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм  Spunky  з начосом   світшот і штани для прохолодних днів, у яких зручно активно гратися.</p><h3>Що важливо</h3><ul><li>Щільна тринитка на флісі: тепла й не колеться.</li><li>Подовжена спинка світшота закриває поперек.</li><li>М'яка горловина і манжети, що фіксують рукав.</li><li>Широкий пояс на гумці у штанів.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани  Spunky  можна докупити окремо в іншому кольорі   на зміну або для нових поєднань.</p>]]></description_ua>
+<description><![CDATA[<p>Костюм Spunky с начесом свитшот и брюки для прохладных дней, в которых удобно активно играть.</p><h3> Что важно</h3><ul><li> Плотная тринитка на флисе: теплая и не колется.</li><li> Удлиненная спинка свитшота закрывает поясницу.</li><li> Мягкая горловина и манжеты, фиксирующие рукав.</li><li> Широкий пояс на резинке у брюк.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> штаны Spunky можно купить отдельно в другом цвете на смену или для новых сочетаний.</p>]]></description>
+<price>1788</price>
+<price_old>1788</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/28/88240958003989_%2B938daf9f97.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-65644026603259_%2B9fd7ad0d12.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-85476494478018_%2B39027eb2e6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-16404958967247_%2B9095809dc6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-15532846547935_%2B80576d0442.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-30257389243691_%2Bb0a0bebd1b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-19698363505270_%2Bb038ce0842.png</picture>
+<param name="Колір">синій</param>
+<param name="Розмір">110см</param>
+<param name="Склад">Тринитка з начосом: 70% бавовна, 30% поліестер</param>
+<param name="Сезон">Демисезон</param>
+<param name="Стать">Унісекс</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
    <offer id="4081" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
@@ -82574,33 +82600,6 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унісекс</param>
 <param name="Тип тканини">Бавовна</param>
 <param name="Застібка">Кнопки</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="4085" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT910451-1o4x5</article>
-<name><![CDATA[Костюм с начесом "Spunky", Светло-графитовый. MagBaby 92 см (4085)]]></name>
-<name_ua><![CDATA[Костюм з начосом "Spunky" MagBaby сірий 92 см (4085)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм  Spunky  з начосом   світшот і штани для прохолодних днів, у яких зручно активно гратися.</p><h3>Що важливо</h3><ul><li>Щільна тринитка на флісі: тепла й не колеться.</li><li>Подовжена спинка світшота закриває поперек.</li><li>М'яка горловина і манжети, що фіксують рукав.</li><li>Широкий пояс на гумці у штанів.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани  Spunky  можна докупити окремо в іншому кольорі   на зміну або для нових поєднань.</p>]]></description_ua>
-<description><![CDATA[<p>Костюм Spunky с начесом свитшот и брюки для прохладных дней, в которых удобно активно играть.</p><h3> Что важно</h3><ul><li> Плотная тринитка на флисе: теплая и не колется.</li><li> Удлиненная спинка свитшота закрывает поясницу.</li><li> Мягкая горловина и манжеты, фиксирующие рукав.</li><li> Широкий пояс на резинке у брюк.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> штаны Spunky можно купить отдельно в другом цвете на смену или для новых сочетаний.</p>]]></description>
-<price>1788</price>
-<price_old>1788</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/18789296362820_%2Bfe24ad729c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-96351959160644_%2Bed9d7064fe.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-35889011267455_%2B514459c041.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-26350118280635_%2B59eaee2122.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-34811184279237_%2B9f3477c2ef.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-97718874683388_%2Bb81e530e06.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-14703271860677_%2B405ec4a389.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-83859002450815_%2B0cd836c0f3.png</picture>
-<param name="Колір">сірий</param>
-<param name="Розмір">92см</param>
-<param name="Склад">Тринитка з начосом: 70% бавовна, 30% поліестер</param>
-<param name="Сезон">Демисезон</param>
-<param name="Стать">Унісекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
    <offer id="4090" available="true">
@@ -83047,32 +83046,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Муслін: 100% бавовна</param>
 <param name="Стать">Унісекс</param>
 <param name="Тип тканини">Бавовна</param>
-<param name="Країна-виробник товару">Україна</param>
-</offer>
-   <offer id="3927" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1109</categoryId>
-<vendor>MagBaby</vendor>
-<article>LT910451-tgrrm</article>
-<name><![CDATA[Костюм с начесом "Spunky", Сапфировый. MagBaby 110 см (3927)]]></name>
-<name_ua><![CDATA[Костюм з начосом "Spunky" MagBaby синій 110 см (3927)]]></name_ua>
-<description_ua><![CDATA[<p>Костюм  Spunky  з начосом   світшот і штани для прохолодних днів, у яких зручно активно гратися.</p><h3>Що важливо</h3><ul><li>Щільна тринитка на флісі: тепла й не колеться.</li><li>Подовжена спинка світшота закриває поперек.</li><li>М'яка горловина і манжети, що фіксують рукав.</li><li>Широкий пояс на гумці у штанів.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани  Spunky  можна докупити окремо в іншому кольорі   на зміну або для нових поєднань.</p>]]></description_ua>
-<description><![CDATA[<p>Костюм Spunky с начесом свитшот и брюки для прохладных дней, в которых удобно активно играть.</p><h3> Что важно</h3><ul><li> Плотная тринитка на флисе: теплая и не колется.</li><li> Удлиненная спинка свитшота закрывает поясницу.</li><li> Мягкая горловина и манжеты, фиксирующие рукав.</li><li> Широкий пояс на резинке у брюк.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> штаны Spunky можно купить отдельно в другом цвете на смену или для новых сочетаний.</p>]]></description>
-<price>1788</price>
-<price_old>1788</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/28/88240958003989_%2B938daf9f97.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-65644026603259_%2B9fd7ad0d12.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-85476494478018_%2B39027eb2e6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-16404958967247_%2B9095809dc6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-15532846547935_%2B80576d0442.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-30257389243691_%2Bb0a0bebd1b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/kostium-z-nachosom-spunky-sapfirovyi-110-4-5-roky-19698363505270_%2Bb038ce0842.png</picture>
-<param name="Колір">синій</param>
-<param name="Розмір">110см</param>
-<param name="Склад">Тринитка з начосом: 70% бавовна, 30% поліестер</param>
-<param name="Сезон">Демисезон</param>
-<param name="Стать">Унісекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
    <offer id="3928" available="true">
@@ -87330,6 +87303,33 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/35/kostium-z-nachosom-spunky-svitlo-hrafitovyi-86-12-18-mis.-92595900984199_%2B7903bc745b.png</picture>
 <param name="Колір">сірий</param>
 <param name="Розмір">86см</param>
+<param name="Склад">Тринитка з начосом: 70% бавовна, 30% поліестер</param>
+<param name="Сезон">Демисезон</param>
+<param name="Стать">Унісекс</param>
+<param name="Країна-виробник товару">Україна</param>
+</offer>
+   <offer id="4085" available="false">
+<currencyId>UAH</currencyId>
+<categoryId>1109</categoryId>
+<vendor>MagBaby</vendor>
+<article>LT910451-1o4x5</article>
+<name><![CDATA[Костюм с начесом "Spunky", Светло-графитовый. MagBaby 92 см (4085)]]></name>
+<name_ua><![CDATA[Костюм з начосом "Spunky" MagBaby сірий 92 см (4085)]]></name_ua>
+<description_ua><![CDATA[<p>Костюм  Spunky  з начосом   світшот і штани для прохолодних днів, у яких зручно активно гратися.</p><h3>Що важливо</h3><ul><li>Щільна тринитка на флісі: тепла й не колеться.</li><li>Подовжена спинка світшота закриває поперек.</li><li>М'яка горловина і манжети, що фіксують рукав.</li><li>Широкий пояс на гумці у штанів.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани  Spunky  можна докупити окремо в іншому кольорі   на зміну або для нових поєднань.</p>]]></description_ua>
+<description><![CDATA[<p>Костюм Spunky с начесом свитшот и брюки для прохладных дней, в которых удобно активно играть.</p><h3> Что важно</h3><ul><li> Плотная тринитка на флисе: теплая и не колется.</li><li> Удлиненная спинка свитшота закрывает поясницу.</li><li> Мягкая горловина и манжеты, фиксирующие рукав.</li><li> Широкий пояс на резинке у брюк.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> штаны Spunky можно купить отдельно в другом цвете на смену или для новых сочетаний.</p>]]></description>
+<price>1788</price>
+<price_old>1788</price_old>
+<stock_quantity>0</stock_quantity>
+<picture>https://letimo.com.ua/content/images/36/18789296362820_%2Bfe24ad729c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-96351959160644_%2Bed9d7064fe.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-35889011267455_%2B514459c041.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-26350118280635_%2B59eaee2122.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-34811184279237_%2B9f3477c2ef.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-97718874683388_%2Bb81e530e06.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-14703271860677_%2B405ec4a389.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/kostium-z-nachosom-spunky-svitlo-hrafitovyi-92-18-24-mis.-83859002450815_%2B0cd836c0f3.png</picture>
+<param name="Колір">сірий</param>
+<param name="Розмір">92см</param>
 <param name="Склад">Тринитка з начосом: 70% бавовна, 30% поліестер</param>
 <param name="Сезон">Демисезон</param>
 <param name="Стать">Унісекс</param>
@@ -93419,7 +93419,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4378" available="true">
+   <offer id="4378" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -93430,7 +93430,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Перчатки Mitten зимние варежки, которые не промокают и не продувают.</p><h3> Что важно</h3><ul><li> Плащевая ткань на мембране снаружи.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Подходят для снежных игр.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> возьмите запасную пару на длительные зимние прогулки.</p>]]></description>
 <price>862</price>
 <price_old>862</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/82990380998572_%2B2ff5d0483c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/rukavytsi-mitten-mokko-3-4-roky-82378835557120_%2Bf1482f57bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/rukavytsi-mitten-mokko-3-4-roky-12720979962602_%2B5b9d7e0f77.jpg</picture>
@@ -172408,6 +172408,78 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
 </offer>
+   <offer id="9197" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3209451</article>
+<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi темно-серый 36–38 см]]></name>
+<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi темно-сірий 36–38 см]]></name_ua>
+<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>473</price>
+<price_old>473</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/48/62293361408192_%2B1b9f7b4622.jpg</picture>
+<param name="Колір">темно-сірий</param>
+<param name="Розмір">36–38 см</param>
+<param name="Склад">100% бавовна</param>
+<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
+</offer>
+   <offer id="9198" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3209451</article>
+<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi молочный 36–38 см]]></name>
+<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi молочний 36–38 см]]></name_ua>
+<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>473</price>
+<price_old>473</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/49/25201865262366_%2B4e2c03c9e3.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
+<param name="Розмір">36–38 см</param>
+<param name="Склад">100% бавовна</param>
+<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
+</offer>
+   <offer id="9199" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3209451-rv8b1</article>
+<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi бежевый 36–38 см]]></name>
+<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi бежевий 36–38 см]]></name_ua>
+<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>473</price>
+<price_old>473</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/50/69124519269666_%2Bfeb1f06ec0.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
+<param name="Розмір">36–38 см</param>
+<param name="Склад">100% бавовна</param>
+<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
+</offer>
+   <offer id="9200" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3209451-1gika</article>
+<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi хаки 36–38 см]]></name>
+<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi хакі 36–38 см]]></name_ua>
+<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>473</price>
+<price_old>473</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/1/53518493696135_%2B57c4fd7049.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008757">Хакі</param>
+<param name="Розмір">36–38 см</param>
+<param name="Склад">100% бавовна</param>
+<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
+</offer>
    <offer id="8474" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -172672,78 +172744,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">50–52 см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518659, 3518671">50, 52</param>
-</offer>
-   <offer id="9197" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3209451</article>
-<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi темно-серый 36–38 см]]></name>
-<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi темно-сірий 36–38 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>473</price>
-<price_old>473</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/48/62293361408192_%2B1b9f7b4622.jpg</picture>
-<param name="Колір">темно-сірий</param>
-<param name="Розмір">36–38 см</param>
-<param name="Склад">100% бавовна</param>
-<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
-</offer>
-   <offer id="9198" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3209451</article>
-<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi молочный 36–38 см]]></name>
-<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi молочний 36–38 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>473</price>
-<price_old>473</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/49/25201865262366_%2B4e2c03c9e3.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
-<param name="Розмір">36–38 см</param>
-<param name="Склад">100% бавовна</param>
-<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
-</offer>
-   <offer id="9199" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3209451-rv8b1</article>
-<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi бежевый 36–38 см]]></name>
-<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi бежевий 36–38 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>473</price>
-<price_old>473</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/50/69124519269666_%2Bfeb1f06ec0.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
-<param name="Розмір">36–38 см</param>
-<param name="Склад">100% бавовна</param>
-<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
-</offer>
-   <offer id="9200" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3209451-1gika</article>
-<name><![CDATA[Чепчик муслиновый однослойный «Лани» Talvi хаки 36–38 см]]></name>
-<name_ua><![CDATA[Чепчик мусліновий одношаровий «Лані» Talvi хакі 36–38 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Чепчик мусліновий одношаровий  Лані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжний мусліновий чепчик для найменших малюків</li><li>Підійде як для дівчаток, так і для хлопчиків</li><li>Виготовлений із легкої дихаючої бавовни (муслін), яка чудово підходить для теплої погоди та не перегріває ніжну шкіру дитини</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li>Кольори: Пудра, Темно-сірий, Молочний, Світло-сірий, Темний беж, Білий, Світлий хакі</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Чепчик муслиновый однослойный Лани</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Нежный муслиновый чепчик для самых маленьких малышей</li><li> Подойдет как для девочек, так и для мальчиков</li><li> Изготовлен из легкого дышащего хлопка (муслин), который отлично подходит для теплой погоды и не перегревает нежную кожу ребенка.</li><li> Подойдет ориентировочно для малышей 0-1 мес (обратите внимание – детки могут рождаться сразу с большей окружностью, ориентируйтесь по размеру головки, указанный возраст является ориентировочным)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Возраст: 0-1 мес</li><li> Размеры (обхват головы): 34 36 см, 36 38 см, 38 40 см, 40 42 см</li><li> Цвета: Пудра, Темно-серый, Молочный, Светло-серый, Темный беж, Белый, Светлый хаки</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>473</price>
-<price_old>473</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/1/53518493696135_%2B57c4fd7049.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008757">Хакі</param>
-<param name="Розмір">36–38 см</param>
-<param name="Склад">100% бавовна</param>
-<param name="Окружність голови" paramid="232291" valueid="3518575, 3518587">36, 38</param>
 </offer>
    <offer id="9203" available="true">
 <currencyId>UAH</currencyId>
@@ -240335,10 +240335,10 @@ SYSTEM "shops.dtd">
    <offer id="16008" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
-<vendor>MagBaby</vendor>
+<vendor>Findik</vendor>
 <article>LT3674451</article>
-<name><![CDATA[Боди с длинным рукавом Findik «Мишка» MagBaby розовый 3–18 мес (16008)]]></name>
-<name_ua><![CDATA[Боді з довгим рукавом Findik «Ведмедик» MagBaby рожевий 3–18 міс (16008)]]></name_ua>
+<name><![CDATA[Боди с длинным рукавом Findik «Мишка», розовое, 3–18 мес Findik 3–18 мес (16008)]]></name>
+<name_ua><![CDATA[Боді з довгим рукавом Findik «Ведмедик» рожевий 3–18 міс (16008)]]></name_ua>
 <description_ua><![CDATA[<p><strong>Боді з довгим рукавом і веселим ведмедиком, який ласує медом.</strong></p><p>Бавовняне боді Findik з яскравим принтом ведмедика з горщиком меду. Широкий виріз-конверт на плечах   боді легко вдягати через голову, а кнопки знизу дозволяють швидко перевдягнути малюка.</p><ul><li><strong>Фасон:</strong> довгий рукав, виріз-конверт</li><li><strong>Застібка:</strong> кнопки між ніжками</li><li><strong>Вік:</strong> 3 18 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
 <description><![CDATA[<p><strong>Боди с длинным рукавом и веселым медвежонком, который лакомится медом.</strong></p><p> Хлопковое боди Findik с ярким принтом мишки с горшком меда. Широкий вырез-конверт на плечах боди легко одевать через голову, а кнопки снизу позволяют быстро переодеть малыша.</p><ul><li> <strong>Фасон:</strong> длинный рукав, вырез-конверт.</li><li> <strong>Застежка:</strong> кнопки между ножками</li><li> <strong>Возраст:</strong> 3 18 мес</li></ul><p> В наличии в бутике LETIMO во Владимире, отправка Новой Почтой и Укрпочтой по всей Украине, обмен 14 дней.</p>]]></description>
 <price>202</price>
@@ -240347,15 +240347,15 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/9/41544335386490_%2B9cebcebf5b.jpg</picture>
 <param name="Колір">рожевий</param>
 <param name="Розмір">3–18 міс</param>
-<param name="Країна-виробник товару">Україна</param>
+
 </offer>
    <offer id="16009" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
-<vendor>MagBaby</vendor>
+<vendor>Findik</vendor>
 <article>LT3674451</article>
-<name><![CDATA[Боди с длинным рукавом Findik «Мишка» MagBaby бежевый 3–18 мес (16009)]]></name>
-<name_ua><![CDATA[Боді з довгим рукавом Findik «Ведмедик» MagBaby бежевий 3–18 міс (16009)]]></name_ua>
+<name><![CDATA[Боди с длинным рукавом Findik «Медвежонок», бежевое, 3–18 мес Findik 3–18 мес (16009)]]></name>
+<name_ua><![CDATA[Боді з довгим рукавом Findik «Ведмедик» бежевий 3–18 міс (16009)]]></name_ua>
 <description_ua><![CDATA[<p><strong>Боді з довгим рукавом і веселим ведмедиком, який ласує медом.</strong></p><p>Бавовняне боді Findik з яскравим принтом ведмедика з горщиком меду. Широкий виріз-конверт на плечах   боді легко вдягати через голову, а кнопки знизу дозволяють швидко перевдягнути малюка.</p><ul><li><strong>Фасон:</strong> довгий рукав, виріз-конверт</li><li><strong>Застібка:</strong> кнопки між ніжками</li><li><strong>Вік:</strong> 3 18 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
 <description><![CDATA[<p><strong>Боди с длинным рукавом и веселым медвежонком, который лакомится медом.</strong></p><p> Хлопковое боди Findik с ярким принтом мишки с горшком меда. Широкий вырез-конверт на плечах боди легко одевать через голову, а кнопки снизу позволяют быстро переодеть малыша.</p><ul><li> <strong>Фасон:</strong> длинный рукав, вырез-конверт.</li><li> <strong>Застежка:</strong> кнопки между ножками</li><li> <strong>Возраст:</strong> 3 18 мес</li></ul><p> В наличии в бутике LETIMO во Владимире, отправка Новой Почтой и Укрпочтой по всей Украине, обмен 14 дней.</p>]]></description>
 <price>202</price>
@@ -240364,15 +240364,15 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/10/78842991382672_%2B7150cac4d9.jpg</picture>
 <param name="Колір">бежевий</param>
 <param name="Розмір">3–18 міс</param>
-<param name="Країна-виробник товару">Україна</param>
+
 </offer>
    <offer id="16010" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
-<vendor>MagBaby</vendor>
+<vendor>Findik</vendor>
 <article>LT3675451</article>
-<name><![CDATA[Боди с длинным рукавом Findik «One» MagBaby персиковый 3–18 мес (16010)]]></name>
-<name_ua><![CDATA[Боді з довгим рукавом Findik «One» MagBaby персиковий 3–18 міс (16010)]]></name_ua>
+<name><![CDATA[Боди с длинным рукавом Findik «One», персиковое, 3–18 мес Findik 3–18 мес (16010)]]></name>
+<name_ua><![CDATA[Боді з довгим рукавом Findik «One» персиковий 3–18 міс (16010)]]></name_ua>
 <description_ua><![CDATA[<p><strong>Ніжне боді з написом  One    для першого дня народження або щоденних фото.</strong></p><p>Бавовняне боді Findik персикового кольору з написом  One  і сердечком. Виріз-конверт на плечах і кнопки знизу   вдягати й перевдягати легко.</p><ul><li><strong>Фасон:</strong> довгий рукав, виріз-конверт</li><li><strong>Застібка:</strong> кнопки між ніжками</li><li><strong>Вік:</strong> 3 18 міс</li></ul><p>В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.</p>]]></description_ua>
 <description><![CDATA[<p><strong>Нежное боди с надписью One для первого дня рождения или ежедневных фото.</strong></p><p> Хлопковое боди Findik персикового цвета с надписью One и сердечком. Вырез-конверт на плечах и кнопки снизу одевать и переодевать легко.</p><ul><li> <strong>Фасон:</strong> длинный рукав, вырез-конверт.</li><li> <strong>Застежка:</strong> кнопки между ножками</li><li> <strong>Возраст:</strong> 3 18 мес</li></ul><p> В наличии в бутике LETIMO во Владимире, отправка Новой Почтой и Укрпочтой по всей Украине, обмен 14 дней.</p>]]></description>
 <price>198</price>
@@ -240381,7 +240381,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/11/77464568801835_%2B71eefe4efa.jpg</picture>
 <param name="Колір">персиковий</param>
 <param name="Розмір">3–18 міс</param>
-<param name="Країна-виробник товару">Україна</param>
+
 </offer>
    <offer id="16011" available="true">
 <currencyId>UAH</currencyId>
