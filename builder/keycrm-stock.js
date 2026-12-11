@@ -48,7 +48,7 @@ async function getPage(page) {
 
   // 10.12.2026: псевдоніми — артикул у KeyCRM не збігається з артикулом картки на сайті (а в KeyCRM вже є продажі, артикул не змінити).
   // Залишок дублюємо під артикул сайту, щоб наявність на сайті й маркетплейсах ішла з KeyCRM, а не з дроп-синхронізації Talvi.
-  const ALIAS = { "TV-VUSHANKA-MOL-5458": "TALVI-02403-84674", "TV-VUSHANKA-SVSIRYI-5458": "TALVI-02403-84964", "TV-04806-SBEZH-5052": "TALVI-04796-100737" }; // 11.12.2026: «Агнеса» світлий беж 50–52 = у Talvi колір 985 «Бежевий» (іншого бежевого в моделі немає)
+  const ALIAS = { "TV-VUSHANKA-MOL-5458": "TALVI-02403-84674", "TV-VUSHANKA-SVSIRYI-5458": "TALVI-02403-84964", "TV-MALIUK-NEBES-80100": "TALVI-03215-96834", "TV-MALIUK-MOL-80100": "TALVI-03215-83088", "TV-MALIUK-SVROZH-80100": "TALVI-03215-102923", "TV-TOTO-VESELKY-10080": "TALVI-04924-102309", "TV-04806-SBEZH-5052": "TALVI-04796-100737" }; // 11.12.2026: «Агнеса» світлий беж 50–52 = у Talvi колір 985 «Бежевий» (іншого бежевого в моделі немає)
   Object.keys(ALIAS).forEach((k) => { if (stock.has(k) && !stock.has(ALIAS[k])) stock.set(ALIAS[k], stock.get(k)); });
   // 11.12.2026: MagBaby власного складу — у KeyCRM «MB-<артикул>», на сайті просто «<артикул>» (Oliver, Nord). Без псевдоніма наявність ішла з дропу MagBaby.
   [...stock.keys()].forEach((k) => { const m = /^MB-(\d{6,})$/.exec(k); if (m && !stock.has(m[1])) stock.set(m[1], stock.get(k)); });
