@@ -1,0 +1,23 @@
+name: Звірка власного складу з маркетплейсами (разово)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_diag/stock-audit.run']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Залишки з KeyCRM
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/keycrm-stock.js
+      - name: Звірка
+        run: node builder/stock-audit.js
