@@ -1,116 +1,20 @@
 {
- "at": "2026-12-11T06:51:22.508Z",
+ "at": "2026-12-11T07:09:29.038Z",
  "items": [
   {
-   "sku": "DR-2076-74",
-   "want": 1,
-   "before": {
-    "id": 8,
-    "sku": "DR-2076-74",
-    "qty": 2,
-    "reserve": 0
-   },
-   "after": {
-    "id": 8,
-    "sku": "DR-2076-74",
-    "qty": 1,
-    "reserve": 0
-   }
-  },
-  {
-   "sku": "DR-2076-80",
-   "want": 1,
-   "before": {
-    "id": 400,
-    "sku": "DR-2076-80",
-    "qty": 0,
-    "reserve": 0
-   },
-   "after": {
-    "id": 400,
-    "sku": "DR-2076-80",
-    "qty": 1,
-    "reserve": 0
-   }
-  },
-  {
    "sku": "DR-2076-86",
-   "want": 0,
-   "before": {
-    "id": 7,
-    "sku": "DR-2076-86",
-    "qty": 1,
-    "reserve": 1
-   },
-   "after": {
-    "id": 7,
-    "sku": "DR-2076-86",
-    "qty": 0,
-    "reserve": 1
-   }
-  },
-  {
-   "sku": "DR-2076-92",
-   "want": 0,
-   "before": {
-    "id": 6,
-    "sku": "DR-2076-92",
-    "qty": 0,
-    "reserve": 0
-   },
-   "after": {
-    "id": 6,
-    "sku": "DR-2076-92",
-    "qty": 0,
-    "reserve": 0
-   }
-  },
-  {
-   "sku": "DR-2118-80",
    "want": 1,
    "before": {
-    "id": 510,
-    "sku": "DR-2118-80",
+    "id": 7,
+    "sku": "DR-2076-86",
     "qty": 0,
-    "reserve": 0
+    "reserve": 1
    },
    "after": {
-    "id": 510,
-    "sku": "DR-2118-80",
+    "id": 7,
+    "sku": "DR-2076-86",
     "qty": 1,
-    "reserve": 0
-   }
-  },
-  {
-   "sku": "DR-2118-86",
-   "want": 2,
-   "before": {
-    "id": 511,
-    "sku": "DR-2118-86",
-    "qty": 2,
-    "reserve": 0
-   },
-   "after": {
-    "id": 511,
-    "sku": "DR-2118-86",
-    "qty": 2,
-    "reserve": 0
-   }
-  },
-  {
-   "sku": "DR-2119-80",
-   "want": 2,
-   "before": {
-    "id": 509,
-    "sku": "DR-2119-80",
-    "qty": 1,
-    "reserve": 0
-   },
-   "after": {
-    "id": 509,
-    "sku": "DR-2119-80",
-    "qty": 2,
-    "reserve": 0
+    "reserve": 1
    }
   }
  ],
