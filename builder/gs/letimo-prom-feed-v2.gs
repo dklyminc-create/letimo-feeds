@@ -2573,11 +2573,11 @@ function epiDerive_(a, ctx, opts) {
   if (/^базовий колір/.test(n)) return ctx.base ? [ctx.base] : [];
   if (/^колір/.test(n)) return ctx.color ? [ctx.color.toLowerCase(), ctx.base] : [];
   if (/^матеріал$/.test(n)) return ctx.mats;
-  if (/^зріст/.test(n)) return ctx.heights;
+  if (/^зріст/.test(n)) return (ctx.heights && ctx.heights.length) ? ctx.heights : /діскавері/.test(ctx.nl) ? ['56', '62', '68', '74'] : ctx.heights; // 11.12.2026: Діскавері власного складу без даних постачальника — «56-74 см»
   if (/довжина рукава/.test(n)) return ctx.sleeve ? [ctx.sleeve] : [];
   if (/тип застібки/.test(n)) return ctx.fast ? [ctx.fast] : [];
   if (/^вік дитини/.test(n)) return epiAge_(ctx.size);
-  if (/^візерунок/.test(n)) return epiPattern_(ctx.color);
+  if (/^візерунок/.test(n)) return (!ctx.color && DR_PRINTS.test(ctx.nl)) ? ['з малюнком', 'принт'] : epiPattern_(ctx.color); // 11.12.2026: Аполло Мамонт/Перший сніг власного складу — принт
   if (/^стиль/.test(n)) return /спортивн/.test(ctx.nl) ? ['спортивний'] : /джинс|денім/.test(ctx.nl) ? ['denim'] : ['повсякденний'];
   if (/склад комплекту/.test(n)) {
     const stem = function (w) { return w.slice(0, Math.max(4, Math.min(5, w.length))); };
@@ -3070,7 +3070,7 @@ function mpPriceBase_(art, name, sitePrice, pct) {
   if (drIsArt_(art) && DR_OWN_.indexOf(String(art).trim()) >= 0) return DR_OWN_PRICE_[String(art).trim()] || Math.round(parseFloat(sitePrice)); // 31.10.2026: ДоРечі з власного складу (рах. №754) — РРЦ без комісії на всіх маркетплейсах (рішення Дмитра)
   if (drIsArt_(art)) return Math.round(parseFloat(sitePrice)); // 01.11.2026 рішення Дмитра: ДоРечі на всіх сайтах = дроп-ціна ×2 (ціна сайту), без надбавки на комісію
   if (/^(TV|TALVI)-/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // 04.11.2026: і Talvi-дроп — ціна сайту (дроп ×2), як на інших маркетплейсах // Talvi 18.10.2026: ціна сайту (як у взуття)
-if (/^4820000\d{6}$/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // Timi Tex 22.10.2026: ціна сайту на всіх маркетплейсах (рішення Дмитра)
+if (/^4820000\d{6}$/.test(String(art || '').trim()) || /^(PJ|KO)-/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // 11.12.2026: KidOpt (піжами PJ-, комплекти KO-) власного складу — ціна сайту (закупка ×2) // Timi Tex 22.10.2026: ціна сайту на всіх маркетплейсах (рішення Дмитра)
   { const a0 = String(art || '').trim(); if (p1ByArt_()[a0] > 0) return mbFinal_(a0, sitePrice, pct); } // 29.11.2026: MagBaby = РРЦ (Prom, Епіцентр) / РРЦ +20% (Kasta, Rozetka)
   let p1 = p1ByArt_()[String(art || '').trim()];
   if (!(p1 > 0)) p1 = promBase_(name, sitePrice);
