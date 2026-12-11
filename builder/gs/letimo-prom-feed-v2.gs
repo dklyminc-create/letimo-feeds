@@ -1971,7 +1971,7 @@ function kastaOffer_(attrs, body, nameMap) {
   const price = (body.match(/<price>([\d.]+)<\/price>/) || [])[1];
   const old = (body.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1];
   let vendor = (body.match(/<vendor>([^<]*)<\/vendor>/) || [])[1] || '';
-  if (!vendor) vendor = 'MagBaby';
+  if (!vendor) { const vc_ = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || ''); vendor = /^[A-Z]{2,}-/i.test(vc_) ? 'Без бренду' : 'MagBaby'; } // 11.12.2026: підставний MagBaby лише для MagBaby (цифрові артикули); власний склад без бренду — «Без бренду» (рішення Дмитра)
   // 11.12.2026 (Дмитро, «щоб не втрачати рейтинг»): ДоРечі «під замовлення» (шиє виробник) на Kasta й Rozetka не продаємо —
   // назва картки тут береться з першого розміру моделі (nameMap), тож позначка губилась і такі розміри йшли «в наявності» (Аполло Чорний 86/92, 92/98).
   if (avail && /\(під замовлення\)/.test(nameUa) && (/<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(body) || vendor.trim() === DR_VENDOR)) { avail = false; KASTA_MTO_OFF_++; }
