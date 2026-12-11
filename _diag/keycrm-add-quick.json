@@ -1,0 +1,33 @@
+{
+ "at": "2026-12-11T09:50:30.236Z",
+ "items": [
+  {
+   "sku": "MB-BAG-POLOG",
+   "create": {
+    "status": 201,
+    "id": 534
+   },
+   "after": {
+    "id": 586,
+    "sku": "MB-BAG-POLOG",
+    "barcode": "MBBAGPOLOG",
+    "price": 175,
+    "purchased_price": 0,
+    "qty": 0,
+    "reserve": 0
+   }
+  }
+ ],
+ "stock": {
+  "status": 202,
+  "body": {
+   "status": true
+  }
+ },
+ "stocksSent": [
+  {
+   "sku": "MB-BAG-POLOG",
+   "quantity": 1
+  }
+ ]
+}
