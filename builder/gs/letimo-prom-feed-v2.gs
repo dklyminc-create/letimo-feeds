@@ -2577,7 +2577,7 @@ function epiDerive_(a, ctx, opts) {
   if (/довжина рукава/.test(n)) return ctx.sleeve ? [ctx.sleeve] : [];
   if (/тип застібки/.test(n)) return ctx.fast ? [ctx.fast] : [];
   if (/^вік дитини/.test(n)) return epiAge_(ctx.size);
-  if (/^візерунок/.test(n)) return (!ctx.color && DR_PRINTS.test(ctx.nl)) ? ['з малюнком', 'принт'] : epiPattern_(ctx.color); // 11.12.2026: Аполло Мамонт/Перший сніг власного складу — принт
+  if (/^візерунок/.test(n)) { if (!ctx.color && DR_PRINTS.test(ctx.nl)) return ['з малюнком', 'принт']; const pt_ = epiPattern_(ctx.color || ctx.nl); return pt_.length ? pt_ : (/принт|малюн/.test(ctx.nl) && !/однотон/.test(ctx.nl) ? ['з малюнком', 'принт'] : ['без візерунка (однотонний)']); } // 11.12.2026: без кольору — з назви, інакше однотонний // 11.12.2026: Аполло Мамонт/Перший сніг власного складу — принт
   if (/^стиль/.test(n)) return /спортивн/.test(ctx.nl) ? ['спортивний'] : /джинс|денім/.test(ctx.nl) ? ['denim'] : ['повсякденний'];
   if (/склад комплекту/.test(n)) {
     const stem = function (w) { return w.slice(0, Math.max(4, Math.min(5, w.length))); };
@@ -2906,9 +2906,12 @@ function buildEpicentr_(mode, from) {
     ctx.heights = nums.filter(function (x) { return x >= 44 && x <= 182; }).slice(0, 2).map(String);
     // 11.12.2026: розмір за віком («9 міс», «4 роки», «6–24 міс») → зріст за ВООЗ; трикотаж — матеріал (піжами, комплекти KidOpt)
     if (!ctx.heights.length) { const H_ = { m: { 3: 62, 6: 68, 9: 74, 12: 80, 18: 86, 24: 92 }, y: { 1: 80, 2: 92, 3: 98, 4: 104, 5: 110, 6: 116, 7: 122 } }; const sz_ = String(size).replace(/[–—]/g, '-'); const mm_ = sz_.match(/(\d+)(?:\s*-\s*(\d+))?\s*(міс|рок|рік)/); if (mm_) { const u_ = /міс/.test(mm_[3]) ? 'm' : 'y'; [mm_[1], mm_[2]].forEach(function (v) { const h = v && H_[u_][Number(v)]; if (h && ctx.heights.indexOf(String(h)) < 0) ctx.heights.push(String(h)); }); } ctx.size = sz_; }
-    if (!ctx.mats.length && /начос/.test(t)) ctx.mats.push('футер', 'трикотаж'); // 11.12.2026: LETIMO «трикотаж з начосом» → футер (як вирішено раніше)
-    if (!ctx.mats.length && /тедді|teddy|каракульк/.test(t)) ctx.mats.push('плюш'); // LETIMO «тедді» → плюш
-    if (!ctx.mats.length && (/трикотаж/.test(t) || /^(PJ|KO)-/.test(art))) ctx.mats.push('бавовна', 'трикотаж'); // KidOpt: бавовняний трикотаж
+    // 11.12.2026: додаткові матеріали з опису — ДОДАЮТЬСЯ до знайдених (інакше «трикотаж», якого немає в довіднику набору, лишав поле порожнім)
+    if (/начос/.test(t) && ctx.mats.indexOf('футер') < 0) ctx.mats.push('футер'); // LETIMO «трикотаж з начосом» → футер
+    if (/тедді|teddy|каракульк/.test(t) && ctx.mats.indexOf('плюш') < 0) ctx.mats.push('плюш'); // LETIMO «тедді» → плюш
+    if (/плащів|плащов/.test(t) && ctx.mats.indexOf('поліестер') < 0) ctx.mats.push('поліестер'); // плащівка → поліестер
+    if ((/трикотаж/.test(t) || /^(PJ|KO)-/.test(art)) && ctx.mats.indexOf('бавовна') < 0) ctx.mats.push('бавовна', 'трикотаж'); // KidOpt: бавовняний трикотаж
+    if (!ctx.base) ctx.base = epiBaseColor_(nl); // колір з назви, коли поля «Колір» немає (LETIMO)
     const parts = [], miss = [];
     let attrsList; try { attrsList = epiSetAttrs_(S); } catch (e) { skip('API: ' + e.message); return all; }
     attrsList.forEach(function (a) {
