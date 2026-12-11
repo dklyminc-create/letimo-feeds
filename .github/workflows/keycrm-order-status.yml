@@ -1,0 +1,26 @@
+name: KeyCRM — статус замовлення (разово)
+on:
+  push:
+    branches: [main]
+    paths: ['_diag/keycrm-order-status.run']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: node builder/keycrm-order-status.js
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+      - name: Зберегти
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/keycrm-order-status.json || true
+          git commit -m "diag: keycrm find reserve" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
