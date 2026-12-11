@@ -1,0 +1,20 @@
+name: "KeyCRM — партія KidOpt 30581 (разово)"
+on:
+  push:
+    branches: [main]
+    paths: ['_diag/keycrm-add-batch.run']
+permissions:
+  contents: read
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Додати
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/keycrm-add-batch.js
