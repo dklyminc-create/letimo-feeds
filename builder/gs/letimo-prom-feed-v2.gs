@@ -2906,6 +2906,8 @@ function buildEpicentr_(mode, from) {
     ctx.heights = nums.filter(function (x) { return x >= 44 && x <= 182; }).slice(0, 2).map(String);
     // 11.12.2026: розмір за віком («9 міс», «4 роки», «6–24 міс») → зріст за ВООЗ; трикотаж — матеріал (піжами, комплекти KidOpt)
     if (!ctx.heights.length) { const H_ = { m: { 3: 62, 6: 68, 9: 74, 12: 80, 18: 86, 24: 92 }, y: { 1: 80, 2: 92, 3: 98, 4: 104, 5: 110, 6: 116, 7: 122 } }; const sz_ = String(size).replace(/[–—]/g, '-'); const mm_ = sz_.match(/(\d+)(?:\s*-\s*(\d+))?\s*(міс|рок|рік)/); if (mm_) { const u_ = /міс/.test(mm_[3]) ? 'm' : 'y'; [mm_[1], mm_[2]].forEach(function (v) { const h = v && H_[u_][Number(v)]; if (h && ctx.heights.indexOf(String(h)) < 0) ctx.heights.push(String(h)); }); } ctx.size = sz_; }
+    if (!ctx.mats.length && /начос/.test(t)) ctx.mats.push('футер', 'трикотаж'); // 11.12.2026: LETIMO «трикотаж з начосом» → футер (як вирішено раніше)
+    if (!ctx.mats.length && /тедді|teddy|каракульк/.test(t)) ctx.mats.push('плюш'); // LETIMO «тедді» → плюш
     if (!ctx.mats.length && (/трикотаж/.test(t) || /^(PJ|KO)-/.test(art))) ctx.mats.push('бавовна', 'трикотаж'); // KidOpt: бавовняний трикотаж
     const parts = [], miss = [];
     let attrsList; try { attrsList = epiSetAttrs_(S); } catch (e) { skip('API: ' + e.message); return all; }
