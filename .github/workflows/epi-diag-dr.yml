@@ -1,0 +1,37 @@
+name: Діагностика ДоРечі на Епіцентрі (разово)
+on:
+  push:
+    branches: [main]
+    paths: ['_diag/epi-diag-dr.run']
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Залишки з KeyCRM
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/keycrm-stock.js
+      - name: Звіт
+        env:
+          MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
+          DR_FEED_URL: ${{ secrets.DR_FEED_URL }}
+          SD_YML_URL: ${{ secrets.SD_YML_URL }}
+          EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
+        run: |
+          if [ -s _data/keycrm-stock.yml ]; then export SD_YML_URL="file://$GITHUB_WORKSPACE/_data/keycrm-stock.yml"; fi
+          node --max-old-space-size=6144 builder/run.js epidiagdr || true
+          ls -la _diag/epi-dr.json || echo "звіт не створено"
+      - name: Зберегти
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/epi-dr.json || true
+          git commit -m "diag: epi dr" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done

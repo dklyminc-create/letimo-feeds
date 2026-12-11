@@ -1954,11 +1954,12 @@ function kastaArtSuffix_(c) {
 function kastaName_(n) {
   return String(n).split(',')[0].replace(/\s+\d{1,3}([-\/]\d{1,3})?\s*(\(|міс|рок|см)[\s\S]*$/, '').trim();
 }
+var KASTA_MTO_OFF_ = 0;
 function kastaOffer_(attrs, body, nameMap) {
   const cat = (body.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
   const group = (attrs.match(/group_id="(\d+)"/) || [])[1];
   const id = (attrs.match(/\bid="(\d+)"/) || [])[1];
-  const avail = /available="true"/.test(attrs);
+  let avail = /available="true"/.test(attrs);
   const sz = (body.match(/<param name="Розмір">([^<]*)<\/param>/) || [])[1];
   const nameUa = (body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || body.match(/<name>([\s\S]*?)<\/name>/) || [])[1] || '';
   // 26.11.2026: власний бренд LETIMO на сайті не має характеристики «Колір» — колір лише в назві («…LETIMO, рожевий, 62 см»).
@@ -1971,6 +1972,9 @@ function kastaOffer_(attrs, body, nameMap) {
   const old = (body.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1];
   let vendor = (body.match(/<vendor>([^<]*)<\/vendor>/) || [])[1] || '';
   if (!vendor) vendor = 'MagBaby';
+  // 11.12.2026 (Дмитро, «щоб не втрачати рейтинг»): ДоРечі «під замовлення» (шиє виробник) на Kasta й Rozetka не продаємо —
+  // назва картки тут береться з першого розміру моделі (nameMap), тож позначка губилась і такі розміри йшли «в наявності» (Аполло Чорний 86/92, 92/98).
+  if (avail && /\(під замовлення\)/.test(nameUa) && (/<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(body) || vendor.trim() === DR_VENDOR)) { avail = false; KASTA_MTO_OFF_++; }
   const pics = body.match(/<picture>[^<]*<\/picture>/g) || [];
   const params = (body.match(/<param name="[^"]*">[^<]*<\/param>/g) || [])
     .filter(function (p) { return !/name="(Цвет|Розмір|Колір)"/.test(p); });
