@@ -3058,6 +3058,7 @@ function mbFinal_(art, sitePrice, pct) {
 // Закупка Talvi = ціна сайту ÷ 2 (правило «дроп × 2»; дроп-цін Talvi у збирачі немає).
 const TV_MIN_PROFIT_ = 100;
 function mpPrice_(art, name, sitePrice, pct) {
+  { const a0 = String(art || '').trim(), s0 = parseFloat(sitePrice); if (/^LETIMO-\d/.test(a0) && s0 > 0 && pct === MP_MARKUP.epicentr) return Math.round(s0 * 1.15); } // 11.12.2026: власний бренд LETIMO — Епіцентр = ціна сайту +15% (рішення Дмитра); інші майданчики не чіпаємо; без цього 75 позицій LETIMO відсіювались на Епіцентрі «немає ціни»
   const p = mpPriceBase_(art, name, sitePrice, pct);
   const a = String(art || '').trim(), sp = parseFloat(sitePrice);
   if (/^(TV|TALVI)-/.test(a) && sp > 0 && pct < 100) {
