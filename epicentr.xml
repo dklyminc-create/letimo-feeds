@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 16:10">
+<yml_catalog date="2026-12-11 16:52">
 <offers>
 <offer id="1076013175" available="false">
 <price>810</price>
@@ -100436,7 +100436,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="2742002820" available="true">
+<offer id="2742002820" available="false">
 <price>806</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -173670,6 +173670,38 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
 </offer>
+<offer id="TALVI-03274-93594" available="true">
+<price>830</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Зимовий комплект для дівчат «Лорі», чорний, 52–54 см</name>
+<name lang="ru">Зимний комплект для девочек «Лори», черный, 52–54 см.</name>
+<picture>https://letimo.com.ua/content/images/26/42638261443272_+71449f87cc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/86766170757144_+12295971be.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимовий комплект для дівчат  Лорі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Теплий зимовий комплект для дівчаток&lt;/li&gt;&lt;li&gt;Щільна в'язка + утеплення флісом по всій площині зсередини (і шапка, і хомут)&lt;/li&gt;&lt;li&gt;Шапка декорована стильним шевроном з екошкіри&lt;/li&gt;&lt;li&gt;Відворот на шапці закріплений&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Світло-рожевий, Рожевий, Лавандовий, Світлий беж, Коричневий, Молочний, Малиновий, Сірий, Чорний, Пудра&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Зимний комплект для девочек Лори</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Теплый комплект для девочек</li><li> Плотная вязка + утепление флисом по всей плоскости изнутри (и шапка, и хомут)</li><li> Шапка декорирована стильным шевроном из экокожи.</li><li> Отворот на шапке закреплен</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 52% вискоза, 26% эластан, 22% нейлон; подклад- 100% полиэстер (флис)</li><li> Размеры (обхват головы): 52 54 см</li><li> Цвета: Светло-розовый, Розовый, Лавандовый, Светлый беж, Коричневый, Молочный, Малиновый, Серый, Черный, Пудра</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Лорі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,gaslt0maz3oaouua,59474de512e74">еластан,поліестер,віскоза</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+</offer>
 <offer id="TALVI-03274-85602" available="true">
 <price>830</price>
 <category code="3795">Шапки</category>
@@ -174189,39 +174221,6 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 </offer>
-<offer id="TALVI-02087-89199" available="true">
-<price>520</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Зимовий комплект «Рубчик+фліс», світлий джинс, Універсальний</name>
-<name lang="ru">Зимний комплект «Рубчик+флис», джинс светлый, Универсальный.</name>
-<picture>https://letimo.com.ua/content/images/23/86535822759875_+c6d14cb5f0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/23/62876716840942_+5b2885a122.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимовий комплект  Рубчик+фліс &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базовий комплект для дітей та дорослих в універсальному розмірі&lt;/li&gt;&lt;li&gt;Шапка утеплена флісом по лінії вух&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Пудра, Гірчиця, Коричневий, Темна пудра, Світло-рожевий, Світло-сірий, Чорний, Світло-коричневий, (MLN) Бордовий меланж, Блакитний, Рожевий, Темно-синій, Темно-сірий меланж, М'ята, Світлий джинс, Світло-сірий меланж, Світло-бежевий меланж, Персик, Молочний, Червоний, Теракот, Кавовий, Світлий хакі, Жовтий, Лаванда, Малина, Хакі, Бежевий, Зелений, Помаранчевий&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Зимний комплект Рубчик+флис</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Базовый комплект для детей и взрослых в универсальном размере</li><li> Шапка утепленная флисом по линии ушей</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 50% шерсть, 50% акрил; подклад – 100% полиэстер (флис)</li><li> Размеры (обхват головы): Универсальный</li><li> Цвета: Белый, Пудра, Горчица, Коричневый, Темная пудра, Светло-розовый, Светло-серый, Черный, Светло-коричневый, (MLN) Бордовый меланж, Голубой, Розовый, Темно-синий, Темно-серый меланж, Мята, Светлый, Светлый Светло-бежевый меланж, Персик, Молочный, Красный, Терракот, Кофейный, Светлый хаки, Желтый, Лаванда, Малина, Хаки, Бежевый, Зеленый, Оранжевый</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Рубчик+фліс]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">Універсальний</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Матеріал підкладки" paramcode="4926" valuecode="59474de5123ea">фліс</param>
-<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">50,51,52,53,54,55,56</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="592042665d223">світлий джинс</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
-</offer>
 <offer id="TALVI-02087-86377" available="true">
 <price>520</price>
 <category code="3795">Шапки</category>
@@ -174417,6 +174416,38 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59518e603789c">для дівчаток,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
+<offer id="TALVI-02599-104828" available="true">
+<price>640</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Зимовий комплект «Шанна», чорний, 52–56 см</name>
+<name lang="ru">Зимний комплект «Шанна», черный, 52-56 см.</name>
+<picture>https://letimo.com.ua/content/images/48/32026044767080_+2695c7791d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/48/54770102543434_+f4c492af83.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Зимовий комплект  Шанна &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Зимовий комплект з пухнастим помпоном&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра, на кнопці, тож його можна зняти за бажанням або для зручності прання&lt;/li&gt;&lt;li&gt;Шапка та хомут утеплені флісом по всій площині всередині&lt;/li&gt;&lt;li&gt;Для діток від 8 років та для дорослих&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Це чудовий варіант для family look на зимні дні&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Зелений, Світло-сірий меланж, Кавовий, Світлий джинс, Блакитний, Хакі, Темно-сірий меланж, Білий, Рожевий, Чорний, Гірчиця, Світло-сірий, Малина, Світлий хакі&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Зимний комплект Шанна</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Зимний комплект с пушистым помпоном</li><li> Помпон изготовлен из высококачественного искусственного меха, на кнопке, поэтому его можно снять по желанию или для удобства стирки.</li><li> Шапка и хомут утеплены флисом по всей плоскости внутри</li><li> Для детей от 8 лет и для взрослых</li><li> UNISEX</li><li> Это отличный вариант для family look на зимние дни</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – шерсть 50%, акрил 50%, низ – 100% полиэстер (флис)</li><li> Размеры (обхват головы): 52 56 см</li><li> Цвета: Зеленый, Светло-серый меланж, Кофейный, Светлый джинс, Голубой, Хаки, Темно-серый меланж, Белый, Розовый, Черный, Горчица, Светло-серый, Малина, Светлый хаки</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Шанна]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">верх - вовна 50%, акрил 50%, низ - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 </offer>
 <offer id="TALVI-02599-104820" available="true">
 <price>640</price>
@@ -186389,31 +186420,6 @@
 <param name="Розмір" paramcode="12036" valuecode="874325c53edb854bae70e2ae8730e410">80x100 см</param>
 <param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
 <param name="Тип тканини" paramcode="5333" valuecode="oqjywatimg3j1nod,qbvvif5effffclsk,xnygifci1slbpkkj">бавовна,муслін,вовна</param>
-</offer>
-<offer id="TALVI-03149-80373" available="true">
-<price>580</price>
-<category code="4112">Пледи і покривала дитячі</category>
-<attribute_set code="4112">Пледи і покривала дитячі</attribute_set>
-<name lang="ua">Плед з візерунком для немовлят «Шарлі», білий, 70*80см</name>
-<name lang="ru">Плед с узором для детей «Шарли», белый, 70*80см</name>
-<picture>https://letimo.com.ua/content/images/36/20432962408356_+4ff7b817dc.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/36427245255120_+f4d7b6b3fa.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Плед з візерунком для немовлят  Шарлі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Дуже м'який плед для новонароджених малюків люксової якості&lt;/li&gt;&lt;li&gt;Буде зручним у використанні як вдома, та і на прогулянках теплою весною або осінню/прохолодним літом&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Розмір 70*80 (допустима розбіжність +- 4 см)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 52% віскоза, 26% еластан, 22% нейлон&lt;/li&gt;&lt;li&gt;Розміри: 70*80см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Сірий, Рожевий, Світло-рожевий, Кава, Світла пудра, Блакитний&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Плед с узором для новорожденных Шарли</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Очень мягкий плед для новорожденных малышей люксового качества</li><li> Будет удобным в использовании как дома, так и на прогулках теплой весной или осенью/прохладным летом.</li><li> UNISEX</li><li> Размер 70*80 (допустимое расхождение +- 4 см)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 52% вискоза, 26% эластан, 22% нейлон.</li><li> Размеры: 70*80см</li><li> Цвета: Белый, Серый, Розовый, Светло-розовый, Кофе, Светлая пудра, Голубой</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Шарлі]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">100</param>
-<param name="Глибина" paramcode="length">400</param>
-<param name="Ширина" paramcode="width">300</param>
-<param name="Вага" paramcode="weight">700</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">52% віскоза, 26% еластан, 22% нейлон</param>
-<param name="Тип" paramcode="2418" valuecode="b79520bc8cfc36b93abd42bea672a0e1">плед</param>
-<param name="Розмір" paramcode="12036" valuecode="2e9c11d63ea90c829f9e8d6ce2256f16">70х80 см</param>
-<param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
-<param name="Тип тканини" paramcode="5333" valuecode="20ejc0pemm2sxrlr">віскоза</param>
 </offer>
 <offer id="TALVI-03149-80376" available="true">
 <price>580</price>
@@ -206664,6 +206670,38 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 </offer>
+<offer id="TALVI-03079-87163" available="true">
+<price>253</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Базова в'язана шапка «Малібу», молочний, 40–46 см</name>
+<name lang="ru">Базовая вязаная шапка «Малибу», молочный, 40–46 см</name>
+<picture>https://letimo.com.ua/content/images/14/67209766283517_+4680ec3f43.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/31610701511707_+8d5cd32bbc.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова в'язана шапка  Малібу &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова однотонна в'язана шапка з відворотом&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;li&gt;Підійде орієнтовно діткам від 3 міс до рочку&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 25% еластан, 25% нейлон&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 40 46 см, 46 52 см, 52 58 см&lt;/li&gt;&lt;li&gt;Кольори: Антрацит, Світла пудра, Чорний, Світло-сірий, Яскравий рожевий, Коричневий, Світлий джинс, Блакитний, Рожевий, Сірий, Темно-синій, Індиго, Світлий хакі, Зелений, Білий, Молочний, Бежевий, Світло-бежевий&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Базовая вязаная шапка Малибу</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Базовая вязаная однотонная шапка с отворотом</li><li> Отворот закреплен</li><li> Подойдет ориентировочно деткам от 3 мес.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 25% эластан, 25% нейлон</li><li> Размеры (обхват головы): 40 46 см, 46 52 см, 52 58 см.</li><li> Цвета: Антрацит, Светлая пудра, Черный, Светло-серый, Яркий розовый, Коричневый, Светлый джинс, Голубой, Розовый, Серый, Темно-синий, Индиго, Светлый хаки, Зеленый, Белый, Молочный, Бежевый, Светло-</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Малібу]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% бавовна, 25% еластан, 25% нейлон</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de511b68">бавовна,еластан,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">40–46 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="1fbe64642f71dba5997e79517225ff4d,8664e56212c1f56f40df46b8f6f6315c,f548aecb30f22613bff2ca9dbcf7977e,e2a4e8b0be779ca97ccda6acda194e5a,c24c1a524dbfa40df41ace2dc4068703,037c46443341b974735dea64b49b327d,7e02ea9f55dfa7f3a905104f9b38b33e">40,41,42,43,44,45,46</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="m1ibfybx">молочний</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+</offer>
 <offer id="TALVI-03078-84987" available="true">
 <price>253</price>
 <category code="3795">Шапки</category>
@@ -226377,6 +226415,38 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 </offer>
+<offer id="TALVI-03725-92325" available="true">
+<price>400</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка базова «Урбан», (098) темна пудра, 48–52 см</name>
+<name lang="ru">Шапка базовая «Урбан» (098) темная пудра, 48–52 см</name>
+<picture>https://letimo.com.ua/content/images/41/26897676223129_+ca1a853de3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/60168049338005_+9c4e204c75.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка базова  Урбан &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'якенька в'язана шапка для діток&lt;/li&gt;&lt;li&gt;Декорована фірмовим шевроном talvi&lt;/li&gt;&lt;li&gt;Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)&lt;/li&gt;&lt;li&gt;Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 52 см, 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка базовая урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягенькая вязаная шапка для детей</li><li> Декорированный фирменным шевроном talvi</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Темный беж, (225) Светлый хаки, (098) Темная пудра, Светло-серый, Серый, Светлая пудра, Кофейный, Черный, Пудра, Серый меланж, (1044) Коричневый, Розовый, Белый, (251) Светлый джинс</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Урбан]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТ</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,59474de511b68">віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">48–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="6f9dca4d7c901c7201775bd6da4f25b0,e3cb223ced9811f5a8c801ad63152433,3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">48,49,50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
 <offer id="TALVI-03725-92319" available="true">
 <price>400</price>
 <category code="3795">Шапки</category>
@@ -236758,6 +236828,38 @@
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
 </offer>
+<offer id="TALVI-02395-82288" available="true">
+<price>230</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка в'язана зимова для хлопчика «Олені», темно-синій, 54–56 см</name>
+<name lang="ru">Вязаная шапка зимняя для мальчика «Олени», темно-синий, 54–56 см.</name>
+<picture>https://letimo.com.ua/content/images/29/32102728596502_+2b582f16fc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/58212276268925_+419e996956.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка в'язана зимова  Олені &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний&lt;/li&gt;&lt;li&gt;настрій та комфорт взимку&lt;/li&gt;&lt;li&gt;Утеплена флісом по всій площі&lt;/li&gt;&lt;li&gt;Помпон на кнопці, тож можна&lt;/li&gt;&lt;li&gt;відстібнути за бажанням або для прання&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Колір помпону/оленів може відрізнятися від представлених на фото&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка вязаная зимняя Лене</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапка из мягкой пряжи с веселой картинкой, будет дарить красивый</li><li> настроение и комфорт зимой</li><li> Утепленная флисом по всей площади</li><li> Помпон на кнопке, так что можно</li><li> отстегнуть по желанию или для стирки</li><li> Помпон изготовлен из высококачественного искусственного меха.</li><li> UNISEX</li><li> Цвет помпона/оленей может отличаться от представленных на фото.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: вискоза-52%, эластан-26%, нейлон-22%, подклад-флис</li><li> Размеры (обхват головы): 50 52 см, 54 56 см</li><li> Цвета: Белый, Светлая пудра, Лаванда, Светло-розовый, Голубой, Джинс, Светло-серый, Темно-синий, Пудра, Черный</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олені]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,59474de512e74,59474de5123ea">еластан,віскоза,фліс</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">54–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
 <offer id="TALVI-02395-82278" available="true">
 <price>230</price>
 <category code="3795">Шапки</category>
@@ -236882,6 +236984,38 @@
 <param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
 <param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
 <param name="Колір виробника" paramcode="78" valuecode="rlw0sagvkdvthagh">світла пудра</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
+<offer id="TALVI-02395-82282" available="true">
+<price>230</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка в'язана зимова «Олені», пудра, 54–56 см</name>
+<name lang="ru">Шапка вязаная зимняя «Олени», пудра, 54–56 см</name>
+<picture>https://letimo.com.ua/content/images/34/70325081039379_+32f3c71a52.jpg</picture>
+<picture>https://letimo.com.ua/content/images/34/45367138048639_+59bd67c17b.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка в'язана зимова  Олені &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапка з м'якої пряжі з веселим малюночком, буде дарувати гарний&lt;/li&gt;&lt;li&gt;настрій та комфорт взимку&lt;/li&gt;&lt;li&gt;Утеплена флісом по всій площі&lt;/li&gt;&lt;li&gt;Помпон на кнопці, тож можна&lt;/li&gt;&lt;li&gt;відстібнути за бажанням або для прання&lt;/li&gt;&lt;li&gt;Помпон виготовлений з високоякісного штучного хутра&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Колір помпону/оленів може відрізнятися від представлених на фото&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 54 56 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Світла пудра, Лаванда, Світло-рожевий, Блакитний, Джинс, Світло-сірий, Темно-синій, Пудра, Чорний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка вязаная зимняя Лене</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапка из мягкой пряжи с веселой картинкой, будет дарить красивый</li><li> настроение и комфорт зимой</li><li> Утепленная флисом по всей площади</li><li> Помпон на кнопке, так что можно</li><li> отстегнуть по желанию или для стирки</li><li> Помпон изготовлен из высококачественного искусственного меха.</li><li> UNISEX</li><li> Цвет помпона/оленей может отличаться от представленных на фото.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: вискоза-52%, эластан-26%, нейлон-22%, подклад-флис</li><li> Размеры (обхват головы): 50 52 см, 54 56 см</li><li> Цвета: Белый, Светлая пудра, Лаванда, Светло-розовый, Голубой, Джинс, Светло-серый, Темно-синий, Пудра, Черный</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олені]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза-52%, еластан-26%, нейлон-22%, підклад -фліс</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,59474de512e74,59474de5123ea">еластан,віскоза,фліс</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">54–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="g20kusvhgpe2qitv">пудра</param>
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
@@ -258582,6 +258716,38 @@
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
 </offer>
+<offer id="TALVI-02941-87298" available="true">
+<price>460</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">В'язана демісезонна шапка «Купер», чорний, 52–56 см</name>
+<name lang="ru">Вязаная шапка демисезонная «Купер», черный, 52–56 см</name>
+<picture>https://letimo.com.ua/content/images/12/62953912906242_+ef3670a6c3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/49471373444451_+5a817bed78.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана демісезонна шапка  Купер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана шапка з м'якої бавовняної пряжі&lt;/li&gt;&lt;li&gt;Базова, підійде під все, величезна палітра відтінків&lt;/li&gt;&lt;li&gt;Шапка декорована фірмовою нашивкою з екошкіри, двошарова, з відворотом&lt;/li&gt;&lt;li&gt;Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність.&lt;/li&gt;&lt;li&gt;Підійде орієнтовно на 1-5 рочків&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% бавовна, 50% акрил&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 46 50 см, 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Рожевий, Небесний, Блакитний, Чорний, Світла пудра, Гірчиця, Хакі, Світло-бежевий, (857) Білий, Джинс, Антрацит, Пудра, Молочний, Червоний, Темно-синій, Корал, Світло-сірий, Лавандовий, Світлий хакі, Світло-рожевий, Бежевий, Кавовий, Світлий джинс, Темно-бежевий, Темно-сірий меланж, Світло-жовтий, Білий&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Вязаная шапка демисезонная Купер</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная шапка из мягкой хлопковой пряжи.</li><li> Базовая, подойдет ко всему, огромная палитра оттенков</li><li> Шапка декорирована фирменной нашивкой из экокожи, двухслойная, с отворотом</li><li> Отворот не закреплен, благодаря чему высоту (глубину) шапки можно регулировать за удобство.</li><li> Подойдет ориентировочно на 1-5 лет</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% хлопок, 50% акрил.</li><li> Размеры (обхват головы): 46 50 см, 52 56 см</li><li> Цвета: Розовый, Небесный, Голубой, Черный, Светлая пудра, Горчица, Хаки, Светло-бежевый, (857) Белый, Джинс, Антрацит, Пудра, Молочный, Красный, Темно-синий, Коралл, Светло-серый, Лавандовый, Светло-желтый, Светлый джинс, Темно-бежевый, Темно-серый меланж, Светло-желтый, Белый</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Купер]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% бавовна, 50% акрил</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5112c1">бавовна,акрил</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+</offer>
 <offer id="TALVI-02941-95559" available="true">
 <price>460</price>
 <category code="3795">Шапки</category>
@@ -272699,6 +272865,34 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
 <param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
 <param name="Колір виробника" paramcode="78" valuecode="1b56fab25d6eef7185393f57a4c1b5ce">темна пудра</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-02212-83526" available="true">
+<price>391</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">М'який в'язаний хомут «Рубчик Віскоза», пудра, Універсальний</name>
+<name lang="ru">Мягкий вязаный хомут «Рубчик Вискоза», пудра, Универсальный</name>
+<picture>https://letimo.com.ua/content/images/2/73787233866823_+a9963ee4a4.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/51554894970368_+16cc39c2dc.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;М'який в'язаний хомут  Рубчик Віскоза &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Демісезонний баф із преміальної пряжі в універсальному розмірі&lt;/li&gt;&lt;li&gt;Підійде як дітям, так і дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза-52%, еластан-26%, нейлон-22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Мягкий вязаный хомут Рубчик Вискоза</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Демисезонный баф из премиальной пряжи в универсальном размере</li><li> Подойдет как детям, так и взрослым</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: вискоза-52%, эластан-26%, нейлон-22%</li><li> Размеры: Универсальный</li><li> Цвета: Белый, Молочный, Светлый беж, Зеленый, Оранжевый, Кофе, Персиковая пудра, Капучино, Горчичный, Джинс, Светлый желтый, Бежевый, Лаванда, Бордовый, Хаки, Темная пудра, Пудра, Мята, Светло-серый, Серый, Коричневый меланж, Светло-розовый, Светлая пудра, Розовый, (289) Серый меланж, Темно-синий, Голубой, Черный, Темно-серый, Индиго</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Рубчик Віскоза]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза-52%, еластан-26%, нейлон-22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Вид" paramcode="51" valuecode="a6oeqzzv8cjdcw6t">хомут</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="g20kusvhgpe2qitv">пудра</param>
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -291648,6 +291842,170 @@
 <param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
 <param name="Тип застібки" paramcode="2407" valuecode="29815ad3473bae73f9db0040d168a811">блискавка</param>
 </offer>
+<offer id="LETIMO-049" available="true">
+<price>744</price>
+<category code="6871">Чоловічки дитячі</category>
+<attribute_set code="6871">Чоловічки дитячі</attribute_set>
+<name lang="ua">Ромпер TEDDY для дівчинки «Каракулька» з вушками LETIMO, сіро-рожевий, 62 см (0-3 міс)</name>
+<name lang="ru">Ромпер TEDDY для девочки «Каракулька» с ушками LETIMO, серо-розовый, 62 см (0-3 мес)</name>
+<picture>https://letimo.com.ua/content/images/40/27497688208176_+33232ab9a7.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/22101610975467_+99deae2349.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/22528078592215_+c7733171cb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/40814946911452_+ae2ab1d0a6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/54418023796048_+1d12bdcf1c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/55365642332392_+c1bff48095.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/17047416654131_+fea75e6d8a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/96166217679652_+289cdd8901.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/40283105090285_+7e219850f0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/62897228652348_+9612cd018b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/79481582949649_+73d562619d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/89449453950489_+c7ce7ae57b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/67145951727844_+d9bf0aa2fe.jpg</picture>
+<description lang="ua">&lt;p&gt;Ромпер TEDDY  Каракулька  від LETIMO   пухнастий, як плюшеве ведмежа. Теплий і м'який, для прогулянок у прохолодну погоду і святкових фото.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; пухнасте тедді  каракулька    об'ємне, м'яке на дотик і дуже тепле.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Капюшон з круглими вушками&lt;/strong&gt;   образ ведмежати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Помпон-хвостик ззаду&lt;/strong&gt;   мила деталь моделі.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Довга блискавка&lt;/strong&gt;   зручно вдягати і переодягати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Закриті ніжки&lt;/strong&gt;   ніжки в теплі.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; сіро-рожевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;62&lt;/td&gt;&lt;td&gt;57 62&lt;/td&gt;&lt;td&gt;0 3 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Ромпер TEDDY Каракулька от LETIMO пушистый, как плюшевый медвежонок. Теплый и мягкий для прогулок в прохладную погоду и праздничных фото.</p><ul><li> <strong>Ткань:</strong> пушистое тедди каракулька объемное, мягкое на ощупь и очень теплое.</li><li> <strong>Капюшон с круглыми ушками</strong> образ медвежонка.</li><li> <strong>Помпон-хвостик сзади</strong> милая деталь модели.</li><li> <strong>Длинная молния</strong> удобно одевать и переодевать.</li><li> <strong>Закрытые ножки</strong> ножки в тепле.</li></ul><p> <strong>Цвет:</strong> серо-розовый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 62</td><td> 57 62</td><td> 0 3 мес</td></tr><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Каракулька]]></param>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+<param name="Зріст" paramcode="11972" valuecode="4907">62</param>
+<param name="Матеріал" paramcode="52" valuecode="jpimxvkqd5gadsj1">плюш</param>
+<param name="Вид" paramcode="51" valuecode="17a507a2c143317a20ed2ca466f0de49">із закритими ніжками</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Вік дитини" paramcode="2289" valuecode="60ba89bb4394ec0d7021385e5df17ecd">від 1 місяця</param>
+<param name="Стать дитини" paramcode="2292" valuecode="9e13d69b34048713a16f064ba3babf08">для дівчинки</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Тип застібки" paramcode="2407" valuecode="29815ad3473bae73f9db0040d168a811">блискавка</param>
+</offer>
+<offer id="LETIMO-050" available="true">
+<price>930</price>
+<category code="6871">Чоловічки дитячі</category>
+<attribute_set code="6871">Чоловічки дитячі</attribute_set>
+<name lang="ua">Ромпер TEDDY для дівчинки «Каракулька» з вушками LETIMO, сіро-рожевий, 68 см (3-6 міс)</name>
+<name lang="ru">Ромпер TEDDY для девочки «Каракулька» с ушками LETIMO, серо-розовый, 68 см (3-6 мес)</name>
+<picture>https://letimo.com.ua/content/images/41/34870773655046_+92c744a975.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/26850998690943_+76fcd7449d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/61533371536035_+7c4018f165.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/97998604242688_+b632e851ce.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/30907592284442_+f35e042e33.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/70029148346570_+fdcee46eeb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/93776092709467_+ebc4779f2a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/70095584981553_+7ca9129389.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/44168718617942_+40ec0ade47.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/35283320886057_+5051fca628.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/53056768011445_+96c4ff996e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/76410351682543_+0f3ebb1ca3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/17289458172856_+ccadd04a05.jpg</picture>
+<description lang="ua">&lt;p&gt;Ромпер TEDDY  Каракулька  від LETIMO   пухнастий, як плюшеве ведмежа. Теплий і м'який, для прогулянок у прохолодну погоду і святкових фото.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; пухнасте тедді  каракулька    об'ємне, м'яке на дотик і дуже тепле.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Капюшон з круглими вушками&lt;/strong&gt;   образ ведмежати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Помпон-хвостик ззаду&lt;/strong&gt;   мила деталь моделі.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Довга блискавка&lt;/strong&gt;   зручно вдягати і переодягати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Закриті ніжки&lt;/strong&gt;   ніжки в теплі.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; сіро-рожевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;62&lt;/td&gt;&lt;td&gt;57 62&lt;/td&gt;&lt;td&gt;0 3 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Ромпер TEDDY Каракулька от LETIMO пушистый, как плюшевый медвежонок. Теплый и мягкий для прогулок в прохладную погоду и праздничных фото.</p><ul><li> <strong>Ткань:</strong> пушистое тедди каракулька объемное, мягкое на ощупь и очень теплое.</li><li> <strong>Капюшон с круглыми ушками</strong> образ медвежонка.</li><li> <strong>Помпон-хвостик сзади</strong> милая деталь модели.</li><li> <strong>Длинная молния</strong> удобно одевать и переодевать.</li><li> <strong>Закрытые ножки</strong> ножки в тепле.</li></ul><p> <strong>Цвет:</strong> серо-розовый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 62</td><td> 57 62</td><td> 0 3 мес</td></tr><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Каракулька]]></param>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+<param name="Зріст" paramcode="11972" valuecode="4909">68</param>
+<param name="Матеріал" paramcode="52" valuecode="jpimxvkqd5gadsj1">плюш</param>
+<param name="Вид" paramcode="51" valuecode="17a507a2c143317a20ed2ca466f0de49">із закритими ніжками</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Вік дитини" paramcode="2289" valuecode="8a9aef279d281e99b62148df0b8c89c5">від 3 місяців</param>
+<param name="Стать дитини" paramcode="2292" valuecode="9e13d69b34048713a16f064ba3babf08">для дівчинки</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Тип застібки" paramcode="2407" valuecode="29815ad3473bae73f9db0040d168a811">блискавка</param>
+</offer>
+<offer id="LETIMO-051" available="true">
+<price>1063</price>
+<category code="6871">Чоловічки дитячі</category>
+<attribute_set code="6871">Чоловічки дитячі</attribute_set>
+<name lang="ua">Ромпер TEDDY для дівчинки «Каракулька» з вушками LETIMO, сіро-рожевий, 74 см (6-9 міс)</name>
+<name lang="ru">Ромпер TEDDY для девочки «Каракулька» с ушками LETIMO, серо-розовый, 74 см (6-9 мес)</name>
+<picture>https://letimo.com.ua/content/images/42/74242888234724_+d5f69fd2ac.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/17202598755997_+d382295acc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/61076705950517_+8126255de2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/63536641601085_+dd19d77921.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/16523373174546_+a937bf5545.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/50964237928281_+74377a1101.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/28002911643758_+b56037fc71.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/37336021795949_+da20b72735.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/76876863929981_+abed480e41.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/73401675845206_+23e9895af4.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/18023779355656_+d803a6f91c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/11669210262430_+e9377c53e9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/76368302645461_+3fc803a0e1.jpg</picture>
+<description lang="ua">&lt;p&gt;Ромпер TEDDY  Каракулька  від LETIMO   пухнастий, як плюшеве ведмежа. Теплий і м'який, для прогулянок у прохолодну погоду і святкових фото.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; пухнасте тедді  каракулька    об'ємне, м'яке на дотик і дуже тепле.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Капюшон з круглими вушками&lt;/strong&gt;   образ ведмежати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Помпон-хвостик ззаду&lt;/strong&gt;   мила деталь моделі.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Довга блискавка&lt;/strong&gt;   зручно вдягати і переодягати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Закриті ніжки&lt;/strong&gt;   ніжки в теплі.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; сіро-рожевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;62&lt;/td&gt;&lt;td&gt;57 62&lt;/td&gt;&lt;td&gt;0 3 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Ромпер TEDDY Каракулька от LETIMO пушистый, как плюшевый медвежонок. Теплый и мягкий для прогулок в прохладную погоду и праздничных фото.</p><ul><li> <strong>Ткань:</strong> пушистое тедди каракулька объемное, мягкое на ощупь и очень теплое.</li><li> <strong>Капюшон с круглыми ушками</strong> образ медвежонка.</li><li> <strong>Помпон-хвостик сзади</strong> милая деталь модели.</li><li> <strong>Длинная молния</strong> удобно одевать и переодевать.</li><li> <strong>Закрытые ножки</strong> ножки в тепле.</li></ul><p> <strong>Цвет:</strong> серо-розовый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 62</td><td> 57 62</td><td> 0 3 мес</td></tr><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Каракулька]]></param>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+<param name="Зріст" paramcode="11972" valuecode="4911">74</param>
+<param name="Матеріал" paramcode="52" valuecode="jpimxvkqd5gadsj1">плюш</param>
+<param name="Вид" paramcode="51" valuecode="17a507a2c143317a20ed2ca466f0de49">із закритими ніжками</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
+<param name="Стать дитини" paramcode="2292" valuecode="9e13d69b34048713a16f064ba3babf08">для дівчинки</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Тип застібки" paramcode="2407" valuecode="29815ad3473bae73f9db0040d168a811">блискавка</param>
+</offer>
+<offer id="LETIMO-052" available="true">
+<price>1111</price>
+<category code="6871">Чоловічки дитячі</category>
+<attribute_set code="6871">Чоловічки дитячі</attribute_set>
+<name lang="ua">Ромпер TEDDY для дівчинки «Каракулька» з вушками LETIMO, сіро-рожевий, 80 см (9-12 міс)</name>
+<name lang="ru">Ромпер TEDDY для девочки «Каракулька» с ушками LETIMO, серо-розовый, 80 см (9-12 мес)</name>
+<picture>https://letimo.com.ua/content/images/43/63957410447385_+d38f9ac415.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/90325582230926_+4fc1e12257.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/27178662500270_+5baaad06f8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/49432014346406_+5cc9a721c5.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/86890647863979_+6ddfc8d201.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/85163497455146_+0a07d10463.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/16991573586533_+6207521897.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/46676691472422_+433159b00f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/24123923811453_+febf82ef3a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/42539173026309_+9825b88956.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/68181458838750_+0772226730.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/59322584384854_+d81a523a87.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/1440x1800l80mc0/94576479299835.jpg</picture>
+<description lang="ua">&lt;p&gt;Ромпер TEDDY  Каракулька  від LETIMO   пухнастий, як плюшеве ведмежа. Теплий і м'який, для прогулянок у прохолодну погоду і святкових фото.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; пухнасте тедді  каракулька    об'ємне, м'яке на дотик і дуже тепле.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Капюшон з круглими вушками&lt;/strong&gt;   образ ведмежати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Помпон-хвостик ззаду&lt;/strong&gt;   мила деталь моделі.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Довга блискавка&lt;/strong&gt;   зручно вдягати і переодягати.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Закриті ніжки&lt;/strong&gt;   ніжки в теплі.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; сіро-рожевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;62&lt;/td&gt;&lt;td&gt;57 62&lt;/td&gt;&lt;td&gt;0 3 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Ромпер TEDDY Каракулька от LETIMO пушистый, как плюшевый медвежонок. Теплый и мягкий для прогулок в прохладную погоду и праздничных фото.</p><ul><li> <strong>Ткань:</strong> пушистое тедди каракулька объемное, мягкое на ощупь и очень теплое.</li><li> <strong>Капюшон с круглыми ушками</strong> образ медвежонка.</li><li> <strong>Помпон-хвостик сзади</strong> милая деталь модели.</li><li> <strong>Длинная молния</strong> удобно одевать и переодевать.</li><li> <strong>Закрытые ножки</strong> ножки в тепле.</li></ul><p> <strong>Цвет:</strong> серо-розовый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 62</td><td> 57 62</td><td> 0 3 мес</td></tr><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Каракулька]]></param>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+<param name="Зріст" paramcode="11972" valuecode="4913">80</param>
+<param name="Матеріал" paramcode="52" valuecode="jpimxvkqd5gadsj1">плюш</param>
+<param name="Вид" paramcode="51" valuecode="17a507a2c143317a20ed2ca466f0de49">із закритими ніжками</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Вік дитини" paramcode="2289" valuecode="067b517b0e52d45c41aeb8fab0b04839">від 9 місяців</param>
+<param name="Стать дитини" paramcode="2292" valuecode="9e13d69b34048713a16f064ba3babf08">для дівчинки</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Тип застібки" paramcode="2407" valuecode="29815ad3473bae73f9db0040d168a811">блискавка</param>
+</offer>
 <offer id="LETIMO-039" available="true">
 <price>797</price>
 <category code="6871">Чоловічки дитячі</category>
@@ -293351,6 +293709,229 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Тип застібки" paramcode="2359" valuecode="e92d0917d2b4a9bd699b8fb5cf1198d7">кнопки</param>
 <param name="Колір виробника" paramcode="78" valuecode="5uooq3p5">червоний</param>
+</offer>
+<offer id="LETIMO-087" available="true">
+<price>957</price>
+<category code="2427">Костюми дитячі</category>
+<attribute_set code="2427">Костюми дитячі</attribute_set>
+<name lang="ua">Костюм утеплений з ґудзиками LETIMO, шоколадний, 68 см (3-6 міс)</name>
+<picture>https://letimo.com.ua/content/images/5/1440x1800l80mc0/38186822659073.png</picture>
+<description lang="ua">&lt;p&gt;Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Декоративні ґудзики&lt;/strong&gt; на світшоті   акуратний акцент.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети на рукавах і внизу&lt;/strong&gt; тримають тепло.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Штани на резинці&lt;/strong&gt; з кишенями і ґудзиками-акцентами.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети внизу штанів&lt;/strong&gt;   не задираються.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; пісочно-бежевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;86&lt;/td&gt;&lt;td&gt;81 86&lt;/td&gt;&lt;td&gt;1 1,5 року&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Утепленный костюм LETIMO с пуговицами сдержанный и стильный комплект из свитшота и штанов для ежедневных прогулок и садика.</p><ul><li> <strong>Ткань:</strong> плотный трикотаж с начесом снаружи гладкий, внутри мягкий и тёплый.</li><li> <strong>Декоративные пуговицы</strong> на свитшоте аккуратный акцент.</li><li> <strong>Манжеты на рукавах и снизу</strong> держат тепло.</li><li> <strong>Брюки на резинке</strong> с карманами и пуговицами-акцентами.</li><li> <strong>Манжеты внизу штанов</strong> не задираются.</li></ul><p> <strong>Цвет:</strong> песочно-бежевый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr><tr><td> 86</td><td> 81 86</td><td> 1 1,5 года</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Склад комплекту" paramcode="1011" valuecode="2bf470aa16be183ebcdeb2720f5b8118">кофта і штани</param>
+<param name="Особливість" paramcode="10899" valuecode="57f185d280fb944ff1acd059734585b1,569f663577ec5e8049a2b36bd93f21bf">з кишенями,з начосом</param>
+<param name="Зріст" paramcode="11972" valuecode="4909">68</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5121ec">трикотаж</param>
+<param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
+<param name="Тип застібки" paramcode="2258" valuecode="deb223ddab33813cab9ac78af12717a5">ґудзики</param>
+<param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
+</offer>
+<offer id="LETIMO-088" available="true">
+<price>979</price>
+<category code="2427">Костюми дитячі</category>
+<attribute_set code="2427">Костюми дитячі</attribute_set>
+<name lang="ua">Костюм утеплений з ґудзиками LETIMO, шоколадний, 74 см (6-9 міс)</name>
+<picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/80573672487326.png</picture>
+<description lang="ua">&lt;p&gt;Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Декоративні ґудзики&lt;/strong&gt; на світшоті   акуратний акцент.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети на рукавах і внизу&lt;/strong&gt; тримають тепло.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Штани на резинці&lt;/strong&gt; з кишенями і ґудзиками-акцентами.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети внизу штанів&lt;/strong&gt;   не задираються.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; пісочно-бежевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;86&lt;/td&gt;&lt;td&gt;81 86&lt;/td&gt;&lt;td&gt;1 1,5 року&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Утепленный костюм LETIMO с пуговицами сдержанный и стильный комплект из свитшота и штанов для ежедневных прогулок и садика.</p><ul><li> <strong>Ткань:</strong> плотный трикотаж с начесом снаружи гладкий, внутри мягкий и тёплый.</li><li> <strong>Декоративные пуговицы</strong> на свитшоте аккуратный акцент.</li><li> <strong>Манжеты на рукавах и снизу</strong> держат тепло.</li><li> <strong>Брюки на резинке</strong> с карманами и пуговицами-акцентами.</li><li> <strong>Манжеты внизу штанов</strong> не задираются.</li></ul><p> <strong>Цвет:</strong> песочно-бежевый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr><tr><td> 86</td><td> 81 86</td><td> 1 1,5 года</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Склад комплекту" paramcode="1011" valuecode="2bf470aa16be183ebcdeb2720f5b8118">кофта і штани</param>
+<param name="Особливість" paramcode="10899" valuecode="57f185d280fb944ff1acd059734585b1,569f663577ec5e8049a2b36bd93f21bf">з кишенями,з начосом</param>
+<param name="Зріст" paramcode="11972" valuecode="4911">74</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5121ec">трикотаж</param>
+<param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
+<param name="Тип застібки" paramcode="2258" valuecode="deb223ddab33813cab9ac78af12717a5">ґудзики</param>
+<param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
+</offer>
+<offer id="LETIMO-089" available="true">
+<price>999</price>
+<category code="2427">Костюми дитячі</category>
+<attribute_set code="2427">Костюми дитячі</attribute_set>
+<name lang="ua">Костюм утеплений з ґудзиками LETIMO, шоколадний, 80 см (9-12 міс)</name>
+<picture>https://letimo.com.ua/content/images/7/1440x1800l80mc0/60703505127193.png</picture>
+<description lang="ua">&lt;p&gt;Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Декоративні ґудзики&lt;/strong&gt; на світшоті   акуратний акцент.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети на рукавах і внизу&lt;/strong&gt; тримають тепло.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Штани на резинці&lt;/strong&gt; з кишенями і ґудзиками-акцентами.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети внизу штанів&lt;/strong&gt;   не задираються.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; пісочно-бежевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;86&lt;/td&gt;&lt;td&gt;81 86&lt;/td&gt;&lt;td&gt;1 1,5 року&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Утепленный костюм LETIMO с пуговицами сдержанный и стильный комплект из свитшота и штанов для ежедневных прогулок и садика.</p><ul><li> <strong>Ткань:</strong> плотный трикотаж с начесом снаружи гладкий, внутри мягкий и тёплый.</li><li> <strong>Декоративные пуговицы</strong> на свитшоте аккуратный акцент.</li><li> <strong>Манжеты на рукавах и снизу</strong> держат тепло.</li><li> <strong>Брюки на резинке</strong> с карманами и пуговицами-акцентами.</li><li> <strong>Манжеты внизу штанов</strong> не задираются.</li></ul><p> <strong>Цвет:</strong> песочно-бежевый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr><tr><td> 86</td><td> 81 86</td><td> 1 1,5 года</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Склад комплекту" paramcode="1011" valuecode="2bf470aa16be183ebcdeb2720f5b8118">кофта і штани</param>
+<param name="Особливість" paramcode="10899" valuecode="57f185d280fb944ff1acd059734585b1,569f663577ec5e8049a2b36bd93f21bf">з кишенями,з начосом</param>
+<param name="Зріст" paramcode="11972" valuecode="4913">80</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5121ec">трикотаж</param>
+<param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
+<param name="Тип застібки" paramcode="2258" valuecode="deb223ddab33813cab9ac78af12717a5">ґудзики</param>
+<param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
+</offer>
+<offer id="LETIMO-090" available="true">
+<price>1032</price>
+<category code="2427">Костюми дитячі</category>
+<attribute_set code="2427">Костюми дитячі</attribute_set>
+<name lang="ua">Костюм утеплений з ґудзиками LETIMO, шоколадний, 86 см (12-18 міс)</name>
+<picture>https://letimo.com.ua/content/images/8/1440x1800l80mc0/76952082247085.png</picture>
+<description lang="ua">&lt;p&gt;Утеплений костюм LETIMO з ґудзиками   стриманий і стильний комплект зі світшота і штанів для щоденних прогулянок і садочка.&lt;/p&gt;  &lt;ul&gt;  &lt;li&gt;&lt;strong&gt;Тканина:&lt;/strong&gt; щільний трикотаж з начосом   зовні гладкий, всередині м'який і теплий.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Декоративні ґудзики&lt;/strong&gt; на світшоті   акуратний акцент.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети на рукавах і внизу&lt;/strong&gt; тримають тепло.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Штани на резинці&lt;/strong&gt; з кишенями і ґудзиками-акцентами.&lt;/li&gt;  &lt;li&gt;&lt;strong&gt;Манжети внизу штанів&lt;/strong&gt;   не задираються.&lt;/li&gt;  &lt;/ul&gt;  &lt;p&gt;&lt;strong&gt;Колір:&lt;/strong&gt; пісочно-бежевий.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Догляд:&lt;/strong&gt; делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.&lt;/p&gt;  &lt;h3&gt;Таблиця розмірів&lt;/h3&gt;  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Розмір&lt;/th&gt;&lt;th&gt;Зріст дитини, см&lt;/th&gt;&lt;th&gt;Вік&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;68&lt;/td&gt;&lt;td&gt;63 68&lt;/td&gt;&lt;td&gt;3 6 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;74&lt;/td&gt;&lt;td&gt;69 74&lt;/td&gt;&lt;td&gt;6 9 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;80&lt;/td&gt;&lt;td&gt;75 80&lt;/td&gt;&lt;td&gt;9 12 міс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;86&lt;/td&gt;&lt;td&gt;81 86&lt;/td&gt;&lt;td&gt;1 1,5 року&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;  &lt;p&gt;Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.&lt;/p&gt;  &lt;h3&gt;Часті запитання&lt;/h3&gt;  &lt;p&gt;&lt;strong&gt;Як підібрати розмір?&lt;/strong&gt;&lt;br&gt;Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Що робити, якщо розмір не підійшов?&lt;/strong&gt;&lt;br&gt;Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.&lt;/p&gt;  &lt;p&gt;LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні або забирайте в бутику LETIMO у Володимирі.&lt;/p&gt;</description>
+<description lang="ru"><![CDATA[<p>Утепленный костюм LETIMO с пуговицами сдержанный и стильный комплект из свитшота и штанов для ежедневных прогулок и садика.</p><ul><li> <strong>Ткань:</strong> плотный трикотаж с начесом снаружи гладкий, внутри мягкий и тёплый.</li><li> <strong>Декоративные пуговицы</strong> на свитшоте аккуратный акцент.</li><li> <strong>Манжеты на рукавах и снизу</strong> держат тепло.</li><li> <strong>Брюки на резинке</strong> с карманами и пуговицами-акцентами.</li><li> <strong>Манжеты внизу штанов</strong> не задираются.</li></ul><p> <strong>Цвет:</strong> песочно-бежевый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 68</td><td> 63 68</td><td> 3 6 мес</td></tr><tr><td> 74</td><td> 69 74</td><td> 6 9 мес</td></tr><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr><tr><td> 86</td><td> 81 86</td><td> 1 1,5 года</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой Почтой по всей Украине или убирайте в бутике LETIMO во Владимире.</p>]]></description>
+<vendor code="03f71bca2b1d4402847c3ee28f3e14ed">LETIMO</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">30</param>
+<param name="Глибина" paramcode="length">250</param>
+<param name="Ширина" paramcode="width">200</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Склад комплекту" paramcode="1011" valuecode="2bf470aa16be183ebcdeb2720f5b8118">кофта і штани</param>
+<param name="Особливість" paramcode="10899" valuecode="57f185d280fb944ff1acd059734585b1,569f663577ec5e8049a2b36bd93f21bf">з кишенями,з начосом</param>
+<param name="Зріст" paramcode="11972" valuecode="4917">86</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5121ec">трикотаж</param>
+<param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
+<param name="Тип застібки" paramcode="2258" valuecode="deb223ddab33813cab9ac78af12717a5">ґудзики</param>
+<param name="Сезон" paramcode="2295" valuecode="34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">осінь,зима</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
+</offer>
+<offer id="KO-2100000278855" available="true">
+<price>202</price>
+<category code="787">Боді дитячі</category>
+<attribute_set code="787">Боді дитячі</attribute_set>
+<name lang="ua">Боді з довгим рукавом Findik «Ведмедик», рожеве, 3–18 міс</name>
+<picture>https://letimo.com.ua/content/images/9/41544335386490_+9cebcebf5b.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Боді з довгим рукавом і веселим ведмедиком, який ласує медом.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Бавовняне боді Findik з яскравим принтом ведмедика з горщиком меду. Широкий виріз-конверт на плечах   боді легко вдягати через голову, а кнопки знизу дозволяють швидко перевдягнути малюка.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Фасон:&lt;/strong&gt; довгий рукав, виріз-конверт&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; кнопки між ніжками&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Вік:&lt;/strong&gt; 3 18 міс&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.&lt;/p&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Ведмедик]]></param>
+<vendor code="5ee656d74c3d4f75a9c5ab633005ae4f">Mag Baby</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">200</param>
+<param name="Ширина" paramcode="width">150</param>
+<param name="Вага" paramcode="weight">120</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Особливість" paramcode="10899" valuecode="5ed40632f317cad127af08b03a3d4c5d">з довгими рукавами</param>
+<param name="Тип застібки" paramcode="2407" valuecode="80a4923d758236d64c78cf77bc5605e8">кнопки</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Зріст" paramcode="11972" valuecode="4907,4917">62,86</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70">бавовна</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Довжина рукава" paramcode="2387" valuecode="f5c563b57a04cf62aa301d6fc36a3355">довгі</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
+</offer>
+<offer id="KO-2100000509737" available="true">
+<price>202</price>
+<category code="787">Боді дитячі</category>
+<attribute_set code="787">Боді дитячі</attribute_set>
+<name lang="ua">Боді з довгим рукавом Findik «Ведмедик», бежеве, 3–18 міс</name>
+<picture>https://letimo.com.ua/content/images/10/78842991382672_+7150cac4d9.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Боді з довгим рукавом і веселим ведмедиком, який ласує медом.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Бавовняне боді Findik з яскравим принтом ведмедика з горщиком меду. Широкий виріз-конверт на плечах   боді легко вдягати через голову, а кнопки знизу дозволяють швидко перевдягнути малюка.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Фасон:&lt;/strong&gt; довгий рукав, виріз-конверт&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; кнопки між ніжками&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Вік:&lt;/strong&gt; 3 18 міс&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.&lt;/p&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Ведмедик]]></param>
+<vendor code="5ee656d74c3d4f75a9c5ab633005ae4f">Mag Baby</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">200</param>
+<param name="Ширина" paramcode="width">150</param>
+<param name="Вага" paramcode="weight">120</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Особливість" paramcode="10899" valuecode="5ed40632f317cad127af08b03a3d4c5d">з довгими рукавами</param>
+<param name="Тип застібки" paramcode="2407" valuecode="80a4923d758236d64c78cf77bc5605e8">кнопки</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+<param name="Зріст" paramcode="11972" valuecode="4907,4917">62,86</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70">бавовна</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Довжина рукава" paramcode="2387" valuecode="f5c563b57a04cf62aa301d6fc36a3355">довгі</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
+</offer>
+<offer id="KO-2100000391028" available="true">
+<price>198</price>
+<category code="787">Боді дитячі</category>
+<attribute_set code="787">Боді дитячі</attribute_set>
+<name lang="ua">Боді з довгим рукавом Findik «One», персикове, 3–18 міс</name>
+<picture>https://letimo.com.ua/content/images/11/77464568801835_+71eefe4efa.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Ніжне боді з написом  One    для першого дня народження або щоденних фото.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Бавовняне боді Findik персикового кольору з написом  One  і сердечком. Виріз-конверт на плечах і кнопки знизу   вдягати й перевдягати легко.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Фасон:&lt;/strong&gt; довгий рукав, виріз-конверт&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; кнопки між ніжками&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Вік:&lt;/strong&gt; 3 18 міс&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.&lt;/p&gt;</description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[One]]></param>
+<vendor code="5ee656d74c3d4f75a9c5ab633005ae4f">Mag Baby</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">200</param>
+<param name="Ширина" paramcode="width">150</param>
+<param name="Вага" paramcode="weight">120</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Особливість" paramcode="10899" valuecode="5ed40632f317cad127af08b03a3d4c5d">з довгими рукавами</param>
+<param name="Тип застібки" paramcode="2407" valuecode="80a4923d758236d64c78cf77bc5605e8">кнопки</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Зріст" paramcode="11972" valuecode="4907,4917">62,86</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70">бавовна</param>
+<param name="Колір виробника" paramcode="78" valuecode="kxchv8dutzpwpiu8,nlmlmqnr">персиковий,рожевий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Довжина рукава" paramcode="2387" valuecode="f5c563b57a04cf62aa301d6fc36a3355">довгі</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
+</offer>
+<offer id="KO-2100000469192" available="true">
+<price>312</price>
+<category code="787">Боді дитячі</category>
+<attribute_set code="787">Боді дитячі</attribute_set>
+<name lang="ua">Боді з довгим рукавом і горлом однотонне, коричневе, 6–24 міс</name>
+<picture>https://letimo.com.ua/content/images/12/1440x1800l80mc0/70092656248192.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базове тепле боді з горлом   під светр, комбінезон чи просто на кожен день.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Однотонне боді коричневого відтінку з високим коміром-гольфом і манжетами на рукавах. Кнопки на плечі допомагають легко вдягти боді через голову, а кнопки знизу   швидко перевдягнути малюка.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Фасон:&lt;/strong&gt; довгий рукав, комір-гольф, манжети&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; кнопки на плечі та між ніжками&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Вік:&lt;/strong&gt; 6 24 міс&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;В наявності в бутику LETIMO у Володимирі, відправка Новою Поштою та Укрпоштою по всій Україні, обмін 14 днів.&lt;/p&gt;</description>
+<vendor code="5ee656d74c3d4f75a9c5ab633005ae4f">Mag Baby</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">200</param>
+<param name="Ширина" paramcode="width">150</param>
+<param name="Вага" paramcode="weight">120</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
+<param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
+<param name="Особливість" paramcode="10899" valuecode="5ed40632f317cad127af08b03a3d4c5d">з довгими рукавами</param>
+<param name="Тип застібки" paramcode="2407" valuecode="80a4923d758236d64c78cf77bc5605e8">кнопки</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+<param name="Зріст" paramcode="11972" valuecode="4909,4919">68,92</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5121ec">бавовна,трикотаж</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
+<param name="Довжина рукава" paramcode="2387" valuecode="f5c563b57a04cf62aa301d6fc36a3355">довгі</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 </offer>
 <offer id="DR-2110" available="false">
 <price>4140</price>
