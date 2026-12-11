@@ -4136,6 +4136,7 @@ function mbQtyAvail_(xml) {
     if (!art || !/^\d{5,12}$/.test(art)) return all;
     const was = /available="true"/.test(attrs);
     let n = Number(q[art]) || 0;
+    { const own_ = (typeof sdStock_ === 'function' && sdStock_()) || null; const oq_ = own_ ? Number(own_[art] || own_['MB-' + art]) || 0 : 0; if (oq_ > n) n = oq_; } // 11.12.2026: MagBaby власного складу (KeyCRM) — у продажу на всіх майданчиках, навіть коли в постачальника немає
     if (n > 0 && !/<picture>/.test(body)) n = 0;
     const now = n > 0;
     if (now) on++; else off++;
