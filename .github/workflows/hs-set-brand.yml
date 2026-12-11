@@ -1,0 +1,22 @@
+name: Сайт — бренд карток (разово)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_diag/hs-set-brand.task.json']
+permissions:
+  contents: read
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Додати
+        env:
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+        run: node builder/hs-set-brand.js
