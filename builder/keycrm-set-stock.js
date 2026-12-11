@@ -8,7 +8,7 @@ const H = { Authorization: "Bearer " + KEY, Accept: "application/json", "Content
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const WH = 1; // склад «Бутик LETIMO (Роксолани, 3)» — той самий, що в keycrm-add-dr1013.js
 const SET = {
-  "DR-2076-86": 1, // 11.12.2026 09:01 Дмитро: Чорний 86/92 повертається (замовлення в резерві) — кількість 1, після зняття резерву стане доступним
+  "ABD0176R-NAVY-27": 2, // 11.12.2026 10:55 Дмитро: дутики Apawwa темно-сині 27 — фізично 2 шт
 };
 async function call(method, url, body) {
   for (let a = 0; a < 3; a++) {
