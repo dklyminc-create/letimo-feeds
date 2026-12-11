@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-11T13:09:24.288Z",
+ "count": 1,
+ "before": [],
+ "import": {
+  "status": "OK",
+  "response": {
+   "log": [
+    {
+     "article": "KO-2100000472024",
+     "info": [
+      {
+       "code": 0,
+       "message": "Товар добавлен"
+      },
+      {
+       "code": 22,
+       "message": "Изображение 'https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261211_130735_4553a6d8-ec55-41f7-8724-803a22c3cde7.png' успешно загружено."
+      },
+      {
+       "code": 28,
+       "message": "Галерея \"images\" очищена от старых изображений"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "after": [
+  {
+   "article": "KO-2100000472024",
+   "parent_article": "KO-2100000472024",
+   "mod_title": {
+    "ua": "Новорічне боді для малюка з довгим рукавом і горлом «Гноми + потяг», червоне, 3–24 міс"
+   },
+   "price": 288,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "parent": {
+    "id": 1130,
+    "value": "Одяг/Боді та пісочники"
+   },
+   "rozmir": {
+    "id": 206,
+    "value": {
+     "ua": "3–24 міс"
+    }
+   },
+   "color": {
+    "id": 18,
+    "value": {
+     "ua": "Червоний"
+    }
+   },
+   "images": 1,
+   "link": "https://letimo.com.ua/novorichne-bodi-dlia-maliuka-z-dovhym-rukavom-i-horlom-hnomy-potiah-chervone-3-24-mis/"
+  }
+ ]
+}
