@@ -106,7 +106,7 @@ function publishJob_(job) {
   if (job === 'kasta') { MP_PCT_ = MP_MARKUP.kasta; ghPublishLean_('kasta.xml', function () { const kx = tvCapChars_(tvDropOnlyAvail_(kastaOwnSale_(kastaSizeFix_(tvBarcode_(kastaSplit_(buildKasta_()))))), 24000000); kastaPriceGuard_(kx); return kx; }, 'kasta ' + stamp); return 'kasta OK'; }
   if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', tvCapChars_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_()))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
   if (job === 'epicentr') return publishEpicentr();
-  if (job === 'epidiagdr') { EPI_DIAG_ = /DR-2118|DR-2120|DR-2121|DR-2095|DR-2075|DR-1891|DR-2119-80|DR-2076-74/; const r = buildEpicentr_('report'); ghPublish_({ '_diag/epi-dr.json': r }, 'diag epi dr'); return 'epidiagdr OK'; } // 11.12.2026: чому Аполло Мамонт та ін. не йдуть на Епіцентр
+  if (job === 'epidiagdr') { EPI_DIAG_ = /DR-2118|DR-2085|DR-1908|DR-2119-80|DR-2076-74|PJ-597|KO-2100000268818|FD120/; const r = buildEpicentr_('report'); ghPublish_({ '_diag/epi-dr.json': r }, 'diag epi dr'); return 'epidiagdr OK'; } // 11.12.2026: чому Аполло Мамонт та ін. не йдуть на Епіцентр
   if (job === 'dorechi') { ghPublish_({ 'dorechi.csv': buildDorechiCsv_(), 'dorechi-test.csv': buildDorechiCsv_(3) }, 'dorechi ' + stamp); return 'dorechi OK'; }
   if (job === 'rozetka') return publishRozetka();
 }

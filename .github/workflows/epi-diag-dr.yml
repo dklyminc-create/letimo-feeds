@@ -27,11 +27,11 @@ jobs:
         run: |
           if [ -s _data/keycrm-stock.yml ]; then export SD_YML_URL="file://$GITHUB_WORKSPACE/_data/keycrm-stock.yml"; fi
           node --max-old-space-size=6144 builder/run.js epidiagdr || true
-          ls -la _diag/epi-dr.json || echo "звіт не створено"
+          mkdir -p _diag; cp -f _test/_diag/epi-dr.json _diag/epi-dr.json 2>/dev/null; ls -la _diag/epi-dr.json || echo "звіт не створено"
       - name: Зберегти
         if: always()
         run: |
           git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
           git add _diag/epi-dr.json || true
           git commit -m "diag: epi dr" || exit 0
-          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
+          for i in 1 2 3 4 5; do timeout 60 git push && exit 0; timeout 60 git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
