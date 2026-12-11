@@ -17,4 +17,4 @@ jobs:
       - name: Додати
         env:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
-        run: node builder/keycrm-add-batch.js
+        run: MODE="$(head -1 _diag/keycrm-add-batch.run | tr -d '[:space:]')" node builder/keycrm-add-batch.js

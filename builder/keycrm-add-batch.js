@@ -28,6 +28,21 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     fs.writeFileSync(path.join(__dirname, "..", "_diag", "keycrm-add-batch.json"), JSON.stringify(log, null, 1));
     console.log(JSON.stringify(log)); return;
   }
+  if (process.env.MODE === "barcode") { // 12.12.2026 Дмитро: штрихкоди з бирок (EAN-13 2001212…) + опис товару
+    for (const it of ITEMS) {
+      const o = await offer(it.sku); const e = { sku: it.sku, before: pick(o) };
+      if (o) {
+        e.offer = (await call("PUT", "/offers", { offers: [{ id: o.id, sku: o.sku, barcode: it.ean }] })).status;
+        if (o.product_id) e.product = (await call("PUT", "/products/" + o.product_id, { barcode: it.ean, description: "Партія KidOpt, рах. №30581 від 08.12.2026" })).status;
+      }
+      log.items.push(e);
+    }
+    await sleep(3000);
+    for (const e of log.items) e.after = pick(await offer(e.sku));
+    const ok = log.items.filter((e) => e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean).length;
+    console.log("KCLOG barcode ok=" + ok + "/" + ITEMS.length + " " + JSON.stringify(log.items.filter((e) => !(e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean)).map((e) => [e.sku, e.offer, e.product, e.after && e.after.barcode])));
+    return;
+  }
   if (process.env.MODE === "fix") {
     const fix = [];
     for (const it of ITEMS) { const o = await offer(it.sku); log.items.push({ sku: it.sku, before: pick(o) }); if (o && (Number(o.quantity) || 0) < it.qty) fix.push({ sku: it.sku, quantity: it.qty }); }
