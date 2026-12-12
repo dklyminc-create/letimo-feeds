@@ -43,6 +43,12 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG barcode ok=" + ok + "/" + ITEMS.length + " " + JSON.stringify(log.items.filter((e) => !(e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean)).map((e) => [e.sku, e.offer, e.product, e.after && e.after.barcode])));
     return;
   }
+  if (process.env.MODE === "timi") { // 12.12.2026: аудит Тімі (лише читання) — усі офери KeyCRM
+    const all = []; for (let pg = 1; pg < 60; pg++) { const r = await call("GET", "/offers?limit=50&page=" + pg + "&include=product"); const d = (r.body && r.body.data) || []; all.push(...d); if (d.length < 50) break; }
+    const t = all.filter((o) => /^4820000/.test(String(o.sku || "")) || /timi|тімі/i.test(JSON.stringify(o.product || {}).slice(0, 400)));
+    console.log("KCLOG timi total=" + all.length + " " + JSON.stringify(t.map((o) => ({ sku: o.sku, bc: o.barcode, q: o.quantity, r: o.in_reserve, p: o.price, pp: o.purchased_price, n: o.product && o.product.name }))));
+    return;
+  }
   if (process.env.MODE === "dr1842") { // 12.12.2026 14:25 Дмитро: чорний Тренд на флісі — рівно 1 шт. на складі
     const o = await offer("DR-1842-F"); const b = pick(o);
     if (o && Number(o.quantity) !== 1) log.stock = await call("PUT", "/offers/stocks", { warehouse_id: WH, stocks: [{ sku: "DR-1842-F", quantity: 1 }] });
