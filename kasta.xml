@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-12 14:37">
+<yml_catalog date="2026-12-12 14:50">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -57987,7 +57987,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5493" available="false">
+   <offer id="5493" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57996,7 +57996,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок   легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/94962667709698_%2B781fb894ad.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">92см</param>
@@ -185002,23 +185002,6 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="13219" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3447451</article>
-<name_ua><![CDATA[Шапка зимова для дівчинки з помпончиком «Сімо»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка зимова з помпончиком  Сімо </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якесенька шапка на зав'язках з пряжі преміальної пряжі для діток</li><li>Щільна в'язка + утеплення флісом по всій площині зсередини</li><li>Декорована трикотажним помпончиком (пришивним) та мінімалістичною фірмовою нашивкою</li><li>Відворот на шапці пришитий</li><li>UNISEX</li><li>Cклад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Вік: 1-3 міс</li><li>Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Білий, Малиновий, Пудра, Чорний, Світлий хакі, Рожевий, Коричневий, Темно-синій, Світлий беж, Джинс, Кава, Світла пудра, Молочний, Світло-рожевий, Блакитний, Сірий</li></ul>]]></description_ua>
-<price>700</price>
-<price_old>700</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/20/41659079113327_%2Bbc9aa72a69.jpg</picture>
-<picture>https://letimo.com.ua/content/images/20/71002809682643_%2B285ca93692.jpg</picture>
-<param name="Колір">рожевий</param>
-<param name="Розмір">46см</param>
-
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="13225" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -195248,23 +195231,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/7/76045583295580_%2B2ae486adb2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/88514543020261_%2B2d61283698.jpg</picture>
-<param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="14308" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3518451-wybw2</article>
-<name_ua><![CDATA[Зимова шапка «Рубчик+фліс»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимова шапка  Рубчик+фліс </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова в'язана шапочка з відворотом</li><li>Нічого зайвого, підійде під будь-який одяг</li><li>Відворот не закріплений, можна регулювати до межі початку флісової підкладки</li><li>Шапка утеплена флісом по лінії вух</li><li>Підійде діткам від 2-х рочків (від 48см окружності голівки), а також підліткам та дорослим (з окружністю голови до 56 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): Універсальний</li><li>Кольори: Джинсовий меланж, Темна пудра, Світло-рожевий, Малина, Хакі, Світло-сірий, Чорний, Бежевий, Світлий хакі, Зелений, Блакитний, Рожевий, Темно-синій, Темно-сірий меланж, Помаранчевий, Світло-коричневий, Світлий джинс, Світло-сірий меланж, Світло-бежевий меланж, Персик, Молочний, Білий, Кавовий, Пудра, Гірчиця, Лаванда, Коричневий, Теракот, (MLN) Бордовий меланж, Червоний, Індиго, М'ята, Жовтий</li></ul>]]></description_ua>
-<price>390</price>
-<price_old>390</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/9/57678076433139_%2B4e7b07bfc2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/56131182353974_%2B6880eb3ede.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
@@ -212288,7 +212254,7 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="98837654" available="false">
+<offer id="98837654" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1131</categoryId>
 <vendor>ДоРечі</vendor>
@@ -212297,7 +212263,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чорний конверт Тренд на флісі для дитини від 6 місяців до 3 років. Розмір 100 x 48 см. Практичний колір, на якому менш помітні сліди від прогулянок.</p><p>Верх із водо- і вітровідштовхувальної плащової тканини. Утеплювач силіконізований щільністю 400 г/м², підкладка з флісу Polar. Конверт розрахований на температуру від +5 до -20 °C.</p><p>Внизу є запас місця для зимового взуття, а 5 отворів дозволяють пропустити ремені безпеки коляски. Конверт переться в пральній машині.</p>]]></description_ua>
 <price>3230</price>
 <price_old>3400</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <picture>https://dorechi.ua/content/images/29/trend_fleece_black-24308191200313_%2B8692e65422.jpg</picture>
 <picture>https://dorechi.ua/content/images/29/trend_fleece_black-41947931443037_%2B41dbc15c45.jpg</picture>
 <picture>https://dorechi.ua/content/images/29/trend_fleece_black-89298407505673_%2B7ea7e80e39.jpg</picture>
@@ -212375,7 +212341,7 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="98235380" available="false">
+<offer id="98235380" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
@@ -212384,7 +212350,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чорний комбінезон-трансформер Діскавері для першої зими дитини, зріст 56-74 см.</p><p>У нього три варіанти носіння: конверт до 3-4 місяців, комбінезон із розділеними ніжками з 6-7 місяців і комбінезон із відвернутими манжетами до 74 см.</p><p>Утеплювач Hollowsoft 300, флісова підкладка і плащова тканина, яка відштовхує вітер і вологу, розраховані на температуру від +5 до -20 °C. Два замки з планками спрощують одягання, капюшон з вушками тримається на резинці.</p><p>Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>3290</price>
 <price_old>3290</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <picture>https://dorechi.ua/content/images/2/discovery_black-20581937030942_%2B94fcb6fffa.jpg</picture>
 <picture>https://dorechi.ua/content/images/2/discovery_black-63329740334697_%2Bf091984081.jpg</picture>
 <picture>https://dorechi.ua/content/images/2/discovery_black-94090783887093_%2Bd5751ca448.jpg</picture>
@@ -212399,7 +212365,7 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="98235378" available="false">
+<offer id="98235378" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
@@ -212408,7 +212374,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Рожевий зимовий комбінезон-трансформер Діскавері на зріст 56-74 см. Він «росте» разом із дитиною, тож його вистачає на першу зиму.</p><p>Спочатку це конверт, з 6-7 місяців - комбінезон із розділеними ніжками. До 74 см манжети відвертаються, і ручки та ніжки залишаються вільними.</p><p>Утеплювач Hollowsoft 300 і фліс всередині, вітро- та водовідштовхувальна тканина зверху: від +5 до -20 °C. Капюшон із вушками, два замки з планками.</p><p>Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>3290</price>
 <price_old>3290</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <picture>https://dorechi.ua/content/images/50/discovery_pink-26478866167497_%2B8f79eaedde.jpg</picture>
 <picture>https://dorechi.ua/content/images/50/discovery_pink-44049745062939_%2B13b3c9868c.jpg</picture>
 <picture>https://dorechi.ua/content/images/50/discovery_pink-73193561368675_%2Bbe85f1b181.jpg</picture>
@@ -212422,7 +212388,7 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="98235377" available="false">
+<offer id="98235377" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
@@ -212431,7 +212397,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Молочний комбінезон-трансформер Діскавері для малюків зі зростом 56-74 см. Один комбінезон замінює зимовий конверт і перший комбінезон.</p><p>До 3-4 місяців його носять як конверт із з'єднаними ніжками та закритими манжетами. З 6-7 місяців ніжки розділяються, а близько 9-10 місяців (до 74 см) манжети відвертаються.</p><p>Зверху вітро- та водовідштовхувальна плащова тканина, всередині утеплювач Hollowsoft 300 і флісова підкладка: від +5 до -20 °C. Капюшон із вушками на резинці, два замки з вітрозахисними планками.</p><p>Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>3290</price>
 <price_old>3290</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <picture>https://dorechi.ua/content/images/49/discovery_milk-11701851575644_%2Be66e754462.jpg</picture>
 <picture>https://dorechi.ua/content/images/49/discovery_milk-17360744513939_%2B81c5434d67.jpg</picture>
 <picture>https://dorechi.ua/content/images/49/discovery_milk-31244901023413_%2Bb2e0690ad8.jpg</picture>
@@ -212448,16 +212414,16 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="98327121" available="true">
+<offer id="98327121" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
 <article>LT80373070</article>
 <name_ua><![CDATA[Комбінезон зимовий Аполло Чорний]]></name_ua>
-<description_ua><![CDATA[<p><strong>Під замовлення</strong>: товар шиє виробник, відправка орієнтовно через 10 робочих днів після оформлення замовлення.</p><p>Чорний зимовий комбінезон Аполло для дітей зі зростом 74-98 см. Практичний колір для активних прогулянок, гірок і снігу.</p><p>Зверху мембрана 7 000 мм / 5 000 г/м², всередині утеплювач Hollowsoft 300 г/м²: тепло від +5 до -20 °C. Фліс Polar на грудях і спині тримає тепло, атлас у рукавах і штанинах допомагає швидко одягнути дитину.</p><p>Штрипки не дають штанинам задиратися, світловідбивні елементи додають безпеки ввечері. Розмір 74-80 має тканинні відвороти-манжети і підходить від 6 місяців.</p><p>Обирайте розмір за зростом, із запасом близько 6 см на ріст. Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
+<description_ua><![CDATA[<p>Чорний зимовий комбінезон Аполло для дітей зі зростом 74-98 см. Практичний колір для активних прогулянок, гірок і снігу.</p><p>Зверху мембрана 7 000 мм / 5 000 г/м², всередині утеплювач Hollowsoft 300 г/м²: тепло від +5 до -20 °C. Фліс Polar на грудях і спині тримає тепло, атлас у рукавах і штанинах допомагає швидко одягнути дитину.</p><p>Штрипки не дають штанинам задиратися, світловідбивні елементи додають безпеки ввечері. Розмір 74-80 має тканинні відвороти-манжети і підходить від 6 місяців.</p><p>Обирайте розмір за зростом, із запасом близько 6 см на ріст. Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>2907</price>
 <price_old>3060</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://dorechi.ua/content/images/43/apollo_black_92-58667193893880_%2B962740fb73.jpg</picture>
 <picture>https://dorechi.ua/content/images/40/apollo_black_74-99191424896831_%2B8659c4a0bd.jpg</picture>
 <picture>https://dorechi.ua/content/images/40/apollo_black_74-43646674735926_%2B4a9d2a921f.jpg</picture>
@@ -212472,16 +212438,16 @@ SYSTEM "shops.dtd">
 <param name="Країна виробник">Україна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-<offer id="98327094" available="true">
+<offer id="98327094" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
 <article>LT80373070</article>
 <name_ua><![CDATA[Комбінезон зимовий Аполло Чорний]]></name_ua>
-<description_ua><![CDATA[<p><strong>Під замовлення</strong>: товар шиє виробник, відправка орієнтовно через 10 робочих днів після оформлення замовлення.</p><p>Чорний зимовий комбінезон Аполло для дітей зі зростом 74-98 см. Практичний колір для активних прогулянок, гірок і снігу.</p><p>Зверху мембрана 7 000 мм / 5 000 г/м², всередині утеплювач Hollowsoft 300 г/м²: тепло від +5 до -20 °C. Фліс Polar на грудях і спині тримає тепло, атлас у рукавах і штанинах допомагає швидко одягнути дитину.</p><p>Штрипки не дають штанинам задиратися, світловідбивні елементи додають безпеки ввечері. Розмір 74-80 має тканинні відвороти-манжети і підходить від 6 місяців.</p><p>Обирайте розмір за зростом, із запасом близько 6 см на ріст. Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
+<description_ua><![CDATA[<p>Чорний зимовий комбінезон Аполло для дітей зі зростом 74-98 см. Практичний колір для активних прогулянок, гірок і снігу.</p><p>Зверху мембрана 7 000 мм / 5 000 г/м², всередині утеплювач Hollowsoft 300 г/м²: тепло від +5 до -20 °C. Фліс Polar на грудях і спині тримає тепло, атлас у рукавах і штанинах допомагає швидко одягнути дитину.</p><p>Штрипки не дають штанинам задиратися, світловідбивні елементи додають безпеки ввечері. Розмір 74-80 має тканинні відвороти-манжети і підходить від 6 місяців.</p><p>Обирайте розмір за зростом, із запасом близько 6 см на ріст. Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>2907</price>
 <price_old>3060</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://dorechi.ua/content/images/42/apollo_black_86-59330121561681_%2B6210a2a9f2.jpg</picture>
 <picture>https://dorechi.ua/content/images/40/apollo_black_74-99191424896831_%2B8659c4a0bd.jpg</picture>
 <picture>https://dorechi.ua/content/images/40/apollo_black_74-43646674735926_%2B4a9d2a921f.jpg</picture>
