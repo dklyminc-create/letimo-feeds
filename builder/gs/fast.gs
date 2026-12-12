@@ -1466,7 +1466,7 @@ function ghHash_(s) { return Utilities.base64Encode(Utilities.computeDigest(Util
 /** Викласти/оновити дані й код для GitHub Actions (лише змінене). force=true — усе. */
 function ghDataExport(force) {
   const p = PropertiesService.getScriptProperties();
-  const files = Object.assign({}, ghDataFiles_(), ghSelfSources_(), GH_BUILDER_FILES_);
+  const files = Object.assign({}, ghDataFiles_()); // 12.12.2026: код збирача (builder/gs, run.js) — лише в GitHub; не перезаписувати його звідси (о 13:07 стерло зміни 11–12.12)
   const old = JSON.parse(p.getProperty('GH_DATA_HASH') || '{}'), now = {}, changed = {};
   Object.keys(files).forEach(function (k) { now[k] = ghHash_(files[k]); if (force === true || old[k] !== now[k]) changed[k] = files[k]; });
   const keys = Object.keys(changed);
