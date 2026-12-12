@@ -1952,13 +1952,14 @@ function kastaArtSuffix_(c) {
   return '-' + h.toString(36).slice(0, 5);
 }
 function kastaName_(n) {
-  return String(n).split(',')[0].replace(/\s+\d{1,3}([-\/]\d{1,3})?\s*(\(|міс|рок|см)[\s\S]*$/, '').trim();
+  return topComma_(String(n)).replace(/\s+\d{1,3}([-\/]\d{1,3})?\s*(\(|міс|рок|см)[\s\S]*$/, '').trim();
 }
+var KASTA_MTO_OFF_ = 0;
 function kastaOffer_(attrs, body, nameMap) {
   const cat = (body.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
   const group = (attrs.match(/group_id="(\d+)"/) || [])[1];
   const id = (attrs.match(/\bid="(\d+)"/) || [])[1];
-  const avail = /available="true"/.test(attrs);
+  let avail = /available="true"/.test(attrs);
   const sz = (body.match(/<param name="Розмір">([^<]*)<\/param>/) || [])[1];
   const nameUa = (body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || body.match(/<name>([\s\S]*?)<\/name>/) || [])[1] || '';
   // 26.11.2026: власний бренд LETIMO на сайті не має характеристики «Колір» — колір лише в назві («…LETIMO, рожевий, 62 см»).
@@ -1970,7 +1971,10 @@ function kastaOffer_(attrs, body, nameMap) {
   const price = (body.match(/<price>([\d.]+)<\/price>/) || [])[1];
   const old = (body.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1];
   let vendor = (body.match(/<vendor>([^<]*)<\/vendor>/) || [])[1] || '';
-  if (!vendor) vendor = 'MagBaby';
+  if (!vendor) { const vc_ = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || ''); vendor = /^[A-Z]{2,}-/i.test(vc_) ? 'Без бренду' : 'MagBaby'; } // 11.12.2026: підставний MagBaby лише для MagBaby (цифрові артикули); власний склад без бренду — «Без бренду» (рішення Дмитра)
+  // 11.12.2026 (Дмитро, «щоб не втрачати рейтинг»): ДоРечі «під замовлення» (шиє виробник) на Kasta й Rozetka не продаємо —
+  // назва картки тут береться з першого розміру моделі (nameMap), тож позначка губилась і такі розміри йшли «в наявності» (Аполло Чорний 86/92, 92/98).
+  if (avail && /\(під замовлення\)/.test(nameUa) && (/<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(body) || vendor.trim() === DR_VENDOR)) { avail = false; KASTA_MTO_OFF_++; }
   const pics = body.match(/<picture>[^<]*<\/picture>/g) || [];
   const params = (body.match(/<param name="[^"]*">[^<]*<\/param>/g) || [])
     .filter(function (p) { return !/name="(Цвет|Розмір|Колір)"/.test(p); });
@@ -2569,11 +2573,11 @@ function epiDerive_(a, ctx, opts) {
   if (/^базовий колір/.test(n)) return ctx.base ? [ctx.base] : [];
   if (/^колір/.test(n)) return ctx.color ? [ctx.color.toLowerCase(), ctx.base] : [];
   if (/^матеріал$/.test(n)) return ctx.mats;
-  if (/^зріст/.test(n)) return ctx.heights;
+  if (/^зріст/.test(n)) return (ctx.heights && ctx.heights.length) ? ctx.heights : /діскавері/.test(ctx.nl) ? ['56', '62', '68', '74'] : ctx.heights; // 11.12.2026: Діскавері власного складу без даних постачальника — «56-74 см»
   if (/довжина рукава/.test(n)) return ctx.sleeve ? [ctx.sleeve] : [];
   if (/тип застібки/.test(n)) return ctx.fast ? [ctx.fast] : [];
   if (/^вік дитини/.test(n)) return epiAge_(ctx.size);
-  if (/^візерунок/.test(n)) return epiPattern_(ctx.color);
+  if (/^візерунок/.test(n)) { if (!ctx.color && DR_PRINTS.test(ctx.nl)) return ['з малюнком', 'принт']; const pt_ = epiPattern_(ctx.color || ctx.nl); return pt_.length ? pt_ : (/принт|малюн/.test(ctx.nl) && !/однотон/.test(ctx.nl) ? ['з малюнком', 'принт'] : ['без візерунка (однотонний)']); } // 11.12.2026: без кольору — з назви, інакше однотонний // 11.12.2026: Аполло Мамонт/Перший сніг власного складу — принт
   if (/^стиль/.test(n)) return /спортивн/.test(ctx.nl) ? ['спортивний'] : /джинс|денім/.test(ctx.nl) ? ['denim'] : ['повсякденний'];
   if (/склад комплекту/.test(n)) {
     const stem = function (w) { return w.slice(0, Math.max(4, Math.min(5, w.length))); };
@@ -2900,6 +2904,14 @@ function buildEpicentr_(mode, from) {
     const nums = epiNum_(size);
     ctx.nums = nums;
     ctx.heights = nums.filter(function (x) { return x >= 44 && x <= 182; }).slice(0, 2).map(String);
+    // 11.12.2026: розмір за віком («9 міс», «4 роки», «6–24 міс») → зріст за ВООЗ; трикотаж — матеріал (піжами, комплекти KidOpt)
+    if (!ctx.heights.length) { const H_ = { m: { 3: 62, 6: 68, 9: 74, 12: 80, 18: 86, 24: 92 }, y: { 1: 80, 2: 92, 3: 98, 4: 104, 5: 110, 6: 116, 7: 122 } }; const sz_ = String(size).replace(/[–—]/g, '-'); const mm_ = sz_.match(/(\d+)(?:\s*-\s*(\d+))?\s*(міс|рок|рік)/); if (mm_) { const u_ = /міс/.test(mm_[3]) ? 'm' : 'y'; [mm_[1], mm_[2]].forEach(function (v) { const h = v && H_[u_][Number(v)]; if (h && ctx.heights.indexOf(String(h)) < 0) ctx.heights.push(String(h)); }); } ctx.size = sz_; }
+    // 11.12.2026: додаткові матеріали з опису — ДОДАЮТЬСЯ до знайдених (інакше «трикотаж», якого немає в довіднику набору, лишав поле порожнім)
+    if (/начос/.test(t) && ctx.mats.indexOf('футер') < 0) ctx.mats.push('футер'); // LETIMO «трикотаж з начосом» → футер
+    if (/тедді|teddy|каракульк/.test(t) && ctx.mats.indexOf('плюш') < 0) ctx.mats.push('плюш'); // LETIMO «тедді» → плюш
+    if (/плащів|плащов/.test(t) && ctx.mats.indexOf('поліестер') < 0) ctx.mats.push('поліестер'); // плащівка → поліестер
+    if ((/трикотаж/.test(t) || /^(PJ|KO)-/.test(art)) && ctx.mats.indexOf('бавовна') < 0) ctx.mats.push('бавовна', 'трикотаж'); // KidOpt: бавовняний трикотаж
+    if (!ctx.base) ctx.base = epiBaseColor_(nl); // колір з назви, коли поля «Колір» немає (LETIMO)
     const parts = [], miss = [];
     let attrsList; try { attrsList = epiSetAttrs_(S); } catch (e) { skip('API: ' + e.message); return all; }
     attrsList.forEach(function (a) {
@@ -2928,8 +2940,8 @@ function buildEpicentr_(mode, from) {
     let measure = ''; try { const mo = epiOptions_(S, 'measure'); const k = Object.keys(mo).filter(function (x) { return /^шт/.test(x); })[0]; if (k) measure = '<param name="Міра виміру" paramcode="measure" valuecode="' + mo[k] + '">' + xmlEsc_(k) + '</param>\n'; } catch (e) {}
     out.push('<offer id="' + xmlEsc_(art) + '" available="' + avail + '">\n<price>' + price + '</price>\n' +
       '<category code="' + S + '">' + rule[3] + '</category>\n<attribute_set code="' + S + '">' + rule[3] + '</attribute_set>\n' +
-      '<name lang="ua">' + xmlEsc_(nameUa) + '</name>\n' + (ruN ? '<name lang="ru">' + xmlEsc_(ruN) + '</name>\n' : '') + pics + '\n<description lang="ua">' + desc + '</description>\n' + (ruD ? '<description lang="ru"><![CDATA[' + ruD.replace(/\]\]>/g, '').replace(/Совет LETIMO:/g, 'Совет:') + ']]></description>\n' : '') + ((nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1] ? '<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[' + (nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1].trim() + ']]></param>\n' : '') +
-      (/^LETIMO-\d/.test(art) && epiBrands_()['letimo'] ? '<vendor code="' + epiBrands_()['letimo'] + '">LETIMO</vendor>\n' : drIsArt_(art) ? '<vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>\n' : /^(TV|TALVI)-/.test(art) ? '<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>\n' : /^4820000\d{6}$/.test(art) ? '<vendor code="uw1446137643j6c6">Тімі текс</vendor>\n' : '<vendor code="' + EPI_BRAND_CODE + '">Mag Baby</vendor>\n') + '<country_of_origin code="' + countryUkr + '">Україна</country_of_origin>\n' + measure +
+      '<name lang="ua">' + xmlEsc_(nameUa) + '</name>\n' + (ruN ? '<name lang="ru">' + xmlEsc_(cholRu_(ruN, nameUa)) + '</name>\n' : '') + pics + '\n<description lang="ua">' + desc + '</description>\n' + (ruD ? '<description lang="ru"><![CDATA[' + cholRu_(ruD, nameUa).replace(/\]\]>/g, '').replace(/Совет LETIMO:/g, 'Совет:') + ']]></description>\n' : '') + ((nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1] ? '<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[' + (nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1].trim() + ']]></param>\n' : '') +
+      (/^LETIMO-\d/.test(art) && epiBrands_()['letimo'] ? '<vendor code="' + epiBrands_()['letimo'] + '">LETIMO</vendor>\n' : drIsArt_(art) ? '<vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>\n' : /^(TV|TALVI)-/.test(art) ? '<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>\n' : /^4820000\d{6}$/.test(art) ? '<vendor code="uw1446137643j6c6">Тімі текс</vendor>\n' : /^KO-/.test(art) ? epiOwnVendor_(body) : '<vendor code="' + EPI_BRAND_CODE + '">Mag Baby</vendor>\n') + '<country_of_origin code="' + countryUkr + '">Україна</country_of_origin>\n' + measure +
       '<param name="Мінімальна кратність товару" paramcode="ratio">1</param>\n' +
       '<param name="Висота" paramcode="height">' + pk.height + '</param>\n<param name="Глибина" paramcode="length">' + pk.length + '</param>\n' +
       '<param name="Ширина" paramcode="width">' + pk.width + '</param>\n<param name="Вага" paramcode="weight">' + pk.weight + '</param>\n' +
@@ -3051,6 +3063,8 @@ function mbFinal_(art, sitePrice, pct) {
 // Закупка Talvi = ціна сайту ÷ 2 (правило «дроп × 2»; дроп-цін Talvi у збирачі немає).
 const TV_MIN_PROFIT_ = 100;
 function mpPrice_(art, name, sitePrice, pct) {
+  { const a0 = String(art || '').trim(), s0 = parseFloat(sitePrice); if ((/^CB-\d/.test(a0) || /^KO-(MD|ROMP|LIO|FINDIK)-/.test(a0)) && s0 > 0 && pct < 100) return Math.ceil((s0 + mpFixFee_(pct)) / (1 - (pct + mpPctFee_(pct)) / 100)); } // 11.12.2026 рішення Дмитра: пелюшки ChikiBoom — ціна сайту + комісія маркетплейсу (після комісії лишається ціна сайту); 12.12.2026 те саме для партії KidOpt 30581 (KO-MD/ROMP/LIO/FINDIK) — після комісії лишається ціна бирки
+  { const a0 = String(art || '').trim(), s0 = parseFloat(sitePrice); if (/^LETIMO-\d/.test(a0) && s0 > 0 && pct === MP_MARKUP.epicentr) return Math.round(s0 * 1.15); } // 11.12.2026: власний бренд LETIMO — Епіцентр = ціна сайту +15% (рішення Дмитра); інші майданчики не чіпаємо; без цього 75 позицій LETIMO відсіювались на Епіцентрі «немає ціни»
   const p = mpPriceBase_(art, name, sitePrice, pct);
   const a = String(art || '').trim(), sp = parseFloat(sitePrice);
   if (/^(TV|TALVI)-/.test(a) && sp > 0 && pct < 100) {
@@ -3067,6 +3081,7 @@ function mpPriceBase_(art, name, sitePrice, pct) {
   if (drIsArt_(art)) return Math.round(parseFloat(sitePrice)); // 01.11.2026 рішення Дмитра: ДоРечі на всіх сайтах = дроп-ціна ×2 (ціна сайту), без надбавки на комісію
   if (/^(TV|TALVI)-/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // 04.11.2026: і Talvi-дроп — ціна сайту (дроп ×2), як на інших маркетплейсах // Talvi 18.10.2026: ціна сайту (як у взуття)
 if (/^4820000\d{6}$/.test(String(art || '').trim())) { const tp = TIMI_MP_[String(art).trim()]; if (tp) { const i = pct === MP_MARKUP.prom ? 0 : pct === MP_MARKUP.kasta ? 1 : pct === MP_MARKUP.rozetka ? 2 : pct === MP_MARKUP.epicentr ? 3 : -1; if (i >= 0) return Math.max(tp[i], Math.round(parseFloat(sitePrice))); } return Math.round(parseFloat(sitePrice)); } // Timi Tex: 12.12.2026 — ціни за майданчиками (TIMI_MP_), раніше 22.10 — ціна сайту
+  if (/^(PJ|KO)-/.test(String(art || '').trim())) return Math.round(parseFloat(sitePrice)); // 11.12.2026: KidOpt (PJ/KO) — ціна сайту (повернуто після перезапису 12.12)
   { const a0 = String(art || '').trim(); if (p1ByArt_()[a0] > 0) return mbFinal_(a0, sitePrice, pct); } // 29.11.2026: MagBaby = РРЦ (Prom, Епіцентр) / РРЦ +20% (Kasta, Rozetka)
   let p1 = p1ByArt_()[String(art || '').trim()];
   if (!(p1 > 0)) p1 = promBase_(name, sitePrice);
@@ -3204,10 +3219,58 @@ function hsSetupTrigger() {
 }
 // Маркетплейси: товари ДоРечі беремо напряму від постачальника (drOffers_), а їхні копії з фіду сайту (артикули DR-…)
 // прибираємо, щоб не було дублів. Ця версія drAdd_ замінює попередню (у скрипті діє останнє оголошення функції).
+// 11.12.2026 (Дмитро): власний склад ДоРечі (є в KeyCRM) на маркетплейсах — за залишком KeyCRM, а не постачальника.
+// Раніше: (1) копії з сайту прибирались, а наявність ішла з фіду ДоРечі — товар, що лежить у бутику, показувався «немає»;
+// (2) у фіді ДоРечі лише товари в наявності — коли постачальник розпродав модель (Аполло Мамонт), наш власний товар зникав з усіх маркетплейсів.
+// Тепер: KeyCRM > 0 — «в наявності» з реальною кількістю (без «під замовлення»); товар, якого немає у фіді ДоРечі, але є в KeyCRM, —
+// відновлюємо з картки сайту з тим самим id (90000000 + хеш артикула) і group_id, що були на маркетплейсах (картки не дублюються).
+// KeyCRM = 0 — лишаємо як каже постачальник (можна продати дропом).
+const DR_OWN_GROUP_ = {"DR-2119-80": "88899585", "DR-2118-80": "85405076", "DR-2118-86": "85405076", "DR-1842-F": "87145306", "DR-2083": "80363846", "DR-2084": "80571980", "DR-2085": "86322038", "DR-2086": "84179871", "DR-1891-80": "83019833", "DR-1891-86": "83019833", "DR-1891-92": "83019833", "DR-2076-74": "80373070", "DR-2076-80": "80373070", "DR-2076-86": "80373070", "DR-2076-92": "80373070", "DR-1818-F": "86444570", "DR-2009-38": "80181441", "DR-2009-40": "80181441", "DR-2009-42": "80181441", "DR-2066-38": "87915976", "DR-2066-40": "87915976", "DR-2066-42": "87915976", "DR-2066-44": "87915976", "DR-1908-15": "86538444", "DR-2030": "88240020"};
+function drModel_(vc) { const m = String(vc).match(/^(DR-\d+)(?:-\d{2,3})?(-[A-Z][A-Z0-9-]*)?$/); return m ? m[1] + (m[2] || '') : String(vc); }
+function drOwnQ_(sd, vc) { return sd && Object.prototype.hasOwnProperty.call(sd, vc) ? Math.max(0, Math.floor(Number(sd[vc]) || 0)) : null; }
+function drOwnOn_(o, q) {
+  o = setAvail_(o, true, q);
+  if (!/<quantity_in_stock>/.test(o)) o = o.replace(/<\/offer>\s*$/, '<quantity_in_stock>' + q + '</quantity_in_stock>\n</offer>');
+  return o.replace(/\s*\((?:під замовлення|под заказ)\)/g, '').replace(/<p><strong>Під замовлення<\/strong>:[\s\S]*?<\/p>/g, '');
+}
+function drOwnRestore_(o, vc, q, grp, ids) {
+  let id = 90000000 + drHash_(vc); while (ids[id]) id++; ids[id] = 1;
+  const g = grp[drModel_(vc)] || DR_OWN_GROUP_[vc] || String(80000000 + drHash_(drModel_(vc)));
+  const i = o.indexOf('>');
+  let body = o.slice(i + 1).replace(/<\/offer>\s*$/, '');
+  body = body.replace(/<(quantity_in_stock|stock_quantity)>[^<]*<\/\1>\s*/g, '');
+  if (/<vendor>/.test(body)) body = body.replace(/<vendor>[\s\S]*?<\/vendor>/, '<vendor>' + DR_VENDOR + '</vendor>');
+  else body = body.replace(/(<vendorCode>[\s\S]*?<\/vendorCode>)/, '$1\n<vendor>' + DR_VENDOR + '</vendor>');
+  return drOwnPrice_('<offer id="' + id + '" group_id="' + g + '" available="true">' + body + '<quantity_in_stock>' + q + '</quantity_in_stock>\n</offer>');
+}
 function drAdd_(xml) {
-  xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) { return /<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o) ? '' : o; });
-  try { const dr = drOffers_().offers.map(drOwnPrice_).map(drOwnStock_).map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
-  catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); return xml; }
+  const sd = sdStock_();
+  const site = {}; // копії ДоРечі з сайту — для відновлення власного складу
+  xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) {
+    const m = o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/);
+    if (!m) return o;
+    if (drOwnQ_(sd, m[1]) > 0) site[m[1]] = o.trim();
+    return '';
+  });
+  const seen = {}, grp = {}, ids = {}; let on = 0;
+  let dr = [];
+  try {
+    dr = drOffers_().offers.map(drOwnPrice_).map(drMtoMark_).map(function (o) {
+      const vc = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
+      const id = (o.match(/^<offer\b[^>]*\bid="(\d+)"/) || [])[1]; if (id) ids[id] = 1;
+      const g = (o.match(/^<offer\b[^>]*group_id="(\d+)"/) || [])[1];
+      if (!vc) return o;
+      seen[vc] = 1; if (g && !grp[drModel_(vc)]) grp[drModel_(vc)] = g;
+      const q = drOwnQ_(sd, vc);
+      if (q > 0) { on++; return drOwnOn_(o, q); }
+      return o;
+    });
+    Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length);
+  } catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); dr = []; }
+  const extra = Object.keys(site).filter(function (vc) { return !seen[vc]; }).map(function (vc) { return drOwnRestore_(site[vc], vc, drOwnQ_(sd, vc), grp, ids); });
+  Logger.log('ДоРечі власний склад (KeyCRM): в наявності ' + on + ', відновлено відсутніх у постачальника ' + extra.length + (extra.length ? ' (' + Object.keys(site).filter(function (vc) { return !seen[vc]; }).join(', ') + ')' : ''));
+  const all = dr.concat(extra);
+  return all.length ? xml.replace('</offers>', all.join('\n') + '\n</offers>') : xml;
 }
 // ===== /ДОРЕЧІ → САЙТ =====
 // ===== ДОРЕЧІ → файл для ручного імпорту на сайт (09.10.2026) =====
@@ -4084,6 +4147,7 @@ function mbQtyAvail_(xml) {
     if (!art || !/^\d{5,12}$/.test(art)) return all;
     const was = /available="true"/.test(attrs);
     let n = Number(q[art]) || 0;
+    { const own_ = (typeof sdStock_ === 'function' && sdStock_()) || null; const oq_ = own_ ? Number(own_[art] || own_['MB-' + art]) || 0 : 0; if (oq_ > n) n = oq_; } // 11.12.2026: MagBaby власного складу (KeyCRM) — у продажу на всіх майданчиках, навіть коли в постачальника немає
     if (n > 0 && !/<picture>/.test(body)) n = 0;
     const now = n > 0;
     if (now) on++; else off++;
@@ -4392,17 +4456,28 @@ function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
   return { set: rule, offer: offer };
 }
 
-// 12.12.2026 (Дмитро: «це в мене на складі, рівно 1»): ДоРечі з власного складу — наявність і кількість з KeyCRM,
-// а не з фіду/прайсу постачальника (чорний Тренд на флісі DR-1842-F зникав з Kasta/Rozetka, коли в ДоРечі закінчувався).
-function drOwnStock_(o) {
-  const art = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
-  const sd = art ? sdStock_() : null;
-  if (!sd || !Object.prototype.hasOwnProperty.call(sd, art)) return o;
-  const q = Math.max(0, Number(sd[art]) || 0);
-  o = o.replace(/(<offer\b[^>]*?)available="[^"]*"/, '$1available="' + (q > 0 ? 'true' : 'false') + '"');
-  return o.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + q + '</quantity_in_stock>');
+
+// 12.12.2026: перекладач робить з «Чоловічок» «Человек»/«Мужик»/«Мужчина» — для чоловічків у RU має бути «Человечек»
+function cholRu_(ru, ua) {
+  if (!ru || !/^Чоловічок/.test(String(ua || ''))) return ru;
+  return String(ru).replace(/(^|[\s>(«"])(?:Мужчина|Мужик|Человек)(?=[\s,.!])/g, '$1Человечек').replace(/(^|[\s>(«"])(?:мужчина|мужик|человек)(?=[\s,.!])/g, '$1человечек');
+}
+
+// 12.12.2026: власний склад KidOpt (KO-*) — бренд із сайту, якщо він є в довіднику Епіцентру; інакше NoBrand (ніколи не Mag Baby)
+function epiOwnVendor_(body) {
+  const v = String((String(body || '').match(/<vendor>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendor>/) || [])[1] || '').trim();
+  const c = v && epiBrands_()[v.toLowerCase()];
+  return c ? '<vendor code="' + c + '">' + xmlEsc_(v) + '</vendor>\n' : '<vendor code="cb62ae2ab834492fa340f99397cf7e2b">NoBrand</vendor>\n';
 }
 
 // 12.12.2026 (Дмитро): Тімі — сайт/бутик на рівні ринку (≥50 грн прибутку), кожен маркетплейс: ринок, але ≥50 грн після його комісії
 // (Rozetka ще 20 грн + 2 %), Kasta з урахуванням постійних −5 %, Prom ще й ≥100 грн чистими на Шафі (20 %). [Prom, Kasta, Rozetka, Епіцентр]
 const TIMI_MP_ = {"4820000301961":[589,569,599,499],"4820000301954":[539,519,549,469],"4820000294041":[499,469,509,409],"4820000273817":[499,469,509,409],"4820000291705":[499,469,509,409],"4820000263870":[499,469,509,409],"4820000295109":[499,469,509,409],"4820000291781":[499,469,509,409],"4820000273763":[499,469,509,409],"4820000311809":[489,459,489,399],"4820000290647":[489,459,489,399],"4820000301381":[489,459,489,399],"4820000301336":[489,459,489,399],"4820000300384":[469,469,469,469],"4820000291996":[449,419,449,369],"4820000293754":[449,419,449,369],"4820000276337":[449,419,449,369],"4820000263351":[449,419,449,369],"4820000275927":[449,419,449,369],"4820000273732":[449,419,449,369],"4820000312929":[429,389,429,339],"4820000311922":[429,389,429,339],"4820000311885":[429,389,429,339],"4820000311892":[429,389,429,339],"4820000309172":[429,389,429,339],"4820000298407":[429,389,429,339],"4820000294089":[399,359,389,319],"4820000298018":[399,359,389,319],"4820000299213":[399,359,389,319],"4820000301817":[399,359,389,319],"4820000052030":[399,359,389,319],"4820000052023":[399,359,389,319],"4820000291729":[419,379,409,359],"4820000294270":[419,379,409,359],"4820000286831":[419,379,409,359],"4820000293778":[419,379,409,359],"4820000287074":[419,379,409,359],"4820000291712":[419,379,409,359],"4820000286848":[419,379,409,359],"4820000273305":[409,379,409,329],"4820000272414":[409,379,409,329],"4820000299572":[409,379,409,329],"4820000275934":[409,369,399,359],"4820000273701":[409,369,399,359],"4820000275699":[409,369,399,359],"4820000273787":[409,369,399,359],"4820000263320":[409,369,399,359],"4820000263313":[409,369,399,359],"4820000295086":[409,369,399,359],"4820000275736":[409,369,399,359],"4820000273794":[409,369,399,359],"4820000255318":[399,359,389,319],"4820000309790":[389,389,389,389],"4820000309783":[389,389,389,389],"4820000309776":[389,389,389,389],"4820000260701":[379,339,369,299],"4820000255028":[379,339,369,299],"4820000271332":[359,319,349,309],"4820000291002":[329,289,319,269],"4820000260763":[329,289,319,269],"4820000255127":[329,289,319,269],"4820000285490":[389,389,389,389],"4820000285506":[389,389,389,389],"4820000285476":[389,389,389,389],"4820000291057":[289,269,269,269],"4820000260640":[289,269,269,269],"4820000260930":[289,269,269,269],"4820000280884":[279,229,259,199],"4820000280846":[279,229,259,199],"4820000280808":[279,229,259,199],"4820000279987":[279,229,259,199],"4820000279895":[279,229,259,199],"4820000280785":[279,229,259,199],"4820000280853":[279,229,259,199],"4820000280815":[279,229,259,199],"4820000280761":[279,229,259,199]};
+
+// 12.12.2026: перша кома поза дужками/лапками — «Комплект «Вафелька» (боді, повзунки, шапочка) Тімі (Timi Tex), пудровий, 62» → до «, пудровий»
+// (раніше різалось на «(боді» — криві назви Тімі на Kasta і Rozetka).
+function topComma_(s) {
+  let d = 0;
+  for (let i = 0; i < s.length; i++) { const c = s[i]; if (c === '(' || c === '«') d++; else if ((c === ')' || c === '»') && d > 0) d--; else if (c === ',' && d === 0) return s.slice(0, i); }
+  return s;
+}
