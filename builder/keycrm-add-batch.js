@@ -43,6 +43,12 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG barcode ok=" + ok + "/" + ITEMS.length + " " + JSON.stringify(log.items.filter((e) => !(e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean)).map((e) => [e.sku, e.offer, e.product, e.after && e.after.barcode])));
     return;
   }
+  if (process.env.MODE === "check") { // 12.12.2026: звірка залишків партії з KeyCRM (лише читання)
+    const rows = [];
+    for (const it of ITEMS) { const o = await offer(it.sku); rows.push({ sku: it.sku, want: it.qty, qty: o ? o.quantity : null, reserve: o ? o.in_reserve : null, ean: o ? o.barcode === it.ean : false, price: o ? o.price : null, wantPrice: it.price }); }
+    let st = null; try { const ids = rows.map((r) => r.sku); st = (await call("GET", "/offers/stocks?filter[details]=true&limit=50&filter[sku]=" + encodeURIComponent(ids.slice(0, 50).join(",")))).body; } catch (e) { st = String(e); }
+    console.log("KCLOG check " + JSON.stringify(rows)); console.log("KCLOG stocks " + JSON.stringify(st).slice(0, 6000)); return;
+  }
   if (process.env.MODE === "fix") {
     const fix = [];
     for (const it of ITEMS) { const o = await offer(it.sku); log.items.push({ sku: it.sku, before: pick(o) }); if (o && (Number(o.quantity) || 0) < it.qty) fix.push({ sku: it.sku, quantity: it.qty }); }
