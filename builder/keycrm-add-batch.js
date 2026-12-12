@@ -43,6 +43,20 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG barcode ok=" + ok + "/" + ITEMS.length + " " + JSON.stringify(log.items.filter((e) => !(e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean)).map((e) => [e.sku, e.offer, e.product, e.after && e.after.barcode])));
     return;
   }
+  if (process.env.MODE === "sales30") { // 13.12.2026: продажі за 30 днів для плану масштабування (лише читання)
+    const since = Date.now() - 31 * 864e5; const rows = [];
+    for (let p = 1; p <= 12; p++) {
+      const r = await call("GET", "/order?limit=50&page=" + p + "&include=products&sort=-id");
+      const d = (r.body && r.body.data) || []; if (!d.length) break;
+      for (const o of d) { const t = Date.parse(o.created_at); if (t < since) { p = 99; break; }
+        rows.push({ id: o.id, src: o.source_id, st: o.status_group_id, paid: o.payment_status, total: o.grand_total, day: o.created_at.slice(0, 10), items: (o.products || []).map((x) => [x.sku, x.name, x.quantity, x.price_sold || x.price, x.purchased_price]) }); }
+    }
+    fs.mkdirSync(path.join(__dirname, "..", "_diag"), { recursive: true });
+    fs.writeFileSync(path.join(__dirname, "..", "_diag", "sales30.json"), JSON.stringify(rows));
+    console.log("KCLOG sales30 n=" + rows.length);
+    console.log("KCLOG sales30 data " + JSON.stringify(rows));
+    return;
+  }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
     const pm = await call("GET", "/order/payment-method?limit=50");
     console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
