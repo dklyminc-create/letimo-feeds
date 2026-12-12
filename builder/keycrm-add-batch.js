@@ -43,6 +43,21 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG barcode ok=" + ok + "/" + ITEMS.length + " " + JSON.stringify(log.items.filter((e) => !(e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean)).map((e) => [e.sku, e.offer, e.product, e.after && e.after.barcode])));
     return;
   }
+  if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
+    const pm = await call("GET", "/order/payment-method?limit=50");
+    console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
+    const src = await call("GET", "/order/source?limit=50");
+    console.log("KCLOG fisc sources " + JSON.stringify(((src.body && src.body.data) || []).map((s) => [s.id, s.name])));
+    const rows = [];
+    for (let p = 1; p <= 3; p++) {
+      const r = await call("GET", "/order?limit=50&page=" + p + "&include=payments&sort=-id");
+      for (const o of ((r.body && r.body.data) || [])) rows.push([o.id, o.source_id, o.payment_status, (o.payments || []).map((x) => [x.payment_method_id, x.payment_method, x.status, x.amount, x.fiscal_status, x.fiscalized_at])]);
+    }
+    const one = await call("GET", "/order/348?include=payments");
+    console.log("KCLOG fisc o348keys " + JSON.stringify(Object.keys(one.body || {})) + " pay=" + JSON.stringify((one.body && one.body.payments) || []).slice(0, 1500));
+    console.log("KCLOG fisc orders " + JSON.stringify(rows));
+    return;
+  }
   if (process.env.MODE === "timi") { // 12.12.2026: аудит Тімі (лише читання) — усі офери KeyCRM
     const all = []; for (let pg = 1; pg < 60; pg++) { const r = await call("GET", "/offers?limit=50&page=" + pg + "&include=product"); const d = (r.body && r.body.data) || []; all.push(...d); if (d.length < 50) break; }
     const t = all.filter((o) => /^4820000/.test(String(o.sku || "")) || /timi|тімі/i.test(JSON.stringify(o.product || {}).slice(0, 400)));
