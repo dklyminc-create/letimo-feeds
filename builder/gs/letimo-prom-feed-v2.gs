@@ -3206,7 +3206,7 @@ function hsSetupTrigger() {
 // прибираємо, щоб не було дублів. Ця версія drAdd_ замінює попередню (у скрипті діє останнє оголошення функції).
 function drAdd_(xml) {
   xml = xml.replace(/<offer\b[\s\S]*?<\/offer>\s*/g, function (o) { return /<vendorCode>(?:<!\[CDATA\[)?\s*DR-/.test(o) ? '' : o; });
-  try { const dr = drOffers_().offers.map(drOwnPrice_).map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
+  try { const dr = drOffers_().offers.map(drOwnPrice_).map(drOwnStock_).map(drMtoMark_); Logger.log('ДоРечі під замовлення: ' + dr.filter(function (o) { return /\(під замовлення\)/.test(o); }).length); return xml.replace('</offers>', dr.join('\n') + '\n</offers>'); }
   catch (e) { Logger.log('ДоРечі пропущено: ' + e.message); return xml; }
 }
 // ===== /ДОРЕЧІ → САЙТ =====
@@ -4390,4 +4390,15 @@ function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
     '<param name="Ширина" paramcode="width">' + pk.width + '</param>\n<param name="Вага" paramcode="weight">' + pk.weight + '</param>\n' +
     parts.join('\n') + '\n</offer>';
   return { set: rule, offer: offer };
+}
+
+// 12.12.2026 (Дмитро: «це в мене на складі, рівно 1»): ДоРечі з власного складу — наявність і кількість з KeyCRM,
+// а не з фіду/прайсу постачальника (чорний Тренд на флісі DR-1842-F зникав з Kasta/Rozetka, коли в ДоРечі закінчувався).
+function drOwnStock_(o) {
+  const art = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/) || [])[1];
+  const sd = art ? sdStock_() : null;
+  if (!sd || !Object.prototype.hasOwnProperty.call(sd, art)) return o;
+  const q = Math.max(0, Number(sd[art]) || 0);
+  o = o.replace(/(<offer\b[^>]*?)available="[^"]*"/, '$1available="' + (q > 0 ? 'true' : 'false') + '"');
+  return o.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + q + '</quantity_in_stock>');
 }
