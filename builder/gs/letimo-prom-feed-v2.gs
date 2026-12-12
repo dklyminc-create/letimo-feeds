@@ -4195,6 +4195,11 @@ function drPresenceSync() {
   });
   const nFeed = Object.keys(inFeed).length;
   if (nFeed < 50) { Logger.log('ДоРечі: замало товарів у фіді (' + nFeed + '), пропуск'); return; }
+  // 12.12.2026 (рішення Дмитра): фід ДоРечі показував муфти «в наявності» (1007 шт), а в їхньому онлайн-прайсі «немає».
+  // Тепер «В наявності» лише якщо товар є у фіді І в прайсі стоїть «є»; «немає»/«очікується» → «Немає в наявності». Немає в прайсі — як каже фід.
+  const prSt = {};
+  try { SpreadsheetApp.openById('1DU8uF_VH4aO1FURXuu-mvtzzC5QJWhGy0l2gO0nYPVw').getSheets().forEach(function (sh) { sh.getDataRange().getDisplayValues().forEach(function (r) { const a = String(r[0] || '').trim(), st = String(r[4] || '').trim().toLowerCase(); if (!a || !st || /^арт/i.test(a)) return; prSt[('DR-' + a.replace(/[\/\s]+/g, '-')).toUpperCase()] = st; }); }); } catch (e) { Logger.log('ДоРечі прайс: ' + e.message); }
+  Logger.log('ДоРечі прайс: ' + Object.keys(prSt).length + ' артикулів');
   const own = DR_OWN_PRICE_ || {};
   // 10.12.2026: власний склад з KeyCRM (_data/keycrm-skus.json, пише GitHub keycrm-stock.js) не чіпаємо — його наявність веде KeyCRM → сайт (раніше DR-2085, DR-2118 щогодини обнулялись).
   const kc = {};
@@ -4203,7 +4208,8 @@ function drPresenceSync() {
   srcXml_().replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     const m = body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/);
     if (!m || own[m[1]] || kc[m[1]]) return all;
-    want[m[1]] = inFeed[m[1].toUpperCase()] ? 'В наявності' : 'Немає в наявності';
+    const pst_ = prSt[m[1].toUpperCase()];
+    want[m[1]] = (inFeed[m[1].toUpperCase()] && (pst_ === undefined || pst_ === 'є')) ? 'В наявності' : 'Немає в наявності';
     site[m[1]] = /available="true"/.test(attrs) ? 'В наявності' : 'Немає в наявності';
     return all;
   });
