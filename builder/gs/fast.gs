@@ -1134,6 +1134,8 @@ function rzTrRu_(ua, vendor) {
       const t = rzTrRu_(ua2, vendor);
       if (t && t !== ua2) { o = o.replace(/<name>[\s\S]*?<\/name>/, function () { return '<name><![CDATA[' + t + ']]></name>'; }); st.ru++; } else st.ruFail++;
     }
+    // 12.12.2026: перекладач робить з «Чоловічок» «Человек»/«Мужик» — на Rozetka має бути «Человечек»
+    if (/^Чоловічок/.test(ua2)) o = o.replace(/(<name>(?:<!\[CDATA\[)?\s*)(?:Человечек|Человек|Мужик|Мужчина)(?=[\s,])/, function (a, b) { st.chol = (st.chol || 0) + 1; return b + 'Человечек'; });
     return o;
   });
   Logger.log('rzModFix_: ' + JSON.stringify(st));
