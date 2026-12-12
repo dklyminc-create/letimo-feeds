@@ -43,6 +43,11 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG barcode ok=" + ok + "/" + ITEMS.length + " " + JSON.stringify(log.items.filter((e) => !(e.after && e.after.barcode === ITEMS.find((i) => i.sku === e.sku).ean)).map((e) => [e.sku, e.offer, e.product, e.after && e.after.barcode])));
     return;
   }
+  if (process.env.MODE === "dr1842") { // 12.12.2026 14:25 Дмитро: чорний Тренд на флісі — рівно 1 шт. на складі
+    const o = await offer("DR-1842-F"); const b = pick(o);
+    if (o && Number(o.quantity) !== 1) log.stock = await call("PUT", "/offers/stocks", { warehouse_id: WH, stocks: [{ sku: "DR-1842-F", quantity: 1 }] });
+    await sleep(3000); console.log("KCLOG dr1842 before=" + JSON.stringify(b) + " put=" + JSON.stringify(log.stock || null) + " after=" + JSON.stringify(pick(await offer("DR-1842-F")))); return;
+  }
   if (process.env.MODE === "check") { // 12.12.2026: звірка залишків партії з KeyCRM (лише читання)
     const rows = [];
     for (const it of ITEMS) { const o = await offer(it.sku); rows.push({ sku: it.sku, want: it.qty, qty: o ? o.quantity : null, reserve: o ? o.in_reserve : null, ean: o ? o.barcode === it.ean : false, price: o ? o.price : null, wantPrice: it.price }); }
