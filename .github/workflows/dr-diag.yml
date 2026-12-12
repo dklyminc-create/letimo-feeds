@@ -11,7 +11,7 @@ jobs:
       - env:
           DR_FEED_URL: ${{ secrets.DR_FEED_URL }}
         run: |
-          curl -sL "$DR_FEED_URL" -o f.xml
+          U="$(printf %s "$DR_FEED_URL" | tr -d "[:space:]")"; echo "DRLOG len ${#U}"; curl -sL "$U" -o f.xml || true
           echo "DRLOG size $(wc -c < f.xml) offers $(grep -c '<offer ' f.xml)"
           python3 - <<'PY'
           import re
