@@ -2940,7 +2940,7 @@ function buildEpicentr_(mode, from) {
     let measure = ''; try { const mo = epiOptions_(S, 'measure'); const k = Object.keys(mo).filter(function (x) { return /^шт/.test(x); })[0]; if (k) measure = '<param name="Міра виміру" paramcode="measure" valuecode="' + mo[k] + '">' + xmlEsc_(k) + '</param>\n'; } catch (e) {}
     out.push('<offer id="' + xmlEsc_(art) + '" available="' + avail + '">\n<price>' + price + '</price>\n' +
       '<category code="' + S + '">' + rule[3] + '</category>\n<attribute_set code="' + S + '">' + rule[3] + '</attribute_set>\n' +
-      '<name lang="ua">' + xmlEsc_(nameUa) + '</name>\n' + (ruN ? '<name lang="ru">' + xmlEsc_(ruN) + '</name>\n' : '') + pics + '\n<description lang="ua">' + desc + '</description>\n' + (ruD ? '<description lang="ru"><![CDATA[' + ruD.replace(/\]\]>/g, '').replace(/Совет LETIMO:/g, 'Совет:') + ']]></description>\n' : '') + ((nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1] ? '<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[' + (nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1].trim() + ']]></param>\n' : '') +
+      '<name lang="ua">' + xmlEsc_(nameUa) + '</name>\n' + (ruN ? '<name lang="ru">' + xmlEsc_(cholRu_(ruN, nameUa)) + '</name>\n' : '') + pics + '\n<description lang="ua">' + desc + '</description>\n' + (ruD ? '<description lang="ru"><![CDATA[' + cholRu_(ruD, nameUa).replace(/\]\]>/g, '').replace(/Совет LETIMO:/g, 'Совет:') + ']]></description>\n' : '') + ((nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1] ? '<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[' + (nameUa.match(/["«“„]([^"»”“]+)["»”“]/) || [])[1].trim() + ']]></param>\n' : '') +
       (/^LETIMO-\d/.test(art) && epiBrands_()['letimo'] ? '<vendor code="' + epiBrands_()['letimo'] + '">LETIMO</vendor>\n' : drIsArt_(art) ? '<vendor code="0257f14b7a0e4ae3a4056111e84198c0">ДоРечі</vendor>\n' : /^(TV|TALVI)-/.test(art) ? '<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>\n' : /^4820000\d{6}$/.test(art) ? '<vendor code="uw1446137643j6c6">Тімі текс</vendor>\n' : '<vendor code="' + EPI_BRAND_CODE + '">Mag Baby</vendor>\n') + '<country_of_origin code="' + countryUkr + '">Україна</country_of_origin>\n' + measure +
       '<param name="Мінімальна кратність товару" paramcode="ratio">1</param>\n' +
       '<param name="Висота" paramcode="height">' + pk.height + '</param>\n<param name="Глибина" paramcode="length">' + pk.length + '</param>\n' +
@@ -4453,4 +4453,11 @@ function epiToyOffer_(cat, nameUa, body, attrs, art, price, countryUkr) {
     '<param name="Ширина" paramcode="width">' + pk.width + '</param>\n<param name="Вага" paramcode="weight">' + pk.weight + '</param>\n' +
     parts.join('\n') + '\n</offer>';
   return { set: rule, offer: offer };
+}
+
+
+// 12.12.2026: перекладач робить з «Чоловічок» «Человек»/«Мужик»/«Мужчина» — для чоловічків у RU має бути «Человечек»
+function cholRu_(ru, ua) {
+  if (!ru || !/^Чоловічок/.test(String(ua || ''))) return ru;
+  return String(ru).replace(/(^|[\s>(«"])(?:Мужчина|Мужик|Человек)(?=[\s,.!])/g, '$1Человечек').replace(/(^|[\s>(«"])(?:мужчина|мужик|человек)(?=[\s,.!])/g, '$1человечек');
 }
