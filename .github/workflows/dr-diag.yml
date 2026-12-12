@@ -1,59 +1,24 @@
-name: Діагностика фіду ДоРечі
+name: dr-diag
 on:
   push:
     paths: ['_diag/dr-diag.run']
-  workflow_dispatch: {}
 permissions:
-  contents: write
+  contents: read
 jobs:
-  diag:
+  d:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Витягти DR-1842 з фіду ДоРечі
-        env:
+      - env:
           DR_FEED_URL: ${{ secrets.DR_FEED_URL }}
         run: |
-          U=$(printf %s "$DR_FEED_URL" | tr -d "\r\n\t "); curl -sSL --max-time 120 "$U" -o /tmp/dr.xml
-          python3 - <<'P'
-          import re,datetime
-          x=open('/tmp/dr.xml',encoding='utf8',errors='replace').read()
-          out=['<!-- знято '+datetime.datetime.utcnow().isoformat()+'Z, офферів у фіді: '+str(len(re.findall(r'<offer\b',x)))+' -->']
-          for o in re.findall(r'<offer\b.*?</offer>',x,re.S):
-            vc=(re.search(r'<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]*)',o) or [None,''])[1].strip()
-            if re.match(r'^1842(\s|$)',vc) or re.search(r'Тренд[^<]{0,40}(Чорн|черн)',o,re.I):
-              o=re.sub(r'<description>.*?</description>','<description>…</description>',o,flags=re.S)
-              out.append(o)
-          open('_diag/dr-1842.xml','w',encoding='utf8').write('\n\n'.join(out)+'\n')
-          P
-      - name: Розбіжності фід ДоРечі vs прайс
-        env:
-          DR_FEED_URL: ${{ secrets.DR_FEED_URL }}
-        run: |
-          for g in 273495408 0; do curl -sSL "https://docs.google.com/spreadsheets/d/1DU8uF_VH4aO1FURXuu-mvtzzC5QJWhGy0l2gO0nYPVw/export?format=csv&gid=$g" -o /tmp/pr_$g.csv; done
-          python3 - <<'P'
-          import re,csv
-          x=open('/tmp/dr.xml',encoding='utf8',errors='replace').read()
-          norm=lambda a:re.sub(r'\s+',' ',a.replace('О','O').replace('о','o')).strip().upper()
-          pr={}
-          for g in ('273495408','0'):
-            for r in csv.reader(open('/tmp/pr_%s.csv'%g,encoding='utf8')):
-              if len(r)>7 and r[0].strip(): pr[norm(r[0])]=(r[1].strip(),r[4].strip().lower(),r[7].strip())
-          rows=[]
-          for a,b in re.findall(r'<offer\b([^>]*)>(.*?)</offer>',x,re.S):
-            if 'available="true"' not in a: continue
-            vc=norm((re.search(r'<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]*)',b) or [None,''])[1])
-            nm=(re.search(r'<name>(?:<!\[CDATA\[)?([^<\]]*)',b) or [None,''])[1]
-            t=[pr.get(k) for k in (vc,vc.replace(' F',''),vc+' N') if pr.get(k)]
-            if t and t[0][1].startswith('немає') and not (t[0][2].lstrip('-').isdigit() and int(t[0][2])>0):
-              rows.append('DR-%s | %s | прайс: %s, склад %s' % (vc.replace(' ','-').replace('/','-'), nm, t[0][1], t[0][2]))
-          open('_diag/dr-mismatch.txt','w',encoding='utf8').write('Фід ДоРечі available=true, а в прайсі «немає» і склад ≤0: %d\n' % len(rows) + '\n'.join(rows)+'\n')
-          P
-      - name: Наявність на сайті ДоРечі
-        run: python3 builder/dr-sitecheck.py
-      - name: Зберегти
-        run: |
-          git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
-          git add _diag/dr-1842.xml _diag/dr-mismatch.txt _diag/dr-site.txt
-          git commit -m "diag: ДоРечі DR-1842" || exit 0
-          for i in 1 2 3; do git push && exit 0; git pull --rebase; done
+          curl -sL "$DR_FEED_URL" -o f.xml
+          echo "DRLOG size $(wc -c < f.xml) offers $(grep -c '<offer ' f.xml)"
+          python3 - <<'PY'
+          import re
+          t=open('f.xml',encoding='utf-8',errors='ignore').read()
+          for m in re.finditer(r'<offer\b([^>]*)>([\s\S]*?)</offer>',t):
+            b=m.group(2); v=re.search(r'<vendorCode>([^<]*)',b)
+            if v and v.group(1).strip() in ('2116','2117','1816','1817','2115','2080','1850 F','1850F'):
+              q=re.search(r'<(quantity|stock_quantity|quantity_in_stock)>([^<]*)',b); n=re.search(r'<name>([^<]*)',b)
+              print('DRLOG',v.group(1),m.group(1)[:80],q and q.group(0),n and n.group(1)[:40])
+          PY
