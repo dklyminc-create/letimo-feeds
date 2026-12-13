@@ -207,4 +207,23 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     }
     return;
   }
+  if (MODE === "changes") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    const hid = new Set(); { let pages = 1; for (let pg = 1; pg <= pages && pg <= 200; pg++) { const r = await get("https://api-seller.rozetka.com.ua/goods/hidden?page=" + pg + "&pageSize=100", RH); const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break; a.forEach((p) => hid.add(String(p.price_offer_id))); await sleep(120); } }
+    for (const cs of [0, 1, 2, 3, 4, 5, 6]) {
+      let pages = 1, n = 0, inHid = 0; const rs = {}, ex = [];
+      for (let pg = 1; pg <= pages && pg <= 80; pg++) {
+        const r = await get("https://api-seller.rozetka.com.ua/goods/changes?page=" + pg + "&pageSize=100&change_status=" + cs, RH);
+        const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount;
+        if (pg === 1 && a[0] && cs === 2) console.log("MPLOG chg item " + cut(a[0], 1500));
+        if (!a.length) break;
+        for (const p of a) { n++; if (hid.has(String(p.price_offer_id))) inHid++; const ch = p.changes || {};
+          (ch.reasons || []).forEach((x) => tally(rs, String(x.title || x.reason || JSON.stringify(x)).slice(0, 90)));
+          if (ex.length < 3) ex.push([p.price_offer_id, (ch.changed_fields || []).join(","), String(p.name_ua).slice(0, 40)]); }
+        await sleep(120);
+      }
+      console.log("MPLOG chg status=" + cs + " n=" + n + " з_них_приховані=" + inHid + " причини " + cut(rs, 1500) + " приклади " + JSON.stringify(ex));
+    }
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
