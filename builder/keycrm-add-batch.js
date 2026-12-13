@@ -77,10 +77,11 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     const sts = await call("GET", "/order/status?limit=50"); const stN = {}; for (const x of ((sts.body && sts.body.data) || [])) stN[x.id] = [x.name, x.group_id];
     console.log("KCLOG fin src " + JSON.stringify(srcN));
     console.log("KCLOG fin st " + JSON.stringify(stN));
-    for (let p = 1; p <= 30; p++) {
+    for (let p = 1; p <= 60; p++) {
       const r = await call("GET", "/order?limit=50&page=" + p + "&include=products,shipping,payments,tags&sort=-id");
       const d = (r.body && r.body.data) || []; if (!d.length) break;
-      for (const o of d) { const t = Date.parse(o.created_at); if (t < since) { p = 99; break; }
+      if (d.every((o) => Date.parse(o.created_at) < since)) break; // уся сторінка старша за вікно — далі лише старіші
+      for (const o of d) { const t = Date.parse(o.created_at); if (t < since) continue; // перенесені з SalesDrive мають старі дати серед нових id
         const its = (o.products || []);
         rows.push({ id: o.id, src: srcN[o.source_id] || o.source_id, st: o.status_id, g: o.status_group_id, day: o.created_at.slice(0, 10), total: +o.grand_total || 0, disc: +o.discount_amount || 0, ship: +o.shipping_price || 0,
           tags: (o.tags || []).map((x) => x.name).join("/"), paid: o.payment_status, pm: (o.payments || []).map((x) => x.payment_method && x.payment_method.name || x.payment_method_id).join("/"),
