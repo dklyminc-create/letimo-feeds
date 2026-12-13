@@ -288,7 +288,23 @@ function loadCode() {
   // 13.12.2026 Дмитро: «зроби, щоб на Rozetka було як на Prom» — стоп-слова Rozetka в описах (знайдено в кабінеті):
   // «лайна» (Ґранд Лайн з One Piece) і «ссср» (Funko «Роккі 4») блокують картки. Міняємо лише у фідах Rozetka.
   const RZ_STOP = [[/[ҐГ]ранд\s+Лайн[ауі]?/g, 'Grand Line'], [/СССР/g, 'Советский Союз'], [/СРСР/g, 'Радянський Союз']];
-  const rzStop = (name, t) => (/rozetka/i.test(name) ? RZ_STOP.reduce((a, [re, to]) => a.replace(re, to), t) : t);
+  // Також вирівнюємо назви RU/UA (причина модерації «Назва і Назва (ua) не співпадають»): «см см» → «см»,
+  // бренд і хвіст «(ID)» мають бути в обох назвах однаково.
+  const rzNames = (t) => t.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, (o) => {
+    const get = (tag) => { const m = o.match(new RegExp('<' + tag + '>(<!\\[CDATA\\[)?([\\s\\S]*?)(\\]\\]>)?</' + tag + '>')); return m ? m[2] : null; };
+    let ru = get('name'), ua = get('name_ua'); if (ru === null || ua === null) return o;
+    const v = (get('vendor') || '').trim(); const r0 = ru, u0 = ua;
+    const fix = (x) => x.replace(/(\d)\s*см\s+см\b/g, '$1 см').replace(/\s{2,}/g, ' ').trim();
+    ru = fix(ru); ua = fix(ua);
+    const tail = (x) => (x.match(/\s\((\d+)\)$/) || [])[1];
+    const addBefore = (x, w) => (tail(x) ? x.replace(/\s\(\d+\)$/, ' ' + w + ' (' + tail(x) + ')') : x + ' ' + w);
+    if (v && v.length > 1) { if (ru.includes(v) && !ua.includes(v)) ua = addBefore(ua, v); else if (ua.includes(v) && !ru.includes(v)) ru = addBefore(ru, v); }
+    const tr = tail(ru), tu = tail(ua); if (tr && !tu) ua += ' (' + tr + ')'; else if (tu && !tr) ru += ' (' + tu + ')';
+    if (ru === r0 && ua === u0) return o;
+    const put = (x, tag, val) => x.replace(new RegExp('<' + tag + '>(<!\\[CDATA\\[)?[\\s\\S]*?(\\]\\]>)?</' + tag + '>'), '<' + tag + '><![CDATA[' + val.replace(/]]>/g, '') + ']]></' + tag + '>');
+    return put(put(o, 'name', ru), 'name_ua', ua);
+  });
+  const rzStop = (name, t) => (/rozetka/i.test(name) ? rzNames(RZ_STOP.reduce((a, [re, to]) => a.replace(re, to), t)) : t);
   ctx.ghPublish_ = function (files) { Object.keys(files).forEach(k => { let v = files[k]; if (/\.xml$/.test(k)) v = oos(rzStop(k, v)); write(k, Buffer.from(v, 'utf8')); }); };
   ctx.ghPublishBig_ = function (name, text) { write(name + '.gz', zlib.gzipSync(Buffer.from(oos(rzStop(name, text)), 'utf8'), { level: 9 })); };
   ctx.ghPublishLean_ = function (name, produce) {
