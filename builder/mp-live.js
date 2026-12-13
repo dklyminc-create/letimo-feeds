@@ -159,4 +159,17 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     console.log("MPLOG pics биті_приклади " + JSON.stringify(deadEx));
     return;
   }
+  if (MODE === "rzlist") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    let pages = 1; const rows = [];
+    for (let pg = 1; pg <= pages && pg <= 300; pg++) {
+      const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg, RH);
+      const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+      for (const p of a) if (p.stock_quantity > 0 && !p.url) rows.push([p.price_offer_id, p.item_id, p.article, p.upload_status_title, p.price_producer_name, String(p.name_ua).replace(/[|\n]/g, " ").slice(0, 110)].join("|"));
+      await sleep(120);
+    }
+    for (let i = 0; i < rows.length; i += 20) console.log("MPLOG rzlist " + rows.slice(i, i + 20).join("~~"));
+    console.log("MPLOG rzlist_n " + rows.length);
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
