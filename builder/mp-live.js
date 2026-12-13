@@ -46,4 +46,46 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     }
     return;
   }
+  if (MODE === "full") {
+    const T0 = Date.now();
+    { const st = {}, bad = {}, ex = [], brand = {}; let last = 0, n = 0;
+      for (let g = 0; g < 400; g++) {
+        const r = await get("https://my.prom.ua/api/v1/products/list?limit=100" + (last ? "&last_id=" + last : ""), P);
+        const a = (r.j && r.j.products) || []; if (!a.length) break;
+        for (const p of a) { n++; tally(st, p.status + "|" + p.presence);
+          if (p.presence === "available" && p.status !== "on_display") { tally(bad, p.status); if (ex.length < 25) ex.push([p.sku, p.status, String(p.name).slice(0, 60)]); tally(brand, String(p.sku || "").split("-")[0]); } }
+        last = a[a.length - 1].id; if (a.length < 100) break; await sleep(250);
+      }
+      console.log("MPLOG prom n=" + n + " статуси " + JSON.stringify(st));
+      console.log("MPLOG prom В_НАЯВНОСТІ_АЛЕ_НЕ_ПОКАЗУЄТЬСЯ " + JSON.stringify(bad) + " за_префіксом " + JSON.stringify(brand));
+      console.log("MPLOG prom приклади " + JSON.stringify(ex)); }
+    { const st = {}, ex = [], brand = {}; let cur = null, n = 0; const seen = new Set();
+      for (let g = 0; g < 300; g++) {
+        const r = await get("https://hub.kasta.ua/api/products/list" + (cur ? "?cursor=" + cur : ""), K);
+        const a = (r.j && r.j.items) || []; if (!a.length) break; let fresh = 0;
+        for (const p of a) { if (seen.has(p.unique_sku_id)) continue; seen.add(p.unique_sku_id); fresh++; n++; tally(st, p.status || "-");
+          const s = String(p.status || ""); if ((p.total_stock > 0 || p.supplier_stock > 0) && !/SitePublished/.test(s)) { if (ex.length < 25) ex.push([p.code, p.size, s, String(p.name_uk).slice(0, 50)]); tally(brand, p.brand); } }
+        if (!fresh || !r.j.cursor || r.j.cursor === cur) break; cur = r.j.cursor; await sleep(250);
+      }
+      console.log("MPLOG kasta n=" + n + " статуси " + JSON.stringify(st));
+      console.log("MPLOG kasta є_залишок_але_не_опубліковано за_брендом " + JSON.stringify(brand) + " приклади " + JSON.stringify(ex)); }
+    { const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+      const up = {}, sell = {}, bl = {}, er = {}, ex = [], brand = {}; let n = 0, pages = 1;
+      for (let pg = 1; pg <= pages && pg <= 700; pg++) {
+        const r = await get("https://api-seller.rozetka.com.ua/items/search?page=" + pg + "&pageSize=100&per-page=100", RH);
+        const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+        for (const p of a) { n++; tally(up, p.upload_status_title || p.upload_status); tally(sell, (p.available ? "є" : "нема") + "|" + p.rz_sell_status + "|" + p.rz_status);
+          (p.blocked_reason || []).forEach((b) => tally(bl, typeof b === "string" ? b : JSON.stringify(b).slice(0, 80))); if (p.error_reason) tally(er, String(p.error_reason).slice(0, 100));
+          const live = p.rz_status === 1 || p.rz_sell_status === "available" || p.rz_sell_status === 1;
+          if (p.available && !live) { tally(brand, p.price_producer_name); if (ex.length < 25) ex.push([p.article, p.upload_status_title, p.rz_status, p.rz_sell_status, String(p.error_reason || "").slice(0, 60), String(p.name_ua).slice(0, 50)]); } }
+        if (Date.now() - T0 > 30 * 60e3) { console.log("MPLOG rozetka зупинено за часом на сторінці " + pg); break; }
+        await sleep(200);
+      }
+      console.log("MPLOG rozetka n=" + n + " з " + pages + " стор. upload " + JSON.stringify(up));
+      console.log("MPLOG rozetka наявність|sell|rz " + JSON.stringify(sell));
+      console.log("MPLOG rozetka блок " + JSON.stringify(bl) + " помилки " + JSON.stringify(er));
+      console.log("MPLOG rozetka є_у_нас_але_не_продається за_брендом " + JSON.stringify(brand));
+      console.log("MPLOG rozetka приклади " + JSON.stringify(ex)); }
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
