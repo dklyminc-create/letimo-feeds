@@ -101,11 +101,11 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
   }
   if (process.env.MODE === "rs3") { // 13.12.2026: власний склад хітів за назвою (лише читання)
     const all = [];
-    for (let p = 1; p <= 40; p++) { const r = await call("GET", "/products?limit=50&include=offers&page=" + p); const d = (r.body && r.body.data) || []; if (!d.length) break;
-      for (const x of d) all.push([x.name, (x.offers || []).map((o) => [o.sku, o.quantity, o.in_reserve])]); if (d.length < 50) break; }
+    for (let p = 1; p <= 40; p++) { const r = await call("GET", "/offers?limit=50&include=product&page=" + p); if (p === 1) console.log("KCLOG rs3 st=" + r.status + " " + JSON.stringify(r.body).slice(0, 200)); const d = (r.body && r.body.data) || []; if (!d.length) break;
+      for (const x of d) all.push([(x.product && x.product.name) || x.sku, [[x.sku, x.quantity, x.in_reserve]]]); if (d.length < 50) break; }
     console.log("KCLOG rs3 products=" + all.length);
     const re = /вушанк|сатурн|освін|фінн|мімі|apawwa|тренд|аполло|леопард|мамонт|муфт|шерон|лойл|санчо|тедді/i;
-    const hit = all.filter((x) => re.test(x[0])).map((x) => [x[0].slice(0, 42), x[1].filter((o) => o[1] || o[2]).map((o) => o.join(":")).join(" "), x[1].length]);
+    const hit = all.filter((x) => re.test(x[0]) && (x[1][0][1] || x[1][0][2])).map((x) => [x[0].slice(0, 42), x[1].filter((o) => o[1] || o[2]).map((o) => o.join(":")).join(" "), x[1].length]);
     for (let i = 0; i < hit.length; i += 10) console.log("KCLOG rs3 " + JSON.stringify(hit.slice(i, i + 10)));
     return;
   }
