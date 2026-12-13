@@ -99,6 +99,15 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     const wh = await call("GET", "/warehouses?limit=50"); console.log("KCLOG rs2 wh " + JSON.stringify(((wh.body && wh.body.data) || []).map((w) => [w.id, w.name])));
     return;
   }
+  if (process.env.MODE === "rs3") { // 13.12.2026: пошук власного складу хітів за назвою (лише читання)
+    const out = {};
+    for (const q of ["Вушанка","Сатурн","Освін","Фінн","Мімі","Apawwa","Тренд","Аполло","леопард"]) {
+      const r = await call("GET", "/products?limit=50&include=offers&filter[name]=" + encodeURIComponent(q)); const d = (r.body && r.body.data) || [];
+      out[q] = d.map((p) => [p.id, p.name.slice(0, 40), (p.offers || []).map((o) => [o.sku, o.quantity, o.in_reserve])]);
+    }
+    for (const k of Object.keys(out)) console.log("KCLOG rs3 " + k + " " + JSON.stringify(out[k]));
+    return;
+  }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
     const pm = await call("GET", "/order/payment-method?limit=50");
     console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
