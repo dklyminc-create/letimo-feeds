@@ -1,11 +1,12 @@
 "use strict";
 // 13.12.2026 (Дмитро прислав фото, «точнісінько такий самий як рожевий»): сірий флісовий костюм LETIMO з коміром-стійкою на letimo.com.ua.
 // Окрема картка кольору (як у решти лінійки), розділ «Одяг/Костюми» (1109), як у рожевого LETIMO-053. Артикули/ціни — з KeyCRM.
+// 13.12.2026 14:02 Дмитро: «колір там темніший на тон» — фото замінено на темніші на тон (override тільки фото).
 // Фото: 1) фото Дмитра, очищене в Higgsfield; 2) крупний план кофти (Higgsfield) — обидва звірені з оригіналом.
 const API = "https://letimo.com.ua/api/";
 const LOGIN = String(process.env.HS_LOGIN || "").trim(), PASS = String(process.env.HS_PASSWORD || "");
 const CF = "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261213_";
-const IMGS = [CF + "115830_89759dc9-c4fc-4af3-a423-43cdccae3026.png", CF + "115830_ef5d9245-5d4a-43b1-9a4e-f9ba42bf9252.png"];
+const IMGS = [CF + "120303_11276a6b-1831-4c94-8558-05396a82e1c4.png", CF + "120303_a3c9b066-f418-4241-af4f-c8dc5f0b884d.png"];
 const MP = "Facebook Feed;Google Feed for Merchant Center";
 const T = "Костюм флісовий з коміром-стійкою LETIMO, сірий";
 const D = `<p>Флісовий костюм LETIMO — кофта на блискавці з високим коміром-стійкою і штани зі стрілками. Теплий, легкий комплект для прогулянок, садочка й активних ігор. Спокійний сірий колір пасує і хлопчикам, і дівчаткам.</p>
@@ -40,8 +41,10 @@ async function call(fn, body) { const r = await fetch(API + fn + "/", { method: 
   const ex = await call("catalog/export", { token, expr: { article: arts } });
   const before = ex.response && ex.response.products ? ex.response.products.map((p) => p.article) : [];
   const todo = P.filter((p) => !before.includes(p.article));
+  const upd = P.filter((p) => before.includes(p.article)).map((p) => ({ article: p.article, images: { links: IMGS, override: true } }));
+  if (upd.length) { const im = await call("catalog/import", { token, products: upd }); console.log("HSLOG imgupd " + JSON.stringify(im).slice(0, 900)); await new Promise((r) => setTimeout(r, 20000)); }
   console.log("HSLOG before " + JSON.stringify(before) + " todo " + todo.length);
   if (todo.length) { const im = await call("catalog/import", { token, products: todo }); console.log("HSLOG import " + JSON.stringify(im).slice(0, 1500)); await new Promise((r) => setTimeout(r, 20000)); }
   const af = await call("catalog/export", { token, expr: { article: arts } });
-  console.log("HSLOG after " + JSON.stringify(((af.response && af.response.products) || []).map((p) => ({ a: p.article, pa: p.parent_article, pr: p.price, pres: p.presence && p.presence.value && p.presence.value.ua, cat: p.parent && p.parent.value, sz: p.rozmir && p.rozmir.value && p.rozmir.value.ua, img: (p.images || []).length, link: p.link }))));
+  console.log("HSLOG after " + JSON.stringify(((af.response && af.response.products) || []).map((p) => ({ a: p.article, pa: p.parent_article, pr: p.price, pres: p.presence && p.presence.value && p.presence.value.ua, cat: p.parent && p.parent.value, sz: p.rozmir && p.rozmir.value && p.rozmir.value.ua, img: (p.images || []).length, imgs: (p.images || []).map((x) => String(x).slice(-40)), link: p.link }))));
 })().catch((e) => { console.log("помилка " + e.message); process.exitCode = 1; });
