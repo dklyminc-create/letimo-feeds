@@ -118,6 +118,13 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     }
     return;
   }
+  if (process.env.MODE === "lt58") { // 13.12.2026: LETIMO 047-048, 058-062 у KeyCRM (лише читання)
+    const out = [];
+    for (const k of ["LETIMO-047","LETIMO-048","LETIMO-058","LETIMO-059","LETIMO-060","LETIMO-061","LETIMO-062"]) { const r = await call("GET", "/offers?include=product&filter[sku]=" + k); const o = ((r.body && r.body.data) || []).find((x) => x.sku === k);
+      out.push(o ? [k, o.product && o.product.name, o.quantity, o.in_reserve, o.price, o.purchased_price, (o.properties || []).map((p) => p.value).join("/")] : [k, "нема"]); }
+    console.log("KCLOG lt58 " + JSON.stringify(out));
+    return;
+  }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
     const pm = await call("GET", "/order/payment-method?limit=50");
     console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
