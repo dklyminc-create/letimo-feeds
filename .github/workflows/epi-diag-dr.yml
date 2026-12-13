@@ -22,10 +22,9 @@ jobs:
         env:
           MB_FEED_URL: ${{ secrets.MB_FEED_URL }}
           DR_FEED_URL: ${{ secrets.DR_FEED_URL }}
-          SD_YML_URL: ${{ secrets.SD_YML_URL }}
           EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
         run: |
-          if [ -s _data/keycrm-stock.yml ]; then export SD_YML_URL="file://$GITHUB_WORKSPACE/_data/keycrm-stock.yml"; fi
+          if [ ! -s _data/keycrm-stock.yml ]; then echo "KeyCRM не віддав залишки — фіди не збираю (SalesDrive не використовуємо)"; exit 1; fi; export SD_YML_URL="file://$GITHUB_WORKSPACE/_data/keycrm-stock.yml"; echo "Залишки власного складу: KeyCRM"
           node --max-old-space-size=6144 builder/run.js epidiagdr || true
           mkdir -p _diag; cp -f _test/_diag/epi-dr.json _diag/epi-dr.json 2>/dev/null; ls -la _diag/epi-dr.json || echo "звіт не створено"
       - name: Зберегти
