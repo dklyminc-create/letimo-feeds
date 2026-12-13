@@ -71,6 +71,33 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG s30 days " + JSON.stringify(day));
     return;
   }
+  if (process.env.MODE === "fin60") { // 13.12.2026: фінмодель LETIMO — замовлення 60 днів по джерелах/статусах із собівартістю (лише читання)
+    const since = Date.now() - 61 * 864e5; const rows = [];
+    const src = await call("GET", "/order/source?limit=50"); const srcN = {}; for (const x of ((src.body && src.body.data) || [])) srcN[x.id] = x.name;
+    const sts = await call("GET", "/order/status?limit=50"); const stN = {}; for (const x of ((sts.body && sts.body.data) || [])) stN[x.id] = [x.name, x.group_id];
+    console.log("KCLOG fin src " + JSON.stringify(srcN));
+    console.log("KCLOG fin st " + JSON.stringify(stN));
+    for (let p = 1; p <= 30; p++) {
+      const r = await call("GET", "/order?limit=50&page=" + p + "&include=products,shipping,payments,tags&sort=-id");
+      const d = (r.body && r.body.data) || []; if (!d.length) break;
+      for (const o of d) { const t = Date.parse(o.created_at); if (t < since) { p = 99; break; }
+        const its = (o.products || []);
+        rows.push({ id: o.id, src: srcN[o.source_id] || o.source_id, st: o.status_id, g: o.status_group_id, day: o.created_at.slice(0, 10), total: +o.grand_total || 0, disc: +o.discount_amount || 0, ship: +o.shipping_price || 0,
+          tags: (o.tags || []).map((x) => x.name).join("/"), paid: o.payment_status, pm: (o.payments || []).map((x) => x.payment_method && x.payment_method.name || x.payment_method_id).join("/"),
+          q: its.reduce((a, x) => a + (+x.quantity || 0), 0), rev: its.reduce((a, x) => a + (+x.price_sold || +x.price || 0) * (+x.quantity || 0), 0),
+          cogs: its.reduce((a, x) => a + (+x.purchased_price || 0) * (+x.quantity || 0), 0), nocost: its.filter((x) => !(+x.purchased_price > 0)).length, n: its.length,
+          sku: its.map((x) => String(x.sku || "").split("-")[0]).join(",") });
+      }
+    }
+    console.log("KCLOG fin n=" + rows.length + " from " + (rows.length ? rows[rows.length - 1].day : "-"));
+    const key = (o) => o.src + "|" + o.g;
+    const m = {}; for (const o of rows) { const e = m[key(o)] || (m[key(o)] = { n: 0, total: 0, rev: 0, cogs: 0, nocostOrders: 0, drop: 0, ship: 0, disc: 0 }); e.n++; e.total += o.total; e.rev += o.rev; e.cogs += o.cogs; e.ship += o.ship; e.disc += o.disc; if (o.nocost) e.nocostOrders++; if (/дроп/i.test(o.tags)) e.drop++; }
+    for (const [k, e] of Object.entries(m).sort()) console.log("KCLOG fin agg " + k + " " + JSON.stringify(Object.fromEntries(Object.entries(e).map(([a, b]) => [a, Math.round(b)]))));
+    const pm = {}; for (const o of rows) { const k = o.src + "|" + (o.pm || "-"); pm[k] = (pm[k] || 0) + 1; } console.log("KCLOG fin pm " + JSON.stringify(pm));
+    const mon = {}; for (const o of rows) { const k = o.day.slice(0, 7) + "|" + o.g; const e = mon[k] || (mon[k] = [0, 0]); e[0]++; e[1] += Math.round(o.total); } console.log("KCLOG fin month " + JSON.stringify(mon));
+    const sample = rows.filter((o) => o.nocost).slice(0, 15).map((o) => [o.id, o.src, o.g, o.sku]); console.log("KCLOG fin nocost " + JSON.stringify(sample));
+    return;
+  }
   if (process.env.MODE === "restock") { // 13.12.2026: темп продажів × залишки для дозамовлення (лише читання)
     const since = Date.parse("2026-11-25T00:00:00+02:00"); const sold = {}, canc = {};
     for (let p = 1; p <= 14; p++) {
