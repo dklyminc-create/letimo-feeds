@@ -109,11 +109,13 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     for (let i = 0; i < hit.length; i += 10) console.log("KCLOG rs3 " + JSON.stringify(hit.slice(i, i + 10)));
     return;
   }
-  if (process.env.MODE === "pj") { // 13.12.2026: фото новорічних піжам у вивантаженні сайту (лише читання)
-    const t = await (await fetch("https://letimo.com.ua/content/export/9aec9cbbb7b577072f1ee03a1e75285a.xml")).text();
-    const offs = t.match(/<offer\b[\s\S]*?<\/offer>/g) || [];
-    for (const o of offs) { const v = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+)/) || [])[1] || ""; if (!/^PJ-|^MPNR|Мій перший/.test(v) && !/PJ-59/.test(o)) continue;
-      console.log("KCLOG pj " + v + " " + (o.match(/<offer [^>]*>/) || [""])[0] + " pics=" + JSON.stringify(o.match(/<picture>[^<]*/g) || [])); }
+  if (process.env.MODE === "pj") { // 13.12.2026: які адреси фото піжам живі (лише читання)
+    const ids = [["40","33642157765190","72be525f7c"],["35","16184898865866","bed5e0badc"]];
+    for (const [n, id, h] of ids) for (const u of ["https://letimo.com.ua/content/images/" + n + "/" + id + "_+" + h + ".png", "https://letimo.com.ua/content/images/" + n + "/" + id + "_%2B" + h + ".png",
+      "https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/" + n + "/800x1000l80nn0/" + id + ".png", "https://letimo.com.ua/content/images/" + n + "/800x1000l80nn0/" + id + ".png",
+      "https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/" + n + "/1440x1800l80mc0/" + id + ".png", "https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/" + n + "/" + id + "_+" + h + ".png"]) {
+      try { const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0", Range: "bytes=0-1023" } }); console.log("KCLOG pj " + r.status + " " + r.headers.get("content-type") + " " + u.replace(/^https:\/\/[^/]+/, (m) => m.slice(8, 20))); } catch (e) { console.log("KCLOG pj ERR " + u); }
+    }
     return;
   }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
