@@ -172,4 +172,26 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     console.log("MPLOG rzlist_n " + rows.length);
     return;
   }
+  if (MODE === "hidden") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    let pages = 1, n = 0, inStock = 0; const rs = {}, rsStock = {}, br = {}, ex = [];
+    for (let pg = 1; pg <= pages && pg <= 200; pg++) {
+      const r = await get("https://api-seller.rozetka.com.ua/goods/hidden?page=" + pg + "&pageSize=100", RH);
+      const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount;
+      if (pg === 1) { console.log("MPLOG hid HTTP " + r.s + " ckeys " + Object.keys(c).join(",") + " meta " + cut(c._meta || {}, 200)); if (a[0]) console.log("MPLOG hid item " + cut(a[0], 3000)); }
+      if (!a.length) break;
+      for (const p of a) { n++; const st = (+p.stock_quantity || 0) > 0 || p.available === 1;
+        const reasons = [].concat(p.blocked_reason || [], p.hide_reasons || [], p.hidden_reasons || [], p.reasons || [], p.moderation_reasons || []).map((x) => (typeof x === "string" ? x : (x.title || x.name || x.reason || JSON.stringify(x)))).map((s) => String(s).slice(0, 140));
+        if (!reasons.length) reasons.push(String(p.error_reason || p.comment || p.hide_reason || "-").slice(0, 140));
+        reasons.forEach((x) => { tally(rs, x); if (st) tally(rsStock, x); });
+        if (st) { inStock++; tally(br, p.price_producer_name || p.producer_name); if (ex.length < 15) ex.push([p.price_offer_id, p.article, reasons.join(" / ").slice(0, 120), String(p.name_ua || p.name).slice(0, 50)]); } }
+      await sleep(150);
+    }
+    console.log("MPLOG hid n=" + n + " з_залишком=" + inStock);
+    console.log("MPLOG hid причини_всі " + cut(rs, 3500));
+    console.log("MPLOG hid причини_з_залишком " + cut(rsStock, 3500));
+    console.log("MPLOG hid бренди_з_залишком " + JSON.stringify(br));
+    console.log("MPLOG hid приклади " + JSON.stringify(ex));
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });

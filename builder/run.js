@@ -285,12 +285,16 @@ function loadCode() {
     try { fs.mkdirSync(path.join(ROOT, '_test'), { recursive: true }); fs.writeFileSync(path.join(ROOT, '_test', 'rz-tr-todo.json'), JSON.stringify(trTodo)); console.log('rz-tr: у черзі на переклад ' + Object.keys(trTodo).length); } catch (e) {}
     if (n !== trStart || trSeeded) { try { fs.mkdirSync(path.dirname(trF), { recursive: true }); fs.writeFileSync(trF, JSON.stringify(trMap)); } catch (e) {} }
   });
-  ctx.ghPublish_ = function (files) { Object.keys(files).forEach(k => { let v = files[k]; if (/\.xml$/.test(k)) v = oos(v); write(k, Buffer.from(v, 'utf8')); }); };
-  ctx.ghPublishBig_ = function (name, text) { write(name + '.gz', zlib.gzipSync(Buffer.from(oos(text), 'utf8'), { level: 9 })); };
+  // 13.12.2026 Дмитро: «зроби, щоб на Rozetka було як на Prom» — стоп-слова Rozetka в описах (знайдено в кабінеті):
+  // «лайна» (Ґранд Лайн з One Piece) і «ссср» (Funko «Роккі 4») блокують картки. Міняємо лише у фідах Rozetka.
+  const RZ_STOP = [[/[ҐГ]ранд\s+Лайн[ауі]?/g, 'Grand Line'], [/СССР/g, 'Советский Союз'], [/СРСР/g, 'Радянський Союз']];
+  const rzStop = (name, t) => (/rozetka/i.test(name) ? RZ_STOP.reduce((a, [re, to]) => a.replace(re, to), t) : t);
+  ctx.ghPublish_ = function (files) { Object.keys(files).forEach(k => { let v = files[k]; if (/\.xml$/.test(k)) v = oos(rzStop(k, v)); write(k, Buffer.from(v, 'utf8')); }); };
+  ctx.ghPublishBig_ = function (name, text) { write(name + '.gz', zlib.gzipSync(Buffer.from(oos(rzStop(name, text)), 'utf8'), { level: 9 })); };
   ctx.ghPublishLean_ = function (name, produce) {
     const t = produce(); const n = (t.match(/<offer /g) || []).length;
     if (n < 1000) throw new Error(name + ': у фіді лише ' + n + ' товарів — не публікую');
-    write(name, Buffer.from(oos(t), 'utf8')); return n;
+    write(name, Buffer.from(oos(rzStop(name, t)), 'utf8')); return n;
   };
   return ctx;
 }
