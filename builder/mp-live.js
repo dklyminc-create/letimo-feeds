@@ -117,4 +117,22 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
       console.log("MPLOG rz goods приклади_модерація≠0_з_залишком " + JSON.stringify(ex)); }
     return;
   }
+  if (MODE === "rz2") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    const st = {}, br = {}, bl = {}, er = {}, ex = []; let pages = 1, n = 0;
+    for (let pg = 1; pg <= pages && pg <= 300; pg++) {
+      const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg, RH);
+      const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+      for (const p of a) { if (!(p.stock_quantity > 0) || p.url) continue; n++;
+        tally(st, p.upload_status_title + "|photo" + p.photo_upload_status + "|blk" + (p.blocked_reason || []).length + "|" + (p.error_type || "-"));
+        tally(br, p.price_producer_name); (p.blocked_reason || []).forEach((b) => tally(bl, JSON.stringify(b).slice(0, 120))); if (p.error_reason) tally(er, String(p.error_reason).slice(0, 140));
+        if (ex.length < 20) ex.push([p.article, p.upload_status_title, (p.photo || []).length, String(p.error_reason || "").slice(0, 80), String(p.name_ua).slice(0, 50)]); }
+      await sleep(120);
+    }
+    console.log("MPLOG rz2 склад>0_без_сторінки n=" + n + " статус " + JSON.stringify(st));
+    console.log("MPLOG rz2 бренди " + JSON.stringify(br));
+    console.log("MPLOG rz2 блок " + JSON.stringify(bl) + " помилки " + JSON.stringify(er));
+    console.log("MPLOG rz2 приклади " + JSON.stringify(ex));
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
