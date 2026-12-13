@@ -71,6 +71,25 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG s30 days " + JSON.stringify(day));
     return;
   }
+  if (process.env.MODE === "restock") { // 13.12.2026: темп продажів × залишки для дозамовлення (лише читання)
+    const since = Date.parse("2026-11-25T00:00:00+02:00"); const sold = {}, canc = {};
+    for (let p = 1; p <= 14; p++) {
+      const r = await call("GET", "/order?limit=50&page=" + p + "&include=products&sort=-id");
+      const d = (r.body && r.body.data) || []; if (!d.length) break;
+      for (const o of d) { const t = Date.parse(o.created_at); if (t < since) { p = 99; break; }
+        const m = o.status_group_id === 6 ? canc : sold;
+        for (const x of o.products || []) { const k = x.sku || ("?" + x.name); const e = m[k] || (m[k] = { n: 0, name: x.name, pr: +(x.price_sold || x.price) || 0, src: {} }); e.n += +x.quantity || 0; e.src[o.source_id] = (e.src[o.source_id] || 0) + (+x.quantity || 0); } }
+    }
+    const st = {}; let pages = 0;
+    for (let p = 1; p <= 80; p++) { const r = await call("GET", "/offers/stocks?limit=50&page=" + p); const d = (r.body && r.body.data) || []; pages = p; if (!d.length) break;
+      for (const o of d) st[o.sku] = [+o.quantity || 0, +o.reserve || 0]; if (d.length < 50) break; }
+    const days = (Date.now() - since) / 864e5;
+    const rows = Object.entries(sold).map(([k, e]) => { const s = st[k] || [null, null]; const cn = canc[k] ? canc[k].n : 0; return [k, e.name.slice(0, 48), e.n, cn, s[0], s[1], e.pr, s[0] == null ? null : Math.round((s[0] - (s[1] || 0)) / (e.n / days))]; })
+      .sort((a, b) => b[2] - a[2]);
+    console.log("KCLOG rs meta days=" + days.toFixed(1) + " skus=" + rows.length + " stockPages=" + pages + " stockSkus=" + Object.keys(st).length);
+    for (let i = 0; i < rows.length; i += 12) console.log("KCLOG rs " + i + " " + JSON.stringify(rows.slice(i, i + 12)));
+    return;
+  }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
     const pm = await call("GET", "/order/payment-method?limit=50");
     console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
