@@ -135,4 +135,28 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     console.log("MPLOG rz2 приклади " + JSON.stringify(ex));
     return;
   }
+  if (MODE === "pics") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    const x = fs.readFileSync(path.join(__dirname, "..", "rozetka.xml"), "utf8"); const pics = {};
+    for (const m of x.matchAll(/<offer\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g)) pics[m[1]] = [...m[2].matchAll(/<picture>([^<]+)/g)].map((q) => q[1].trim());
+    const stuck = []; let pages = 1;
+    for (let pg = 1; pg <= pages && pg <= 300; pg++) {
+      const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg, RH);
+      const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+      for (const p of a) if (p.stock_quantity > 0 && !p.url) stuck.push(p); await sleep(120);
+    }
+    const res = { live: 0, dead: 0, nopic: 0 }, deadEx = [], byBrandDead = {}, created = {};
+    for (const p of stuck) {
+      tally(created, String(p.created_at || "?").slice(0, 10));
+      const ps = pics[p.price_offer_id] || []; if (!ps.length) { res.nopic++; continue; }
+      const h = await fetch(ps[0], { method: "GET", headers: { "User-Agent": "Mozilla/5.0 RozetkaBot" } }).catch(() => null);
+      const ok = h && h.status === 200 && /image/.test(h.headers.get("content-type") || "");
+      if (ok) res.live++; else { res.dead++; tally(byBrandDead, p.price_producer_name); if (deadEx.length < 10) deadEx.push([p.article, h && h.status, ps[0]]); }
+      await sleep(80);
+    }
+    console.log("MPLOG pics застряглих=" + stuck.length + " перше_фото " + JSON.stringify(res) + " биті_за_брендом " + JSON.stringify(byBrandDead));
+    console.log("MPLOG pics дати_створення " + JSON.stringify(created));
+    console.log("MPLOG pics биті_приклади " + JSON.stringify(deadEx));
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
