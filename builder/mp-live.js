@@ -219,7 +219,7 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
         if (!a.length) break;
         for (const p of a) { n++; if (hid.has(String(p.price_offer_id))) inHid++; const ch = p.changes || {};
           (ch.reasons || []).forEach((x) => tally(rs, String(x.title || x.reason || JSON.stringify(x)).slice(0, 90)));
-          if (ex.length < 3) ex.push([p.price_offer_id, (ch.changed_fields || []).join(","), String(p.name_ua).slice(0, 40)]); }
+          if (ex.length < 3) ex.push([p.price_offer_id, JSON.stringify(ch.changed_fields).slice(0, 80), String(p.name_ua).slice(0, 40)]); }
         await sleep(120);
       }
       console.log("MPLOG chg status=" + cs + " n=" + n + " з_них_приховані=" + inHid + " причини " + cut(rs, 1500) + " приклади " + JSON.stringify(ex));
