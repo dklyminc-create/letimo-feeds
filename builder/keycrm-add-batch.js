@@ -54,7 +54,21 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     fs.mkdirSync(path.join(__dirname, "..", "_diag"), { recursive: true });
     fs.writeFileSync(path.join(__dirname, "..", "_diag", "sales30.json"), JSON.stringify(rows));
     console.log("KCLOG sales30 n=" + rows.length);
-    console.log("KCLOG sales30 data " + JSON.stringify(rows));
+    const agg = (f) => { const m = {}; for (const o of rows) for (const it of o.items) { const k = f(o, it); if (!k) continue; const e = m[k] || (m[k] = [0, 0, 0, 0]); e[0] += +it[2] || 0; e[1] += (+it[3] || 0) * (+it[2] || 0); e[2] += (+it[4] || 0) * (+it[2] || 0); e[3]++; } return Object.entries(m).sort((a, b) => b[1][1] - a[1][1]); };
+    const ok = (o) => o.st !== 6; // група «Скасовано» відсіюємо нижче за кодом групи
+    const grp = {}; for (const o of rows) grp[o.st] = (grp[o.st] || 0) + 1;
+    console.log("KCLOG s30 groups " + JSON.stringify(grp));
+    for (const g of Object.keys(grp)) {
+      const sub = rows.filter((o) => String(o.st) === g); const bySrc = {}; for (const o of sub) { const e = bySrc[o.src] || (bySrc[o.src] = [0, 0]); e[0]++; e[1] += +o.total || 0; }
+      console.log("KCLOG s30 g" + g + " bySrc " + JSON.stringify(bySrc));
+    }
+    const pre = (sku) => String(sku || "").split("-")[0] || "?";
+    const brand = agg((o, it) => (o.st === 6 ? null : pre(it[0])));
+    console.log("KCLOG s30 brand " + JSON.stringify(brand.slice(0, 30)));
+    const prod = agg((o, it) => (o.st === 6 ? null : String(it[1] || it[0]).slice(0, 70)));
+    console.log("KCLOG s30 top " + JSON.stringify(prod.slice(0, 45)));
+    const day = {}; for (const o of rows) { if (o.st === 6) continue; const e = day[o.day] || (day[o.day] = [0, 0]); e[0]++; e[1] += +o.total || 0; }
+    console.log("KCLOG s30 days " + JSON.stringify(day));
     return;
   }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
