@@ -61,7 +61,10 @@ function writeFeed(f, text) {
 // Хорошоп: оригінал ШІ-фото (…/content/images/N/ID_+hash.png) іноді віддає 404, а стиснута копія того ж фото жива:
 // …/content/images/N/1440x1800l80mc0/ID.png — тоді у фіді підміняємо биту адресу на живу копію, а не прибираємо фото.
 const FB_RX = /^(https?:\/\/[^/]+\/content\/images\/\d+\/)(\d+)_(?:\+|%2B)[0-9a-f]+\.(png|jpe?g)$/i;
-const fbUrl = (u) => { const m = FB_RX.exec(u); return m ? m[1] + '1440x1800l80mc0/' + m[2] + '.' + m[3].toLowerCase() : null; };
+// 13.12.2026: у частини фото (новорічні піжами) і оригінал, і 1440x1800 віддають 404, а копія 800x1000l80nn0 (та, що в Google-фіді) жива —
+// пробуємо копії по черзі, у кеш пишемо першу живу. Без цього 9 піжам потрапили на Prom без жодного фото.
+const FB_SIZES = ['1440x1800l80mc0', '800x1000l80nn0'];
+const fbUrls = (u) => { const m = FB_RX.exec(u); return m ? FB_SIZES.map((z) => m[1] + z + '/' + m[2] + '.' + m[3].toLowerCase()) : []; };
 
 const PIC_RX = /[ \t]*<picture>([^<]*)<\/picture>[ \t]*\r?\n?/g;
 
@@ -95,14 +98,16 @@ async function checkFeeds(files) {
   await Promise.all(Array.from({ length: CONC }, worker));
   // биті оригінали Хорошопу — перевіряємо живу копію (кеш 'fb:'+url = [1|0, мітка, адреса копії])
   const fbTodo = [];
-  all.forEach((u) => { const c = cache.u[u]; if (!c || c[0] !== 0) return; const cand = fbUrl(u); if (!cand) return;
-    const f = cache.u['fb:' + u]; if (!f || now - f[1] > (f[0] ? OK_TTL : BAD_TTL)) fbTodo.push([u, cand]); });
+  all.forEach((u) => { const c = cache.u[u]; if (!c || c[0] !== 0) return; const cands = fbUrls(u); if (!cands.length) return;
+    const f = cache.u['fb:' + u]; if (!f || now - f[1] > (f[0] ? OK_TTL : BAD_TTL) || (!f[0] && f[3] !== FB_SIZES.length)) fbTodo.push([u, cands]); });
   let j = 0, nFb = 0;
   await Promise.all(Array.from({ length: CONC }, async () => {
     while (j < fbTodo.length && Date.now() - t0 < BUDGET_MS + 60e3) {
-      const [u, cand] = fbTodo[j++];
-      const v = await probe(cand);
-      if (v !== null) { cache.u['fb:' + u] = [v, Date.now(), cand]; if (v) nFb++; }
+      const [u, cands] = fbTodo[j++];
+      let got = null, unknown = false;
+      for (const cand of cands) { const v = await probe(cand); if (v === 1) { got = cand; break; } if (v === null) unknown = true; }
+      if (got) { cache.u['fb:' + u] = [1, Date.now(), got]; nFb++; }
+      else if (!unknown) cache.u['fb:' + u] = [0, Date.now(), cands[0], FB_SIZES.length];
     }
   }));
   if (fbTodo.length) console.log('pic-check: живих копій битих оригіналів перевірено ' + fbTodo.length + ', живі ' + nFb);
