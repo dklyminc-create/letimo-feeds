@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-13 10:37">
+<yml_catalog date="2026-12-13 10:51">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -93599,7 +93599,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4385" available="true">
+   <offer id="4385" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -93610,7 +93610,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Пинетки-сапожки Buff с меховой отделкой для первых зим.</p><h3> Что важно</h3><ul><li> Плащевая ткань снаружи, искусственный мех.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Завязываются.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> удобны в коляске зимой.</p><p> <strong>Цвета:</strong> молочный, коричневый, черный.<br> <strong>Материал:</strong> 100% полиэстер.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/85053706564915_%2B460e5381e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/pinetky-chobitky-buff-molochni-6-12-mis.-51144266072064_%2B6da3731357.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/pinetky-chobitky-buff-molochni-6-12-mis.-89718993744741_%2B93b4ca42f9.jpg</picture>
@@ -240532,6 +240532,7 @@ SYSTEM "shops.dtd">
 <price_old>236</price_old>
 <stock_quantity>1</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/1440x1800l80mc0/22404274300442.png</picture>
+<picture>https://letimo.com.ua/content/images/34/800x1000l80nn0/85757632017168.png</picture>
 <param name="Колір">білий</param>
 <param name="Розмір">-</param>
 

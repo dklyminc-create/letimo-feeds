@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-13 10:37">
+<yml_catalog date="2026-12-13 10:51">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -76223,7 +76223,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4385" available="true">
+   <offer id="4385" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -76232,7 +76232,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Пінетки-чобітки  Buff  з хутряним оздобленням   для перших зим.</p><h3>Що важливо</h3><ul><li>Плащова тканина зовні, штучне хутро.</li><li>Усередині полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Зав'язуються.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> зручні в колясці взимку.</p>  <p><strong>Кольори:</strong> молочний, коричневий, чорний.<br><strong>Матеріал:</strong> 100% поліестер.</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/85053706564915_%2B460e5381e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/pinetky-chobitky-buff-molochni-6-12-mis.-51144266072064_%2B6da3731357.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/pinetky-chobitky-buff-molochni-6-12-mis.-89718993744741_%2B93b4ca42f9.jpg</picture>
@@ -210782,6 +210782,7 @@ SYSTEM "shops.dtd">
 <price_old>197</price_old>
 <stock_quantity>1</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/1440x1800l80mc0/22404274300442.png</picture>
+<picture>https://letimo.com.ua/content/images/34/800x1000l80nn0/85757632017168.png</picture>
 <param name="Колір">білий</param>
 <param name="Розмір">-</param>
 
