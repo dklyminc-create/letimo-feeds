@@ -71,8 +71,8 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG s30 days " + JSON.stringify(day));
     return;
   }
-  if (process.env.MODE === "fin60") { // 13.12.2026: фінмодель LETIMO — замовлення 60 днів по джерелах/статусах із собівартістю (лише читання)
-    const since = Date.now() - 61 * 864e5; const rows = [];
+  if (process.env.MODE === "fin60") { // 13.12.2026: фінмодель LETIMO — замовлення по джерелах/статусах із собівартістю (лише читання); FIN_DAYS — вікно в днях
+    const since = Date.now() - (+process.env.FIN_DAYS || 61) * 864e5; const rows = [];
     const src = await call("GET", "/order/source?limit=50"); const srcN = {}; for (const x of ((src.body && src.body.data) || [])) srcN[x.id] = x.name;
     const sts = await call("GET", "/order/status?limit=50"); const stN = {}; for (const x of ((sts.body && sts.body.data) || [])) stN[x.id] = [x.name, x.group_id];
     console.log("KCLOG fin src " + JSON.stringify(srcN));

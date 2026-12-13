@@ -1,0 +1,21 @@
+name: "KeyCRM — дані для таблиці «Фінанси LETIMO» (лише читання)"
+on:
+  workflow_dispatch:
+    inputs:
+      days: { description: "Вікно, днів", required: false, default: "30" }
+permissions:
+  contents: read
+jobs:
+  fin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Зібрати замовлення
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+          FIN_DAYS: ${{ github.event.inputs.days || '30' }}
+        run: MODE=fin60 node builder/keycrm-add-batch.js
