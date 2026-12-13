@@ -125,7 +125,10 @@ async function checkFeeds(files) {
       let n = 0;
       const o2 = o.replace(PIC_RX, (p, u) => {
         if (!isBad(u)) return p;
-        const fb = cache.u['fb:' + unesc(u)];
+        // 13.12.2026: та сама картинка буває в двох написаннях (+ і %2B) — беремо живу копію з будь-якого
+        const uu = unesc(u), alt = uu.indexOf('%2B') >= 0 ? uu.replace(/%2B/g, '+') : uu.replace(/_\+/g, '_%2B');
+        const fbA = cache.u['fb:' + uu], fbB = cache.u['fb:' + alt];
+        const fb = fbA && fbA[0] === 1 ? fbA : fbB;
         if (fb && fb[0] === 1 && fb[2]) { swapped++; return p.replace(u, fb[2]); } // жива копія замість битого оригіналу
         n++; if (samples.length < 5) samples.push(unesc(u)); return '';
       });
