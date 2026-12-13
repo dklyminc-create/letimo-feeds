@@ -110,13 +110,10 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     return;
   }
   if (process.env.MODE === "pj") { // 13.12.2026: фото новорічних піжам у вивантаженні сайту (лише читання)
-    for (const u of ["https://letimo.com.ua/content/export/9aec9cbbb7b577072f1ee03a1e75285a.xml", "https://letimo.com.ua/marketplace-integration/google-feed/b573742161465e3a2deba881f9129298?langId=3"]) {
-      const t = await (await fetch(u)).text(); const i = t.indexOf("PJ-59793-3");
-      if (i < 0) { console.log("KCLOG pj нема " + u.slice(0, 60) + " len=" + t.length); continue; }
-      const s0 = Math.max(t.lastIndexOf("<offer", i), t.lastIndexOf("<item", i)); const e = t.indexOf("</", i + 2000) ; const o = t.slice(s0, Math.min(t.length, s0 + 6000));
-      console.log("KCLOG pj " + u.slice(0, 60) + " pics=" + JSON.stringify((o.match(/<(picture|g:image_link|g:additional_image_link)>[^<]*/g) || []).slice(0, 6)));
-    }
-    for (const u of ["https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261210_145612_849633a3-6b9c-444f-8f81-382538af8889.png"]) { const r = await fetch(u, { method: "HEAD" }); console.log("KCLOG pj cf " + r.status + " " + r.headers.get("content-type")); }
+    const t = await (await fetch("https://letimo.com.ua/content/export/9aec9cbbb7b577072f1ee03a1e75285a.xml")).text();
+    const offs = t.match(/<offer\b[\s\S]*?<\/offer>/g) || [];
+    for (const o of offs) { const v = (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+)/) || [])[1] || ""; if (!/^PJ-|^MPNR|Мій перший/.test(v) && !/PJ-59/.test(o)) continue;
+      console.log("KCLOG pj " + v + " " + (o.match(/<offer [^>]*>/) || [""])[0] + " pics=" + JSON.stringify(o.match(/<picture>[^<]*/g) || [])); }
     return;
   }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
