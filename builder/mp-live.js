@@ -226,4 +226,10 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     }
     return;
   }
+  if (MODE === "qdates") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    for (const cs of [4, 0, 2]) { let pages = 1; const d = {}; for (let pg = 1; pg <= pages && pg <= 80; pg++) { const r = await get("https://api-seller.rozetka.com.ua/goods/changes?page=" + pg + "&pageSize=100&change_status=" + cs, RH); const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break; a.forEach((p) => tally(d, String((p.changes && p.changes.change_date) || "?").slice(0, 10))); await sleep(120); }
+      console.log("MPLOG qd status=" + cs + " " + JSON.stringify(Object.fromEntries(Object.entries(d).sort()))); }
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
