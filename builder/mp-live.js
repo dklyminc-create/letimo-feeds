@@ -88,4 +88,33 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
       console.log("MPLOG rozetka приклади " + JSON.stringify(ex)); }
     return;
   }
+  if (MODE === "rz") {
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    { const up = {}, sell = {}, bl = {}, er = {}, ex = [], brand = {}; let n = 0, pages = 1;
+      for (let pg = 1; pg <= pages && pg <= 700; pg++) {
+        const r = await get("https://api-seller.rozetka.com.ua/items/search?page=" + pg, RH);
+        const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+        if (pg === 1) console.log("MPLOG rz items keys " + Object.keys(a[0]).join(","));
+        for (const p of a) { n++; tally(up, p.upload_status_title); tally(sell, (p.available ? "є" : "нема") + "|" + p.rz_sell_status + "|" + p.rz_status);
+          (p.blocked_reason || []).forEach((b) => tally(bl, typeof b === "string" ? b : JSON.stringify(b).slice(0, 80))); if (p.error_reason) tally(er, String(p.error_reason).slice(0, 120));
+          if (p.available && !(p.rz_status === 1)) { tally(brand, p.price_producer_name); if (ex.length < 30) ex.push([p.article, p.upload_status_title, p.rz_status, p.rz_sell_status, String(p.error_reason || "").slice(0, 70), String(p.name_ua).slice(0, 45)]); } }
+        await sleep(120);
+      }
+      console.log("MPLOG rz items n=" + n + " upload " + JSON.stringify(up));
+      console.log("MPLOG rz items наявність|sell|rz " + JSON.stringify(sell));
+      console.log("MPLOG rz items блок " + JSON.stringify(bl) + " помилки " + JSON.stringify(er));
+      console.log("MPLOG rz items є_у_нас_але_rz_status≠1 за_брендом " + JSON.stringify(brand));
+      console.log("MPLOG rz items приклади " + JSON.stringify(ex)); }
+    { const ms = {}, ex = []; let n = 0, pages = 1, stockNoUrl = 0;
+      for (let pg = 1; pg <= pages && pg <= 300; pg++) {
+        const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg, RH);
+        const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+        for (const p of a) { n++; tally(ms, "mod" + p.moderation_status + "|" + (p.stock_quantity > 0 ? "склад>0" : "0") + "|" + (p.url ? "url" : "без_url"));
+          if (p.stock_quantity > 0 && p.moderation_status !== 0 && ex.length < 25) ex.push([p.article, p.moderation_status, String(p.name_ua).slice(0, 50)]); }
+        await sleep(120);
+      }
+      console.log("MPLOG rz goods n=" + n + " " + JSON.stringify(ms));
+      console.log("MPLOG rz goods приклади_модерація≠0_з_залишком " + JSON.stringify(ex)); }
+    return;
+  }
 })().catch((e) => { console.log("помилка: " + e.message); process.exitCode = 1; });
