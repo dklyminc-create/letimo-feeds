@@ -90,6 +90,15 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     for (let i = 0; i < rows.length; i += 12) console.log("KCLOG rs " + i + " " + JSON.stringify(rows.slice(i, i + 12)));
     return;
   }
+  if (process.env.MODE === "rs2") { // 13.12.2026: залишок і тип (склад/дроп) для хітів без запису складу (лише читання)
+    const skus = ["TALVI-02802-83679","TALVI-02403-84964","TALVI-02403-84674","DR-2106","TALVI-02579-89067","TALVI-02425-85267","TALVI-03263-88210","TALVI-02802-87999","TALVI-02802-86257","TALVI-02579-94912","LT3536451","LT84183998","DR-1959-104"];
+    const out = [];
+    for (const k of skus) { const r = await call("GET", "/offers?include=product&filter[sku]=" + encodeURIComponent(k)); const o = ((r.body && r.body.data) || []).find((x) => x.sku === k);
+      out.push(o ? [k, o.quantity, o.in_reserve, o.price, o.purchased_price, o.product && o.product.name && o.product.name.slice(0, 30), o.product && o.product.category_id] : [k, "нема"]); }
+    console.log("KCLOG rs2 " + JSON.stringify(out));
+    const wh = await call("GET", "/warehouses?limit=50"); console.log("KCLOG rs2 wh " + JSON.stringify(((wh.body && wh.body.data) || []).map((w) => [w.id, w.name])));
+    return;
+  }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
     const pm = await call("GET", "/order/payment-method?limit=50");
     console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
