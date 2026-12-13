@@ -125,6 +125,17 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     console.log("KCLOG lt58 " + JSON.stringify(out));
     return;
   }
+  if (process.env.MODE === "lt58fix") { // 13.12.2026 Дмитро: сірий флісовий костюм — комір-стійка, не капюшон (виправити назву в KeyCRM)
+    const skus = ["LETIMO-058","LETIMO-059","LETIMO-060","LETIMO-095","LETIMO-061","LETIMO-062"]; const seen = {}; const res = [];
+    for (const k of skus) { const r = await call("GET", "/offers?include=product&filter[sku]=" + k); const o = ((r.body && r.body.data) || []).find((x) => x.sku === k);
+      if (!o || !o.product) { res.push([k, "нема"]); continue; } const pid = o.product_id || o.product.id; const nm = o.product.name;
+      if (!seen[pid] && /з капюшоном/.test(nm)) { const nn = nm.replace("з капюшоном", "з коміром-стійкою"); const u = await call("PUT", "/products/" + pid, { name: nn }); seen[pid] = u.status; }
+      res.push([k, pid, nm]); }
+    await sleep(3000); const after = [];
+    for (const k of skus) { const r = await call("GET", "/offers?include=product&filter[sku]=" + k); const o = ((r.body && r.body.data) || []).find((x) => x.sku === k); after.push([k, o && o.product && o.product.name, o && o.quantity, o && o.price]); }
+    console.log("KCLOG fix put " + JSON.stringify(seen)); console.log("KCLOG fix before " + JSON.stringify(res)); console.log("KCLOG fix after " + JSON.stringify(after));
+    return;
+  }
   if (process.env.MODE === "fisc") { // 13.12.2026: діагностика фіскалізації оплат сайту (лише читання)
     const pm = await call("GET", "/order/payment-method?limit=50");
     console.log("KCLOG fisc methods " + JSON.stringify(((pm.body && pm.body.data) || []).map((m) => [m.id, m.name])));
