@@ -215,7 +215,7 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
       for (let pg = 1; pg <= pages && pg <= 80; pg++) {
         const r = await get("https://api-seller.rozetka.com.ua/goods/changes?page=" + pg + "&pageSize=100&change_status=" + cs, RH);
         const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount;
-        if (pg === 1 && a[0] && cs === 2) console.log("MPLOG chg item " + cut(a[0], 1500));
+        if (pg === 1 && (cs === 2 || cs === 0)) a.slice(0, 4).forEach((q) => console.log("MPLOG chg" + cs + " " + cut({ o: q.price_offer_id, ru: q.name_ru, ua: q.name_ua, ch: q.changes, up: q.updated_price }, 2500)));
         if (!a.length) break;
         for (const p of a) { n++; if (hid.has(String(p.price_offer_id))) inHid++; const ch = p.changes || {};
           (ch.reasons || []).forEach((x) => tally(rs, String(x.title || x.reason || JSON.stringify(x)).slice(0, 90)));
