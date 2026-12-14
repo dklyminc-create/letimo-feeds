@@ -88,6 +88,39 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
       console.log("MPLOG rozetka приклади " + JSON.stringify(ex)); }
     return;
   }
+  // 14.12.2026: MODE=find — знайти конкретну модель у кабінетах (лише читання). FIND_IDS — id/артикули через кому, FIND_NAME — фрагмент назви.
+  if (MODE === "find") {
+    const ids = new Set(String(process.env.FIND_IDS || "").split(",").map((s) => s.trim()).filter(Boolean));
+    const nm = String(process.env.FIND_NAME || "").toLowerCase();
+    const hit = (vals, name) => vals.some((v) => ids.has(String(v))) || (nm && String(name || "").toLowerCase().includes(nm));
+    { let last = 0, n = 0, f = 0;
+      for (let g = 0; g < 400; g++) {
+        const r = await get("https://my.prom.ua/api/v1/products/list?limit=100" + (last ? "&last_id=" + last : ""), P);
+        const a = (r.j && r.j.products) || []; if (!a.length) break;
+        for (const p of a) { n++; if (hit([p.sku, p.external_id, p.id], p.name)) { f++; console.log("MPLOG find prom " + JSON.stringify({ id: p.id, sku: p.sku, ext: p.external_id, status: p.status, presence: p.presence, qty: p.quantity_in_stock, price: p.price, name: String(p.name).slice(0, 70) })); } }
+        last = a[a.length - 1].id; if (a.length < 100) break; await sleep(200);
+      }
+      console.log("MPLOG find prom переглянуто " + n + " знайдено " + f); }
+    { let cur = null, n = 0, f = 0; const seen = new Set();
+      for (let g = 0; g < 300; g++) {
+        const r = await get("https://hub.kasta.ua/api/products/list" + (cur ? "?cursor=" + cur : ""), K);
+        const a = (r.j && r.j.items) || []; if (!a.length) break; let fresh = 0;
+        for (const p of a) { if (seen.has(p.unique_sku_id)) continue; seen.add(p.unique_sku_id); fresh++; n++;
+          if (hit([p.code, p.unique_sku_id, p.supplier_code, p.sku], p.name_uk)) { f++; console.log("MPLOG find kasta " + JSON.stringify({ code: p.code, size: p.size, status: p.status, stock: p.total_stock, sstock: p.supplier_stock, name: String(p.name_uk).slice(0, 70) })); } }
+        if (!fresh || !r.j.cursor || r.j.cursor === cur) break; cur = r.j.cursor; await sleep(200);
+      }
+      console.log("MPLOG find kasta переглянуто " + n + " знайдено " + f); }
+    { const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+      let pages = 1, n = 0, f = 0;
+      for (let pg = 1; pg <= pages && pg <= 300; pg++) {
+        const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg, RH);
+        const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+        for (const p of a) { n++; if (hit([p.article, p.price_offer_id, p.id, p.rz_item_id], p.name_ua)) { f++; console.log("MPLOG find rozetka " + JSON.stringify({ article: p.article, offer: p.price_offer_id, upload: p.upload_status_title, mod: p.moderation_status, stock: p.stock_quantity, url: !!p.url, blocked: (p.blocked_reason || []).map((b) => JSON.stringify(b).slice(0, 120)), err: String(p.error_reason || "").slice(0, 150), name: String(p.name_ua).slice(0, 70) })); } }
+        await sleep(120);
+      }
+      console.log("MPLOG find rozetka переглянуто " + n + " знайдено " + f); }
+    return;
+  }
   if (MODE === "rz") {
     const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
     { const up = {}, sell = {}, bl = {}, er = {}, ex = [], brand = {}; let n = 0, pages = 1;
