@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 10:59">
+<yml_catalog date="2026-12-14 11:28">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -53226,7 +53226,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Плащевка</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2595" available="false">
+   <offer id="2595" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -53237,7 +53237,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний полукомбинезон Polin из плащевки на мембране для раздельного зимнего комплекта.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер; мембрана не промокается и не продувается.</li><li> Наноутеплитель равномерно распределен; от талии к лямкам дополнительно флис.</li><li> Лямки регулируют размер, штрипки держатся на обуви.</li><li> Грязь вытирается влажной губкой.</li></ul><h3> Уход</h3><p> Стирать только при необходимости при 30 °С средством для мембранных тканей, без кондиционера.</p><p> <strong>Совет:</strong> в комплект подходит зимняя куртка-пуфер Brick.</p>]]></description>
 <price>2142</price>
 <price_old>2142</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/15869199335315_%2Bb39eb794eb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/napivkombinezon-polin-chornyi-92-18-24-mis.-29123144526680_%2Bfe55749ec4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/napivkombinezon-polin-chornyi-92-18-24-mis.-63756498421654_%2B285aa83faf.jpg</picture>
@@ -66117,7 +66117,7 @@ SYSTEM "shops.dtd">
 <param name="Стать">Унисекс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3088" available="true">
+   <offer id="3088" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1092</categoryId>
 <vendor>MagBaby</vendor>
@@ -66128,7 +66128,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Платок ферма маленький хлопковый платок для ухода за малышом.</p><h3> Что важно</h3><ul><li> Натуральный хлопок, хорошо впитывающий влагу.</li><li> Как салфетка во время кормления и после срыгивания.</li><li> Компактно удобно при подмывании.</li><li> Быстро сохнет.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> платок удобно иметь несколько держите один возле места кормления.</p>]]></description>
 <price>245</price>
 <price_old>245</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/39/29470039501958_%2B3c46245c57.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Сатин: 100% бавовна</param>
@@ -88667,7 +88667,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132095">68</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 </offer>
-   <offer id="3967" available="true">
+   <offer id="3967" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -88678,7 +88678,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Демисезонный комбинезон Ari из велюра мягкий и уютный, с ушками на капюшоне.</p><h3> Что важно</h3><ul><li> Снаружи велюр из 100% хлопка.</li><li> Внутри гладкая хлопковая подкладка.</li><li> Для прогулок в коляске весной и осенью.</li><li> Капюшон с ушками.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> подходит к велюровой шапке Ari.</p>]]></description>
 <price>3342</price>
 <price_old>3342</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/50729981771918_%2B6619efddf7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-ari-svitlo-mentolovyi-74-6-9-mis.-86992666845769_%2Bf651f5ea54.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-ari-svitlo-mentolovyi-74-6-9-mis.-71338781560723_%2B2526eb936a.jpg</picture>
@@ -134953,7 +134953,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6203" available="true">
+   <offer id="6203" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1180</categoryId>
 <vendor>Micro</vendor>
@@ -134964,7 +134964,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Защита головы ребенка во время катания на самокате – очень ответственный момент. И для этого шлем должен быть высокотехничен и безопасен.</p><p> Производитель – швейцарская компания Micro Mobility Systems AG, всемирно известная в производстве беговелов и самокатов для детей и взрослых. Компания основана в 1996 году. В настоящее время продукция компании поставляется в 80 стран мира.</p><p> Все детали сделаны из нетоксичных материалов, что подтверждается наличием протоколов испытаний на соответствие европейским стандартам качества. Помимо этого каждый аксессуар или самокат проходит огромное количество испытаний на надежность и безопасность, чтобы потребитель мог получить качественный и долговечный товар.</p><p> Именно поэтому миллионы семей в мире выбирают именно Micro.</p><ul><li> Защитные шлемы компании Micro обладают прекрасным видом, легким весом, прекрасной прочностью, высоким коэффициентом безопасности и стильным дизайном.</li><li> Яркий цвет шлема не оставит равнодушным ни одного маленького гонщика.</li><li> В задней части шлема установлен LED-фонарик красного цвета для дополнительной безопасности, имеющий 3 режима работы.</li><li> Технология застежки Fidlock для открывания и закрывания без защемления пальцев.</li><li> Размер шлема S: подходит для детей с окружностью головы 48-53 см.</li></ul><p> Цвет: малиновый.</p><p> Рекомендовано для детей от 1 года.</p>]]></description>
 <price>2292</price>
 <price_old>2292</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/28458187724525_%2Bba5503adbe.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/99487707654678_%2Bd72aa418b7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/61826300419943_%2Bc52cf1a87e.jpg</picture>
@@ -152090,7 +152090,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7032" available="true">
+   <offer id="7032" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -152101,7 +152101,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Виниловая игровая фигурка FUNKO POP! - СЕВЕРУС СНЕЙП станет отличным подарком для любителей фильма Гарри Поттер от кинокомпании Warner Bros.</p><ul><li> Дизайн фигурки выполнен в японском аниме-стиле тебе – персонажи с маленьким туловищем и большой головой.</li><li> Высокая детализация обеспечивает максимальное сходство с героем и позволяет сделать игровой процесс более увлекательным!</li><li> Игровая фигурка понравится как детям, так и взрослым.</li></ul><p> Игровая фигурка FUNKO POP! способствует развитию воображения, умению решетки и эмоционального интеллекта.</p><p> Размер фигурки около 9,6cm (в зависимости от аксессуаров).</p><p> Создайте собственную коллекцию FUNKO POP!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1173</price>
 <price_old>1173</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/80787350150439_%2B4b735d84e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/69948991224172_%2B4448749939.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/99835148832680_%2B027eaa31bf.jpg</picture>
@@ -155348,7 +155348,7 @@ SYSTEM "shops.dtd">
 <param name="Стать дитини">Унісекс</param>
 <param name="Комплектація">компоненти для створення 1 мініатюрного набору; інструменти; кулька; куб піску; 0 1 пляшечка смоли; 0 1 упаковка кінетичного піску; інструкція</param>
 </offer>
-   <offer id="7191" available="false">
+   <offer id="7191" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1171</categoryId>
 <vendor>VTech</vendor>
@@ -155359,7 +155359,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Исследуйте мир с малышом вместе с развивающей игрушкой - АНГЛО-УКРАИНСКИЙ СЛОВАРЬ - 100 СЛОВ! Она представлена ​​в форме книги с красочными картинками и словами. С помощью приветливых зверушек и интересного дизайна ребенок сможет познакомиться и выучить много слов на различные тематики в игровой форме. Чтобы услышать их, просто нажмите пальчиком на изображение. Исследуйте, изучайте и играйте!</p><p> Особенности:</p><ul><li> 2 языка: украинский и английский.</li><li> 12 тем: любимцы, животные, фрукты, еда, за столом, одежда, цвета, мое тело, действия, на улице, транспорт и противоположности.</li><li> 3 режима игры: Слова, Интересные факты и Забавные звуки.</li></ul><p> Увлекательная интерактивная двуязычная книга для малышей поможет легко выучить первые слова на украинском и английском!</p><ul><li> Переведите переключатель в желаемый язык: Eng или Укр.</li><li> Тигренок, обезьянка и ракушка эти милые друзья внутри книги помогут ребенку с изучением соответствующих по возрасту слов.</li><li> Касайтесь любых изображений, чтобы услышать их названия на выбранном языке, забавные звуки и интересные факты.</li><li> Рядом с изображениями есть соответствующие названия на двух языках. Это помогает ребенку закрепить определение слова в устном и зрительном восприятии.</li><li> Такой способ изучения приближен к методу Ассоциативного куста, где слово-тема раскрывается через другие слова-ассоциации. Он помогает сформировать словарный запас, развить когнитивные способности, логическое, критическое и ассоциативное мышление и поощряет самостоятельное обучение малыша.</li><li> Последовательно нажимайте кнопку-звездочку, чтобы услышать 2 веселые песенки на английском или украинском в зависимости от выбранного языка.</li><li> Большие квадратные страницы удобно листать детскими ручками.</li><li> Цветные яркие изображения привлекают малыша.</li><li> Если с игрушкой не взаимодействовать в течение 30 секунд, она перейдет в спящий режим.</li><li> Благодаря большой ручке игрушку удобно носить с собой куда угодно: дома, в садик или в дорогу.</li><li> Регулируйте уровень звука с помощью переключателя сбоку панели.</li><li> Размер игрушки: 23 см.</li></ul><p> В комплект входит:</p><ul><li> 1 развивающая игрушка;</li><li> инструкция.</li></ul><p> Питание: 2 батарейки типа АА (входит в комплект).</p><p> Игрушка помогает ребенку не только в игровой форме учить ребенка новому, но и:</p><ul><li> расширить мировоззрение;</li><li> тренировать речь;</li><li> улучшать память.</li></ul><p> Рекомендовано для детей старше 1,5 лет.</p>]]></description>
 <price>3116</price>
 <price_old>3116</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/62100873871118_%2B2e26f4923f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/52407463585762_%2Bbf3ec8d894.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/48824879246052_%2B8256ad7354.jpg</picture>
@@ -158386,7 +158386,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7337" available="false">
+   <offer id="7337" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>Rainbow High</vendor>
@@ -158397,7 +158397,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Встречайте RAINBOW HIGH серии &#39;Sparkle &amp; Shine&#39;, состоящую из 5 куколок в стильных образах! Собери их всех, чтобы увидеть сияние цветов!</p><p> Кукла RAINBOW HIGH серии &#39;Sparkle &amp; Shine&#39; – ДОУН – стильная красавица с волосами и одеждой яркого розового цвета. У Доуна есть отличительная черта прозрачные ножки с желто-красным наполнением и эффектом лавовой лампы, напоминающей теплые краски рассвета! Вы можете встряхивать их и наслаждаться красотой!</p><p> Особенности:</p><ul><li> 7 точек артикуляции куклы;</li><li> прозрачные ножки с эффектом лавовой лампы;</li><li> длинные роскошные волосы, которые можно расчесывать и создавать разные прически;</li><li> невероятно красивые и выразительные стеклянные глаза с настоящими ресницами.</li></ul><p> В набор входят:</p><ul><li> 1 кукла,</li><li> 1 пиджак,</li><li> 1 футболка,</li><li> 1 юбка,</li><li> 1 пара обуви,</li><li> 1 наушники,</li><li> 1 рюкзак,</li><li> 1 игрушечный ноутбук,</li><li> 1 игрушечная мышка,</li><li> 1 расческа.</li></ul><p> Рекомендовано для детей от 4 лет.</p>]]></description>
 <price>2754</price>
 <price_old>2754</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/68385089319345_%2B12631dfca0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/77731410148292_%2Bb4287f3f0b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/29895916459707_%2B816161aaf5.jpg</picture>
@@ -158674,7 +158674,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7352" available="true">
+   <offer id="7352" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -158685,7 +158685,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Виниловая игровая фигурка на клипсе FUNKO POP! серии Hello Kitty – ХЕЛОУ КИТТИ (K-POP) станет отличным подарком как для коллекционеров, так и для поклонников вселенной Sanrio! Hello Kitty – один из самых известных персонажей в японской попкультуре. Эта героиня появилась в 1974 году и по сей день очаровывает своим каваным видом. Интересный факт: в начале создания у нее было два варианта имени: Hello Kitty и Kitty White.</p><ul><li> Высокая детализация обеспечивает максимальное сходство с героем и позволяет сделать игровой процесс увлекательнее!</li><li> С помощью клипсы фигурку можно прицепить на рюкзак, ключи и брать с собой куда угодно.</li><li> Игровая фигурка понравится как детям, так и взрослым.</li></ul><p> Размер фигурки около 3,8 см (в зависимости от аксессуаров).</p><p> Создайте собственную коллекцию FUNKO!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>639</price>
 <price_old>639</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/74885165183254_%2B7889fb3527.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/44177955543016_%2B7fb6e62322.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/58465496424724_%2Bb84c28b706.jpg</picture>
@@ -162195,7 +162195,7 @@ SYSTEM "shops.dtd">
 <param name="Стать дитини">Унісекс</param>
 </offer>
    
-   <offer id="7526" available="true">
+   <offer id="7526" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -162206,7 +162206,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Игровой набор BITTY POP! Arcade серии Еж Соник - ЕЖ СОНИК станет отличным подарком как для коллекционеров, так и для поклонников мультфильмов и игр о Еже Сонике.</p><ul><li> Bitty POP! Arcade это вайбовая серия, где ваши любимые герои поселились внутри стильных ретро-автоматов. Вы можете коллекционировать миниатюрные аркады, выстраивать их в целые игровые зоны и наслаждаться невероятной детализацией в микроформате. Это идеальный способ добавить геймерский драйв вашей полочке и почувствовать настоящий азарт коллекционирования!</li><li> Дизайн выполнен в японском аниме-стиле чиби персонажи с маленьким туловищем и большой головой.</li><li> Высокая детализация обеспечивает максимальное сходство с героем и позволяет сделать игровой процесс увлекательнее!</li><li> В наборе есть игрушечный аркадный миниавтомат, внутрь которого можно поместить фигурку Bitty POP!</li><li> Игровой набор понравится как детям, так и взрослым.</li></ul><p> Игровой набор BITTY POP! Arcade способствует развитию воображения, умению решетки и эмоционального интеллекта.</p><p> Размер фигурки примерно 2,3 см (в зависимости от аксессуаров).</p><p> Размер аркадного миниавтомата примерно 8,9 см.</p><p> Создайте собственную коллекцию BITTY POP Arcade!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>799</price>
 <price_old>799</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/80049549975632_%2Bd0277df083.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/47850285374531_%2Beaa1caf87d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/12807109855263_%2Bdac0f566d9.jpg</picture>
