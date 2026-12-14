@@ -199,6 +199,31 @@ function main() {
     const bad = new Set(Object.keys(sh).filter((g) => sh[g].size > 1 && co[g].size > 1));
     out = out.replace(re, (w, g) => { if (!bad.has(g)) return w; bump("прибрано другий селектор Колір (групи з Відтінком)"); return w.replace(/\s*<param name="Колір"[^>]*>[\s\S]*?<\/param>/g, ""); });
     console.log("PCE груп із подвійним кольором виправлено: " + bad.size); }
+  // 14.12.2026 (Дмитро: «звіт не повинен давати жодної помилки»; «заповни картки на 100%»). Помилки звіту імпорту Prom і країна:
+  //  • «Невідомий виробник» (251) — бренду немає в довіднику Prom (атрибут 18). Де справжній виробник є в довіднику і це
+  //    підтверджено (код товару Kiddisvit / Дмитро) — ставимо його; де немає — <vendor> не передаємо, бренд іде характеристикою «Бренд».
+  //  • «Ви не можете вказати знижку…» (275) — oldprice у товарів «немає в наявності»: Prom знижку їм не приймає.
+  //  • «Поле vendorCode: максимальна довжина 25» (2) — для Prom скорочуємо (без дефісів).
+  //  • Країна (<country>): Talvi і Timi Tex — українські виробники (з опису бренду); іграшки — «Країна походження» з картки Kiddisvit.
+  { let kd = {}; try { kd = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "kd-chars.json"), "utf8")).m || {}; } catch (e) {}
+    const VMAP = { "Timi Tex": "Timi", "Battat Lite": "Battat", "Miniverse": "MGA's Miniverse", "Bunch O Bubbles": "Zuru", "Bitzee": "Spin Master", "Curlimals": "Golden Bear" };
+    const VUNK = new Set(["Midirik", "ChikiBoom", "Jelly Blox", "Nanomals", "MIGHTY JAXX", "Mini House", "Slime Mart", "REAL FX", "Mirror Mi", "QT Bunnies", "QT Puppies",
+      "4SF Manga Dolls", "Bloopies", "Peekapets", "STITCH", "Pixel Petz", "Stretch Armstrong", "Dream Seekers", "Super Mario", "Lummiville"]);
+    const CB = { "Talvi": "Україна", "Timi Tex": "Україна" };
+    const CK = { "КНР": "Китай", "В'єтнам": "В'єтнам", "Індонезія": "Індонезія", "ІТАЛІЯ": "Італія", "ЯПОНІЯ": "Японія", "Тайвань": "Тайвань", "Таїланд": "Таїланд", "Швеція": "Швеція", "Бангладеш": "Бангладеш" };
+    out = out.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (w, at, b) => {
+      let nb = b;
+      const vend = unx((b.match(/<vendor>([\s\S]*?)<\/vendor>/) || [])[1]);
+      const vc = unx((b.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
+      if (!/<country>/.test(nb)) { const c = CB[vend] || (kd[vc] ? CK[String(kd[vc]["Страна происхождения"] || "").trim()] : null);
+        if (c) { nb = nb.replace(/\s*$/, "\n<country>" + esc(c) + "</country>\n"); bump("країна: " + c); } }
+      if (VMAP[vend]) { nb = nb.replace(/<vendor>[\s\S]*?<\/vendor>/, "<vendor>" + esc(VMAP[vend]) + "</vendor>"); bump("виробник з довідника Prom: " + vend + " → " + VMAP[vend]); }
+      else if (VUNK.has(vend)) { nb = nb.replace(/\s*<vendor>[\s\S]*?<\/vendor>/, ""); if (!/<param name="Бренд"/.test(nb)) nb = nb.replace(/\s*$/, "\n<param name=\"Бренд\">" + esc(vend) + "</param>\n"); bump("немає в довіднику Prom → «Бренд»: " + vend); }
+      if (/available="false"/.test(at) && /<oldprice>/.test(nb)) { nb = nb.replace(/\s*<oldprice>[\s\S]*?<\/oldprice>/g, ""); bump("прибрано oldprice у відсутніх"); }
+      nb = nb.replace(/<vendorCode>([\s\S]*?)<\/vendorCode>/, (m0, v) => { const s = unx(v); if (s.length <= 25) return m0; bump("артикул скорочено для Prom (>25)"); return "<vendorCode>" + esc(s.replace(/-/g, "").slice(0, 25)) + "</vendorCode>"; });
+      return nb === b ? w : "<offer" + at + ">" + nb + "</offer>";
+    });
+  }
   console.log("PCE офферів змінено: " + changed + " з " + offers.length + " | " + JSON.stringify(stat));
   if (!DRY) fs.writeFileSync(GZ, zlib.gzipSync(Buffer.from(out, "utf8"), { level: 9 }));
 }
