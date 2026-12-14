@@ -91,13 +91,29 @@ function main() {
     // Тип тканини
     want("Тип тканини", [P["Тип тканини"], /^(100%\s*бавовна|бавовна\s*100%)$/i.test(P["Склад"] || "") ? "Бавовна" : null]);
     const country = !/<country>/.test(o.body) && P["Країна виробник"] ? P["Країна виробник"] : null;
-    return { repl, add, country, P };
+    return { repl, add, country, P, name };
   });
   // правило груп: додаємо назву лише якщо її отримують усі офери групи
   const byG = {}; offers.forEach((o, i) => (byG[o.gid] = byG[o.gid] || []).push(i));
+  // 14.12.2026: група, де частина різновидів має «Колір»/«Відтінок», а частина ні (напр. бежевий + шоколадний LETIMO),
+  // Prom відкидає («знайдені характеристики, яких немає в основного товару — Відтінок, Цвет»). Колір решті беремо з назви,
+  // лише значенням із довідника категорії; «Відтінок» — те саме слово з назви.
+  const exempt = {};
+  for (const [g, ids] of Object.entries(byG)) {
+    if (ids.length < 2) continue;
+    const has = ids.filter((i) => plan[i] && plan[i].P["Колір"] != null), miss = ids.filter((i) => plan[i] && plan[i].P["Колір"] == null && !plan[i].add["Колір"]);
+    if (!has.length || !miss.length) continue;
+    const D = dict[gcat[g]]; const A = D && D["Колір"]; if (!A) continue;
+    const res = miss.map((i) => { const nm = low(plan[i].name); const words = nm.split(/[^а-яіїєґa-z'\-]+/).filter(Boolean);
+      const hit = Object.keys(A.v).find((v) => v && words.includes(low(v))); return hit || null; });
+    if (res.some((r) => !r)) { bump("колір групи не визначено з назви"); continue; }
+    miss.forEach((i, k) => { plan[i].add["Колір"] = res[k]; if (has.some((h) => plan[h].P["Відтінок"] != null) && plan[i].P["Відтінок"] == null) plan[i].add["Відтінок"] = res[k]; bump("колір групи з назви"); });
+    exempt[g] = new Set(["Колір", "Відтінок"]);
+  }
   for (const ids of Object.values(byG)) {
     const names = new Set(); ids.forEach((i) => plan[i] && Object.keys(plan[i].add).forEach((n) => names.add(n)));
     for (const n of names) {
+      if (exempt[Object.keys(byG).find((g) => byG[g] === ids)] && exempt[Object.keys(byG).find((g) => byG[g] === ids)].has(n)) continue;
       const all = ids.every((i) => plan[i] && plan[i].add[n]);
       // 14.12.2026: Prom дозволяє різновидам відрізнятися не більше ніж 3 характеристиками («перевищений ліміт унікальних
       // характеристик(3)»). Тому в групу з кількох офферів додаємо лише характеристику з ОДНАКОВИМ значенням для всіх.
