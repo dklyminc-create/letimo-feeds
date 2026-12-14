@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 15:38">
+<yml_catalog date="2026-12-14 16:13">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -20110,7 +20110,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1646" available="false">
+   <offer id="1646" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -20121,7 +20121,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков помогает при приучении к горшку. Это не замена подгузника: малыш чувствует, что мокро, и побыстрее учится проситься.</p><h3> Что важно</h3><ul><li> Четыре слоя: хлопчатобумажная махра к телу, поглотительный слой, махра на мембране и хлопковый трикотаж снаружи.</li><li> Мембрана задерживает влажный пол и мебель остается сухой.</li><li> Без кнопок и липучек: ребенок учится снимать трусики сам.</li><li> Размер по весу: 1611 кг, 2915 кг, 31217 кг.</li></ul><h3> Уход</h3><p> Стирать в стиральной машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно, иначе подтекают трусики. Если требуется полная сухость, лучше выбрать многоразовые подгузники.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/82714024763684_%2Bbc8c8feec8.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">74-98 см</param>
@@ -21780,7 +21780,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 <param name="Вид тканини" paramid="243458" valueid="3859053">Фліс</param>
 </offer>
-   <offer id="2432" available="false">
+   <offer id="2432" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -21791,7 +21791,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Флисовый человечек James практичный утеплительный слой под комбинезон.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер, мягкий флис.</li><li> Удобная посадка.</li><li> Размеры 80 и 86 с открытой ножкой.</li><li> Подходит для прохладного дома и прогулок.</li></ul><h3> Уход</h3><p> Стирать при 30 °C без кондиционера, сушить естественным способом.</p><p> <strong>Совет:</strong> во флисовый человечек надевайте хлопковое боди.</p>]]></description>
 <price>1025</price>
 <price_old>1025</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/94111210708976_%2B847ff3017b.jpg</picture>
 <param name="Колір">морської хвилі</param>
 <param name="Розмір">62см</param>
@@ -22233,7 +22233,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2883" available="false">
+   <offer id="2883" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -22244,7 +22244,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков помогает при приучении к горшку. Это не замена подгузника: малыш чувствует, что мокро, и побыстрее учится проситься.</p><h3> Что важно</h3><ul><li> Четыре слоя: хлопчатобумажная махра к телу, поглотительный слой, махра на мембране и хлопковый трикотаж снаружи.</li><li> Мембрана задерживает влажный пол и мебель остается сухой.</li><li> Без кнопок и липучек: ребенок учится снимать трусики сам.</li><li> Размер по весу: 1611 кг, 2915 кг, 31217 кг.</li></ul><h3> Уход</h3><p> Стирать в стиральной машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно, иначе подтекают трусики. Если требуется полная сухость, лучше выбрать многоразовые подгузники.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/62134933458239_%2Bca8ae6037a.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">86-104 см</param>
@@ -74328,7 +74328,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5493" available="false">
+   <offer id="5493" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -74339,7 +74339,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/94962667709698_%2B781fb894ad.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">86-104 см</param>
@@ -74348,7 +74348,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5494" available="false">
+   <offer id="5494" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -74359,7 +74359,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/27203388758617_%2Ba961724989.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">62-80 см</param>
@@ -74388,7 +74388,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5496" available="false">
+   <offer id="5496" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -74399,7 +74399,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/79301515676945_%2B4e9ea02863.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">86-104 см</param>
@@ -248772,7 +248772,7 @@ SYSTEM "shops.dtd">
 <param name="страна-производитель">Китай</param>
 <param name="Сезон" paramid="39560" valueid="63325">Зимовий</param>
 </offer>
-   <offer id="15887" available="true">
+   <offer id="15887" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11682</categoryId>
 <vendor>Apawwa</vendor>
@@ -248783,7 +248783,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Детские зимние дутики Apawwa I3603R-A Black</strong></p><p> Черные дутики с мягким верхом и нижней защитной частью. Внутри — густой светлый мех, голенища затягивается шнурком с фиксатором, сбоку молния. Сзади две петли со светоотражающей лентой и обувать удобно, и ребенка видно в темноте. Эффектная подошва с точечной вставкой и рельефным протектором.</p><p> <strong>Характеристики:</strong></p><ul><li> Бренд: Apawwa</li><li> Артикул: I3603R-A</li><li> Цвет: черный</li><li> Сезон: зима</li><li> Застежка: молния + шнурок с фиксатором</li><li> Страна производства: Китай</li><li> Состояние: новые</li></ul><p> <strong>Длина стельки:</strong></p><ul><li> 23 размер 15,3 см</li><li> 24 размер 16 см</li><li> 25 размер 16,7 см</li><li> 26 размер 17,3 см</li><li> 27 размер 18 см</li><li> 28 размер 18,7 см</li></ul><p> Перед заказом рекомендуем измерить стопу и сверить с таблицей размеров.</p><h3> Как выбрать размер</h3><p> Обведите стопу ребенка на листе бумаги и измерьте расстояние от пяти до самого длинного пальца. Для зимней обуви добавьте 1–1,5 см на теплый носок и запас для движения. Если сомневаетесь между двумя размерами, напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как понять, что обувь по размеру?</strong><br /> Поставьте ребенка в обуви: между длинным пальцем и носком должен оставаться около пальца взрослого — это запас для носка и движения.</p><p> <strong>Что делать, если размер не подошел?</strong><br /> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками и упаковкой.</p>]]></description>
 <price>1850</price>
 <price_old>1850</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/dytiachi-zymovi-dutyky-apawwa-i3603r-a-black-rozmir-23-99315264346513_%2Be3907319bf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/dytiachi-zymovi-dutyky-apawwa-i3603r-a-black-rozmir-23-41262498488367_%2B81c04fb78a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/dytiachi-zymovi-dutyky-apawwa-i3603r-a-black-rozmir-23-49758150152535_%2Bd92d3caf59.jpg</picture>
