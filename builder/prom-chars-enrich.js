@@ -56,6 +56,16 @@ function main() {
     if (map[vc]) gcat[gid] = String(map[vc]); else if (!gcat[gid] && pc && dict[pc]) gcat[gid] = pc;
     offers.push({ start: m.index, len: m[0].length, attrs, body, gid });
   }
+  // 14.12.2026: ДоРечі перегрупував різновиди у своєму фіді, і Prom відкидає їх («Основний товар групи різновидів із кабінету
+  // не відповідає основному товару групи з файлу»). Де основний товар групи з кабінету є у фіді — переводимо в його групу;
+  // де його у фіді вже немає — прибираємо group_id (довідка Prom: так різновид імпортується окремою позицією).
+  const GROUP_TO = { "DR-2082": "DR-2081", "DR-2009-48": "DR-2009-38" };
+  const UNGROUP = new Set(["DR-2118-80", "DR-2118-86", "DR-1958-92"]);
+  const gidByVc = {}; offers.forEach((o) => { const vc = unx((o.body.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]); o.vc = vc; const g = (o.attrs.match(/group_id="([^"]+)"/) || [])[1]; if (g) gidByVc[vc] = g; });
+  offers.forEach((o) => {
+    if (GROUP_TO[o.vc] && gidByVc[GROUP_TO[o.vc]]) { o.attrs = o.attrs.replace(/group_id="[^"]+"/, 'group_id="' + gidByVc[GROUP_TO[o.vc]] + '"'); o.gid = gidByVc[GROUP_TO[o.vc]]; o.force = 1; o.after = GROUP_TO[o.vc]; bump("ДоРечі: переведено в групу кабінету"); }
+    else if (UNGROUP.has(o.vc) && /group_id=/.test(o.attrs)) { o.attrs = o.attrs.replace(/\s*group_id="[^"]+"/, ""); o.gid = "s" + o.vc; o.force = 1; bump("ДоРечі: окрема позиція"); }
+  });
   // 2-й прохід: що змінити в кожному оффері
   const plan = offers.map((o) => {
     const cat = gcat[o.gid]; const D = cat && dict[cat]; if (!D) return null;
@@ -132,8 +142,9 @@ function main() {
   let out = ""; let last = 0; let changed = 0;
   offers.forEach((o, i) => {
     const p = plan[i]; out += x.slice(last, o.start); last = o.start + o.len;
-    if (!p || (!p.repl.length && !Object.keys(p.add).length && !p.country && !/<name(?:_ua)?>(?:<!\[CDATA\[)?[^<]{131,}/.test(o.body))) { out += x.slice(o.start, o.start + o.len); return; }
+    if (!o.force && (!p || (!p.repl.length && !Object.keys(p.add).length && !p.country && !/<name(?:_ua)?>(?:<!\[CDATA\[)?[^<]{131,}/.test(o.body)))) { out += x.slice(o.start, o.start + o.len); return; }
     let b = o.body;
+    if (!p) { out += `<offer${o.attrs}>${b}</offer>`; return; }
     // 14.12.2026: Prom обрізає назву понад 130 символів посеред слова — скорочуємо охайно (спершу прибираємо склад у кінці)
     b = b.replace(/<(name_ua|name)>(<!\[CDATA\[)?([\s\S]*?)(\]\]>)?<\/\1>/g, (w, t, c1, v, c2) => { let s = v.trim(); if (s.length <= 130) return w;
       s = s.replace(/,\s*\d+%\s*[^,]*$/, ""); while (s.length > 130 && s.includes(",")) s = s.slice(0, s.lastIndexOf(",")); if (s.length > 130) s = s.slice(0, 130).replace(/\s+\S*$/, "");
@@ -145,6 +156,13 @@ function main() {
     changed++; out += `<offer${o.attrs}>${b}</offer>`;
   });
   out += x.slice(last);
+  // переміщені різновиди ставимо одразу після основного товару групи (Prom вважає основним перший у файлі)
+  for (const o of offers.filter((z) => z.after)) {
+    const m = out.match(new RegExp('<offer\\b[^>]*>(?:(?!</offer>)[\\s\\S])*?<vendorCode>(?:<!\\[CDATA\\[)?\\s*' + o.vc.replace(/[-]/g, "\\-") + '\\s*(?:\\]\\]>)?</vendorCode>[\\s\\S]*?</offer>'));
+    const t = out.match(new RegExp('<offer\\b[^>]*>(?:(?!</offer>)[\\s\\S])*?<vendorCode>(?:<!\\[CDATA\\[)?\\s*' + o.after.replace(/[-]/g, "\\-") + '\\s*(?:\\]\\]>)?</vendorCode>[\\s\\S]*?</offer>'));
+    if (!m || !t) continue;
+    out = out.replace(m[0], ""); out = out.replace(t[0], t[0] + "\n" + m[0]); bump("ДоРечі: переставлено після основного");
+  }
   console.log("PCE офферів змінено: " + changed + " з " + offers.length + " | " + JSON.stringify(stat));
   if (!DRY) fs.writeFileSync(GZ, zlib.gzipSync(Buffer.from(out, "utf8"), { level: 9 }));
 }
