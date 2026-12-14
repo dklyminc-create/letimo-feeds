@@ -26,16 +26,13 @@ async function rzToken() {
   for (const [id, c] of cats) {
     const r = await fetch("https://api-seller.rozetka.com.ua/market-categories/category-options?category_id=" + id, { headers: H });
     const j = await r.json().catch(() => ({}));
-    const opts = (j.content) || [];
-    if (first) { console.log("RZLOG raw " + r.status + " " + JSON.stringify(j).slice(0, 2500)); first = false; }
-    const list = (Array.isArray(opts) ? opts : (opts.items || opts.options || [])).map((o) => {
-      const nm = String(o.name || o.attr_name || o.title || "").trim();
-      return { name: nm, filter: o.filter_type || o.filterType || o.is_filter || o.attr_type_filter || null, req: o.is_required || o.required || null, type: o.attr_type || o.type || null, has: c.p[nm.toLowerCase()] || 0 };
-    });
-    // дедуплікація за назвою
-    const seen = new Set(); const u = list.filter((o) => o.name && !seen.has(o.name) && seen.add(o.name));
+    let opts = j.content || []; if (typeof opts === "string") { try { opts = JSON.parse(opts); } catch (e) { opts = []; } }
+    
+    const g = {};
+    for (const o of (Array.isArray(opts) ? opts : [])) { const nm = String(o.name || "").trim(); if (!nm) continue; const e = (g[nm] = g[nm] || { name: nm, filter: o.filter_type, type: o.attr_type, vals: 0, has: c.p[nm.toLowerCase()] || 0 }); e.vals++; }
+    const u = Object.values(g);
     res.push({ id, name: c.name, n: c.n, opts: u });
-    console.log("RZLOG cat " + id + " " + c.name + " наявних=" + c.n + " опцій=" + u.length + " HTTP " + r.status);
+    console.log("RZLOG cat " + id + " " + c.name + " наявних=" + c.n + " опцій=" + u.length + " фільтрів=" + u.filter((o) => o.filter && o.filter !== "disable").length + " HTTP " + r.status);
     await sleep(250);
   }
   fs.writeFileSync("rz-chars-audit.json", JSON.stringify(res));
