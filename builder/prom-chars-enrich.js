@@ -80,9 +80,14 @@ function main() {
     const hm = sz.match(/^(\d{2,3})(?:\s*-\s*(\d{2,3}))?\s*(?:см)?$/i);
     // Стать
     { const t = low(name + " " + (P["Стать"] || "")); const g = /дівч|девоч/.test(t), b = /хлопч|мальч/.test(t);
-      want("Стать", g !== b ? [g ? "Для дівчаток" : "Для хлопчиків"] : (/уні|уни/.test(t) ? ["Унісекс"] : [])); }
-    // Колір з відтінку
-    want("Колір", [P["Відтінок"]]);
+      const vend = unx((o.body.match(/<vendor>([\s\S]*?)<\/vendor>/) || [])[1]);
+      // LETIMO без статі в назві й не рожевого кольору — Унісекс (14.12.2026, повнота карток)
+      const uni = /уні|уни/.test(t) || (vend === "LETIMO" && g === b && !/рожев|пудр|фукс|малин/.test(t));
+      want("Стать", g !== b ? [g ? "Для дівчаток" : "Для хлопчиків"] : (uni ? ["Унісекс"] : [])); }
+    // Колір з відтінку, а якщо його немає — з назви (слово кольору після бренду), лише значенням довідника
+    const SHADE = { "світлий беж": "Бежевий", "беж": "Бежевий", "темно-бежевий": "Бежевий", "молочний": "Молочний", "айворі": "Айворі", "пудра": "Пудра", "світла пудра": "Пудра", "шоколадний": "Шоколадний", "какао": "Коричневий", "графітовий": "Сірий", "світло-сірий": "Світло-сірий" };
+    const nameCol = (() => { const m = name.match(/,\s*([а-яіїєґ'\- ]+?)\s*,\s*\d/i); const c = m ? low(m[1]) : ""; return c ? [SHADE[c], c.charAt(0).toUpperCase() + c.slice(1), /шокол|какао|кавов/.test(c) ? "Коричневий" : null] : []; })();
+    want("Колір", [P["Відтінок"], ...nameCol]);
     // Сезон
     want("Сезон", [/зимов|зимн|утеплен|пухов|овчин|синтепон|ізософт|холлофайбер|термо/i.test(name) ? "Зима" : /демісез|демисез/i.test(name) ? "Демісезон" : /літн|летн|панам/i.test(name) ? "Літо" : null]);
     // Розміри
@@ -111,24 +116,28 @@ function main() {
   const exempt = {};
   for (const [g, ids] of Object.entries(byG)) {
     if (ids.length < 2) continue;
-    const has = ids.filter((i) => plan[i] && plan[i].P["Колір"] != null), miss = ids.filter((i) => plan[i] && plan[i].P["Колір"] == null && !plan[i].add["Колір"]);
+    const has = ids.filter((i) => plan[i] && plan[i].P["Колір"] != null), miss = ids.filter((i) => plan[i] && plan[i].P["Колір"] == null);
     if (!has.length || !miss.length) continue;
     const D = dict[gcat[g]]; const A = D && D["Колір"]; if (!A) continue;
     const res = miss.map((i) => { const nm = low(plan[i].name); const words = nm.split(/[^а-яіїєґa-z'\-]+/).filter(Boolean);
-      const hit = Object.keys(A.v).find((v) => v && words.includes(low(v))); return hit || null; });
+      const hit = plan[i].add["Колір"] || Object.keys(A.v).find((v) => v && words.includes(low(v))); return hit || null; });
     if (res.some((r) => !r)) { bump("колір групи не визначено з назви"); continue; }
     miss.forEach((i, k) => { plan[i].add["Колір"] = res[k]; if (has.some((h) => plan[h].P["Відтінок"] != null) && plan[i].P["Відтінок"] == null) plan[i].add["Відтінок"] = res[k]; bump("колір групи з назви"); });
     exempt[g] = new Set(["Колір", "Відтінок"]);
   }
   for (const ids of Object.values(byG)) {
     const names = new Set(); ids.forEach((i) => plan[i] && Object.keys(plan[i].add).forEach((n) => names.add(n)));
+    const val = (i, n) => (plan[i] ? (plan[i].add[n] != null ? plan[i].add[n] : plan[i].P[n]) : undefined);
     for (const n of names) {
       if (exempt[Object.keys(byG).find((g) => byG[g] === ids)] && exempt[Object.keys(byG).find((g) => byG[g] === ids)].has(n)) continue;
-      const all = ids.every((i) => plan[i] && plan[i].add[n]);
+      const all = ids.every((i) => plan[i] && val(i, n) != null);
       // 14.12.2026: Prom дозволяє різновидам відрізнятися не більше ніж 3 характеристиками («перевищений ліміт унікальних
       // характеристик(3)»). Тому в групу з кількох офферів додаємо лише характеристику з ОДНАКОВИМ значенням для всіх.
-      const same = all && new Set(ids.map((i) => plan[i].add[n])).size === 1;
-      if (!all || (ids.length > 1 && !same)) ids.forEach((i) => { if (plan[i] && plan[i].add[n]) { delete plan[i].add[n]; bump("відкладено (різновиди): " + n); } });
+      const same = all && new Set(ids.map((i) => val(i, n))).size === 1;
+      let okVary = false;
+      if (all && !same && n === "Колір") { const vary = new Set(); const names2 = new Set(); ids.forEach((i) => Object.keys(plan[i].P).forEach((k) => names2.add(k)));
+        names2.forEach((k) => { if (new Set(ids.map((i) => plan[i].P[k])).size > 1) vary.add(k); }); okVary = vary.size + 1 <= 3; }
+      if (!all || (ids.length > 1 && !same && !okVary)) ids.forEach((i) => { if (plan[i] && plan[i].add[n]) { delete plan[i].add[n]; bump("відкладено (різновиди): " + n); } });
     }
     // виправлення значень не має збільшувати кількість різних характеристик у групі
     if (ids.length > 1) { const rn = new Set(); ids.forEach((i) => plan[i] && plan[i].repl.forEach((r) => rn.add(r.n)));
