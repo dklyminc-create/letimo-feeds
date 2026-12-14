@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 12:40">
+<yml_catalog date="2026-12-14 13:22">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -78,7 +78,7 @@ SYSTEM "shops.dtd">
 <category id="990108" parentId="1157" rz_id="4635631">Пісочники для малюків</category>
 </categories>
   <offers>
-   <offer id="513" available="false">
+   <offer id="513" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -89,7 +89,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Велюровый человечек «Tim» — сдержанный монохромный человечек из мягкого хлопка.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, мягкий вельвет.</li><li> Теплый и гибкий.</li><li> Кнопки спереди.</li><li> Подходит к велюровому комбинезону «Tim».</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> такой человечек хорошо смотрится на фото из выписки.</p>]]></description>
 <price>964</price>
 <price_old>964</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/62696709477282_%2B67cfe25295.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/veliurovyi-cholovichok-tim-molochnyi-56-0-1-mis-24897756099069_%2B740f2ab88a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/veliurovyi-cholovichok-tim-molochnyi-56-0-1-mis-51977713498756_%2B6ddad82fcb.jpg</picture>
@@ -94679,7 +94679,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="4192" available="false">
+   <offer id="4192" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94690,7 +94690,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/63308519803746_%2B0c5b18407e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/shapka-sholom-yumi-molochna-42-46-6-12-mis.-69930707252071_%2B5457318675.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/shapka-sholom-yumi-molochna-42-46-6-12-mis.-41472907226965_%2Ba8e7742710.jpg</picture>
@@ -94731,7 +94731,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 </offer>
-   <offer id="4194" available="false">
+   <offer id="4194" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94742,7 +94742,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/12497915550201_%2Bccf9cd9baf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/shapka-sholom-yumi-molochna-50-54-2-5-roky-41683277230151_%2B782907ef95.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/shapka-sholom-yumi-molochna-50-54-2-5-roky-48899948641962_%2B4e00eeedd7.jpg</picture>
@@ -95059,7 +95059,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="4207" available="false">
+   <offer id="4207" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -95070,7 +95070,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/99326019969318_%2B102ca6aa8c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/shapka-sholom-yumi-korychneva-42-46-6-12-mis.-43814534247491_%2Bc973fba3f6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/shapka-sholom-yumi-korychneva-42-46-6-12-mis.-92017550173374_%2Ba4512f14f9.jpg</picture>
@@ -98561,7 +98561,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4385" available="true">
+   <offer id="4385" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -98572,7 +98572,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Пинетки-сапожки Buff с меховой отделкой для первых зим.</p><h3> Что важно</h3><ul><li> Плащевая ткань снаружи, искусственный мех.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Завязываются.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> удобны в коляске зимой.</p><p> <strong>Цвета:</strong> молочный, коричневый, черный.<br> <strong>Материал:</strong> 100% полиэстер.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/85053706564915_%2B460e5381e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/pinetky-chobitky-buff-molochni-6-12-mis.-51144266072064_%2B6da3731357.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/pinetky-chobitky-buff-molochni-6-12-mis.-89718993744741_%2B93b4ca42f9.jpg</picture>
@@ -157552,7 +157552,7 @@ SYSTEM "shops.dtd">
 <param name="Вік дитини">від 3 років</param>
 <param name="Стать дитини">Унісекс</param>
 </offer>
-   <offer id="7297" available="true">
+   <offer id="7297" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>DECORA GIRLZ</vendor>
@@ -157563,7 +157563,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Почувствуйте себя стилистом с куклами Decora! Эти девушки поражают своими разноцветными волосами, узорчатым нарядом и милым стилем, который Вы можете усовершенствовать! Добавьте к образу Вашей куколки цвета и блеска с помощью ярких стикеров. Она ведь это полотно для Вашего творчества! Собирайте всю коллекцию и создайте свой мир моды и дизайна!</p><ul><li> Более 44 разноцветных сюрпризов внутри!</li><li> 3 вида стильных стикеров для декорирования куклы. Устройте настоящий стикер-бум!</li><li> 5 точек артикуляции куклы и гибкие ручки для веселых игр.</li><li> Создавайте фантастические прически из мягких разноцветных волос куклы и добавьте стикеры, чтобы украсить и уложить прическу в стиле Decora.</li><li> Мягкая виниловая одежда отлично подходит для выражения стиля и легкого одевания куклы. Смешивайте и сочетайте наряды с любой куклой Decora Girlz этой серии!</li><li> Размер куклы около 12,7 cm (в зависимости от аксессуаров).</li><li> В коллекции 7 разных кукол, каждая из которых имеет тематические стикеры, соответствующие ее индивидуальному стилю. Какую куклу Decora вы получите?</li><li> Стили стикеров для украшения: Декора (радуга и сердечки), Блоссом (клубника и цветы), Хизер (цветы), Лондон (мода 1960-х), Баззи (пчелы и божьи коровки), Селестия (планеты и звезды), Луна (готические украшения и бантики). Соберите всю коллекцию!</li></ul><p> В набор входит:</p><ul><li> кукла;</li><li> комплект одежды;</li><li> пара обуви;</li><li> сумочка;</li><li> расческа;</li><li> 3 листа с наклейками.</li></ul><p> Игра с куклой развивает в ребенке воображение, умение играть и креативность.</p><p> Рекомендовано для детей от 4 лет.</p>]]></description>
 <price>575</price>
 <price_old>575</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/48/86775748490196_%2Bf06f117dfe.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/72808446372542_%2B006ae18c86.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/29233825871974_%2B9b89cd6b85.jpg</picture>
@@ -252553,7 +252553,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">74 см (9 міс)</param>
 
 </offer>
-   <offer id="16050" available="true">
+   <offer id="16050" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>Midirik</vendor>
@@ -252564,7 +252564,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Мужчина Midirik Bear, белый с мишками, 74 см (9 мес).</strong></p><p> Удобный человечек для сна и прогулок дома: какая хлопчатобумажная ткань, легко одевать и переодевать.</p><ul><li> <strong>Бренд:</strong> Midirik</li><li> <strong>Рисунок/цвет:</strong> белый с мишками</li><li> <strong>Особенности:</strong> рубчик (хлопок), застежка-молния, без ножек</li><li> <strong>Размер:</strong> 74 см (9 мес)</li></ul><p> В наличии в бутике LETIMO во Владимире, отправка Новой Почтой и Укрпочтой по всей Украине, обмен 14 дней.</p>]]></description>
 <price>624</price>
 <price_old>624</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/1/1440x1800l80mc0/23824094731824.png</picture>
 <picture>https://letimo.com.ua/content/images/1/1440x1800l80mc0/79962923501560.png</picture>
 <param name="Колір">молочний</param>
@@ -252679,7 +252679,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">74 см (9 міс)</param>
 
 </offer>
-   <offer id="16057" available="true">
+   <offer id="16057" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>Midirik</vendor>
@@ -252690,7 +252690,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Мужик Midirik Бантики, белый с розовыми бантиками, 74 см (9 мес).</strong></p><p> Удобный человечек для сна и прогулок дома: какая хлопчатобумажная ткань, легко одевать и переодевать.</p><ul><li> <strong>Бренд:</strong> Midirik</li><li> <strong>Рисунок/цвет:</strong> белый с розовыми бантиками</li><li> <strong>Особенности:</strong> рубчик (хлопок), застежка-молния, без ножек</li><li> <strong>Размер:</strong> 74 см (9 мес)</li></ul><p> В наличии в бутике LETIMO во Владимире, отправка Новой Почтой и Укрпочтой по всей Украине, обмен 14 дней.</p>]]></description>
 <price>624</price>
 <price_old>624</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/1440x1800l80mc0/71428106546948.png</picture>
 <picture>https://letimo.com.ua/content/images/8/800x1000l80nn0/14557014569806.png</picture>
 <param name="Колір">рожевий</param>
