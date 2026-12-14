@@ -1,0 +1,21 @@
+name: "Rozetka: аудит характеристик-фільтрів (лише читання)"
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - env:
+          ROZETKA_API_TOKEN: ${{ secrets.ROZETKA_API_TOKEN }}
+          ROZETKA_LOGIN: ${{ secrets.ROZETKA_LOGIN }}
+          ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
+        run: node builder/rz-chars-audit.js
+      - uses: actions/upload-artifact@v4
+        with: { name: rz-chars-audit, path: rz-chars-audit.json }
