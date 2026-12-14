@@ -91,13 +91,26 @@ function main() {
     // Тип тканини
     want("Тип тканини", [P["Тип тканини"], /^(100%\s*бавовна|бавовна\s*100%)$/i.test(P["Склад"] || "") ? "Бавовна" : null]);
     const country = !/<country>/.test(o.body) && P["Країна виробник"] ? P["Країна виробник"] : null;
-    return { repl, add, country };
+    return { repl, add, country, P };
   });
   // правило груп: додаємо назву лише якщо її отримують усі офери групи
   const byG = {}; offers.forEach((o, i) => (byG[o.gid] = byG[o.gid] || []).push(i));
   for (const ids of Object.values(byG)) {
     const names = new Set(); ids.forEach((i) => plan[i] && Object.keys(plan[i].add).forEach((n) => names.add(n)));
-    for (const n of names) if (!ids.every((i) => plan[i] && plan[i].add[n])) { ids.forEach((i) => { if (plan[i] && plan[i].add[n]) { delete plan[i].add[n]; bump("відкладено (не всі різновиди): " + n); } }); }
+    for (const n of names) {
+      const all = ids.every((i) => plan[i] && plan[i].add[n]);
+      // 14.12.2026: Prom дозволяє різновидам відрізнятися не більше ніж 3 характеристиками («перевищений ліміт унікальних
+      // характеристик(3)»). Тому в групу з кількох офферів додаємо лише характеристику з ОДНАКОВИМ значенням для всіх.
+      const same = all && new Set(ids.map((i) => plan[i].add[n])).size === 1;
+      if (!all || (ids.length > 1 && !same)) ids.forEach((i) => { if (plan[i] && plan[i].add[n]) { delete plan[i].add[n]; bump("відкладено (різновиди): " + n); } });
+    }
+    // виправлення значень не має збільшувати кількість різних характеристик у групі
+    if (ids.length > 1) { const rn = new Set(); ids.forEach((i) => plan[i] && plan[i].repl.forEach((r) => rn.add(r.n)));
+      for (const n of rn) {
+        const before = new Set(ids.map((i) => (plan[i] ? plan[i].P[n] : undefined)));
+        const after = new Set(ids.map((i) => { const p = plan[i]; if (!p) return undefined; const r = p.repl.find((z) => z.n === n); return r ? r.v : p.P[n]; }));
+        if (after.size > before.size) ids.forEach((i) => { if (plan[i]) { const k = plan[i].repl.findIndex((z) => z.n === n); if (k >= 0) { plan[i].repl.splice(k, 1); bump("відкладено виправлення (різновиди): " + n); } } });
+      } }
   }
   // збірка результату
   let out = ""; let last = 0; let changed = 0;
