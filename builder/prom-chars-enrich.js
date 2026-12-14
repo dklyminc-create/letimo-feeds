@@ -48,13 +48,14 @@ function main() {
   const isSel = (a) => a && /select/.test(a.t);
 
   // 1-й прохід: розбір офферів, категорія групи
-  const offers = []; const gcat = {};
+  const offers = []; const gcat = {}; const ccat = {}; // ccat — категорія групи в кабінеті Prom (з map), навіть без довідника
   for (const m of x.matchAll(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g)) {
     const attrs = m[1], body = m[2];
     const id = (attrs.match(/\bid="([^"]+)"/) || [])[1]; const gid = (attrs.match(/group_id="([^"]+)"/) || [])[1] || "s" + id;
     const vc = unx((body.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
     const pc = (body.match(/<portal_category_id>(\d+)/) || [])[1];
     if (map[vc]) gcat[gid] = String(map[vc]); else if (!gcat[gid] && pc && dict[pc]) gcat[gid] = pc;
+    if (map[vc]) ccat[gid] = String(map[vc]);
     offers.push({ start: m.index, len: m[0].length, attrs, body, gid });
   }
   // 14.12.2026: ДоРечі перегрупував різновиди у своєму фіді, і Prom відкидає їх («Основний товар групи різновидів із кабінету
@@ -323,10 +324,26 @@ function main() {
       if (VMAP[vend]) { nb = nb.replace(/<vendor>[\s\S]*?<\/vendor>/, "<vendor>" + esc(VMAP[vend]) + "</vendor>"); bump("виробник з довідника Prom: " + vend + " → " + VMAP[vend]); }
       else if (VUNK.has(vend)) { nb = nb.replace(/\s*<vendor>[\s\S]*?<\/vendor>/, ""); if (!/<param name="Бренд"/.test(nb)) nb = nb.replace(/\s*$/, "\n<param name=\"Бренд\">" + esc(vend) + "</param>\n"); bump("немає в довіднику Prom → «Бренд»: " + vend); }
       if (/available="false"/.test(at) && /<oldprice>/.test(nb)) { nb = nb.replace(/\s*<oldprice>[\s\S]*?<\/oldprice>/g, ""); bump("прибрано oldprice у відсутніх"); }
+      // 14.12.2026: «Для N товарів автоматично визначена категорія» (звіт імпорту, Prom рахує як «невірні дані») — у товару
+      // немає <portal_category_id> або він не той, що в кабінеті. Ставимо категорію групи з кабінету (_data/prom-dict.json → map).
+      { const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; const cc = ccat[g];
+        if (cc) { const cur = (nb.match(/<portal_category_id>(\d+)<\/portal_category_id>/) || [])[1];
+          if (!cur) { nb = nb.replace(/\s*$/, "\n<portal_category_id>" + cc + "</portal_category_id>\n"); bump("додано portal_category_id з кабінету"); }
+          else if (cur !== cc) { nb = nb.replace(/<portal_category_id>\d+<\/portal_category_id>/, "<portal_category_id>" + cc + "</portal_category_id>"); bump("portal_category_id як у кабінеті"); } } }
       nb = nb.replace(/<vendorCode>([\s\S]*?)<\/vendorCode>/, (m0, v) => { const s = unx(v); if (s.length <= 25) return m0; bump("артикул скорочено для Prom (>25)"); return "<vendorCode>" + esc(s.replace(/-/g, "").slice(0, 25)) + "</vendorCode>"; });
       return nb === b ? w : "<offer" + at + ">" + nb + "</offer>";
     });
   }
+  // 14.12.2026: основний товар групи в кабінеті Prom = товар із map (список товарів кабінету містить лише основні). Prom вважає
+  // основним перший у файлі, тож ставимо основний товар кабінету першим у своїй групі (лише коли такий у групі рівно один).
+  { const re = /<offer\b[^>]*\bgroup_id="([^"]+)"[^>]*>[\s\S]*?<\/offer>/g; const G = {}; let mm;
+    while ((mm = re.exec(out))) (G[mm[1]] = G[mm[1]] || []).push(mm[0]);
+    let moved = 0;
+    for (const L of Object.values(G)) { if (L.length < 2) continue;
+      const vc = (w) => unx((w.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
+      const base = L.filter((w) => map[vc(w)] != null); if (base.length !== 1 || base[0] === L[0]) continue;
+      out = out.replace(base[0], ""); out = out.replace(L[0], base[0] + "\n" + L[0]); moved++; }
+    bump("основний товар кабінету першим у групі", moved); }
   console.log("PCE офферів змінено: " + changed + " з " + offers.length + " | " + JSON.stringify(stat));
   if (!DRY) fs.writeFileSync(GZ, zlib.gzipSync(Buffer.from(out, "utf8"), { level: 9 }));
 }
