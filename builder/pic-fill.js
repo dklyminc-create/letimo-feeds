@@ -1,0 +1,44 @@
+"use strict";
+// 14.12.2026 (Дмитро: «Тренд на флісі чорний повинен бути активний на Розетці»).
+// Розетка не продає товар, у якого в прайсі немає жодного <picture> — ставить залишок 0, хоча ми передаємо «в наявності».
+// Частині товарів ДоРечі збирач не підтягує фото (їх немає у фіді постачальника), хоча на сайті фото є.
+// Тут: для офферів «в наявності» БЕЗ жодного фото беремо фото з Google-фіду сайту за артикулом (vendorCode з prom.xml)
+// і дописуємо їх у rozetka.xml і prom.xml.gz. Офери з фото не чіпаємо. Нічого не прибираємо. DRY_RUN=1 — лише звіт.
+const fs = require("fs");
+const path = require("path");
+const zlib = require("zlib");
+const ROOT = path.join(__dirname, "..");
+const GFEED = "https://letimo.com.ua/marketplace-integration/google-feed/b573742161465e3a2deba881f9129298?langId=3";
+const DRY = process.env.DRY_RUN === "1";
+const MAXP = 8;
+
+(async () => {
+  const promGz = path.join(ROOT, "prom.xml.gz"), rzF = path.join(ROOT, "rozetka.xml");
+  if (!fs.existsSync(promGz) || !fs.existsSync(rzF)) { console.log("PIC-FILL пропуск: немає фідів"); return; }
+  let g = "";
+  try { const r = await fetch(GFEED, { headers: { "User-Agent": "Mozilla/5.0 LETIMO-feeds" } }); g = await r.text(); } catch (e) { console.log("PIC-FILL: не вдалося взяти фід сайту — " + e); return; }
+  if (g.length < 1e6 || g.indexOf("<g:id>") < 0) { console.log("PIC-FILL: фід сайту не схожий на справжній (" + g.length + " б), пропуск"); return; }
+  const pics = {};
+  for (const m of g.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+    const it = m[1]; const id = ((it.match(/<g:id>([^<]*)<\/g:id>/) || [])[1] || "").trim(); if (!id) continue;
+    const u = [...it.matchAll(/<g:(?:image_link|additional_image_link)>([^<]+)<\/g:(?:image_link|additional_image_link)>/g)].map((z) => z[1].trim()).filter(Boolean);
+    if (u.length) pics[id] = u.slice(0, MAXP);
+  }
+  let prom = zlib.gunzipSync(fs.readFileSync(promGz)).toString("utf8");
+  const vcById = {};
+  for (const m of prom.matchAll(/<offer\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g)) {
+    const vc = ((m[2].match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1] || "").trim(); if (vc) vcById[m[1]] = vc;
+  }
+  const fill = (xml, label) => { let n = 0; const ex = [];
+    const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (w, a, b) => {
+      if (!/available="true"/.test(a) || /<picture>/.test(b)) return w;
+      const id = (a.match(/\bid="([^"]+)"/) || [])[1]; const vc = vcById[id] || ((b.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1] || "").trim();
+      const u = pics[vc]; if (!u) return w;
+      n++; if (ex.length < 5) ex.push(id + "←" + vc);
+      return `<offer${a}>${b.replace(/\s*$/, "\n" + u.map((x) => "<picture>" + x.replace(/&/g, "&amp;") + "</picture>").join("\n") + "\n")}</offer>`;
+    });
+    console.log("PIC-FILL " + label + ": додано фото " + n + " офферам " + JSON.stringify(ex)); return out; };
+  const rz = fill(fs.readFileSync(rzF, "utf8"), "rozetka");
+  prom = fill(prom, "prom");
+  if (!DRY) { fs.writeFileSync(rzF, rz); fs.writeFileSync(promGz, zlib.gzipSync(Buffer.from(prom, "utf8"), { level: 9 })); }
+})();

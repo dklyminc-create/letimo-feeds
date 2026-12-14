@@ -67,6 +67,10 @@ jobs:
         continue-on-error: true
         run: node builder/prom-chars-enrich.js
 
+      - name: Фото з сайту для товарів у наявності без фото (Rozetka не продає без фото)
+        continue-on-error: true
+        run: node builder/pic-fill.js
+
       - name: Наявність на Prom через API (одразу, не чекаючи імпорту раз на 4 год)
         continue-on-error: true
         env:
