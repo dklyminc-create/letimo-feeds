@@ -190,6 +190,15 @@ function main() {
     if (!m || !t) continue;
     out = out.replace(m[0], ""); out = out.replace(t[0], t[0] + "\n" + m[0]); bump("ДоРечі: переставлено після основного");
   }
+  // 14.12.2026 (Дмитро: «на талві 17 кольорів доступно, а у мене ніхера»): якщо в групі різняться і «Відтінок», і «Колір»,
+  // Prom показує ДВА селектори кольору — комбінації не збігаються, і майже всі варіанти виглядають перекресленими.
+  // Лишаємо один селектор — «Відтінок» (точна назва кольору постачальника), «Колір» з усіх різновидів такої групи прибираємо.
+  { const re = /<offer\b[^>]*\bgroup_id="(\d+)"[^>]*>[\s\S]*?<\/offer>/g; const sh = {}, co = {}; let mm;
+    const pv = (b, n) => { const r = b.match(new RegExp('<param name="' + n + '"[^>]*>([\\s\\S]*?)</param>')); return r ? r[1].trim() : ""; };
+    while ((mm = re.exec(out))) { const g = mm[1]; (sh[g] = sh[g] || new Set()).add(pv(mm[0], "Відтінок")); (co[g] = co[g] || new Set()).add(pv(mm[0], "Колір")); }
+    const bad = new Set(Object.keys(sh).filter((g) => sh[g].size > 1 && co[g].size > 1));
+    out = out.replace(re, (w, g) => { if (!bad.has(g)) return w; bump("прибрано другий селектор Колір (групи з Відтінком)"); return w.replace(/\s*<param name="Колір"[^>]*>[\s\S]*?<\/param>/g, ""); });
+    console.log("PCE груп із подвійним кольором виправлено: " + bad.size); }
   console.log("PCE офферів змінено: " + changed + " з " + offers.length + " | " + JSON.stringify(stat));
   if (!DRY) fs.writeFileSync(GZ, zlib.gzipSync(Buffer.from(out, "utf8"), { level: 9 }));
 }
