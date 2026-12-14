@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 16:12">
+<yml_catalog date="2026-12-14 16:52">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -57141,7 +57141,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3401" available="true">
+   <offer id="3401" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57150,7 +57150,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок   легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/62742309086815_%2B958e5016b3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/89075940619465_%2Ba8ee75e62d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/18710507067730_%2B0e0ff280a0.jpg</picture>
@@ -58035,7 +58035,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5496" available="true">
+   <offer id="5496" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -58044,7 +58044,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок   легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/79301515676945_%2B4e9ea02863.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">92см</param>
@@ -87621,7 +87621,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Трикотаж трансферлі</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4975" available="false">
+   <offer id="4975" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -87630,7 +87630,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Євро пелюшка  Honey  на липучках   пелюшка-кокон для спокійного сну перших тижнів.</p><h3>Що важливо</h3><ul><li>Застібка: липучки   сповивання майже одним рухом.</li><li>Ажурний трикотаж трансферлі   легкий і дихає.</li><li>Шапочка в комплекті.</li><li>Малюк може рухати ручками й ніжками всередині.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> кокон допомагає зменшити рефлекс здригання уві сні.</p>]]></description_ua>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/48732149808021_%2B2deb6f5e20.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/yevro-peliushka-na-lypuchkakh-z-shapochkoiu-honey-vershkova-0-3-mis.-47737020216574_%2Bc2065d7873.png</picture>
 <param name="Колір">кремовий</param>
@@ -130980,7 +130980,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7466" available="true">
+   <offer id="7466" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1171</categoryId>
 <vendor>Taf Toys</vendor>
@@ -130989,7 +130989,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Іграшка-підвіска, що розвиває, колекції 'Квітуча фантазія' ВЕДМЕДИК БРЕНДОН - це милий м який ведмедик, який стане першим другом малюка вдома та в дорозі.</p><p>Колекція  Квітуча фантазія    це фантазійні квіткові мотиви, дружні персонажі та дизайн, створений спеціально для малюків. Ілюстрації та візерунки поєднують крафтову естетику, натхненну вишивкою хрестиком, із піксельними цифровими акцентами, створюючи мікс традиційного й сучасного.</p><p>Ця колекція захоплює малюків завдяки цікавому контрасту матових і металізованих матеріалів, додаванню яскравих неонових кольорів та інтерактивних світлових елементів. Вона занурює у чарівний світ безмежних можливостей і фантазії.</p><p>Особливості іграшки-підвіски від Taf Toys:</p><ul><li>За допомогою пластикової кліпси іграшку можна прикріпити до візочка, ліжечка або автокрісла.</li><li>Іграшка виготовлена з тканини високої якості з різною текстурою, що сприяє сенсорному розвитку малюка.</li><li>М який прорізувач-листочок облегшить появу перших зубів.</li><li>Іграшку зручно тримати в дитячій ручці.</li></ul><p>Іграшки Taf Toys покликані забезпечити емоційний, розумовий і фізичний розвиток малюка протягом перших двох років його життя.</p><p>Родина може просто насолоджуватися іграшками Taf Toys і готуватися до безлічі моментів любові, радості та щастя зі своєю дитиною.</p><p>Кожна іграшка продумана до дрібниць, щоб робити внесок в розвиток дитини.</p><p>Розмір іграшки   13 см.</p><p>Гра з іграшкою-підвіскою позитивно впливає на:</p><ul><li>Уяву;</li><li>Концентрацію уваги;</li><li>Дрібну моторику;</li><li>Сенсорику.</li></ul><p>З Taf Toys бути батьками легше!</p><p>Рекомендовано від самого народження.</p>]]></description_ua>
 <price>836</price>
 <price_old>836</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/74036470075820_%2B7e5063a5c2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/76526259736407_%2B7b510fe0c9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/22098505778822_%2B1b44fbb177.jpg</picture>
@@ -160336,6 +160336,74 @@ SYSTEM "shops.dtd">
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="10461" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/93529485308208_%2B885c026a81.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/65192446714093_%2B4c4116a884.jpg</picture>
+<param name="Колір">чорний</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10462" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-o1czn</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/13/74895254325429_%2Bba359a783a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/47455870270831_%2B80e6fc9213.jpg</picture>
+<param name="Колір">сірий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10463" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/14/80125896748666_%2B37dbbf513c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/22033707566545_%2B5964dbb7fe.jpg</picture>
+<param name="Колір">білий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10464" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-n6qi</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/15/77427664938492_%2Ba166b9e9b1.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/66058001587877_%2Be06a197397.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="10465" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -160349,6 +160417,91 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/16/20338643774344_%2B933119b7f7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/88983549222442_%2Be53884a4bb.jpg</picture>
 <param name="Колір">бежевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10466" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/17/43781684121914_%2Bee8a059131.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/66723705868964_%2Bfb189c381a.jpg</picture>
+<param name="Колір">рожевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10467" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-1uawf</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/18/93985229929978_%2Bde8a286dbc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/52330144582733_%2Bc52ed5ca8b.jpg</picture>
+<param name="Колір">хакі</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10468" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-16e17</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/19/53717772086408_%2B894900cfbd.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/86934561511849_%2B66951eab20.jpg</picture>
+<param name="Колір">рожевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10469" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-gzdxy</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/20/19372696062684_%2B4252958987.jpg</picture>
+<picture>https://letimo.com.ua/content/images/20/87708040070513_%2B9078eabc4a.jpg</picture>
+<param name="Колір">синій</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10470" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-h3xfz</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/21/84852173303213_%2B4de7e1743e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/44112963703220_%2Bd775dd6dba.jpg</picture>
+<param name="Колір">кавовий</param>
 <param name="Розмір">46см</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
@@ -160383,6 +160536,108 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/23/35108345279350_%2B97791269de.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/49673365688582_%2B3ae1bb3a0a.jpg</picture>
 <param name="Колір">бежевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10473" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-jtp84</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/24/95477951870967_%2B79814af8ef.jpg</picture>
+<picture>https://letimo.com.ua/content/images/24/53625443870846_%2B0854982993.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10474" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-3c49n</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/25/45805626406442_%2B1fac5b2bd6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/83196094534638_%2Bc8df3f51d8.jpg</picture>
+<param name="Колір">хакі</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10475" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-ju165</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/26/46104781777240_%2B5a94eba2fe.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/19336670032831_%2B8a7c95a6dd.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10476" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/27/28494265677410_%2Ba40701d1f6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/27/55643736859232_%2B6d0d6b2720.jpg</picture>
+<param name="Колір">сірий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10477" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451-wybw2</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/28/57377177063145_%2B0b82e04502.jpg</picture>
+<picture>https://letimo.com.ua/content/images/28/66492962701969_%2Bf363c596fe.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">46см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10478" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3285451</article>
+<name_ua><![CDATA[Базова шапка з вушками «Мася»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка з вушками  Мася </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка з вушками у широкий рубчик</li><li>Підійде під будь який образ, нічого зайвого</li><li>Двошарова, з відворотом</li><li>Відворот можна регулювати за зручністю</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Джинс, Бузок, Малина, Темна гірчиця, Чорний, Попелястий, Білий, Таш, Бежевий, Рожевий, Світла оливка, Світлий рожевий, Мокко, Пудра, Світлий беж, Кава, Темна оливка, Крем, Сірий, Блакитний</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/29/25163984664811_%2B59c636ee30.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/72637910846849_%2B53442e0f18.jpg</picture>
+<param name="Колір">блакитний</param>
 <param name="Розмір">46см</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
@@ -172487,6 +172742,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/46/84140493961986_%2Be9e47eb8e7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/11167176065307_%2Bc231fd952e.jpg</picture>
 <param name="Колір">чорний</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="11701" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3349451-1v0c8</article>
+<name_ua><![CDATA[Шапка базова «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка базова  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенька в'язана шапка для діток</li><li>Декорована фірмовим шевроном talvi</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см, 52 56 см</li><li>Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий</li></ul>]]></description_ua>
+<price>400</price>
+<price_old>400</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/2/41516870208002_%2Bd8e3217647.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/25227243561092_%2B0a5a286871.jpg</picture>
+<param name="Колір">комбінований</param>
 <param name="Розмір">48см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
 <param name="страна-производитель">Україна</param>
@@ -191820,23 +192092,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа – 50% бавовна, 50% акрил. Підкалад - 100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="13931" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3496451-jtp84</article>
-<name_ua><![CDATA[В'язана шапка з вушками «Йоко»]]></name_ua>
-<description_ua><![CDATA[<p><strong>В'язана шапка з вушками  Йоко </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапочка в рубчик з м'якої пряжі та бавовняним підкладом</li><li>До 4-х місяців</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа   50% бавовна, 50% акрил. Підкалад - 100% бавовна</li><li>Розміри (обхват голови): 40 42 см, 44 46 см, 48 50 см, 52 54 см</li><li>Кольори: Темно-сірий меланж, Чорний, Джинс, Пастельний хакі, Хакі, Світло-рожевий, Кава, М'ята, Пудра, Небесний, Блакитний, Темно-синій, Фісташковий, Світло-сірий, Світло-бежевий, Темний беж, Бежевий, Світла пудра, Світлий джинс, Білий, Рожевий, Молочний, Гірчиця, Світлий хакі, Кавовий, М'ятний, Темно-бежевий</li></ul>]]></description_ua>
-<price>464</price>
-<price_old>464</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/32/24588978990426_%2B276ddce94b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/17264095352755_%2Bffe1c68182.jpg</picture>
-<param name="Колір">комбінований</param>
-<param name="Розмір">40см</param>
-<param name="Склад">основа – 50% бавовна, 50% акрил. Підкалад - 100% бавовна</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="13932" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -194574,23 +194829,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% бавовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="14254" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3515451</article>
-<name_ua><![CDATA[Зимова шапка для хлопчика на флісі «Джем»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимова шапка на флісі  Джем </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепленька базова шапка для діток</li><li>Бавовняна в'язка + підклад фліс по всій площині всередині</li><li>Чудово поєднується з нашим светриком Монно, повторено те саме переплетення та пряжа</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% бавовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Вік: 9-12 міс</li><li>Розміри (обхват голови): 44 46 см, 48 50 см, 50 52 см</li><li>Кольори: Темно-синій, Коричневий, Пудра, Темно-бежевий, Світла пудра, Світло-сірий, Світло-бежевий, Чорний, Світлий джинс, Молочний, Кавовий, Світло-рожевий</li></ul>]]></description_ua>
-<price>480</price>
-<price_old>480</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/5/25217882461250_%2B06a29336b9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/5/69418032680803_%2Bafb3fd495a.jpg</picture>
-<param name="Колір">чорний</param>
-<param name="Розмір">48см</param>
-<param name="Склад">основа - 50% бавовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="14255" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -196850,6 +197088,23 @@ SYSTEM "shops.dtd">
 <param name="Колір">бордовий</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">50%-вовна, 50%-ПАН</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="14533" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1122</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3529451</article>
+<name_ua><![CDATA[М'який в'язаний хомут «Рубчик Віскоза»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'який в'язаний хомут  Рубчик Віскоза </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонний баф із преміальної пряжі в універсальному розмірі</li><li>Підійде як дітям, так і дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%</li><li>Розміри: Універсальний</li><li>Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/34/86641737806633_%2Bdb1c9a8f42.jpg</picture>
+<picture>https://letimo.com.ua/content/images/34/29969498544674_%2B3f4f3a8d3a.jpg</picture>
+<param name="Колір">білий</param>
+<param name="Розмір">Універсальний</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="14535" available="true">
