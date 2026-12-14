@@ -111,18 +111,19 @@ function main() {
   // 14.12.2026 ТЕСТ (Дмитро: «так»): у шапках розмір — характеристика різновидів, тому замість додавання
   // перейменовуємо «Розмір» → «Розмір дитячих шапок» (значення з довідника). Кількість характеристик різновидів не змінюється.
   // Поки лише для тестових груп; після перевірки на Prom — для всіх.
-  const SIZE_RENAME_GROUPS = new Set(["3221451"]);
-  for (const o of offers) {
-    if (!SIZE_RENAME_GROUPS.has(o.gid)) continue;
-    const D = dict[gcat[o.gid]]; const A = D && D["Розмір дитячих шапок"]; if (!A) continue;
-    o.sizeRename = null;
-  }
-  for (const g of SIZE_RENAME_GROUPS) {
-    const ids = offers.map((o, i) => (o.gid === g ? i : -1)).filter((i) => i >= 0); if (!ids.length) continue;
-    const D = dict[gcat[g]]; const A = D && D["Розмір дитячих шапок"]; if (!A) continue;
-    const vals = ids.map((i) => pick(A, (plan[i] && plan[i].P["Розмір"]) || ""));
+  // 14.12.2026: тест на TALVI-03333 пройшов (різновиди цілі, розмір у фільтрі) — для ВСІХ шапок; для одягу — поки тестова група.
+  const CLOTH_TEST_GROUPS = new Set(["3713451"]);
+  const groupsAll = {}; offers.forEach((o, i) => (groupsAll[o.gid] = groupsAll[o.gid] || []).push(i));
+  for (const [g, ids] of Object.entries(groupsAll)) {
+    const D = dict[gcat[g]]; if (!D) continue;
+    const target = D["Розмір дитячих шапок"] ? "Розмір дитячих шапок" : (CLOTH_TEST_GROUPS.has(g) && D["Розмір дитячого одягу (за зростом)"] ? "Розмір дитячого одягу (за зростом)" : null);
+    if (!target) continue;
+    const A = D[target];
+    if (ids.some((i) => !plan[i] || plan[i].P["Розмір"] == null || plan[i].P[target] != null)) continue;
+    const vals = ids.map((i) => pick(A, plan[i].P["Розмір"]));
     if (vals.some((v) => !v)) { bump("перейменування розміру: не всі значення в довіднику"); continue; }
-    ids.forEach((i, k) => { offers[i].sizeRename = vals[k]; if (plan[i]) delete plan[i].add["Розмір дитячих шапок"]; offers[i].force = 1; bump("перейменовано Розмір → Розмір дитячих шапок"); });
+    if (new Set(vals).size !== new Set(ids.map((i) => plan[i].P["Розмір"])).size) { bump("перейменування розміру: злипаються різні розміри"); continue; }
+    ids.forEach((i, k) => { offers[i].sizeRename = { n: target, v: vals[k] }; delete plan[i].add[target]; offers[i].force = 1; bump("перейменовано Розмір → " + target); });
   }
   // правило груп: додаємо назву лише якщо її отримують усі офери групи
   const byG = {}; offers.forEach((o, i) => (byG[o.gid] = byG[o.gid] || []).push(i));
@@ -169,7 +170,7 @@ function main() {
     const p = plan[i]; out += x.slice(last, o.start); last = o.start + o.len;
     if (!o.force && (!p || (!p.repl.length && !Object.keys(p.add).length && !p.country && !/<name(?:_ua)?>(?:<!\[CDATA\[)?[^<]{131,}/.test(o.body)))) { out += x.slice(o.start, o.start + o.len); return; }
     let b = o.body;
-    if (o.sizeRename) b = b.replace(/<param name="Розмір"[^>]*>[\s\S]*?<\/param>/, `<param name="Розмір дитячих шапок">${esc(o.sizeRename)}</param>`);
+    if (o.sizeRename) b = b.replace(/<param name="Розмір"[^>]*>[\s\S]*?<\/param>/, `<param name="${esc(o.sizeRename.n)}">${esc(o.sizeRename.v)}</param>`);
     if (!p) { out += `<offer${o.attrs}>${b}</offer>`; return; }
     // 14.12.2026: Prom обрізає назву понад 130 символів посеред слова — скорочуємо охайно (спершу прибираємо склад у кінці)
     b = b.replace(/<(name_ua|name)>(<!\[CDATA\[)?([\s\S]*?)(\]\]>)?<\/\1>/g, (w, t, c1, v, c2) => { let s = v.trim(); if (s.length <= 130) return w;
