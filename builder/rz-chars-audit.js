@@ -32,6 +32,7 @@ async function rzToken() {
     for (const o of (Array.isArray(opts) ? opts : [])) { const nm = String(o.name || "").trim(); if (!nm) continue; const e = (g[nm] = g[nm] || { name: nm, filter: o.filter_type, type: o.attr_type, vals: 0, has: c.p[nm.toLowerCase()] || 0 }); e.vals++; }
     const u = Object.values(g);
     res.push({ id, name: c.name, n: c.n, opts: u });
+    for (const o of u.filter((o) => o.filter && o.filter !== "disable")) console.log("RZLOG f " + id + " | " + c.name + " | " + o.name + " | " + o.filter + " | " + o.has + "/" + c.n);
     console.log("RZLOG cat " + id + " " + c.name + " наявних=" + c.n + " опцій=" + u.length + " фільтрів=" + u.filter((o) => o.filter && o.filter !== "disable").length + " HTTP " + r.status);
     await sleep(250);
   }
