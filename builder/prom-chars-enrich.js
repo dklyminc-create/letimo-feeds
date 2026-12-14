@@ -132,8 +132,12 @@ function main() {
   let out = ""; let last = 0; let changed = 0;
   offers.forEach((o, i) => {
     const p = plan[i]; out += x.slice(last, o.start); last = o.start + o.len;
-    if (!p || (!p.repl.length && !Object.keys(p.add).length && !p.country)) { out += x.slice(o.start, o.start + o.len); return; }
+    if (!p || (!p.repl.length && !Object.keys(p.add).length && !p.country && !/<name(?:_ua)?>(?:<!\[CDATA\[)?[^<]{131,}/.test(o.body))) { out += x.slice(o.start, o.start + o.len); return; }
     let b = o.body;
+    // 14.12.2026: Prom обрізає назву понад 130 символів посеред слова — скорочуємо охайно (спершу прибираємо склад у кінці)
+    b = b.replace(/<(name_ua|name)>(<!\[CDATA\[)?([\s\S]*?)(\]\]>)?<\/\1>/g, (w, t, c1, v, c2) => { let s = v.trim(); if (s.length <= 130) return w;
+      s = s.replace(/,\s*\d+%\s*[^,]*$/, ""); while (s.length > 130 && s.includes(",")) s = s.slice(0, s.lastIndexOf(",")); if (s.length > 130) s = s.slice(0, 130).replace(/\s+\S*$/, "");
+      bump("скорочено назву (>130)"); return "<" + t + ">" + (c1 || "") + s + (c2 || "") + "</" + t + ">"; });
     for (const r of p.repl) { b = b.replace(r.raw, `<param name="${esc(r.n)}">${esc(r.v)}</param>`); bump("виправлено: " + r.n); }
     const ins = Object.entries(p.add).map(([n, v]) => { bump("додано: " + n); return `<param name="${esc(n)}">${esc(v)}</param>`; });
     if (p.country) { ins.push(`<country>${esc(p.country)}</country>`); bump("додано: <country>"); }
