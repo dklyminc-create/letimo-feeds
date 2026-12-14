@@ -331,12 +331,12 @@ function main() {
       const vc = unx((b.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
       if (!/<country>/.test(nb)) { const c = CB[vend] || (kd[vc] ? CK[String(kd[vc]["Страна происхождения"] || "").trim()] : null);
         if (c) { nb = nb.replace(/\s*$/, "\n<country>" + esc(c) + "</country>\n"); bump("країна: " + c); } }
-      if (lockBySku[vc]) { const L0 = lockBySku[vc]; const col = L0.it["Колір"];
-        nb = nb.replace(/\s*<param name="Колір"[^>]*>[\s\S]*?<\/param>/g, "");
-        if (col) nb = nb.replace(/\s*$/, "\n<param name=\"Колір\">" + esc(col) + "</param>\n");
-        if (!L0.axes.includes("Розмір")) { // у кабінеті розмір не є віссю різновидів (напр. «Розе») — не передаємо різний розмір
-          const sz = [...nb.matchAll(/<param name="(Розмір дитячих шапок|Розмір)"[^>]*>([\s\S]*?)<\/param>/g)];
-          if (sz.length && L0.b === "TALVI-04966-102143") nb = nb.replace(/\s*<param name="(Розмір дитячих шапок|Розмір)"[^>]*>[\s\S]*?<\/param>/g, ""); }
+      if (lockBySku[vc]) { const L0 = lockBySku[vc], it = L0.it, ax = L0.axes;
+        const put = (n, v) => { nb = nb.replace(new RegExp('\\s*<param name="' + n + '"[^>]*>[\\s\\S]*?<\\/param>', "g"), ""); if (v) nb = nb.replace(/\s*$/, "\n<param name=\"" + n + "\">" + esc(v) + "</param>\n"); };
+        put("Колір", it["Колір"]);
+        if (ax.includes("Відтінок")) put("Відтінок", it["Відтінок"]);
+        if (ax.includes("Розмір")) { put("Розмір дитячих шапок", null); put("Розмір", it["Розмір"]); } // старий кастомний «Размер», як у кабінеті
+        else if (L0.b === "TALVI-04966-102143") { put("Розмір дитячих шапок", null); put("Розмір", null); } // у кабінеті «Розе» розмір не є віссю
         bump("група під структуру кабінету"); }
       if (VMAP[vend]) { nb = nb.replace(/<vendor>[\s\S]*?<\/vendor>/, "<vendor>" + esc(VMAP[vend]) + "</vendor>"); bump("виробник з довідника Prom: " + vend + " → " + VMAP[vend]); }
       else if (VUNK.has(vend)) { nb = nb.replace(/\s*<vendor>[\s\S]*?<\/vendor>/, ""); if (!/<param name="Бренд"/.test(nb)) nb = nb.replace(/\s*$/, "\n<param name=\"Бренд\">" + esc(vend) + "</param>\n"); bump("немає в довіднику Prom → «Бренд»: " + vend); }
