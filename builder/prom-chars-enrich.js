@@ -1,0 +1,118 @@
+"use strict";
+// 14.12.2026 (Дмитро: «повнота наповнення карток — наш пріоритет; знайди довідник по заповненню характеристик і зроби правильно, і надалі так і роби»).
+// Офіційні правила Prom (support.prom.ua «Як заповнити характеристики товару»): характеристика з імпорту потрапляє
+// в «Характеристики категорії» (фільтри каталогу) лише якщо НАЗВА, ЗНАЧЕННЯ, ТИП і ОДИНИЦЯ збігаються з довідником
+// категорії; інакше вона стає «користувацькою» і у фільтри не йде. Країна виробника — окремий тег <country>.
+// Довідник: _data/prom-dict.json — експорт «Товари та послуги → Категорії → Експорт характеристик» для кожної
+// категорії Prom, де є наші товари (+ відповідність артикул → категорія Prom з кабінету).
+// Що робить після збірки prom.xml.gz:
+//  1) значення наших характеристик, яких немає в довіднику, переводить у точне значення довідника (Унисекс → Унісекс,
+//     «Весна/Осень» → «Весна/Осінь», «46–48 см» → «46-48 см.» тощо) — тільки якщо відповідник однозначний;
+//  2) дописує відсутні: Стать, Колір (з «Відтінок»), Сезон, Розмір за зростом, Розмір дитячих шапок, Вікова група,
+//     Вид виробу, Тип тканини — лише значеннями з довідника категорії;
+//  3) нову характеристику додає лише якщо її отримують УСІ різновиди групи (інакше Prom відкидає різновид);
+//  4) <country> з нашої «Країна виробник», якщо тегу ще немає.
+// Чого немає в довіднику — не пишемо. DRY_RUN=1 — лише звіт.
+const fs = require("fs");
+const path = require("path");
+const zlib = require("zlib");
+const ROOT = path.join(__dirname, "..");
+const GZ = path.join(ROOT, "prom.xml.gz");
+const DICT = path.join(ROOT, "_data", "prom-dict.json");
+const DRY = process.env.DRY_RUN === "1";
+
+const unx = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim();
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+const low = (s) => String(s || "").toLowerCase().replace(/[ʼ’`]/g, "'").replace(/ё/g, "е").trim();
+const key = (s) => low(s).replace(/[–—]/g, "-").replace(/\s*см\.?/g, "").replace(/[\s.]/g, "");
+const SYN = { "унисекс": "Унісекс", "для девочек": "Для дівчаток", "для мальчиков": "Для хлопчиків", "весна/осень": "Весна/Осінь",
+  "лето": "Літо", "демисезон": "Демісезон", "демі": "Демісезон", "всесезон": "Всесезонний", "всесезонный": "Всесезонний", "зима": "Зима",
+  "хлопок": "Бавовна", "плащевка": "Плащівка", "вязання": "В'язання", "в'язка": "В'язання", "лен": "Льон",
+  "трехнитка з начосом": "Тринитка", "трехнитка": "Тринитка" };
+
+function main() {
+  if (!fs.existsSync(DICT) || !fs.existsSync(GZ)) { console.log("PCE пропуск: немає довідника або фіду"); return; }
+  const { dict, map } = JSON.parse(fs.readFileSync(DICT, "utf8"));
+  let x = zlib.gunzipSync(fs.readFileSync(GZ)).toString("utf8");
+  const stat = {}; const bump = (k, n = 1) => (stat[k] = (stat[k] || 0) + n);
+  const pick = (attr, cand) => { // точне значення довідника для кандидата
+    if (!attr || cand == null || cand === "") return null;
+    const vals = Object.keys(attr.v || {}).filter(Boolean);
+    const c = String(cand).trim(); if (vals.includes(c)) return c;
+    const s = SYN[low(c)]; if (s && vals.includes(s)) return s;
+    const lc = low(c); const byLow = vals.filter((v) => low(v) === lc); if (byLow.length === 1) return byLow[0];
+    const kc = key(c); const byKey = vals.filter((v) => key(v) === kc); if (byKey.length === 1) return byKey[0];
+    return null;
+  };
+  const isSel = (a) => a && /select/.test(a.t);
+
+  // 1-й прохід: розбір офферів, категорія групи
+  const offers = []; const gcat = {};
+  for (const m of x.matchAll(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g)) {
+    const attrs = m[1], body = m[2];
+    const id = (attrs.match(/\bid="([^"]+)"/) || [])[1]; const gid = (attrs.match(/group_id="([^"]+)"/) || [])[1] || "s" + id;
+    const vc = unx((body.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
+    const pc = (body.match(/<portal_category_id>(\d+)/) || [])[1];
+    if (map[vc]) gcat[gid] = String(map[vc]); else if (!gcat[gid] && pc && dict[pc]) gcat[gid] = pc;
+    offers.push({ start: m.index, len: m[0].length, attrs, body, gid });
+  }
+  // 2-й прохід: що змінити в кожному оффері
+  const plan = offers.map((o) => {
+    const cat = gcat[o.gid]; const D = cat && dict[cat]; if (!D) return null;
+    const params = []; for (const m of o.body.matchAll(/<param name="([^"]+)"([^>]*)>([\s\S]*?)<\/param>/g)) params.push({ n: unx(m[1]), raw: m[0], v: unx(m[3]) });
+    const P = {}; params.forEach((p) => (P[p.n] = p.v));
+    const name = unx((o.body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) || unx((o.body.match(/<name>([\s\S]*?)<\/name>/) || [])[1]);
+    const repl = []; const add = {};
+    for (const p of params) { const a = D[p.n]; if (!isSel(a)) continue; if ((a.v || {})[p.v] !== undefined) continue;
+      const v = pick(a, p.v); if (v) repl.push({ raw: p.raw, n: p.n, v }); }
+    const want = (n, cands) => { const a = D[n]; if (!isSel(a) || P[n] != null) return; for (const c of cands) { const v = pick(a, c); if (v) { add[n] = v; return; } } };
+    const size = P["Розмір"] || ""; const sz = size.replace(/[–—]/g, "-");
+    const hm = sz.match(/^(\d{2,3})(?:\s*-\s*(\d{2,3}))?\s*(?:см)?$/i);
+    // Стать
+    { const t = low(name + " " + (P["Стать"] || "")); const g = /дівч|девоч/.test(t), b = /хлопч|мальч/.test(t);
+      want("Стать", g !== b ? [g ? "Для дівчаток" : "Для хлопчиків"] : (/уні|уни/.test(t) ? ["Унісекс"] : [])); }
+    // Колір з відтінку
+    want("Колір", [P["Відтінок"]]);
+    // Сезон
+    want("Сезон", [/зимов|зимн|утеплен|пухов|овчин|синтепон|ізософт|холлофайбер|термо/i.test(name) ? "Зима" : /демісез|демисез/i.test(name) ? "Демісезон" : /літн|летн|панам/i.test(name) ? "Літо" : null]);
+    // Розміри
+    if (hm && +hm[1] >= 44) {
+      if (D["Розмір дитячих шапок"]) want("Розмір дитячих шапок", [sz, hm[1] + (hm[2] ? "-" + hm[2] : "") + " см."]);
+      else want("Розмір дитячого одягу (за зростом)", [hm[1] + (hm[2] ? "-" + hm[2] : ""), hm[1]]);
+    }
+    // Вікова група (від зросту для одягу)
+    if (hm && !D["Розмір дитячих шапок"]) { const h = +hm[1];
+      const ag = h <= 56 ? ["З народження", "Від народження"] : h <= 62 ? ["Від 3-х місяців"] : h <= 68 ? ["Від 6-ти місяців"] : h <= 74 ? ["Від 9-ти місяців"]
+        : h <= 80 ? ["Від 12-ти місяців", "Від 1 року"] : h <= 86 ? ["Від 18-ти місяців", "Від 1,5 років"] : h <= 92 ? ["Від 2 років"] : h <= 98 ? ["Від 3 років"]
+        : h <= 104 ? ["Від 4 років"] : h <= 110 ? ["Від 5 років"] : h <= 116 ? ["Від 6 років"] : h <= 122 ? ["Від 7 років"] : h <= 128 ? ["Від 8 років"] : [];
+      want("Вікова група", ag); }
+    // Вид виробу — перше слово назви
+    { const w = (name.match(/^[«"]?([А-ЯІЇЄҐа-яіїєґ'\-]+)/) || [])[1]; if (w) want("Вид виробу", [w, w.replace(/-.*/, "")]); }
+    // Тип тканини
+    want("Тип тканини", [P["Тип тканини"], /^(100%\s*бавовна|бавовна\s*100%)$/i.test(P["Склад"] || "") ? "Бавовна" : null]);
+    const country = !/<country>/.test(o.body) && P["Країна виробник"] ? P["Країна виробник"] : null;
+    return { repl, add, country };
+  });
+  // правило груп: додаємо назву лише якщо її отримують усі офери групи
+  const byG = {}; offers.forEach((o, i) => (byG[o.gid] = byG[o.gid] || []).push(i));
+  for (const ids of Object.values(byG)) {
+    const names = new Set(); ids.forEach((i) => plan[i] && Object.keys(plan[i].add).forEach((n) => names.add(n)));
+    for (const n of names) if (!ids.every((i) => plan[i] && plan[i].add[n])) { ids.forEach((i) => { if (plan[i] && plan[i].add[n]) { delete plan[i].add[n]; bump("відкладено (не всі різновиди): " + n); } }); }
+  }
+  // збірка результату
+  let out = ""; let last = 0; let changed = 0;
+  offers.forEach((o, i) => {
+    const p = plan[i]; out += x.slice(last, o.start); last = o.start + o.len;
+    if (!p || (!p.repl.length && !Object.keys(p.add).length && !p.country)) { out += x.slice(o.start, o.start + o.len); return; }
+    let b = o.body;
+    for (const r of p.repl) { b = b.replace(r.raw, `<param name="${esc(r.n)}">${esc(r.v)}</param>`); bump("виправлено: " + r.n); }
+    const ins = Object.entries(p.add).map(([n, v]) => { bump("додано: " + n); return `<param name="${esc(n)}">${esc(v)}</param>`; });
+    if (p.country) { ins.push(`<country>${esc(p.country)}</country>`); bump("додано: <country>"); }
+    if (ins.length) b = b.replace(/\s*$/, "\n" + ins.join("\n") + "\n");
+    changed++; out += `<offer${o.attrs}>${b}</offer>`;
+  });
+  out += x.slice(last);
+  console.log("PCE офферів змінено: " + changed + " з " + offers.length + " | " + JSON.stringify(stat));
+  if (!DRY) fs.writeFileSync(GZ, zlib.gzipSync(Buffer.from(out, "utf8"), { level: 9 }));
+}
+main();

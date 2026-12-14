@@ -63,6 +63,10 @@ jobs:
         continue-on-error: true
         run: node builder/rz-chars-enrich.js
 
+      - name: Prom — характеристики з офіційного довідника категорій
+        continue-on-error: true
+        run: node builder/prom-chars-enrich.js
+
       - name: Наявність на Prom через API (одразу, не чекаючи імпорту раз на 4 год)
         continue-on-error: true
         env:
