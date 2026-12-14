@@ -33,6 +33,7 @@ const SYN = { "унисекс": "Унісекс", "для девочек": "Дл
 function main() {
   if (!fs.existsSync(DICT) || !fs.existsSync(GZ)) { console.log("PCE пропуск: немає довідника або фіду"); return; }
   const { dict, map } = JSON.parse(fs.readFileSync(DICT, "utf8"));
+  let KD = {}; try { KD = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "kd-chars.json"), "utf8")).m || {}; } catch (e) {}
   let x = zlib.gunzipSync(fs.readFileSync(GZ)).toString("utf8");
   const stat = {}; const bump = (k, n = 1) => (stat[k] = (stat[k] || 0) + n);
   const pick = (attr, cand) => { // точне значення довідника для кандидата
@@ -105,6 +106,23 @@ function main() {
     { const w = (name.match(/^[«"]?([А-ЯІЇЄҐа-яіїєґ'\-]+)/) || [])[1]; if (w) want("Вид виробу", [w, w.replace(/-.*/, "")]); }
     // Тип тканини
     want("Тип тканини", [P["Тип тканини"], /^(100%\s*бавовна|бавовна\s*100%)$/i.test(P["Склад"] || "") ? "Бавовна" : null]);
+    // 14.12.2026 етап 2 (Дмитро: «заповни картки на 100%»): іграшки Kiddisvit — стать, вік, матеріал, живлення, персонажі
+    // з картки kiddisvit.ua (_data/kd-chars.json), лише значеннями довідника категорії Prom.
+    const k = KD[o.vc];
+    if (k) {
+      want("Стать", [{ "Обидві": "Унісекс", "Хлопчик": "Для хлопчиків", "Дівчинка": "Для дівчаток" }[String(k["Стать"] || "").trim()]]);
+      const am = String(k["Вік"] || "").match(/^\s*(\d+)\s*(рок|рік|міс)/i);
+      if (am) { const n = +am[1]; want("Вікова група", /міс/i.test(am[2]) ? ["Від " + n + "-ти місяців", "Від " + n + "-х місяців", n === 0 ? "З народження" : null]
+        : n === 1 ? ["Від 1 року", "Від 12-ти місяців"] : ["Від " + n + " років", "Від " + n + "-х років"]); }
+      const mt = low(k["Материал"] || "");
+      const MAT = [[/^вініл$/, ["Вініл", "ПВХ"]], [/^(пвх|полівінілхлорид)$/, ["ПВХ", "Вініл"]], [/^пластик$|^пластмаса$/, ["Пластик", "Пластмаса"]], [/^полімерні матеріали$/, ["Полімер", "Пластик", "Пластмаса"]],
+        [/^комбінован/, ["Комбінований"]], [/^метал,\s*пластик|^пластик,\s*метал/, ["Металопластик", "Комбінований"]], [/^метал$/, ["Метал"]], [/^дерево$/, ["Дерево"]],
+        [/^текстиль$/, ["Текстиль"]], [/^плюш$/, ["Плюш"]], [/^силікон$/, ["Силікон"]], [/^гума$/, ["Гума"]], [/^картон$/, ["Картон"]], [/^папір$/, ["Папір"]]];
+      for (const [re, c] of MAT) if (re.test(mt)) { want("Матеріал", c); break; }
+      const pw = low(k["Живлення"] || ""); if (/^акум/.test(pw)) want("Тип живлення", ["Акумулятор"]); else if (/^батар/.test(pw)) want("Тип живлення", ["Батарейки"]);
+      const vend0 = unx((o.body.match(/<vendor>([\s\S]*?)<\/vendor>/) || [])[1]);
+      want("Персонажі", [k["Серія"], vend0]);
+    }
     const country = !/<country>/.test(o.body) && P["Країна виробник"] ? P["Країна виробник"] : null;
     return { repl, add, country, P, name };
   });
@@ -116,7 +134,7 @@ function main() {
   const groupsAll = {}; offers.forEach((o, i) => (groupsAll[o.gid] = groupsAll[o.gid] || []).push(i));
   for (const [g, ids] of Object.entries(groupsAll)) {
     const D = dict[gcat[g]]; if (!D) continue;
-    const target = D["Розмір дитячих шапок"] ? "Розмір дитячих шапок" : (CLOTH_TEST_GROUPS.has(g) && D["Розмір дитячого одягу (за зростом)"] ? "Розмір дитячого одягу (за зростом)" : null);
+    const target = D["Розмір дитячих шапок"] ? "Розмір дитячих шапок" : (D["Розмір дитячого одягу (за зростом)"] ? "Розмір дитячого одягу (за зростом)" : null);
     if (!target) continue;
     const A = D[target];
     if (ids.some((i) => !plan[i] || plan[i].P["Розмір"] == null || plan[i].P[target] != null)) continue;
@@ -124,6 +142,43 @@ function main() {
     if (vals.some((v) => !v)) { bump("перейменування розміру: не всі значення в довіднику"); continue; }
     if (new Set(vals).size !== new Set(ids.map((i) => plan[i].P["Розмір"])).size) { bump("перейменування розміру: злипаються різні розміри"); continue; }
     ids.forEach((i, k) => { offers[i].sizeRename = { n: target, v: vals[k] }; delete plan[i].add[target]; offers[i].force = 1; bump("перейменовано Розмір → " + target); });
+  }
+  // 14.12.2026 етап 2 (повнота): стать і вікова група — властивість ТОВАРУ, а не різновиду. Одне значення на всю групу,
+  // інакше Prom робить з них додатковий селектор (перекреслені варіанти) або правило груп їх відкидає.
+  //  • Стать: з назв усіх різновидів (дівч/хлопч; обидві в одній групі → Унісекс); якщо в назвах немає — з опису
+  //    (unisex/унісекс або обидві статі → Унісекс; лише одна → вона). Немає даних — не пишемо.
+  //  • Вікова група (одяг за зростом): наймолодша в групі — «від N» правдиве для всієї групи.
+  const descOf = (i) => low(unx((offers[i].body.match(/<description_ua>([\s\S]*?)<\/description_ua>/) || [])[1]).replace(/<[^>]+>/g, " ")).slice(0, 4000);
+  for (const [g, ids] of Object.entries(groupsAll)) {
+    const D = dict[gcat[g]]; if (!D || ids.some((i) => !plan[i])) continue;
+    const aS = D["Стать"];
+    if (isSel(aS)) {
+      const have = new Set(ids.map((i) => plan[i].P["Стать"]).filter(Boolean).map((v) => pick(aS, v) || v));
+      let val = null;
+      if (have.size === 1) val = [...have][0];
+      else if (have.size === 0) {
+        const nms = ids.map((i) => low(plan[i].name)); const G_ = (s) => /дівч|девоч/.test(s), B_ = (s) => /хлопч|мальч/.test(s);
+        const allG = nms.every((s) => G_(s) && !B_(s)), allB = nms.every((s) => B_(s) && !G_(s)), anyG = nms.some(G_), anyB = nms.some(B_);
+        const fromDesc = () => { const ds = ids.slice(0, 3).map(descOf).join(" | "); const dg = /дівч/.test(ds), db = /хлопч/.test(ds);
+          return /унісекс|unisex|uni sex/.test(ds) || (dg && db) ? "Унісекс" : dg ? "Для дівчаток" : db ? "Для хлопчиків" : null; };
+        if (allG) val = "Для дівчаток"; else if (allB) val = "Для хлопчиків"; else if (anyG && anyB) val = "Унісекс";
+        else if (nms.some((s) => /уні|уни/.test(s))) val = "Унісекс";
+        else if (anyG || anyB) val = fromDesc() || "Унісекс"; // частина різновидів «для дівчинки», решта без статі
+        else val = fromDesc();
+      }
+      const v = val && pick(aS, val);
+      if (v) ids.forEach((i) => { if (plan[i].P["Стать"] == null) { plan[i].add["Стать"] = v; bump("стать групи: " + v); } });
+    }
+    const aA = D["Вікова група"];
+    if (isSel(aA) && ids.length > 1 && ids.every((i) => plan[i].P["Вікова група"] == null)) {
+      const hs = ids.map((i) => { const P = plan[i].P; const s = String(P["Розмір дитячого одягу (за зростом)"] || P["Розмір"] || "").replace(/[–—]/g, "-"); const m = s.match(/^(\d{2,3})(?:\s*-\s*\d{2,3})?\s*(?:см)?/); return m && +m[1] >= 44 ? +m[1] : null; });
+      if (hs.every((h) => h)) { const h = Math.min(...hs);
+        const ag = h <= 56 ? ["З народження", "Від народження"] : h <= 62 ? ["Від 3-х місяців"] : h <= 68 ? ["Від 6-ти місяців"] : h <= 74 ? ["Від 9-ти місяців"]
+          : h <= 80 ? ["Від 12-ти місяців", "Від 1 року"] : h <= 86 ? ["Від 18-ти місяців", "Від 1,5 років"] : h <= 92 ? ["Від 2 років"] : h <= 98 ? ["Від 3 років"]
+          : h <= 104 ? ["Від 4 років"] : h <= 110 ? ["Від 5 років"] : h <= 116 ? ["Від 6 років"] : h <= 122 ? ["Від 7 років"] : h <= 128 ? ["Від 8 років"] : [];
+        let v = null; for (const c of ag) { v = pick(aA, c); if (v) break; }
+        if (v) ids.forEach((i) => { plan[i].add["Вікова група"] = v; bump("вік групи: " + v); }); }
+    }
   }
   // правило груп: додаємо назву лише якщо її отримують усі офери групи
   const byG = {}; offers.forEach((o, i) => (byG[o.gid] = byG[o.gid] || []).push(i));
@@ -199,6 +254,42 @@ function main() {
     const bad = new Set(Object.keys(sh).filter((g) => sh[g].size > 1 && co[g].size > 1));
     out = out.replace(re, (w, g) => { if (!bad.has(g)) return w; bump("прибрано другий селектор Колір (групи з Відтінком)"); return w.replace(/\s*<param name="Колір"[^>]*>[\s\S]*?<\/param>/g, ""); });
     console.log("PCE груп із подвійним кольором виправлено: " + bad.size); }
+  // 14.12.2026 етап 2: «Колір» у фільтр Prom без другого селектора. «Колір» у Prom — одне значення з довідника (21–28 базових
+  // кольорів), «Відтінок» — точна назва постачальника. Відтінок зводимо до базового кольору (лише однозначні відповідності):
+  //  • усі відтінки групи → різні базові кольори: селектор робимо «Колір» (довідник, у фільтр), «Відтінок» прибираємо;
+  //  • усі відтінки групи → один базовий колір: «Колір» однаковий для всієї групи (не селектор), «Відтінок» лишається;
+  //  • інакше (кілька відтінків злипаються в один колір або є принт) — лише «Відтінок», без «Колір» (як зараз).
+  { const FAM = [[/^(молочн|айвор|слонов)/, ["Молочний", "Білий"]], [/^біл/, ["Білий"]], [/^(вершков|кремов|крем$)/, ["Молочний", "Бежевий"]],
+      [/^(світл\S* ?беж|темн\S* ?беж|беж|пісочн|капучин)/, ["Бежевий"]], [/^(коричн|шоколад|мокко|кав|какао|умбр|горіх)/, ["Коричневий"]],
+      [/^(сір|світло-сір|темно-сір|графіт|світло-графіт|антрацит)/, ["Сірий"]], [/^(пудр|світл\S* пудр|темн\S* пудр|персиков\S* пудр)/, ["Пудровий", "Рожевий"]],
+      [/^(рожев|світло-рожев|світл\S* рожев|яскрав\S* рожев|пильн\S* троянд)/, ["Рожевий"]], [/^малин/, ["Малиновий", "Рожевий"]], [/^фукс/, ["Фуксія"]],
+      [/^(цеглян|теракот)/, ["Теракотовий"]], [/^червон/, ["Червоний"]], [/^(бордо|бордов|вишнев|марсал)/, ["Бордовий"]],
+      [/^(темно-син|син|морськ|сапфір|джинс|світл\S* джинс|індиго|електрик)/, ["Синій"]], [/^(блакит|світло-блакит|небесн)/, ["Блакитний"]],
+      [/^(хакі|світл\S* хакі|олив)/, ["Хакі"]], [/^(фісташк|салатов)/, ["Салатовий"]], [/^(зелен|темно-зелен|смарагд|лавров|пляшков)/, ["Зелений"]],
+      [/^(гірчиц|гірчичн|темн\S* гірчиц)/, ["Гірчичний", "Жовтий"]], [/^(жовт|світл\S* жовт|лимонн)/, ["Жовтий"]], [/^(помаранч|оранж)/, ["Помаранчевий"]],
+      [/^(лаванд|бузок|бузков)/, ["Бузковий", "Фіолетовий"]], [/^фіолет/, ["Фіолетовий"]], [/^чорн/, ["Чорний"]], [/^бірюз/, ["Бірюзовий"]], [/^золот/, ["Золотистий"]]];
+    const base = (shade, cv) => { const s = low(shade).replace(/^[a-z]?-?\d+\s+/i, "").replace(/^-?\d+\s+/, "").trim(); if (!s || /,|\/| і | з |принт|квіт|зірк|смуж|клітин|горош|ведмед|сердеч|різнокол/.test(s)) return null;
+      const ex = cv.find((v) => low(v) === s); if (ex) return ex;
+      for (const [re, c] of FAM) if (re.test(s)) { for (const x of c) if (cv.includes(x)) return x; return null; } return null; };
+    const re = /<offer\b([^>]*)>([\s\S]*?)<\/offer>/g; const grp = {}; let mm;
+    const pv = (b, n) => { const r = b.match(new RegExp('<param name="' + n + '"[^>]*>([\\s\\S]*?)</param>')); return r ? unx(r[1]) : null; };
+    while ((mm = re.exec(out))) { const at = mm[1], b = mm[2]; const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; (grp[g] = grp[g] || []).push({ sh: pv(b, "Відтінок"), co: pv(b, "Колір") }); }
+    const dec = {}; let nSw = 0, nSame = 0, nNo = 0;
+    for (const [g, L] of Object.entries(grp)) {
+      const D = dict[gcat[g]]; const cv = D && D["Колір"] ? Object.keys(D["Колір"].v || {}).filter(Boolean) : []; if (!cv.length) continue;
+      if (L.some((x) => !x.sh) || L.some((x) => x.co)) continue; // або без відтінку, або колір уже є — не чіпаємо
+      const m = L.map((x) => base(x.sh, cv)); if (m.some((x) => !x)) { nNo++; continue; }
+      const shades = new Set(L.map((x) => x.sh)), cols = new Set(m);
+      if (cols.size === 1) { dec[g] = { mode: "same", map: Object.fromEntries(L.map((x, i) => [x.sh, m[i]])) }; nSame++; }
+      else if (cols.size === shades.size) { dec[g] = { mode: "switch", map: Object.fromEntries(L.map((x, i) => [x.sh, m[i]])) }; nSw++; }
+      else nNo++;
+    }
+    out = out.replace(re, (w, at, b) => { const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; const d = dec[g]; if (!d) return w;
+      const sh = pv(b, "Відтінок"); const c = d.map[sh]; if (!c) return w; let nb = b;
+      if (d.mode === "switch") nb = nb.replace(/<param name="Відтінок"[^>]*>[\s\S]*?<\/param>/, '<param name="Колір">' + esc(c) + "</param>");
+      else nb = nb.replace(/\s*$/, '\n<param name="Колір">' + esc(c) + "</param>\n");
+      bump(d.mode === "switch" ? "колір: селектор Відтінок → Колір" : "колір: один на групу"); return "<offer" + at + ">" + nb + "</offer>"; });
+    console.log("PCE колір: груп із селектором «Колір» " + nSw + ", з одним кольором " + nSame + ", без однозначного кольору " + nNo); }
   // 14.12.2026 (Дмитро: «звіт не повинен давати жодної помилки»; «заповни картки на 100%»). Помилки звіту імпорту Prom і країна:
   //  • «Невідомий виробник» (251) — бренду немає в довіднику Prom (атрибут 18). Де справжній виробник є в довіднику і це
   //    підтверджено (код товару Kiddisvit / Дмитро) — ставимо його; де немає — <vendor> не передаємо, бренд іде характеристикою «Бренд».
