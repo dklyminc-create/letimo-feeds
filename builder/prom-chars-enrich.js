@@ -73,7 +73,7 @@ function main() {
     const params = []; for (const m of o.body.matchAll(/<param name="([^"]+)"([^>]*)>([\s\S]*?)<\/param>/g)) params.push({ n: unx(m[1]), raw: m[0], v: unx(m[3]) });
     const P = {}; params.forEach((p) => (P[p.n] = p.v));
     const name = unx((o.body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) || unx((o.body.match(/<name>([\s\S]*?)<\/name>/) || [])[1]);
-    const repl = []; const add = {};
+    const repl = []; const add = {}; const unit = {};
     for (const p of params) { const a = D[p.n]; if (!isSel(a)) continue; if ((a.v || {})[p.v] !== undefined) continue;
       const v = pick(a, p.v); if (v) repl.push({ raw: p.raw, n: p.n, v }); }
     const want = (n, cands) => { const a = D[n]; if (!isSel(a) || P[n] != null) return; for (const c of cands) { const v = pick(a, c); if (v) { add[n] = v; return; } } };
@@ -104,6 +104,12 @@ function main() {
       want("Вікова група", ag); }
     // Вид виробу — перше слово назви
     { const w = (name.match(/^[«"]?([А-ЯІЇЄҐа-яіїєґ'\-]+)/) || [])[1]; if (w) want("Вид виробу", [w, w.replace(/-.*/, "")]); }
+    // 14.12.2026 етап 3: якщо перше слово не з довідника («Зимовий шолом…») — значення довідника, що стоїть у назві окремим словом
+    // (перше за порядком). Те саме для «Тип тканини» — лише коли в назві рівно одне значення довідника.
+    const inName = (n) => { const a = D[n]; if (!isSel(a)) return []; const nm = " " + low(name).replace(/[«»"(),.]/g, " ") + " ";
+      return Object.keys(a.v || {}).filter((v) => v && v.length > 2).map((v) => ({ v, i: nm.search(new RegExp("[\\s-]" + low(v).replace(/[.*+?^${}()|[\]\\]/g, "\\$&").slice(0, Math.max(4, low(v).length - 2)) + "[а-яіїєґ']{0,3}[\\s-]")) })).filter((x) => x.i >= 0).sort((a1, b1) => a1.i - b1.i); };
+    if (P["Вид виробу"] == null && !add["Вид виробу"]) { const c = inName("Вид виробу"); if (c.length) want("Вид виробу", [c[0].v]); }
+    if (P["Тип тканини"] == null && !add["Тип тканини"]) { const c = inName("Тип тканини"); if (c.length === 1) want("Тип тканини", [c[0].v]); }
     // Тип тканини
     want("Тип тканини", [P["Тип тканини"], /^(100%\s*бавовна|бавовна\s*100%)$/i.test(P["Склад"] || "") ? "Бавовна" : null]);
     // 14.12.2026 етап 2 (Дмитро: «заповни картки на 100%»): іграшки Kiddisvit — стать, вік, матеріал, живлення, персонажі
@@ -122,9 +128,15 @@ function main() {
       const pw = low(k["Живлення"] || ""); if (/^акум/.test(pw)) want("Тип живлення", ["Акумулятор"]); else if (/^батар/.test(pw)) want("Тип живлення", ["Батарейки"]);
       const vend0 = unx((o.body.match(/<vendor>([\s\S]*?)<\/vendor>/) || [])[1]);
       want("Персонажі", [k["Серія"], vend0]);
+      // габарити (мм, як у довіднику Prom): іграшка — «Габарити іграшки, см (Ш х Д х В)», упаковка — «Габарити упаковки…»
+      const dims = (str, names) => { const m = String(str || "").replace(/,/g, ".").match(/^\s*([\d.]+)\s*[xх×]\s*([\d.]+)\s*[xх×]\s*([\d.]+)/i); if (!m) return;
+        names.forEach((n, j) => { const a = D[n]; const v = Math.round(+m[j + 1] * 10); if (a && a.t === "real" && P[n] == null && v > 0 && v <= 1000) { add[n] = String(v); unit[n] = "мм"; } }); };
+      dims(k["Габарити іграшки, см (Ш х Д х В)"], ["Ширина", "Довжина", "Висота"]);
+      dims(k["Габарити упаковки, см (Ш х Д х В)"], ["Ширина упакування", "Довжина упаковки", "Висота упаковки"]);
+      if (String(k["Звук (укр.)"] || "").trim() === "є") want("Особливості", ["Звукові ефекти"]);
     }
     const country = !/<country>/.test(o.body) && P["Країна виробник"] ? P["Країна виробник"] : null;
-    return { repl, add, country, P, name };
+    return { repl, add, country, P, name, unit };
   });
   // 14.12.2026 ТЕСТ (Дмитро: «так»): у шапках розмір — характеристика різновидів, тому замість додавання
   // перейменовуємо «Розмір» → «Розмір дитячих шапок» (значення з довідника). Кількість характеристик різновидів не змінюється.
@@ -232,7 +244,7 @@ function main() {
       s = s.replace(/,\s*\d+%\s*[^,]*$/, ""); while (s.length > 130 && s.includes(",")) s = s.slice(0, s.lastIndexOf(",")); if (s.length > 130) s = s.slice(0, 130).replace(/\s+\S*$/, "");
       bump("скорочено назву (>130)"); return "<" + t + ">" + (c1 || "") + s + (c2 || "") + "</" + t + ">"; });
     for (const r of p.repl) { b = b.replace(r.raw, `<param name="${esc(r.n)}">${esc(r.v)}</param>`); bump("виправлено: " + r.n); }
-    const ins = Object.entries(p.add).map(([n, v]) => { bump("додано: " + n); return `<param name="${esc(n)}">${esc(v)}</param>`; });
+    const ins = Object.entries(p.add).map(([n, v]) => { bump("додано: " + n); return `<param name="${esc(n)}"${p.unit && p.unit[n] ? ` unit="${esc(p.unit[n])}"` : ""}>${esc(v)}</param>`; });
     if (p.country) { ins.push(`<country>${esc(p.country)}</country>`); bump("додано: <country>"); }
     if (ins.length) b = b.replace(/\s*$/, "\n" + ins.join("\n") + "\n");
     changed++; out += `<offer${o.attrs}>${b}</offer>`;
