@@ -110,7 +110,11 @@ function main() {
     const inName = (n) => { const a = D[n]; if (!isSel(a)) return []; const nm = " " + low(name).replace(/[«»"(),.]/g, " ") + " ";
       return Object.keys(a.v || {}).filter((v) => v && v.length > 2).map((v) => ({ v, i: nm.search(new RegExp("[\\s-]" + low(v).replace(/[.*+?^${}()|[\]\\]/g, "\\$&").slice(0, Math.max(4, low(v).length - 2)) + "[а-яіїєґ']{0,3}[\\s-]")) })).filter((x) => x.i >= 0).sort((a1, b1) => a1.i - b1.i); };
     if (P["Вид виробу"] == null && !add["Вид виробу"]) { const c = inName("Вид виробу"); if (c.length) want("Вид виробу", [c[0].v]); }
-    if (P["Тип тканини"] == null && !add["Тип тканини"]) { const c = inName("Тип тканини"); if (c.length === 1) want("Тип тканини", [c[0].v]); }
+    if (P["Тип тканини"] == null && !add["Тип тканини"]) { const c = inName("Тип тканини");
+      // 15.12.2026: матеріал зазвичай у назві до першої коми («Шапка з флісом «Освін», джинсовий меланж…») — беремо перший
+      // збіг до коми; після коми — колір/розмір (джинсовий меланж ≠ тканина «Джинс»).
+      const cut = low(name).indexOf(",") >= 0 ? low(name).indexOf(",") + 1 : 1e9;
+      const pre = c.filter((x) => x.i < cut); if (pre.length) want("Тип тканини", [pre[0].v]); }
     // Тип тканини
     want("Тип тканини", [P["Тип тканини"], /^(100%\s*бавовна|бавовна\s*100%)$/i.test(P["Склад"] || "") ? "Бавовна" : null]);
     // 14.12.2026 етап 2 (Дмитро: «заповни картки на 100%»): іграшки Kiddisvit — стать, вік, матеріал, живлення, персонажі
@@ -144,9 +148,15 @@ function main() {
   // Поки лише для тестових груп; після перевірки на Prom — для всіх.
   // 14.12.2026: тест на TALVI-03333 пройшов (різновиди цілі, розмір у фільтрі) — для ВСІХ шапок; для одягу — поки тестова група.
   const CLOTH_TEST_GROUPS = new Set(["3713451"]);
+  // 14.12.2026 (Дмитро обрав «фід під кабінет»): 9 груп Talvi, які Prom не дає перебудувати імпортом — у кабінеті різновиди
+  // на «Відтінок + Цвет» / старий «Размер». Для них фід повторює структуру кабінету: без перейменування розміру,
+  // без прибирання/заміни «Колір»; «Колір» — точно як у кабінеті (_data/prom-locked-groups.json).
+  let LOCK = {}; try { LOCK = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-locked-groups.json"), "utf8")).groups || {}; } catch (e) {}
+  const lockBySku = {}; for (const [b, gr] of Object.entries(LOCK)) for (const [vc, it] of Object.entries(gr.items || {})) lockBySku[vc] = { b, it, axes: gr["осі_кабінету"] || [] };
+  const lockedG = new Set(); offers.forEach((o) => { if (lockBySku[o.vc]) lockedG.add(o.gid); });
   const groupsAll = {}; offers.forEach((o, i) => (groupsAll[o.gid] = groupsAll[o.gid] || []).push(i));
   for (const [g, ids] of Object.entries(groupsAll)) {
-    const D = dict[gcat[g]]; if (!D) continue;
+    const D = dict[gcat[g]]; if (!D || lockedG.has(g)) continue;
     const target = D["Розмір дитячих шапок"] ? "Розмір дитячих шапок" : (D["Розмір дитячого одягу (за зростом)"] ? "Розмір дитячого одягу (за зростом)" : null);
     if (!target) continue;
     const A = D[target];
@@ -264,7 +274,7 @@ function main() {
   { const re = /<offer\b[^>]*\bgroup_id="(\d+)"[^>]*>[\s\S]*?<\/offer>/g; const sh = {}, co = {}; let mm;
     const pv = (b, n) => { const r = b.match(new RegExp('<param name="' + n + '"[^>]*>([\\s\\S]*?)</param>')); return r ? r[1].trim() : ""; };
     while ((mm = re.exec(out))) { const g = mm[1]; (sh[g] = sh[g] || new Set()).add(pv(mm[0], "Відтінок")); (co[g] = co[g] || new Set()).add(pv(mm[0], "Колір")); }
-    const bad = new Set(Object.keys(sh).filter((g) => sh[g].size > 1 && co[g].size > 1));
+    const bad = new Set(Object.keys(sh).filter((g) => sh[g].size > 1 && co[g].size > 1 && !lockedG.has(g)));
     out = out.replace(re, (w, g) => { if (!bad.has(g)) return w; bump("прибрано другий селектор Колір (групи з Відтінком)"); return w.replace(/\s*<param name="Колір"[^>]*>[\s\S]*?<\/param>/g, ""); });
     console.log("PCE груп із подвійним кольором виправлено: " + bad.size); }
   // 14.12.2026 етап 2: «Колір» у фільтр Prom без другого селектора. «Колір» у Prom — одне значення з довідника (21–28 базових
@@ -290,7 +300,7 @@ function main() {
     const dec = {}; let nSw = 0, nSame = 0, nNo = 0;
     for (const [g, L] of Object.entries(grp)) {
       const D = dict[gcat[g]]; const cv = D && D["Колір"] ? Object.keys(D["Колір"].v || {}).filter(Boolean) : []; if (!cv.length) continue;
-      if (L.some((x) => !x.sh) || L.some((x) => x.co)) continue; // або без відтінку, або колір уже є — не чіпаємо
+      if (lockedG.has(g) || L.some((x) => !x.sh) || L.some((x) => x.co)) continue; // або без відтінку, або колір уже є — не чіпаємо
       const m = L.map((x) => base(x.sh, cv)); if (m.some((x) => !x)) { nNo++; continue; }
       const shades = new Set(L.map((x) => x.sh)), cols = new Set(m);
       if (cols.size === 1) { dec[g] = { mode: "same", map: Object.fromEntries(L.map((x, i) => [x.sh, m[i]])) }; nSame++; }
@@ -321,6 +331,13 @@ function main() {
       const vc = unx((b.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
       if (!/<country>/.test(nb)) { const c = CB[vend] || (kd[vc] ? CK[String(kd[vc]["Страна происхождения"] || "").trim()] : null);
         if (c) { nb = nb.replace(/\s*$/, "\n<country>" + esc(c) + "</country>\n"); bump("країна: " + c); } }
+      if (lockBySku[vc]) { const L0 = lockBySku[vc]; const col = L0.it["Колір"];
+        nb = nb.replace(/\s*<param name="Колір"[^>]*>[\s\S]*?<\/param>/g, "");
+        if (col) nb = nb.replace(/\s*$/, "\n<param name=\"Колір\">" + esc(col) + "</param>\n");
+        if (!L0.axes.includes("Розмір")) { // у кабінеті розмір не є віссю різновидів (напр. «Розе») — не передаємо різний розмір
+          const sz = [...nb.matchAll(/<param name="(Розмір дитячих шапок|Розмір)"[^>]*>([\s\S]*?)<\/param>/g)];
+          if (sz.length && L0.b === "TALVI-04966-102143") nb = nb.replace(/\s*<param name="(Розмір дитячих шапок|Розмір)"[^>]*>[\s\S]*?<\/param>/g, ""); }
+        bump("група під структуру кабінету"); }
       if (VMAP[vend]) { nb = nb.replace(/<vendor>[\s\S]*?<\/vendor>/, "<vendor>" + esc(VMAP[vend]) + "</vendor>"); bump("виробник з довідника Prom: " + vend + " → " + VMAP[vend]); }
       else if (VUNK.has(vend)) { nb = nb.replace(/\s*<vendor>[\s\S]*?<\/vendor>/, ""); if (!/<param name="Бренд"/.test(nb)) nb = nb.replace(/\s*$/, "\n<param name=\"Бренд\">" + esc(vend) + "</param>\n"); bump("немає в довіднику Prom → «Бренд»: " + vend); }
       if (/available="false"/.test(at) && /<oldprice>/.test(nb)) { nb = nb.replace(/\s*<oldprice>[\s\S]*?<\/oldprice>/g, ""); bump("прибрано oldprice у відсутніх"); }
