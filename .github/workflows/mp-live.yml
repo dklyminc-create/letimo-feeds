@@ -2,7 +2,7 @@ name: "Статуси карток у кабінетах маркетплейс�
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "probe | full | find", required: false, default: "probe" }
+      mode: { description: "probe | full | find | rzorders", required: false, default: "probe" }
       find_ids: { description: "id/артикули через кому (для find)", required: false, default: "" }
       find_name: { description: "фрагмент назви (для find)", required: false, default: "" }
 permissions:

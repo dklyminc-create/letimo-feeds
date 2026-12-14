@@ -240,6 +240,17 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     }
     return;
   }
+  if (MODE === "rzorders") { // 14.12.2026: замовлення Rozetka з товаром (FIND_NAME), лише читання
+    const H = { Authorization: "Bearer " + (await rzToken()), "Content-Language": "uk", Accept: "application/json" }; const FIND_NAME = (process.env.FIND_NAME || "").toLowerCase();
+    for (let page = 1; page <= 6; page++) {
+      const r = await fetch("https://api-seller.rozetka.com.ua/orders/search?expand=purchases,status_data&sort=-id&page=" + page, { headers: H });
+      const j = await r.json().catch(() => ({})); const os = (j.content && j.content.orders) || [];
+      for (const o of os) { const ps = o.purchases || []; const hit = ps.find((p) => String((p.item_name || (p.item && p.item.name) || "")).toLowerCase().includes(FIND_NAME));
+        if (hit) console.log("MPLOG rzorder " + JSON.stringify({ id: o.id, created: o.created, status: o.status, status_name: o.status_data && o.status_data.name, item: hit.item_name || (hit.item && hit.item.name), qty: hit.quantity })); }
+      if (!os.length) break;
+    }
+    return;
+  }
   if (MODE === "changes") {
     const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
     const hid = new Set(); { let pages = 1; for (let pg = 1; pg <= pages && pg <= 200; pg++) { const r = await get("https://api-seller.rozetka.com.ua/goods/hidden?page=" + pg + "&pageSize=100", RH); const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break; a.forEach((p) => hid.add(String(p.price_offer_id))); await sleep(120); } }
