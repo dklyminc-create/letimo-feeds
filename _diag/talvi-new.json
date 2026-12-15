@@ -1,43 +1,38 @@
 {
- "at": "15.12.2026, 18:37:55",
+ "at": "15.12.2026, 20:38:09",
  "dry": false,
  "talvi": 8003,
  "site_offers": 16241,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 3,
-  "skus": 26,
+  "cards_existing": 0,
+  "skus": 0,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 26,
+  "sent": 0,
   "errors": [],
-  "warnings": 26,
-  "sample_log": "[{\"article\":\"TALVI-04169-106636\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7192_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7192_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04169-106633\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_719"
+  "warnings": 0
  },
- "chars_fixed": 11,
- "chars_todo": 11,
+ "chars_fixed": 26,
+ "chars_todo": 26,
  "chars_sample": [
-  "TALVI-04334-106610: L135 Темний беж, темна фріза, l012 світлий беж, світлий беж, темний беж",
-  "TALVI-04334-96885: L135 Темний беж, темна фріза, l012 світлий беж, світлий беж, темний беж"
+  "TALVI-04169-106636: Темно-сірий, молочний, світло-сірий, білий, світлий хакі, пудра, темний беж, світло-бежевий, блакитний, капучино, бежевий, коричневий, світло-рожевий",
+  "TALVI-04169-106633: Темно-сірий, молочний, світло-сірий, білий, світлий хакі, пудра, темний беж, світло-бежевий, блакитний, капучино, бежевий, коричневий, світло-рожевий"
  ],
  "verify": {
-  "ok": 26,
+  "ok": 0,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 1,
+  "kolr_mismatch": 0,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": [
-  "Муслінова панамка «Анді» з вушками [+в наявну] — 24",
-  "Демісезонний комплект «Рубчик» [+в наявну] — 1",
-  "Комплект демісезонний «Спейс» [+в наявну] — 1"
- ]
+ "cards": []
 }
