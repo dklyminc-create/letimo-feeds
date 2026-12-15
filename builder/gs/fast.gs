@@ -1070,7 +1070,19 @@ function kastaDedupe_(xml) {
   return xml;
 }
 
+// 15.12.2026: шоломи (11802) і захисні комплекти (11803) Micro — Kasta вимагає розмір (SIZE_NOT_FOUND «-»).
+// Беремо літерний розмір з назви: «(S)», «(M)», «(М)» кирилицею, «(L)», «(XS)». Без розміру в назві — не вигадуємо.
+function kastaSportSize_(xml) {
+  return xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, function (o) {
+    if (!/<categoryId>1180[23]<\/categoryId>/.test(o) || !/<param name="Розмір"[^>]*>-<\/param>/.test(o)) return o;
+    const n = (o.match(/<name_ua>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/name_ua>/) || [])[1] || '';
+    const m = n.match(/\((XXS|XS|S|M|М|L|XL)\)/i); let sz = m ? m[1].toUpperCase().replace('М', 'M') : '';
+    return sz ? o.replace(/(<param name="Розмір"[^>]*>)-(<\/param>)/, '$1' + sz + '$2') : o;
+  });
+}
+
 function kastaSizeFix_(xml) {
+  xml = kastaSportSize_(xml);
   const map = { '0-3 міс': '62см', '3-6 міс': '68см' };
   xml = xml.replace(/(<param name="Розмір"[^>]*>)(0-3 міс|3-6 міс)(<\/param>)/g, function (a, b, s, c) { return b + map[s] + c; });
   // 31.10.2026: Kasta не знає розмірів через слеш (74/80, 86/92, 56/62) — SIZE_NOT_FOUND у звіті фіда.
