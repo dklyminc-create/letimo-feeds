@@ -1,21 +1,26 @@
 {
- "at": "2026-12-15T12:05:28.053Z",
+ "at": "2026-12-15T12:07:03.604Z",
  "arts": [
-  "TALVI-04989-102386",
-  "TALVI-04909-101586",
-  "TALVI-04299-96544",
-  "TALVI-04948-101970",
-  "TALVI-04860-101224",
-  "TALVI-03373-87728",
-  "TALVI-03578-91675",
-  "TALVI-04857-101212",
-  "TALVI-04208-95910",
-  "TALVI-04749-100370"
+  "TALVI-03898-95080",
+  "TALVI-03898-95085",
+  "TALVI-04171-95613",
+  "TALVI-04171-95619",
+  "TALVI-04172-95674",
+  "TALVI-04298-96575",
+  "TALVI-02565-88673",
+  "TALVI-02565-88770",
+  "TALVI-02577-87788",
+  "TALVI-04848-101140",
+  "TALVI-04989-102382",
+  "TALVI-03717-92199",
+  "TALVI-03679-92107",
+  "TALVI-02312-88450",
+  "TALVI-02312-84088"
  ],
  "status": "OK",
  "products": [
   {
-   "parent_article": "TALVI-04860-101237",
+   "parent_article": "TALVI-02315-89025",
    "characteristics": {
     "title": "",
     "material": {
@@ -28,947 +33,10 @@
     },
     "vk": [],
     "kolr": {
-     "ua": "Світло-сірий"
-    },
-    "sklad": {
-     "ua": "основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04860-101224",
-   "creation_time": "2026-11-03 22:36:25",
-   "rozmir": {
-    "id": 129,
-    "value": {
-     "ua": "Універсальний"
-    }
-   },
-   "mod_title": {
-    "ua": "Манішка на липучці «Плюшик», малина, Універсальний"
-   },
-   "price": 380,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/14/89848614883501_+a934881db7.jpg",
-    "https://letimo.com.ua/content/images/14/19061482501555_+0c2e6fd430.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 238,
-    "value": {
-     "ua": "Малина"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Манішка на липучці «Плюшик»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1122,
-    "value": "Головні убори та аксесуари/Шарфи та манішки"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Манішка на липучці «Плюшик»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Мила двошарова манішка з хутром тедді</li><li>Всередені повністю утеплена флісом</li><li>Позаду на липучці, що дозволяє регулювати розмір самостійно</li><li>Декорована мінімалістичним шевроном talvi</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер</li><li>Розміри: Універсальний</li><li>Кольори: Темна пудра, Персик, Малина, Коричневий №35, Білий, Фріза, Світла пудра №7, Світло-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Манішка на липучці «Плюшик» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Манішка на липучці «Плюшик» від українського виробника Talvi. Склад: основа - 20% віскоза, 80% поліестер. Розміри Універсальний, 8 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Манішка на липучці «Плюшик» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "manishka-na-lypuchtsi-pliushyk-malyna-universalnyi",
-   "link": "https://letimo.com.ua/manishka-na-lypuchtsi-pliushyk-malyna-universalnyi/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04909-101585",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Лавандовий"
-    },
-    "sklad": {
-     "ua": "основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04909-101586",
-   "creation_time": "2026-11-03 22:40:44",
-   "rozmir": {
-    "id": 137,
-    "value": {
-     "ua": "50–52 см"
-    }
-   },
-   "mod_title": {
-    "ua": "Утеплений комплект з шарфом «Саулен», рожевий, 50–52 см"
-   },
-   "price": 1540,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/15/77751661602883_+777406fd1c.jpg",
-    "https://letimo.com.ua/content/images/15/58634644712231_+e0b7dcef57.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 4,
-    "value": {
-     "ua": "Рожевий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Утеплений комплект з шарфом «Саулен»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1128,
-    "value": "Головні убори та аксесуари/Головні убори"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Утеплений комплект з шарфом «Саулен»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимовий в'язаний комплект з шарфом</li><li>Шапка утеплена флісом по всій площині зсередини, з відворотом, що закріплений</li><li>Декорована мінімалістичним фірмовим шевроном talvi</li><li>Шапка та шарф декоровані милими трикотажними помпончиками у колір основи</li><li>Розміри шарфа: 15.5 см*120 см</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Вік: 3-5 років</li><li>Розміри (обхват голови): 50–52 см, 52–54 см, 54–56 см</li><li>Кольори: Хакі, Рожевий, Світлий жовтий, Кава, Джинс, Світла пудра, Лавандовий, Сірий, Капучіно, Помаранчевий</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_end_time": "2026-11-26 15:52:48",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    },
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Утеплений комплект з шарфом «Саулен» Talvi, 50–56 см — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Утеплений комплект з шарфом «Саулен» від українського виробника Talvi. Склад: основа - 52% віскоза, 26% еластан, 22% нейлон. Розміри 50–52 см — 54–56 см, 10 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Утеплений комплект з шарфом «Саулен» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "uteplenyi-komplekt-z-sharfom-saulen-rozhevyi-50-52-sm",
-   "link": "https://letimo.com.ua/uteplenyi-komplekt-z-sharfom-saulen-rozhevyi-50-52-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04208-95912",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Пудра"
-    },
-    "sklad": {
-     "ua": "100% бавовна"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04208-95910",
-   "creation_time": "2026-11-03 22:44:59",
-   "rozmir": {
-    "id": 160,
-    "value": {
-     "ua": "42–44 см"
-    }
-   },
-   "mod_title": {
-    "ua": "Батистова панама з рюшею «Аделія», білий, 42–44 см"
-   },
-   "price": 490,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/8/48353951655101_+bbb60f4e9d.jpg",
-    "https://letimo.com.ua/content/images/8/56070994802624_+b773c89b7b.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 17,
-    "value": {
-     "ua": "Білий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Батистова панама з рюшею «Аделія»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1128,
-    "value": "Головні убори та аксесуари/Головні убори"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Батистова панама з рюшею «Аделія»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Мила батистова панамка для дівчаток з рюшею по обідку</li><li>Дуже легенька та тоненька, буде комфортною навіть у спеку</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42–44 см, 44–46 см, 46–48 см, 48–50 см</li><li>Кольори: Персик, Лаванда, Білий, Темна пудра, Світлий беж, Молочний, Пудра</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_end_time": "2026-11-26 15:53:05",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    },
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Батистова панама з рюшею «Аделія» Talvi, 42–50 см — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Батистова панама з рюшею «Аделія» від українського виробника Talvi. Склад: 100% бавовна. Розміри 42–44 см — 48–50 см, 7 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Батистова панама з рюшею «Аделія» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "batystova-panama-z-riusheiu-adeliia-bilyi-42-44-sm",
-   "link": "https://letimo.com.ua/batystova-panama-z-riusheiu-adeliia-bilyi-42-44-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04857-101213",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Молочний №2"
-    },
-    "sklad": {
-     "ua": "основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04857-101212",
-   "creation_time": "2026-11-03 23:09:34",
-   "rozmir": {
-    "id": 171,
-    "value": {
-     "ua": "100*80см"
-    }
-   },
-   "mod_title": {
-    "ua": "Утеплений флісом плед «Плюшик», персик, 100*80см"
-   },
-   "price": 760,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/46/65552145136324_+c8a34f4d9c.jpg",
-    "https://letimo.com.ua/content/images/46/35904466010947_+ffc8812bf4.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 237,
-    "value": {
-     "ua": "Персик"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Утеплений флісом плед «Плюшик»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1108,
-    "value": "Текстиль/Пледи та покривала"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Утеплений флісом плед «Плюшик»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Неймовірно милий та м'якенький пледик для найменших діток</li><li>Основа - тканина тедді, а всередині приємний та теплий фліс</li><li>Підійде як для хлопчиків, так і для дівчаток</li><li>Розмір: 100×80 см (допустима розбіжність ±4 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер (фліс)</li><li>Розміри: 100*80см</li><li>Кольори: Світло-сірий, Світла пудра №7, Коричневий №14, Персик, Світлий беж, Темний беж №5, Фріза №8, Світлий хакі №13, Джинс №12, Молочний №2</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Утеплений флісом плед «Плюшик» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Утеплений флісом плед «Плюшик» від українського виробника Talvi. Склад: основа - 20% віскоза, 80% поліестер. Розміри 100*80см, 10 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Утеплений флісом плед «Плюшик» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "uteplenyi-flisom-pled-pliushyk-persyk-10080sm",
-   "link": "https://letimo.com.ua/uteplenyi-flisom-pled-pliushyk-persyk-10080sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04749-100367",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Світла пудра"
-    },
-    "sklad": {
-     "ua": "52% віскоза, 26% еластан, 22% нейлон"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04749-100370",
-   "creation_time": "2026-11-03 23:10:39",
-   "rozmir": {
-    "id": 146,
-    "value": {
-     "ua": "46–50 см"
-    }
-   },
-   "mod_title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія», коричневий, 46–50 см"
-   },
-   "price": 340,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/46/73625809348666_+c3e354c0f1.jpg",
-    "https://letimo.com.ua/content/images/46/70639649506061_+a8b6ce987a.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 24,
-    "value": {
      "ua": "Коричневий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1136,
-    "value": "Головні убори та аксесуари/Стрічки і пов'язки для волосся"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Пов'язка з фактурної в'язки «Елонія»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Пов'язка з фактурної в'язки для дівчаток</li><li>Одношарова, в міру щільна, добре тягнеться</li><li>Підійде орієнтовно від 1 рочку до 3-х</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 52% віскоза, 26% еластан, 22% нейлон</li><li>Розміри (обхват голови): 46–50 см</li><li>Кольори: Молочний, Коричневий, Світлий беж, Темна пудра, Світла пудра</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія» від українського виробника Talvi. Склад: 52% віскоза, 26% еластан, 22% нейлон. Розміри 46–50 см, 5 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "povyazka-z-fakturnoi-vyazky-eloniia-korychnevyi-46-50-sm",
-   "link": "https://letimo.com.ua/povyazka-z-fakturnoi-vyazky-eloniia-korychnevyi-46-50-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-03578-92336",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Чорний"
     },
     "sklad": {
-     "ua": "100% нейлон"
+     "ua": "бавовна 97%, лайкра 3%"
     },
     "stat": {
      "ua": ""
@@ -984,18 +52,18 @@
      "value": null
     }
    },
-   "article": "TALVI-03578-91675",
-   "creation_time": "2026-11-03 23:12:41",
+   "article": "TALVI-02312-88450",
+   "creation_time": "2026-11-04 01:03:32",
    "rozmir": {
-    "id": 129,
+    "id": 134,
     "value": {
-     "ua": "Універсальний"
+     "ua": "44–46 см"
     }
    },
    "mod_title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі», світла пудра, Універсальний"
+    "ua": "Шапка «Холлі одинарна», l036 світло-рожевий, 44–46 см"
    },
-   "price": 320,
+   "price": 200,
    "price_old": 0,
    "presence": {
     "id": 2,
@@ -1006,17 +74,17 @@
    "display_in_showcase": 1,
    "discount": 0,
    "images": [
-    "https://letimo.com.ua/content/images/3/54546011870091_+3e230f8b73.jpg",
-    "https://letimo.com.ua/content/images/3/25480557886560_+05059c9798.jpg"
+    "https://letimo.com.ua/content/images/34/62766466692859_+b7c256a8ee.jpg",
+    "https://letimo.com.ua/content/images/34/37274905791362_+38b6c21a4f.jpg"
    ],
    "quantity": 0,
    "short_description": {
     "ua": ""
    },
    "color": {
-    "id": 247,
+    "id": 275,
     "value": {
-     "ua": "Світла пудра"
+     "ua": "L036 Світло-рожевий"
     }
    },
    "currency": {
@@ -1028,381 +96,7 @@
    "in_stock_for_prom": "0",
    "is_digital_product": "0",
    "title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1088,
-    "value": "Головні убори та аксесуари/Рукавички"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Пухнасті зимові мітенки «Флаффі»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Пухнасті мітенки для підлітків та дорослих жінок</li><li>Виготовлені з дуже приємною та м'якої на дотик пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Коричневий, Пудра, Рожевий, Світла пудра, Білий, Молочний, Світлий беж, Бежевий, Чорний</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Пухнасті зимові мітенки «Флаффі» від українського виробника Talvi. Склад: 100% нейлон. Розміри Універсальний, 9 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "pukhnasti-zymovi-mitenky-flaffi-svitla-pudra-universalnyi",
-   "link": "https://letimo.com.ua/pukhnasti-zymovi-mitenky-flaffi-svitla-pudra-universalnyi/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-03373-83450",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Світла пудра"
-    },
-    "sklad": {
-     "ua": "основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-03373-87728",
-   "creation_time": "2026-11-04 02:06:14",
-   "rozmir": {
-    "id": 129,
-    "value": {
-     "ua": "Універсальний"
-    }
-   },
-   "mod_title": {
-    "ua": "В'язаний хомут з флісом «Берлі», світлий хакі, Універсальний"
-   },
-   "price": 280,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/30/92838821323065_+834e8b75b8.jpg",
-    "https://letimo.com.ua/content/images/30/58946822400167_+8139b6562e.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 183,
-    "value": {
-     "ua": "Світлий хакі"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "В'язаний хомут з флісом «Берлі»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1122,
-    "value": "Головні убори та аксесуари/Шарфи та манішки"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>В'язаний хомут з флісом «Берлі»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базовий тепленький хомут для діток</li><li>Декорований мінімалістичним фірмовим шевроном</li><li>Утеплений флісом по всій площині зсередини</li><li>Підійде для діток орієнтовно від рочку до 12</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри: Універсальний</li><li>Кольори: Малиновий, Лавандовий, Білий, Темна пудра, Хакі, Блакитний, Темно-сірий, Молочний, Світлий беж, Чорний, Коричневий, Темно-синій, Сірий, Світло-сірий, Бежевий, Пудра, Світло-рожевий, Кава, Рожевий, Світлий хакі, Світла пудра</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "В'язаний хомут з флісом «Берлі» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "В'язаний хомут з флісом «Берлі» від українського виробника Talvi. Склад: основа - 52% віскоза, 26% еластан, 22% нейлон. Розміри Універсальний, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "В'язаний хомут з флісом «Берлі» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "vyazanyi-khomut-z-flisom-berli-svitlyi-khaki-universalnyi",
-   "link": "https://letimo.com.ua/vyazanyi-khomut-z-flisom-berli-svitlyi-khaki-universalnyi/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04948-101971",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Чорний"
-    },
-    "sklad": {
-     "ua": "основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04948-101970",
-   "creation_time": "2026-11-04 02:08:23",
-   "rozmir": {
-    "id": 134,
-    "value": {
-     "ua": "44–46 см"
-    }
-   },
-   "mod_title": {
-    "ua": "В'язаний шолом на флісі «Маура», білий, 44–46 см"
-   },
-   "price": 480,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/7/33797783506738_+35e7f3dd02.jpg",
-    "https://letimo.com.ua/content/images/7/49117834332319_+43330e4179.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 17,
-    "value": {
-     "ua": "Білий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "В'язаний шолом на флісі «Маура»"
+    "ua": "Шапка «Холлі одинарна»"
    },
    "article_for_display": "",
    "parent": {
@@ -1419,7 +113,7 @@
    "icons": [],
    "popularity": 0,
    "description": {
-    "ua": "<p><strong>В'язаний шолом на флісі «Маура»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий шолом для діток на флісі</li><li>Завдяки своєму квадратному крою при одяганні на голову стоврюється ефект милих вушок</li><li>Однотонний, базовий</li><li>Оснащений додатково резиночкою в зоні шиї для надійного захисту від вітру та холода, а також зручного вдягання</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Вік: 9-12 міс</li><li>Розміри (обхват голови): 44–46 см, 46–48 см, 48–50 см, 50–52 см</li><li>Кольори: Темно-синій, Коричневий, Білий, Помаранчевий, Персик, Чорний, Пудра, Молочний, Світло-сірий меланж, Світло-бежевий меланж, Світло-сірий, Кавовий, Малина</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+    "ua": "<p><strong>Шапка «Холлі одинарна»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Одинарна шапочка із преміального бавовняного трикотажу</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: бавовна 97%, лайкра 3%</li><li>Розміри (обхват голови): 42–44 см, 44–46 см</li><li>Кольори: L035 Малина, Темна пудра, Бордовий, Червоний, L002 Білий, Сірий меланж, Коричневий, L168 Чорний, L155 Світлий джинс, L163 Темно-синій, L003 Молочний, L135 Темний беж, L160 Індиго, Яскравий рожевий, -3620 Лаванда, L152 Сірий, L073 Блакитний, L030 Рожевий, L036 Світло-рожевий, М2046 Кораловий, Салатовий, Корал</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
    },
    "gallery_common": [],
    "gallery_360": [],
@@ -1428,7 +122,6 @@
     "value": null
    },
    "guarantee_length": "0",
-   "countdown_end_time": "2026-11-26 15:55:31",
    "countdown_description": {
     "ua": ""
    },
@@ -1437,12 +130,12 @@
    },
    "export_to_marketplace": [
     {
-     "id": 4,
-     "value": "Facebook Feed"
-    },
-    {
      "id": 1,
      "value": "Google Feed for Merchant Center"
+    },
+    {
+     "id": 4,
+     "value": "Facebook Feed"
     }
    ],
    "condition": {
@@ -1490,20 +183,207 @@
    "accessories": [],
    "gifts": [],
    "seo_title": {
-    "ua": "В'язаний шолом на флісі «Маура» Talvi, 44–52 см — купити | LETIMO"
+    "ua": "Шапка «Холлі одинарна» Talvi — купити | LETIMO"
    },
    "seo_keywords": {
     "ua": ""
    },
    "seo_description": {
-    "ua": "В'язаний шолом на флісі «Маура» від українського виробника Talvi. Склад: основа - 50% вовна, 50% акрил. Розміри 44–46 см — 50–52 см, 13 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+    "ua": "Шапка «Холлі одинарна» від українського виробника Talvi. Склад: бавовна 97%, лайкра 3%. Розміри 42–44 см — 44–46 см, 22 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
    },
    "h1_title": {
-    "ua": "В'язаний шолом на флісі «Маура» Talvi"
+    "ua": "Шапка «Холлі одинарна» Talvi"
    },
    "wholesale_prices": [],
-   "slug": "vyazanyi-sholom-na-flisi-maura-bilyi-44-46-sm",
-   "link": "https://letimo.com.ua/vyazanyi-sholom-na-flisi-maura-bilyi-44-46-sm/",
+   "slug": "shapka-kholli-odynarna-l036-svitlo-rozhevyi-44-46-sm",
+   "link": "https://letimo.com.ua/shapka-kholli-odynarna-l036-svitlo-rozhevyi-44-46-sm/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-02315-89025",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Коричневий"
+    },
+    "sklad": {
+     "ua": "бавовна 97%, лайкра 3%"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-02312-84088",
+   "creation_time": "2026-11-04 01:03:33",
+   "rozmir": {
+    "id": 134,
+    "value": {
+     "ua": "44–46 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Шапка «Холлі одинарна», l168 чорний, 44–46 см"
+   },
+   "price": 200,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/35/90968877074642_+543172cd24.jpg",
+    "https://letimo.com.ua/content/images/35/15344769913305_+fbc3aeba83.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 300,
+    "value": {
+     "ua": "L168 Чорний"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Шапка «Холлі одинарна»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Шапка «Холлі одинарна»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Одинарна шапочка із преміального бавовняного трикотажу</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: бавовна 97%, лайкра 3%</li><li>Розміри (обхват голови): 42–44 см, 44–46 см</li><li>Кольори: L035 Малина, Темна пудра, Бордовий, Червоний, L002 Білий, Сірий меланж, Коричневий, L168 Чорний, L155 Світлий джинс, L163 Темно-синій, L003 Молочний, L135 Темний беж, L160 Індиго, Яскравий рожевий, -3620 Лаванда, L152 Сірий, L073 Блакитний, L030 Рожевий, L036 Світло-рожевий, М2046 Кораловий, Салатовий, Корал</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    },
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Шапка «Холлі одинарна» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Шапка «Холлі одинарна» від українського виробника Talvi. Склад: бавовна 97%, лайкра 3%. Розміри 42–44 см — 44–46 см, 22 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Шапка «Холлі одинарна» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "shapka-kholli-odynarna-l168-chornyi-44-46-sm",
+   "link": "https://letimo.com.ua/shapka-kholli-odynarna-l168-chornyi-44-46-sm/",
    "supplier": {
     "id": 1,
     "value": ""
@@ -1546,7 +426,7 @@
      "value": null
     }
    },
-   "article": "TALVI-04989-102386",
+   "article": "TALVI-04989-102382",
    "creation_time": "2026-11-05 20:01:07",
    "rozmir": {
     "id": 135,
@@ -1555,30 +435,30 @@
     }
    },
    "mod_title": {
-    "ua": "Зимова шапка з хутряним помпоном «Лате», марсала, 46–48 см"
+    "ua": "Зимова шапка з хутряним помпоном «Лате», світло-сірий, 46–48 см"
    },
    "price": 690,
    "price_old": 0,
    "presence": {
-    "id": 1,
+    "id": 2,
     "value": {
-     "ua": "В наявності"
+     "ua": "Немає в наявності"
     }
    },
    "display_in_showcase": 1,
    "discount": 0,
    "images": [
-    "https://letimo.com.ua/content/images/12/31243184061151_+20d233c117.jpg",
-    "https://letimo.com.ua/content/images/12/76878882275488_+ea22557856.jpg"
+    "https://letimo.com.ua/content/images/11/45353667420020_+57cb98fd4a.jpg",
+    "https://letimo.com.ua/content/images/11/90556914681335_+dcefe8a3be.jpg"
    ],
    "quantity": 0,
    "short_description": {
     "ua": ""
    },
    "color": {
-    "id": 259,
+    "id": 134,
     "value": {
-     "ua": "Марсала"
+     "ua": "Світло-сірий"
     }
    },
    "currency": {
@@ -1689,8 +569,2640 @@
     "ua": "Зимова шапка з хутряним помпоном «Лате» Talvi"
    },
    "wholesale_prices": [],
-   "slug": "zymova-shapka-z-khutrianym-pomponom-late-marsala-46-48-sm",
-   "link": "https://letimo.com.ua/zymova-shapka-z-khutrianym-pomponom-late-marsala-46-48-sm/",
+   "slug": "zymova-shapka-z-khutrianym-pomponom-late-svitlo-siryi-46-48-sm",
+   "link": "https://letimo.com.ua/zymova-shapka-z-khutrianym-pomponom-late-svitlo-siryi-46-48-sm/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-03717-92199",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Рожевий"
+    },
+    "sklad": {
+     "ua": "52% віскоза, 26% еластан, 22% нейлон"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-03717-92199",
+   "creation_time": "2026-11-05 20:07:22",
+   "rozmir": {
+    "id": 145,
+    "value": {
+     "ua": "48–52 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Демісезонний комплект «Нео» unisex, світла пудра, 48–52 см"
+   },
+   "price": 580,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/33/79906453197898_+f97affb15a.jpg",
+    "https://letimo.com.ua/content/images/33/52752843031209_+2c4b9349cf.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 247,
+    "value": {
+     "ua": "Світла пудра"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Демісезонний комплект «Нео» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Демісезонний комплект «Нео» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язаний базовий комплект, що підійде як для хлопчиків, так і для дівчаток</li><li>Однотонний, з мінімалістичним декором на шапці</li><li>Шапка одношарова, в міру щільна, з відворотом, що закріплений</li><li>Хомут одношаровий</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 52% віскоза, 26% еластан, 22% нейлон</li><li>Розміри (обхват голови): 48–52 см</li><li>Кольори: Білий, Світла пудра, Чорний, Світлий беж, Кавовий, Молочний, Світло-сірий, Бежевий, Пудра, Сірий, Темна пудра, Світлий хакі, Помаранчевий, Світло-рожевий, Блакитний, Малиновий, Коричневий, Темно-синій, Джинс, Темно-сірий, Рожевий</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-25 21:42:46",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Демісезонний комплект «Нео» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Демісезонний комплект «Нео» unisex від українського виробника Talvi. Склад: 52% віскоза, 26% еластан, 22% нейлон. Розміри 48–52 см, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Демісезонний комплект «Нео» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "demisezonnyi-komplekt-neo-unisex-svitla-pudra-48-52-sm-pid-zamovlennia",
+   "link": "https://letimo.com.ua/demisezonnyi-komplekt-neo-unisex-svitla-pudra-48-52-sm-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04848-101140",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "L135 Темний беж"
+    },
+    "sklad": {
+     "ua": "основа - 95% бавовна 5% еластан; підклад- 100% поліестер"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-04848-101140",
+   "creation_time": "2026-11-05 20:07:23",
+   "rozmir": {
+    "id": 135,
+    "value": {
+     "ua": "46–48 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Комплект демісезонний з тедді вушками «Кроп», -0110 світлий хакі, 46–48 см"
+   },
+   "price": 520,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/48/46606851958097_+e37fd9d5ea.jpg",
+    "https://letimo.com.ua/content/images/48/67245367845720_+0b0cd29250.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 272,
+    "value": {
+     "ua": "-0110 Світлий хакі"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Комплект демісезонний з тедді вушками «Кроп»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Комплект демісезонний з тедді вушками «Кроп»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Трикотажний комплект з утепленням для діток</li><li>Шапка та хомут підшиті флісом по всій площині зсередини</li><li>Шапка декорована вушками тедді</li><li>Хомут виготовлений з тканини тедді, що відмінно пасує до вушок на шапці</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 95% бавовна 5% еластан; підклад- 100% поліестер</li><li>Розміри (обхват голови): 46–48 см</li><li>Кольори: Персик, -0110 Світлий хакі, Темна фріза, L003 Молочний, Джинс, Пудра, Таш, Попелястий, L012 Світлий беж, Мокко, L135 Темний беж</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    },
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Комплект демісезонний з тедді вушками «Кроп» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Комплект демісезонний з тедді вушками «Кроп» від українського виробника Talvi. Склад: основа - 95% бавовна 5% еластан. Розміри 46–48 см, 11 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Комплект демісезонний з тедді вушками «Кроп» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "komplekt-demisezonnyi-z-teddi-vushkamy-krop-0110-svitlyi-khaki-46-48-sm",
+   "link": "https://letimo.com.ua/komplekt-demisezonnyi-z-teddi-vushkamy-krop-0110-svitlyi-khaki-46-48-sm/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-05293-104430",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Темно-сірий меланж"
+    },
+    "sklad": {
+     "ua": ""
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-02565-88673",
+   "creation_time": "2026-11-05 20:07:29",
+   "rozmir": {
+    "id": 137,
+    "value": {
+     "ua": "50–52 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Комплект з флісом «Освін», гірчиця, 50–52 см"
+   },
+   "price": 720,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/35/28589475509126_+8b28105932.jpg",
+    "https://letimo.com.ua/content/images/35/74170116771785_+1914776d95.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 249,
+    "value": {
+     "ua": "Гірчиця"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Комплект з флісом «Освін»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Комплект з флісом «Освін»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх – шерсть 50%, акрил 50%, низ – 100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48–50 см, 50–52 см, 54–56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-25 21:42:53",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Комплект з флісом «Освін» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Комплект з флісом «Освін» від українського виробника Talvi. Розміри 48–50 см — 54–56 см, 28 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Комплект з флісом «Освін» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "komplekt-z-flisom-osvin-hirchytsia-50-52-sm-pid-zamovlennia",
+   "link": "https://letimo.com.ua/komplekt-z-flisom-osvin-hirchytsia-50-52-sm-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-05293-104430",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Темно-сірий меланж"
+    },
+    "sklad": {
+     "ua": ""
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-02565-88770",
+   "creation_time": "2026-11-05 20:07:29",
+   "rozmir": {
+    "id": 137,
+    "value": {
+     "ua": "50–52 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Комплект з флісом «Освін», персик, 50–52 см"
+   },
+   "price": 720,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/36/23015192792879_+82a5a7f28f.jpg",
+    "https://letimo.com.ua/content/images/36/41269638465677_+5457e72117.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 237,
+    "value": {
+     "ua": "Персик"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Комплект з флісом «Освін»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Комплект з флісом «Освін»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх – шерсть 50%, акрил 50%, низ – 100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48–50 см, 50–52 см, 54–56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-25 21:42:53",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Комплект з флісом «Освін» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Комплект з флісом «Освін» від українського виробника Talvi. Розміри 48–50 см — 54–56 см, 28 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Комплект з флісом «Освін» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "komplekt-z-flisom-osvin-persyk-50-52-sm-pid-zamovlennia",
+   "link": "https://letimo.com.ua/komplekt-z-flisom-osvin-persyk-50-52-sm-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-05293-104430",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Темно-сірий меланж"
+    },
+    "sklad": {
+     "ua": ""
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-02577-87788",
+   "creation_time": "2026-11-05 20:07:37",
+   "rozmir": {
+    "id": 138,
+    "value": {
+     "ua": "54–56 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Комплект з флісом «Освін», білий, 54–56 см"
+   },
+   "price": 720,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/8/45555771915177_+07b4f1472a.jpg",
+    "https://letimo.com.ua/content/images/8/22056262733006_+775dec3d2a.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 17,
+    "value": {
+     "ua": "Білий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Комплект з флісом «Освін»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Комплект з флісом «Освін»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх – шерсть 50%, акрил 50%, низ – 100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48–50 см, 50–52 см, 54–56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-25 21:42:53",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Комплект з флісом «Освін» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Комплект з флісом «Освін» від українського виробника Talvi. Розміри 48–50 см — 54–56 см, 28 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Комплект з флісом «Освін» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "komplekt-z-flisom-osvin-bilyi-54-56-sm-pid-zamovlennia",
+   "link": "https://letimo.com.ua/komplekt-z-flisom-osvin-bilyi-54-56-sm-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04299-96544",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Джинс"
+    },
+    "sklad": {
+     "ua": "50% бавовна, 50% акрил"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-04298-96575",
+   "creation_time": "2026-11-05 20:08:02",
+   "rozmir": {
+    "id": 159,
+    "value": {
+     "ua": "80–86"
+    }
+   },
+   "mod_title": {
+    "ua": "Светрик «Монно» unisex, світло-бежевий, 80–86"
+   },
+   "price": 900,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/37/17895699730810_+d89e104d48.jpg",
+    "https://letimo.com.ua/content/images/37/45488458444419_+e7c30221a3.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 228,
+    "value": {
+     "ua": "Світло-бежевий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Светрик «Монно» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Светрик «Монно» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м’якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання</li><li>Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі</li><li>Вив’язана фактурною в’язкою, з еластичними манжетами, низом і горловиною в рубчик</li><li>Лаконічний дизайн легко поєднується з будь-яким одягом</li><li>Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Вік: 6-9 міс</li><li>Розміри: 74–80, 80–86, 86–92, 92–98, 98–104, 104–110, 110–116, 116–122</li><li>Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-20 00:39:21",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Светрик «Монно» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Светрик «Монно» unisex від українського виробника Talvi. Склад: 50% бавовна, 50% акрил. Розміри 74–80 — 116–122, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Светрик «Монно» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "svetryk-monno-unisex-svitlo-bezhevyi-80-86-pid-zamovlennia",
+   "link": "https://letimo.com.ua/svetryk-monno-unisex-svitlo-bezhevyi-80-86-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04299-96544",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Джинс"
+    },
+    "sklad": {
+     "ua": "50% бавовна, 50% акрил"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-04171-95613",
+   "creation_time": "2026-11-05 20:08:07",
+   "rozmir": {
+    "id": 153,
+    "value": {
+     "ua": "86–92"
+    }
+   },
+   "mod_title": {
+    "ua": "Светрик «Монно» unisex, рожевий, 86–92"
+   },
+   "price": 900,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/50/89971355755426_+25afb58ad8.jpg",
+    "https://letimo.com.ua/content/images/50/77807793692710_+da164637e9.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 4,
+    "value": {
+     "ua": "Рожевий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Светрик «Монно» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Светрик «Монно» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м’якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання</li><li>Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі</li><li>Вив’язана фактурною в’язкою, з еластичними манжетами, низом і горловиною в рубчик</li><li>Лаконічний дизайн легко поєднується з будь-яким одягом</li><li>Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Вік: 6-9 міс</li><li>Розміри: 74–80, 80–86, 86–92, 92–98, 98–104, 104–110, 110–116, 116–122</li><li>Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-20 00:39:21",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Светрик «Монно» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Светрик «Монно» unisex від українського виробника Talvi. Склад: 50% бавовна, 50% акрил. Розміри 74–80 — 116–122, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Светрик «Монно» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "svetryk-monno-unisex-rozhevyi-86-92-pid-zamovlennia",
+   "link": "https://letimo.com.ua/svetryk-monno-unisex-rozhevyi-86-92-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04299-96544",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Джинс"
+    },
+    "sklad": {
+     "ua": "50% бавовна, 50% акрил"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-04171-95619",
+   "creation_time": "2026-11-05 20:08:07",
+   "rozmir": {
+    "id": 153,
+    "value": {
+     "ua": "86–92"
+    }
+   },
+   "mod_title": {
+    "ua": "Светрик «Монно» unisex, блакитний, 86–92"
+   },
+   "price": 900,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/1/85037597467266_+e7683da4d2.jpg",
+    "https://letimo.com.ua/content/images/1/46247188675964_+7fee4846db.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 19,
+    "value": {
+     "ua": "Блакитний"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Светрик «Монно» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Светрик «Монно» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м’якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання</li><li>Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі</li><li>Вив’язана фактурною в’язкою, з еластичними манжетами, низом і горловиною в рубчик</li><li>Лаконічний дизайн легко поєднується з будь-яким одягом</li><li>Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Вік: 6-9 міс</li><li>Розміри: 74–80, 80–86, 86–92, 92–98, 98–104, 104–110, 110–116, 116–122</li><li>Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-20 00:39:21",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Светрик «Монно» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Светрик «Монно» unisex від українського виробника Talvi. Склад: 50% бавовна, 50% акрил. Розміри 74–80 — 116–122, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Светрик «Монно» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "svetryk-monno-unisex-blakytnyi-86-92-pid-zamovlennia",
+   "link": "https://letimo.com.ua/svetryk-monno-unisex-blakytnyi-86-92-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04299-96544",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Джинс"
+    },
+    "sklad": {
+     "ua": "50% бавовна, 50% акрил"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-03898-95080",
+   "creation_time": "2026-11-05 20:08:11",
+   "rozmir": {
+    "id": 154,
+    "value": {
+     "ua": "92–98"
+    }
+   },
+   "mod_title": {
+    "ua": "Светрик «Монно» unisex, білий, 92–98"
+   },
+   "price": 900,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/13/64292258543360_+05d162bc6f.jpg",
+    "https://letimo.com.ua/content/images/13/20024256347589_+46ae13a671.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 17,
+    "value": {
+     "ua": "Білий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Светрик «Монно» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Светрик «Монно» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м’якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання</li><li>Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі</li><li>Вив’язана фактурною в’язкою, з еластичними манжетами, низом і горловиною в рубчик</li><li>Лаконічний дизайн легко поєднується з будь-яким одягом</li><li>Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Вік: 6-9 міс</li><li>Розміри: 74–80, 80–86, 86–92, 92–98, 98–104, 104–110, 110–116, 116–122</li><li>Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-20 00:39:21",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Светрик «Монно» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Светрик «Монно» unisex від українського виробника Talvi. Склад: 50% бавовна, 50% акрил. Розміри 74–80 — 116–122, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Светрик «Монно» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "svetryk-monno-unisex-bilyi-92-98-pid-zamovlennia",
+   "link": "https://letimo.com.ua/svetryk-monno-unisex-bilyi-92-98-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04299-96544",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Джинс"
+    },
+    "sklad": {
+     "ua": "50% бавовна, 50% акрил"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-03898-95085",
+   "creation_time": "2026-11-05 20:08:12",
+   "rozmir": {
+    "id": 154,
+    "value": {
+     "ua": "92–98"
+    }
+   },
+   "mod_title": {
+    "ua": "Светрик «Монно» unisex, лавандовий, 92–98"
+   },
+   "price": 900,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/14/48147370257302_+86c57427ce.jpg",
+    "https://letimo.com.ua/content/images/14/50277504573345_+21d71553ab.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 105,
+    "value": {
+     "ua": "Лавандовий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Светрик «Монно» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Светрик «Монно» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м’якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання</li><li>Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі</li><li>Вив’язана фактурною в’язкою, з еластичними манжетами, низом і горловиною в рубчик</li><li>Лаконічний дизайн легко поєднується з будь-яким одягом</li><li>Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Вік: 6-9 міс</li><li>Розміри: 74–80, 80–86, 86–92, 92–98, 98–104, 104–110, 110–116, 116–122</li><li>Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-20 00:39:21",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Светрик «Монно» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Светрик «Монно» unisex від українського виробника Talvi. Склад: 50% бавовна, 50% акрил. Розміри 74–80 — 116–122, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Светрик «Монно» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "svetryk-monno-unisex-lavandovyi-92-98-pid-zamovlennia",
+   "link": "https://letimo.com.ua/svetryk-monno-unisex-lavandovyi-92-98-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-04299-96544",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Джинс"
+    },
+    "sklad": {
+     "ua": "50% бавовна, 50% акрил"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-04172-95674",
+   "creation_time": "2026-11-05 20:08:17",
+   "rozmir": {
+    "id": 155,
+    "value": {
+     "ua": "98–104"
+    }
+   },
+   "mod_title": {
+    "ua": "Светрик «Монно» unisex, рожевий, 98–104"
+   },
+   "price": 1020,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/31/23656841722954_+30325a18e6.jpg",
+    "https://letimo.com.ua/content/images/31/99406172376576_+e37783ca81.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 4,
+    "value": {
+     "ua": "Рожевий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Светрик «Монно» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1150,
+    "value": "Одяг/Кофти, светри та жилети"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Светрик «Монно» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Стильний і практичний светр для щоденного носіння в прохолодний сезон Виконаний із м’якої пряжі, приємної до тіла, добре зберігає тепло та форму після прання</li><li>Модель має вільний крій, не сковує рухів і комфортно сідає по фігурі</li><li>Вив’язана фактурною в’язкою, з еластичними манжетами, низом і горловиною в рубчик</li><li>Лаконічний дизайн легко поєднується з будь-яким одягом</li><li>Розрахований на зріст дитини 74-80 см, що зазвичай відповідає віку 6-9 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% акрил</li><li>Вік: 6-9 міс</li><li>Розміри: 74–80, 80–86, 86–92, 92–98, 98–104, 104–110, 110–116, 116–122</li><li>Кольори: Рожевий, Блакитний, Світлий джинс, Білий, Світло-бежевий, Молочний, Кавовий, Темно-бежевий, Лавандовий, Небесний, Джинс, Пудра, Коричневий, Світлий хакі, Чорний, Світло-сірий, Світло-рожевий, Бежевий, Червоний, Світла пудра, Темно-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-20 00:39:21",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Светрик «Монно» unisex Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Светрик «Монно» unisex від українського виробника Talvi. Склад: 50% бавовна, 50% акрил. Розміри 74–80 — 116–122, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Светрик «Монно» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "svetryk-monno-unisex-rozhevyi-98-104-pid-zamovlennia",
+   "link": "https://letimo.com.ua/svetryk-monno-unisex-rozhevyi-98-104-pid-zamovlennia/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-03712-92100",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Молочний"
+    },
+    "sklad": {
+     "ua": "52% віскоза, 26% еластан, 22% нейлон"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-03679-92107",
+   "creation_time": "2026-11-05 20:09:18",
+   "rozmir": {
+    "id": 145,
+    "value": {
+     "ua": "48–52 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Демісезонна шапка «Нео» unisex, світло-сірий, 48–52 см"
+   },
+   "price": 460,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/8/51026261701872_+db9beb20a9.jpg",
+    "https://letimo.com.ua/content/images/8/13765083035876_+f1db236338.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 134,
+    "value": {
+     "ua": "Світло-сірий"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Демісезонна шапка «Нео» unisex"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Демісезонна шапка «Нео» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана базова шапка, що підійде як для хлопчиків, так і для дівчаток</li><li>Однотонна, з мінімалістичним декором</li><li>Одношарова, в міру щільна, з відворотом, що закріплений</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 52% віскоза, 26% еластан, 22% нейлон</li><li>Вік: 3-9 міс</li><li>Розміри (обхват голови): 40–44 см, 44–48 см, 48–52 см</li><li>Кольори: Джинс, Світло-сірий, Пудра, Темна пудра, Помаранчевий, Блакитний, Малиновий, Темно-синій, Білий, Світла пудра, Чорний, Світлий беж, Кавовий, Молочний, Бежевий, Темно-сірий, Сірий, Рожевий, Світлий хакі, Світло-рожевий, Коричневий</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-26 15:55:39",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Демісезонна шапка «Нео» unisex Talvi, 40–52 см — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Демісезонна шапка «Нео» unisex від українського виробника Talvi. Склад: 52% віскоза, 26% еластан, 22% нейлон. Розміри 40–44 см — 48–52 см, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Демісезонна шапка «Нео» unisex Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "demisezonna-shapka-neo-unisex-svitlo-siryi-48-52-sm",
+   "link": "https://letimo.com.ua/demisezonna-shapka-neo-unisex-svitlo-siryi-48-52-sm/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  }
+ ],
+ "parents": [
+  {
+   "parent_article": "TALVI-02315-89025",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Коричневий"
+    },
+    "sklad": {
+     "ua": "бавовна 97%, лайкра 3%"
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-02315-89025",
+   "creation_time": "2026-11-04 01:03:30",
+   "rozmir": {
+    "id": 160,
+    "value": {
+     "ua": "42–44 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Шапка «Холлі одинарна», l035 малина, 42–44 см"
+   },
+   "price": 200,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/15/65268638025704_+dc68e11eb8.jpg",
+    "https://letimo.com.ua/content/images/15/79277649551628_+855bf76614.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 276,
+    "value": {
+     "ua": "L035 Малина"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Шапка «Холлі одинарна»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Шапка «Холлі одинарна»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Одинарна шапочка із преміального бавовняного трикотажу</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: бавовна 97%, лайкра 3%</li><li>Розміри (обхват голови): 42–44 см, 44–46 см</li><li>Кольори: L035 Малина, Темна пудра, Бордовий, Червоний, L002 Білий, Сірий меланж, Коричневий, L168 Чорний, L155 Світлий джинс, L163 Темно-синій, L003 Молочний, L135 Темний беж, L160 Індиго, Яскравий рожевий, -3620 Лаванда, L152 Сірий, L073 Блакитний, L030 Рожевий, L036 Світло-рожевий, М2046 Кораловий, Салатовий, Корал</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    },
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Шапка «Холлі одинарна» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Шапка «Холлі одинарна» від українського виробника Talvi. Склад: бавовна 97%, лайкра 3%. Розміри 42–44 см — 44–46 см, 22 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Шапка «Холлі одинарна» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "shapka-kholli-odynarna-l035-malyna-42-44-sm",
+   "link": "https://letimo.com.ua/shapka-kholli-odynarna-l035-malyna-42-44-sm/",
+   "supplier": {
+    "id": 1,
+    "value": ""
+   },
+   "bind_accessories": "",
+   "bind_accessories_categories": "",
+   "bind_gifts": "",
+   "bind_gifts_categories": ""
+  },
+  {
+   "parent_article": "TALVI-05293-104430",
+   "characteristics": {
+    "title": "",
+    "material": {
+     "id": 0,
+     "value": null
+    },
+    "dljaKogo": {
+     "id": 0,
+     "value": null
+    },
+    "vk": [],
+    "kolr": {
+     "ua": "Темно-сірий меланж"
+    },
+    "sklad": {
+     "ua": ""
+    },
+    "stat": {
+     "ua": ""
+    },
+    "sezon": {
+     "ua": ""
+    },
+    "kranaVirobnik": {
+     "ua": "Україна"
+    },
+    "sezonnist": {
+     "id": 0,
+     "value": null
+    }
+   },
+   "article": "TALVI-05293-104430",
+   "creation_time": "2026-11-05 20:07:24",
+   "rozmir": {
+    "id": 136,
+    "value": {
+     "ua": "48–50 см"
+    }
+   },
+   "mod_title": {
+    "ua": "Комплект з флісом «Освін», чорний, 48–50 см"
+   },
+   "price": 560,
+   "price_old": 0,
+   "presence": {
+    "id": 1,
+    "value": {
+     "ua": "В наявності"
+    }
+   },
+   "display_in_showcase": 1,
+   "discount": 0,
+   "images": [
+    "https://letimo.com.ua/content/images/8/87737530226927_+ca9d1d4cca.jpg",
+    "https://letimo.com.ua/content/images/8/84444624034965_+621f113fcb.jpg"
+   ],
+   "quantity": 0,
+   "short_description": {
+    "ua": ""
+   },
+   "color": {
+    "id": 28,
+    "value": {
+     "ua": "Чорний"
+    }
+   },
+   "currency": {
+    "id": 1,
+    "value": "UAH"
+   },
+   "gtin": "",
+   "mpn": "",
+   "in_stock_for_prom": "0",
+   "is_digital_product": "0",
+   "title": {
+    "ua": "Комплект з флісом «Освін»"
+   },
+   "article_for_display": "",
+   "parent": {
+    "id": 1128,
+    "value": "Головні убори та аксесуари/Головні убори"
+   },
+   "alt_parent": [],
+   "brand": {
+    "id": 100,
+    "value": {
+     "ua": "Talvi"
+    }
+   },
+   "icons": [],
+   "popularity": 0,
+   "description": {
+    "ua": "<p><strong>Комплект з флісом «Освін»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий базовий комплект з трикотажним помпончиком</li><li>Основа шапки - гладка в'язка, відворот - в'язка в рубчик. Шапка по всій площині всередені утпелена флісом</li><li>Хомут - щільна в'язка в рубчик, без флісу</li><li>Состав: верх – шерсть 50%, акрил 50%, низ – 100% полиэстер (фліс)</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Розміри (обхват голови): 48–50 см, 50–52 см, 54–56 см</li><li>Кольори: Чорний, Кавовий, Світло-рожевий, Світлий джинс, Світло-бежевий меланж, Темно-синій, Білий, Пудра, Гірчиця, Персик, Коричневий, Джинсовий меланж, Малина, Хакі, Молочний, Бежевий, Темна пудра, Блакитний, Рожевий, Світло-сірий, Темно-сірий меланж, Світлий хакі, Зелений, Помаранчевий, Лаванда, Бордо, Світло-сірий меланж, Червоний</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+   },
+   "gallery_common": [],
+   "gallery_360": [],
+   "guarantee_shop": {
+    "id": 0,
+    "value": null
+   },
+   "guarantee_length": "0",
+   "countdown_end_time": "2026-11-25 21:42:53",
+   "countdown_description": {
+    "ua": ""
+   },
+   "marketplace_description": {
+    "ua": ""
+   },
+   "export_to_marketplace": [
+    {
+     "id": 4,
+     "value": "Facebook Feed"
+    },
+    {
+     "id": 1,
+     "value": "Google Feed for Merchant Center"
+    }
+   ],
+   "condition": {
+    "id": 1,
+    "value": {
+     "ua": "Новий"
+    }
+   },
+   "adult": "0",
+   "pre_order_delivery_time": "0",
+   "installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "monobank_installments_payment": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "vchasno_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "pumb_installments_payments": {
+    "id": 1,
+    "value": "Выкл"
+   },
+   "checkbox_taxes": {
+    "id": 0,
+    "value": null
+   },
+   "uktzed": "",
+   "novapost_producer_and_model": "",
+   "novapost_material": "",
+   "novapost_material_eng": "",
+   "novapost_actual_weight": "0",
+   "novapost_packing_type": {
+    "id": 0,
+    "value": null
+   },
+   "novapost_made_in_country_code": "",
+   "novapost_measurements": {
+    "id": 0,
+    "value": null
+   },
+   "accessories": [],
+   "gifts": [],
+   "seo_title": {
+    "ua": "Комплект з флісом «Освін» Talvi — купити | LETIMO"
+   },
+   "seo_keywords": {
+    "ua": ""
+   },
+   "seo_description": {
+    "ua": "Комплект з флісом «Освін» від українського виробника Talvi. Розміри 48–50 см — 54–56 см, 28 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+   },
+   "h1_title": {
+    "ua": "Комплект з флісом «Освін» Talvi"
+   },
+   "wholesale_prices": [],
+   "slug": "komplekt-z-flisom-osvin-chornyi-48-50-sm-pid-zamovlennia",
+   "link": "https://letimo.com.ua/komplekt-z-flisom-osvin-chornyi-48-50-sm-pid-zamovlennia/",
    "supplier": {
     "id": 1,
     "value": ""
@@ -1887,198 +3399,9 @@
    "bind_accessories_categories": "",
    "bind_gifts": "",
    "bind_gifts_categories": ""
-  }
- ],
- "parents": [
-  {
-   "parent_article": "TALVI-04860-101237",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Світло-сірий"
-    },
-    "sklad": {
-     "ua": "основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04860-101237",
-   "creation_time": "2026-11-03 22:36:25",
-   "rozmir": {
-    "id": 129,
-    "value": {
-     "ua": "Універсальний"
-    }
-   },
-   "mod_title": {
-    "ua": "Манішка на липучці «Плюшик», темна пудра, Універсальний"
-   },
-   "price": 380,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/12/68573756390114_+4c07c142e0.jpg",
-    "https://letimo.com.ua/content/images/12/47413295257898_+72b73b7595.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 236,
-    "value": {
-     "ua": "Темна пудра"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Манішка на липучці «Плюшик»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1122,
-    "value": "Головні убори та аксесуари/Шарфи та манішки"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Манішка на липучці «Плюшик»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Мила двошарова манішка з хутром тедді</li><li>Всередені повністю утеплена флісом</li><li>Позаду на липучці, що дозволяє регулювати розмір самостійно</li><li>Декорована мінімалістичним шевроном talvi</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер</li><li>Розміри: Універсальний</li><li>Кольори: Темна пудра, Персик, Малина, Коричневий №35, Білий, Фріза, Світла пудра №7, Світло-сірий</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Манішка на липучці «Плюшик» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Манішка на липучці «Плюшик» від українського виробника Talvi. Склад: основа - 20% віскоза, 80% поліестер. Розміри Універсальний, 8 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Манішка на липучці «Плюшик» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "manishka-na-lypuchtsi-pliushyk-temna-pudra-universalnyi",
-   "link": "https://letimo.com.ua/manishka-na-lypuchtsi-pliushyk-temna-pudra-universalnyi/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
   },
   {
-   "parent_article": "TALVI-04909-101585",
+   "parent_article": "TALVI-03712-92100",
    "characteristics": {
     "title": "",
     "material": {
@@ -2091,570 +3414,7 @@
     },
     "vk": [],
     "kolr": {
-     "ua": "Лавандовий"
-    },
-    "sklad": {
-     "ua": "основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04909-101585",
-   "creation_time": "2026-11-03 22:40:44",
-   "rozmir": {
-    "id": 137,
-    "value": {
-     "ua": "50–52 см"
-    }
-   },
-   "mod_title": {
-    "ua": "Утеплений комплект з шарфом «Саулен», хакі, 50–52 см"
-   },
-   "price": 1540,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/14/13280358584778_+5368346795.jpg",
-    "https://letimo.com.ua/content/images/14/94374216100615_+f8387c94c6.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 53,
-    "value": {
-     "ua": "Хакі"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Утеплений комплект з шарфом «Саулен»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1128,
-    "value": "Головні убори та аксесуари/Головні убори"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Утеплений комплект з шарфом «Саулен»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимовий в'язаний комплект з шарфом</li><li>Шапка утеплена флісом по всій площині зсередини, з відворотом, що закріплений</li><li>Декорована мінімалістичним фірмовим шевроном talvi</li><li>Шапка та шарф декоровані милими трикотажними помпончиками у колір основи</li><li>Розміри шарфа: 15.5 см*120 см</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Вік: 3-5 років</li><li>Розміри (обхват голови): 50–52 см, 52–54 см, 54–56 см</li><li>Кольори: Хакі, Рожевий, Світлий жовтий, Кава, Джинс, Світла пудра, Лавандовий, Сірий, Капучіно, Помаранчевий</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_end_time": "2026-11-26 15:52:48",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    },
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Утеплений комплект з шарфом «Саулен» Talvi, 50–56 см — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Утеплений комплект з шарфом «Саулен» від українського виробника Talvi. Склад: основа - 52% віскоза, 26% еластан, 22% нейлон. Розміри 50–52 см — 54–56 см, 10 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Утеплений комплект з шарфом «Саулен» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "uteplenyi-komplekt-z-sharfom-saulen-khaki-50-52-sm",
-   "link": "https://letimo.com.ua/uteplenyi-komplekt-z-sharfom-saulen-khaki-50-52-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04208-95912",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Пудра"
-    },
-    "sklad": {
-     "ua": "100% бавовна"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04208-95912",
-   "creation_time": "2026-11-03 22:44:59",
-   "rozmir": {
-    "id": 160,
-    "value": {
-     "ua": "42–44 см"
-    }
-   },
-   "mod_title": {
-    "ua": "Батистова панама з рюшею «Аделія», персик, 42–44 см"
-   },
-   "price": 490,
-   "price_old": 0,
-   "presence": {
-    "id": 1,
-    "value": {
-     "ua": "В наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/6/90996145712838_+15a26f89c7.jpg",
-    "https://letimo.com.ua/content/images/6/30009055036979_+6b1b05e6c2.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 237,
-    "value": {
-     "ua": "Персик"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Батистова панама з рюшею «Аделія»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1128,
-    "value": "Головні убори та аксесуари/Головні убори"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Батистова панама з рюшею «Аделія»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Мила батистова панамка для дівчаток з рюшею по обідку</li><li>Дуже легенька та тоненька, буде комфортною навіть у спеку</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% бавовна</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 42–44 см, 44–46 см, 46–48 см, 48–50 см</li><li>Кольори: Персик, Лаванда, Білий, Темна пудра, Світлий беж, Молочний, Пудра</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_end_time": "2026-11-26 15:53:05",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    },
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Батистова панама з рюшею «Аделія» Talvi, 42–50 см — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Батистова панама з рюшею «Аделія» від українського виробника Talvi. Склад: 100% бавовна. Розміри 42–44 см — 48–50 см, 7 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Батистова панама з рюшею «Аделія» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "batystova-panama-z-riusheiu-adeliia-persyk-42-44-sm",
-   "link": "https://letimo.com.ua/batystova-panama-z-riusheiu-adeliia-persyk-42-44-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04857-101213",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Молочний №2"
-    },
-    "sklad": {
-     "ua": "основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04857-101213",
-   "creation_time": "2026-11-03 23:09:34",
-   "rozmir": {
-    "id": 171,
-    "value": {
-     "ua": "100*80см"
-    }
-   },
-   "mod_title": {
-    "ua": "Утеплений флісом плед «Плюшик», світло-сірий, 100*80см"
-   },
-   "price": 760,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/43/74911765191261_+e7ea74c65e.jpg",
-    "https://letimo.com.ua/content/images/43/25590880864947_+41dcf5a142.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 134,
-    "value": {
-     "ua": "Світло-сірий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Утеплений флісом плед «Плюшик»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1108,
-    "value": "Текстиль/Пледи та покривала"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Утеплений флісом плед «Плюшик»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Неймовірно милий та м'якенький пледик для найменших діток</li><li>Основа - тканина тедді, а всередині приємний та теплий фліс</li><li>Підійде як для хлопчиків, так і для дівчаток</li><li>Розмір: 100×80 см (допустима розбіжність ±4 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер (фліс)</li><li>Розміри: 100*80см</li><li>Кольори: Світло-сірий, Світла пудра №7, Коричневий №14, Персик, Світлий беж, Темний беж №5, Фріза №8, Світлий хакі №13, Джинс №12, Молочний №2</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Утеплений флісом плед «Плюшик» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Утеплений флісом плед «Плюшик» від українського виробника Talvi. Склад: основа - 20% віскоза, 80% поліестер. Розміри 100*80см, 10 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Утеплений флісом плед «Плюшик» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "uteplenyi-flisom-pled-pliushyk-svitlo-siryi-10080sm",
-   "link": "https://letimo.com.ua/uteplenyi-flisom-pled-pliushyk-svitlo-siryi-10080sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04749-100367",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Світла пудра"
+     "ua": "Молочний"
     },
     "sklad": {
      "ua": "52% віскоза, 26% еластан, 22% нейлон"
@@ -2673,579 +3433,18 @@
      "value": null
     }
    },
-   "article": "TALVI-04749-100367",
-   "creation_time": "2026-11-03 23:10:39",
+   "article": "TALVI-03712-92100",
+   "creation_time": "2026-11-05 20:09:08",
    "rozmir": {
-    "id": 146,
+    "id": 149,
     "value": {
-     "ua": "46–50 см"
+     "ua": "40–44 см"
     }
    },
    "mod_title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія», молочний, 46–50 см"
+    "ua": "Демісезонна шапка «Нео» unisex, джинс, 40–44 см"
    },
-   "price": 340,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/45/66318550364973_+2934b1004c.jpg",
-    "https://letimo.com.ua/content/images/45/95232976618446_+7ec0ee4b2d.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 33,
-    "value": {
-     "ua": "Молочний"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1136,
-    "value": "Головні убори та аксесуари/Стрічки і пов'язки для волосся"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Пов'язка з фактурної в'язки «Елонія»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Пов'язка з фактурної в'язки для дівчаток</li><li>Одношарова, в міру щільна, добре тягнеться</li><li>Підійде орієнтовно від 1 рочку до 3-х</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 52% віскоза, 26% еластан, 22% нейлон</li><li>Розміри (обхват голови): 46–50 см</li><li>Кольори: Молочний, Коричневий, Світлий беж, Темна пудра, Світла пудра</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія» від українського виробника Talvi. Склад: 52% віскоза, 26% еластан, 22% нейлон. Розміри 46–50 см, 5 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Пов'язка з фактурної в'язки «Елонія» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "povyazka-z-fakturnoi-vyazky-eloniia-molochnyi-46-50-sm",
-   "link": "https://letimo.com.ua/povyazka-z-fakturnoi-vyazky-eloniia-molochnyi-46-50-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-03578-92336",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Чорний"
-    },
-    "sklad": {
-     "ua": "100% нейлон"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-03578-92336",
-   "creation_time": "2026-11-03 23:12:41",
-   "rozmir": {
-    "id": 129,
-    "value": {
-     "ua": "Універсальний"
-    }
-   },
-   "mod_title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі», коричневий, Універсальний"
-   },
-   "price": 320,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/50/16225080829802_+46e783dfcb.jpg",
-    "https://letimo.com.ua/content/images/50/32587977629892_+f6f4ab599a.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 24,
-    "value": {
-     "ua": "Коричневий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1088,
-    "value": "Головні убори та аксесуари/Рукавички"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Пухнасті зимові мітенки «Флаффі»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Пухнасті мітенки для підлітків та дорослих жінок</li><li>Виготовлені з дуже приємною та м'якої на дотик пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 100% нейлон</li><li>Розміри: Універсальний</li><li>Кольори: Коричневий, Пудра, Рожевий, Світла пудра, Білий, Молочний, Світлий беж, Бежевий, Чорний</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Пухнасті зимові мітенки «Флаффі» від українського виробника Talvi. Склад: 100% нейлон. Розміри Універсальний, 9 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Пухнасті зимові мітенки «Флаффі» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "pukhnasti-zymovi-mitenky-flaffi-korychnevyi-universalnyi",
-   "link": "https://letimo.com.ua/pukhnasti-zymovi-mitenky-flaffi-korychnevyi-universalnyi/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-03373-83450",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Світла пудра"
-    },
-    "sklad": {
-     "ua": "основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-03373-83450",
-   "creation_time": "2026-11-04 02:06:12",
-   "rozmir": {
-    "id": 129,
-    "value": {
-     "ua": "Універсальний"
-    }
-   },
-   "mod_title": {
-    "ua": "В'язаний хомут з флісом «Берлі», малиновий, Універсальний"
-   },
-   "price": 280,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/11/94981123397573_+d4e6480c8d.jpg",
-    "https://letimo.com.ua/content/images/11/92058271799691_+debc8d9eee.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 113,
-    "value": {
-     "ua": "Малиновий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "В'язаний хомут з флісом «Берлі»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1122,
-    "value": "Головні убори та аксесуари/Шарфи та манішки"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>В'язаний хомут з флісом «Берлі»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базовий тепленький хомут для діток</li><li>Декорований мінімалістичним фірмовим шевроном</li><li>Утеплений флісом по всій площині зсередини</li><li>Підійде для діток орієнтовно від рочку до 12</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри: Універсальний</li><li>Кольори: Малиновий, Лавандовий, Білий, Темна пудра, Хакі, Блакитний, Темно-сірий, Молочний, Світлий беж, Чорний, Коричневий, Темно-синій, Сірий, Світло-сірий, Бежевий, Пудра, Світло-рожевий, Кава, Рожевий, Світлий хакі, Світла пудра</li></ul><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "В'язаний хомут з флісом «Берлі» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "В'язаний хомут з флісом «Берлі» від українського виробника Talvi. Склад: основа - 52% віскоза, 26% еластан, 22% нейлон. Розміри Універсальний, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "В'язаний хомут з флісом «Берлі» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "vyazanyi-khomut-z-flisom-berli-malynovyi-universalnyi",
-   "link": "https://letimo.com.ua/vyazanyi-khomut-z-flisom-berli-malynovyi-universalnyi/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04948-101971",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Чорний"
-    },
-    "sklad": {
-     "ua": "основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04948-101971",
-   "creation_time": "2026-11-04 02:08:23",
-   "rozmir": {
-    "id": 134,
-    "value": {
-     "ua": "44–46 см"
-    }
-   },
-   "mod_title": {
-    "ua": "В'язаний шолом на флісі «Маура», темно-синій, 44–46 см"
-   },
-   "price": 480,
+   "price": 460,
    "price_old": 0,
    "presence": {
     "id": 1,
@@ -3256,17 +3455,17 @@
    "display_in_showcase": 1,
    "discount": 0,
    "images": [
-    "https://letimo.com.ua/content/images/5/71288557004231_+679273b483.jpg",
-    "https://letimo.com.ua/content/images/5/93598107850640_+e531bbca72.jpg"
+    "https://letimo.com.ua/content/images/16/12208156085424_+e2bc8640c7.jpg",
+    "https://letimo.com.ua/content/images/16/63527447717779_+3a4915569c.jpg"
    ],
    "quantity": 0,
    "short_description": {
     "ua": ""
    },
    "color": {
-    "id": 23,
+    "id": 144,
     "value": {
-     "ua": "Темно-синій"
+     "ua": "Джинс"
     }
    },
    "currency": {
@@ -3278,7 +3477,7 @@
    "in_stock_for_prom": "0",
    "is_digital_product": "0",
    "title": {
-    "ua": "В'язаний шолом на флісі «Маура»"
+    "ua": "Демісезонна шапка «Нео» unisex"
    },
    "article_for_display": "",
    "parent": {
@@ -3295,7 +3494,7 @@
    "icons": [],
    "popularity": 0,
    "description": {
-    "ua": "<p><strong>В'язаний шолом на флісі «Маура»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Милий шолом для діток на флісі</li><li>Завдяки своєму квадратному крою при одяганні на голову стоврюється ефект милих вушок</li><li>Однотонний, базовий</li><li>Оснащений додатково резиночкою в зоні шиї для надійного захисту від вітру та холода, а також зручного вдягання</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Вік: 9-12 міс</li><li>Розміри (обхват голови): 44–46 см, 46–48 см, 48–50 см, 50–52 см</li><li>Кольори: Темно-синій, Коричневий, Білий, Помаранчевий, Персик, Чорний, Пудра, Молочний, Світло-сірий меланж, Світло-бежевий меланж, Світло-сірий, Кавовий, Малина</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
+    "ua": "<p><strong>Демісезонна шапка «Нео» unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана базова шапка, що підійде як для хлопчиків, так і для дівчаток</li><li>Однотонна, з мінімалістичним декором</li><li>Одношарова, в міру щільна, з відворотом, що закріплений</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 52% віскоза, 26% еластан, 22% нейлон</li><li>Вік: 3-9 міс</li><li>Розміри (обхват голови): 40–44 см, 44–48 см, 48–52 см</li><li>Кольори: Джинс, Світло-сірий, Пудра, Темна пудра, Помаранчевий, Блакитний, Малиновий, Темно-синій, Білий, Світла пудра, Чорний, Світлий беж, Кавовий, Молочний, Бежевий, Темно-сірий, Сірий, Рожевий, Світлий хакі, Світло-рожевий, Коричневий</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
    },
    "gallery_common": [],
    "gallery_360": [],
@@ -3304,7 +3503,7 @@
     "value": null
    },
    "guarantee_length": "0",
-   "countdown_end_time": "2026-11-26 15:55:31",
+   "countdown_end_time": "2026-11-26 15:55:39",
    "countdown_description": {
     "ua": ""
    },
@@ -3366,207 +3565,20 @@
    "accessories": [],
    "gifts": [],
    "seo_title": {
-    "ua": "В'язаний шолом на флісі «Маура» Talvi, 44–52 см — купити | LETIMO"
+    "ua": "Демісезонна шапка «Нео» unisex Talvi, 40–52 см — купити | LETIMO"
    },
    "seo_keywords": {
     "ua": ""
    },
    "seo_description": {
-    "ua": "В'язаний шолом на флісі «Маура» від українського виробника Talvi. Склад: основа - 50% вовна, 50% акрил. Розміри 44–46 см — 50–52 см, 13 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
+    "ua": "Демісезонна шапка «Нео» unisex від українського виробника Talvi. Склад: 52% віскоза, 26% еластан, 22% нейлон. Розміри 40–44 см — 48–52 см, 21 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
    },
    "h1_title": {
-    "ua": "В'язаний шолом на флісі «Маура» Talvi"
+    "ua": "Демісезонна шапка «Нео» unisex Talvi"
    },
    "wholesale_prices": [],
-   "slug": "vyazanyi-sholom-na-flisi-maura-temno-synii-44-46-sm",
-   "link": "https://letimo.com.ua/vyazanyi-sholom-na-flisi-maura-temno-synii-44-46-sm/",
-   "supplier": {
-    "id": 1,
-    "value": ""
-   },
-   "bind_accessories": "",
-   "bind_accessories_categories": "",
-   "bind_gifts": "",
-   "bind_gifts_categories": ""
-  },
-  {
-   "parent_article": "TALVI-04989-102382",
-   "characteristics": {
-    "title": "",
-    "material": {
-     "id": 0,
-     "value": null
-    },
-    "dljaKogo": {
-     "id": 0,
-     "value": null
-    },
-    "vk": [],
-    "kolr": {
-     "ua": "Коричневий"
-    },
-    "sklad": {
-     "ua": "основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)"
-    },
-    "stat": {
-     "ua": ""
-    },
-    "sezon": {
-     "ua": ""
-    },
-    "kranaVirobnik": {
-     "ua": "Україна"
-    },
-    "sezonnist": {
-     "id": 0,
-     "value": null
-    }
-   },
-   "article": "TALVI-04989-102382",
-   "creation_time": "2026-11-05 20:01:07",
-   "rozmir": {
-    "id": 135,
-    "value": {
-     "ua": "46–48 см"
-    }
-   },
-   "mod_title": {
-    "ua": "Зимова шапка з хутряним помпоном «Лате», світло-сірий, 46–48 см"
-   },
-   "price": 690,
-   "price_old": 0,
-   "presence": {
-    "id": 2,
-    "value": {
-     "ua": "Немає в наявності"
-    }
-   },
-   "display_in_showcase": 1,
-   "discount": 0,
-   "images": [
-    "https://letimo.com.ua/content/images/11/45353667420020_+57cb98fd4a.jpg",
-    "https://letimo.com.ua/content/images/11/90556914681335_+dcefe8a3be.jpg"
-   ],
-   "quantity": 0,
-   "short_description": {
-    "ua": ""
-   },
-   "color": {
-    "id": 134,
-    "value": {
-     "ua": "Світло-сірий"
-    }
-   },
-   "currency": {
-    "id": 1,
-    "value": "UAH"
-   },
-   "gtin": "",
-   "mpn": "",
-   "in_stock_for_prom": "0",
-   "is_digital_product": "0",
-   "title": {
-    "ua": "Зимова шапка з хутряним помпоном «Лате»"
-   },
-   "article_for_display": "",
-   "parent": {
-    "id": 1128,
-    "value": "Головні убори та аксесуари/Головні убори"
-   },
-   "alt_parent": [],
-   "brand": {
-    "id": 100,
-    "value": {
-     "ua": "Talvi"
-    }
-   },
-   "icons": [],
-   "popularity": 0,
-   "description": {
-    "ua": "<p><strong>Зимова шапка з хутряним помпоном «Лате»</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимова шапочка для діток</li><li>Виготовлена з теплої, м'якої пряжі, на дотик як \"кашемір\"</li><li>Відворот закріплний</li><li>Помпон виготовлений з високоякісного штучного хутра</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46–48 см</li><li>Кольори: Світло-сірий, Марсала, Молочний, Світла пудра, Чорний, Сірий меланж, Темно-синій, Бежевий, Білий, Коричневий</li></ul><h3>Як обрати розмір</h3><p>Виміряйте обхват голови дитини сантиметровою стрічкою по лінії над бровами й над вухами. Оберіть розмір, у діапазон якого потрапляє мірка; якщо мірка на межі — беріть більший розмір. Сумніваєтеся — напишіть нам, підкажемо.</p><h3>Часті запитання</h3><p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів використання, з бирками.</p>"
-   },
-   "gallery_common": [],
-   "gallery_360": [],
-   "guarantee_shop": {
-    "id": 0,
-    "value": null
-   },
-   "guarantee_length": "0",
-   "countdown_description": {
-    "ua": ""
-   },
-   "marketplace_description": {
-    "ua": ""
-   },
-   "export_to_marketplace": [
-    {
-     "id": 1,
-     "value": "Google Feed for Merchant Center"
-    },
-    {
-     "id": 4,
-     "value": "Facebook Feed"
-    }
-   ],
-   "condition": {
-    "id": 1,
-    "value": {
-     "ua": "Новий"
-    }
-   },
-   "adult": "0",
-   "pre_order_delivery_time": "0",
-   "installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "monobank_installments_payment": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "vchasno_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "pumb_installments_payments": {
-    "id": 1,
-    "value": "Выкл"
-   },
-   "checkbox_taxes": {
-    "id": 0,
-    "value": null
-   },
-   "uktzed": "",
-   "novapost_producer_and_model": "",
-   "novapost_material": "",
-   "novapost_material_eng": "",
-   "novapost_actual_weight": "0",
-   "novapost_packing_type": {
-    "id": 0,
-    "value": null
-   },
-   "novapost_made_in_country_code": "",
-   "novapost_measurements": {
-    "id": 0,
-    "value": null
-   },
-   "accessories": [],
-   "gifts": [],
-   "seo_title": {
-    "ua": "Зимова шапка з хутряним помпоном «Лате» Talvi — купити | LETIMO"
-   },
-   "seo_keywords": {
-    "ua": ""
-   },
-   "seo_description": {
-    "ua": "Зимова шапка з хутряним помпоном «Лате» від українського виробника Talvi. Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс). Розміри 46–48 см, 10 кольорів. Доставка Новою Поштою, обмін і повернення 14 днів."
-   },
-   "h1_title": {
-    "ua": "Зимова шапка з хутряним помпоном «Лате» Talvi"
-   },
-   "wholesale_prices": [],
-   "slug": "zymova-shapka-z-khutrianym-pomponom-late-svitlo-siryi-46-48-sm",
-   "link": "https://letimo.com.ua/zymova-shapka-z-khutrianym-pomponom-late-svitlo-siryi-46-48-sm/",
+   "slug": "demisezonna-shapka-neo-unisex-dzhyns-40-44-sm",
+   "link": "https://letimo.com.ua/demisezonna-shapka-neo-unisex-dzhyns-40-44-sm/",
    "supplier": {
     "id": 1,
     "value": ""
