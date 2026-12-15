@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 19:28">
+<yml_catalog date="2026-12-15 19:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -77,6 +77,15 @@ SYSTEM "shops.dtd">
 <category id="11473" parentId="1147">Лосини</category>
 <category id="11551" parentId="1155">Халати</category>
 <category id="11552" parentId="1155">Сумки в пологовий</category>
+<category id="11801" parentId="1180">Самокати</category>
+<category id="11802" parentId="1180">Шоломи</category>
+<category id="11803" parentId="1180">Захист</category>
+<category id="11804" parentId="1180">Для пісочниці</category>
+<category id="11811" parentId="1181">Скарбнички</category>
+<category id="11812" parentId="1181">Мильні бульбашки</category>
+<category id="11813" parentId="1181">Водна зброя</category>
+<category id="11814" parentId="1181">Луки</category>
+<category id="11815" parentId="1181">М'які іграшки</category>
 </categories>
   <offers>
    <offer id="513" available="true">
@@ -104077,7 +104086,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6169" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11804</categoryId>
 <vendor>Battat</vendor>
 <article>LT1657451</article>
 <name_ua><![CDATA[Набір Для Гри З Піском І Водою - Відерце Море]]></name_ua>
@@ -104170,7 +104179,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6173" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11811</categoryId>
 <vendor>MONOGRAM</vendor>
 <article>LT1661451</article>
 <name_ua><![CDATA[Скарбничка Monogram серії Гаррі Поттер Deluxe - Золотий Снич]]></name_ua>
@@ -104788,7 +104797,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6203" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT1691451</article>
 <name_ua><![CDATA[Захисний шолом MICRO - Малиновий (S)]]></name_ua>
@@ -105794,7 +105803,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6249" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11803</categoryId>
 <vendor>Micro</vendor>
 <article>LT1737451</article>
 <name_ua><![CDATA[Захисний комплект налокітники та наколінники MICRO - Синій (М)]]></name_ua>
@@ -106251,7 +106260,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6271" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT1759451</article>
 <name_ua><![CDATA[Захисний шоломй MICRO - Темно-синій металік (M)]]></name_ua>
@@ -106274,7 +106283,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6272" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11803</categoryId>
 <vendor>Micro</vendor>
 <article>LT1760451</article>
 <name_ua><![CDATA[Захисний комплект налокітники та наколінники Micro - Синій (S.)]]></name_ua>
@@ -106499,7 +106508,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6283" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1771451</article>
 <name_ua><![CDATA[Самокат Micro серії Sprite - Пурпуровий металік]]></name_ua>
@@ -109270,7 +109279,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6417" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1905451</article>
 <name_ua><![CDATA[Самокат Micro серії Sprite – Чорний]]></name_ua>
@@ -109339,7 +109348,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6420" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1908451</article>
 <name_ua><![CDATA[Самокат Micro серії Maxi Deluxe Neon LED – Зелений папуга]]></name_ua>
@@ -109663,7 +109672,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6436" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT1924451</article>
 <name_ua><![CDATA[Захисний шолом MICRO - Стикер (54-58 cm)]]></name_ua>
@@ -109898,7 +109907,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6447" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1935451</article>
 <name_ua><![CDATA[Самокат Micro серії Mini Deluxe Fairy Glitter LED – Пурпуровий]]></name_ua>
@@ -109940,7 +109949,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6449" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1937451</article>
 <name_ua><![CDATA[Самокат MICRO серії Sprite LED – Блакитний океан]]></name_ua>
@@ -110201,7 +110210,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6462" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11812</categoryId>
 <vendor>Bunch O Bubbles</vendor>
 <article>LT1950451</article>
 <name_ua><![CDATA[Ігровий набір Bunch O Bubbles серії Medium - Бластер з мильними бульбашками]]></name_ua>
@@ -110327,7 +110336,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6468" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT1956451</article>
 <name_ua><![CDATA[Захисний шолом MICRO - Скутерозавр (M)]]></name_ua>
@@ -110551,7 +110560,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6479" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1967451</article>
 <name_ua><![CDATA[Самокат Micro серії Mini Deluxe Glow LED – Арктичний синій]]></name_ua>
@@ -110762,7 +110771,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6489" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT1977451</article>
 <name_ua><![CDATA[Самокат MICRO складаний серії Maxi Deluxe LED – Рожевий]]></name_ua>
@@ -112307,7 +112316,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6564" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2052451</article>
 <name_ua><![CDATA[Самокат Micro серії Trixx & Ramp - Синій]]></name_ua>
@@ -112633,7 +112642,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6580" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2068451</article>
 <name_ua><![CDATA[Самокат MICRO серії Mini Deluxe Magic – Рожевий]]></name_ua>
@@ -112947,7 +112956,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6595" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11803</categoryId>
 <vendor>Micro</vendor>
 <article>LT2083451</article>
 <name_ua><![CDATA[Захисний комплект наколінники та налокітники Micro - Рожевий (S)]]></name_ua>
@@ -113180,7 +113189,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6606" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2094451</article>
 <name_ua><![CDATA[Самокат MICRO серії Sprite Special Edition – Сапфіровий синій]]></name_ua>
@@ -113400,7 +113409,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6617" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2105451</article>
 <name_ua><![CDATA[Самокат MICRO складний серії Mini Deluxe Foldable LED – Рожевий]]></name_ua>
@@ -113919,7 +113928,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6642" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2130451</article>
 <name_ua><![CDATA[Самокат Micro серії Maxi Deluxe Glow LED – Желейний зелений]]></name_ua>
@@ -115116,7 +115125,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6699" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2187451</article>
 <name_ua><![CDATA[Самокат MICRO серии Sprite LED – Чорний]]></name_ua>
@@ -115258,7 +115267,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6706" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2194451</article>
 <name_ua><![CDATA[Захисний шолом Micro - Неохромовий рожевий (M, світло)]]></name_ua>
@@ -116568,7 +116577,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6769" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2257451</article>
 <name_ua><![CDATA[Самокат Micro серії Maxi Deluxe Glow LED – Червона аура]]></name_ua>
@@ -117022,7 +117031,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6792" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2280451</article>
 <name_ua><![CDATA[Самокат Micro серии Sprite Glow LED Art Collection – Космос]]></name_ua>
@@ -117391,7 +117400,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6810" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2298451</article>
 <name_ua><![CDATA[Захисний шолом Micro - Фіолетовий з квітами (48–53 cm, S)]]></name_ua>
@@ -117532,7 +117541,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6817" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11804</categoryId>
 <vendor>Battat</vendor>
 <article>LT2305451</article>
 <name_ua><![CDATA[Набір Для Гри З Піском І Водою - Відерце Манго]]></name_ua>
@@ -117899,7 +117908,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6835" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11815</categoryId>
 <vendor>Pop Top</vendor>
 <article>LT2323451</article>
 <name_ua><![CDATA[Колекційна м'яка іграшка з кільцем POP TOP Rebel Bear серії Sweet Zoo - Зоомалюки]]></name_ua>
@@ -118157,7 +118166,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6847" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2335451</article>
 <name_ua><![CDATA[Самокат MICRO складаний серії Maxi Deluxe LED – Вулканичний сірий]]></name_ua>
@@ -118579,7 +118588,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6867" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2355451</article>
 <name_ua><![CDATA[Самокат MICRO серії Sprite Deluxe – Чорний]]></name_ua>
@@ -118810,7 +118819,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6878" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11811</categoryId>
 <vendor>MONOGRAM</vendor>
 <article>LT2366451</article>
 <name_ua><![CDATA[Скарбничка Monogram серії Marvel - Людина-павук]]></name_ua>
@@ -119326,7 +119335,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6904" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2392451</article>
 <name_ua><![CDATA[Самокат MICRO серії Mini Deluxe Magic – Фіолетовий]]></name_ua>
@@ -119662,7 +119671,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6920" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2408451</article>
 <name_ua><![CDATA[Самокат MICRO серії Sprite – Матовий сріблястий]]></name_ua>
@@ -119775,7 +119784,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6925" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11811</categoryId>
 <vendor>MONOGRAM</vendor>
 <article>LT2413451</article>
 <name_ua><![CDATA[Скарбничка Monogram серії Ліло і Стіч (2025) - Стіч]]></name_ua>
@@ -120359,7 +120368,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6954" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11811</categoryId>
 <vendor>MONOGRAM</vendor>
 <article>LT2442451</article>
 <name_ua><![CDATA[Скарбничка Monogram серії Друзі - Помаранчевий диван]]></name_ua>
@@ -120702,7 +120711,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6971" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2459451</article>
 <name_ua><![CDATA[Самокат MICRO складний серії Mini Deluxe Foldable LED – Синій]]></name_ua>
@@ -121138,7 +121147,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="6992" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2480451</article>
 <name_ua><![CDATA[Захисний гоночний шолом MICRO - Біло-блакитний (50-54 cm)]]></name_ua>
@@ -121671,7 +121680,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7018" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2506451</article>
 <name_ua><![CDATA[Захисний шолом MICRO - Малиновий (M)]]></name_ua>
@@ -122003,7 +122012,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7034" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Nixor Sports</vendor>
 <article>LT2522451</article>
 <name_ua><![CDATA[Скутер Серії - Professional 180]]></name_ua>
@@ -122483,7 +122492,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7058" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11803</categoryId>
 <vendor>Micro</vendor>
 <article>LT2546451</article>
 <name_ua><![CDATA[Захисний комплект наколінники та налокітники Micro - Чорний (М)]]></name_ua>
@@ -122866,7 +122875,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7076" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2564451</article>
 <name_ua><![CDATA[Самокат Micro серії Mini Deluxe Glow LED – Морозний рожевий]]></name_ua>
@@ -123082,7 +123091,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7086" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2574451</article>
 <name_ua><![CDATA[Самокат MICRO складний серії Maxi Deluxe LED – Фіолетовий]]></name_ua>
@@ -123558,7 +123567,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7109" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11804</categoryId>
 <vendor>Battat</vendor>
 <article>LT2597451</article>
 <name_ua><![CDATA[Набір Для Гри З Піском І Водою - Млинок]]></name_ua>
@@ -124090,7 +124099,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7135" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11813</categoryId>
 <vendor>Zing</vendor>
 <article>LT2623451</article>
 <name_ua><![CDATA[Іграшковий водяний бластер серії «Hydro Force» - Side Winder]]></name_ua>
@@ -124271,7 +124280,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7143" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2631451</article>
 <name_ua><![CDATA[Самокат MICRO серії Sprite LED – Матовий сріблястий]]></name_ua>
@@ -124490,7 +124499,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7154" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2642451</article>
 <name_ua><![CDATA[Самокат MICRO серії Sprite LED – Бензин]]></name_ua>
@@ -124596,7 +124605,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7159" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2647451</article>
 <name_ua><![CDATA[Захисний шолом Micro - Неохромовий синій (M, світло)]]></name_ua>
@@ -126012,7 +126021,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7227" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2715451</article>
 <name_ua><![CDATA[Самокат Micro серії Sprite - Блакитний оазис]]></name_ua>
@@ -126678,7 +126687,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7260" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11814</categoryId>
 <vendor>Zing</vendor>
 <article>LT2748451</article>
 <name_ua><![CDATA[Лук для гри Hyper Strike синій]]></name_ua>
@@ -126717,7 +126726,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7262" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2750451</article>
 <name_ua><![CDATA[Самокат Micro складаний серії Sprite Suspension – Оливковий]]></name_ua>
@@ -126838,7 +126847,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7268" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Nixor Sports</vendor>
 <article>LT2756451</article>
 <name_ua><![CDATA[Скутер серії - Pro-Fashion 180]]></name_ua>
@@ -128112,7 +128121,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7330" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2818451</article>
 <name_ua><![CDATA[Захисний шолом MICRO - Темно-синій металік (S)]]></name_ua>
@@ -129067,7 +129076,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7377" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11804</categoryId>
 <vendor>Battat</vendor>
 <article>LT2865451</article>
 <name_ua><![CDATA[Набір Для Гри З Піском І Водою - Візок Манго]]></name_ua>
@@ -129353,7 +129362,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7391" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11803</categoryId>
 <vendor>Micro</vendor>
 <article>LT2879451</article>
 <name_ua><![CDATA[Захисний комплект наколінники та налокітники Micro - Синій (М)]]></name_ua>
@@ -129908,7 +129917,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7418" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2906451</article>
 <name_ua><![CDATA[Самокат MICRO складний серії Mini Deluxe Foldable Orion Glow LED – Синій]]></name_ua>
@@ -129951,7 +129960,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7420" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2908451</article>
 <name_ua><![CDATA[Самокат Micro складаний серії Sprite Suspension – Рожевий]]></name_ua>
@@ -130440,7 +130449,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7444" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2932451</article>
 <name_ua><![CDATA[Самокат MICRO складаний серії Maxi Deluxe LED – Зелений]]></name_ua>
@@ -131620,7 +131629,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7500" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT2988451</article>
 <name_ua><![CDATA[Захисний шолом Micro - Фіолетовий з квітами (52-56 cm, M)]]></name_ua>
@@ -131708,7 +131717,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7504" available="false">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT2992451</article>
 <name_ua><![CDATA[Самокат Micro серії Maxi Deluxe Neon LED – Ультра рожевий]]></name_ua>
@@ -132115,7 +132124,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7524" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11802</categoryId>
 <vendor>Micro</vendor>
 <article>LT3012451</article>
 <name_ua><![CDATA[Захисний шолом Micro - Зелений з малюнком навушників]]></name_ua>
@@ -132676,7 +132685,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7551" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11801</categoryId>
 <vendor>Micro</vendor>
 <article>LT3039451</article>
 <name_ua><![CDATA[Самокат Micro серії Mini Deluxe Fairy Glitter LED – Рожевий]]></name_ua>
@@ -132831,7 +132840,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7558" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11812</categoryId>
 <vendor>Bunch O Bubbles</vendor>
 <article>LT3046451</article>
 <name_ua><![CDATA[Ігровий набір Bunch O Bubbles серії Mini - Бластер з мильними бульбашками]]></name_ua>
@@ -133473,7 +133482,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7590" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1180</categoryId>
+<categoryId>11803</categoryId>
 <vendor>Micro</vendor>
 <article>LT3078451</article>
 <name_ua><![CDATA[Захисний комплект наколінники та налокітники Micro - Рожевий (M)]]></name_ua>
@@ -133740,7 +133749,7 @@ SYSTEM "shops.dtd">
 </offer>
    <offer id="7603" available="true">
 <currencyId>UAH</currencyId>
-<categoryId>1181</categoryId>
+<categoryId>11812</categoryId>
 <vendor>Bunch O Bubbles</vendor>
 <article>LT3091451</article>
 <name_ua><![CDATA[Ігровий набір Bunch O Bubbles серії Large - Бластер з мильними бульбашками]]></name_ua>
