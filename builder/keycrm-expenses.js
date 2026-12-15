@@ -100,6 +100,7 @@ async function epiInvoice(uuid) {
 
   let cache = {}; try { cache = JSON.parse(fs.readFileSync(CACHE, "utf8")); } catch (e) {}
   // комісії старих замовлень Prom (до 14.12), зібрані разово з кабінету Prom; is_refunded — комісію повернули (повернення)
+  let kastaExact = {}; try { kastaExact = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "kasta-exact.json"), "utf8")).orders || {}; } catch (e) {}
   let promFile = {}; try { promFile = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-commission.json"), "utf8")).orders || {}; } catch (e) {}
   cache.promNone = cache.promNone || {};
   log.groups = Object.fromEntries(Object.entries(stat).map(([k, v]) => [k, v.group]));
@@ -137,8 +138,15 @@ async function epiInvoice(uuid) {
           want.push({ key: how, amount: amt });
         } else epi.waiting++;
       } else if (o.source_id === S.kasta) {
-        const prev = mine.filter((e) => /^Комісія Kasta/.test(String(e.description)));
-        if (prev.length && (grp === 5)) want.push(...prev.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
+        const prev = mine.filter((e) => /^(Комісія )?Kasta/.test(String(e.description)));
+        const ex = kastaExact[String(o.source_uuid)];
+        if (ex) {
+          // точні дані з кабінету Kasta (виплачене замовлення): переказ + списання з гарантійного рахунку − бонус Kasta (Kasta його доплачує)
+          const net = r2(ex.fee + ex.debit - ex.bonus);
+          kas.exact = (kas.exact || 0) + 1;
+          if (net > 0) want.push({ key: "Kasta: комісія " + r2(ex.debit) + " + переказ " + r2(ex.fee) + (ex.bonus ? " − бонус Kasta " + r2(ex.bonus) : "") + " (з кабінету Kasta)", amount: net });
+        }
+        else if (prev.length && (grp === 5)) want.push(...prev.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
         else if (KASTA) {
           const k = await kastaOrder(o.source_uuid);
           kas.api[k.status] = (kas.api[k.status] || 0) + 1;
