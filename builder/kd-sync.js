@@ -37,7 +37,7 @@ function sitePrice(rrp, drop) {
 }
 
 async function kds(fn, body) {
-  for (let a = 0; a < 3; a++) {
+  for (let a = 0; a < 6; a++) {
     try {
       const r = await fetch(KDS + fn, {
         method: body ? "POST" : "GET",
@@ -47,7 +47,7 @@ async function kds(fn, body) {
       const t = await r.text();
       if (r.status !== 200) throw new Error("HTTP " + r.status + ": " + t.slice(0, 150));
       return JSON.parse(t);
-    } catch (e) { if (a === 2) throw new Error("Kiddisvit " + fn.split("/").slice(0, 3).join("/") + ": " + e.message); await sleep(5000); }
+    } catch (e) { if (a === 5) throw new Error("Kiddisvit " + fn.split("/").slice(0, 3).join("/") + ": " + e.message); await sleep(/HTTP 429/.test(e.message) ? 20000 * (a + 1) : 5000 * (a + 1)); } // 15.12.2026: 429 від Kiddisvit — чекаємо довше, а не падаємо
   }
 }
 
@@ -137,7 +137,12 @@ function presText(p) {
   const cur = new Map();
   let hasQty = false;
   for (let i = 0; i < arts.length; i += 100) {
-    const j = await hs("catalog/export", { token: await token(), expr: { article: arts.slice(i, i + 100) }, limit: 500 });
+    let j = null;
+    for (let a = 0; a < 5; a++) { // 15.12.2026: Horoshop інколи віддає HTTP_ERROR під навантаженням — повторюємо партію, а не валимо весь запуск
+      j = await hs("catalog/export", { token: await token(), expr: { article: arts.slice(i, i + 100) }, limit: 500 });
+      if (j.status === "OK" || j.status === "EMPTY") break;
+      await sleep(10000 * (a + 1));
+    }
     if (j.status === "OK") (j.response.products || []).forEach((p) => {
       if (!p.article) return;
       if ("quantity" in p) hasQty = true;
