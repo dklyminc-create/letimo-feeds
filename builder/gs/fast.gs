@@ -61,6 +61,23 @@ function epiGet_(path) {
   return { code: res.getResponseCode(), body: res.getContentText('UTF-8') };
 }
 
+// 15.12.2026 (Дмитро: «по Епіцентру — доки все не розмістимо»): які товари сайту не потрапили у фід Епіцентру.
+// Пише _data/epi-missing.json: [артикул, в наявності 1/0, категорія сайту, назва]. Лише діагностика, на фід не впливає.
+function epiMissingDiag_(feed) {
+  try {
+    const inFeed = {}; feed.replace(/<offer id="([^"]+)"/g, function (m, a) { inFeed[a.replace(/&amp;/g, '&')] = 1; return m; });
+    const src = tvDropAvail_(drAdd_(srcRes_().getContentText('UTF-8')));
+    const miss = [];
+    src.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
+      const art = epiTag_(body, 'vendorCode').text.trim(); if (!art || inFeed[art]) return all;
+      miss.push([art, /available="true"/.test(attrs) ? 1 : 0, epiTag_(body, 'categoryId').text.trim(), (epiTag_(body, 'name_ua').text || epiTag_(body, 'name').text).trim().slice(0, 90)]);
+      return all;
+    });
+    ghPublish_({ '_data/epi-missing.json': JSON.stringify(miss) }, 'epi-missing');
+    Logger.log('epi-missing: ' + miss.length + ' (в наявності ' + miss.filter(function (x) { return x[1]; }).length + ')');
+  } catch (e) { Logger.log('epi-missing: ' + e.message); }
+}
+
 // 15.12.2026 (рішення Дмитра): усі товари, дешевші за 400 грн, на Епіцентрі продаються по 400 грн.
 // Стосується лише фіду Епіцентру (стара ціна у фіді Епіцентру не передається). Решта цін — без змін.
 const EPI_MIN_PRICE_ = 400;
@@ -81,6 +98,7 @@ function publishEpicentr() {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   xml = shoeEpiBarcode_(xml); // штрихкоди взуття (23.10.2026)
   xml = epiMinPrice_(xml); // 15.12.2026: рішення Дмитра — на Епіцентрі нічого дешевше 400 грн
+  epiMissingDiag_(xml); // 15.12.2026: список товарів сайту, яких немає у фіді Епіцентру (для «розмістити все»)
   ghPublish_({ 'epicentr.xml': xml }, 'epicentr ' + stamp);
   return 'OK ' + stamp + ' epicentr offers=' + n + ' bytes=' + xml.length;
 }
