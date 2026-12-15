@@ -1,0 +1,25 @@
+[
+ {
+  "t": "15.12.2026, 14:35:33",
+  "plan": {
+   "cards_new": 19,
+   "cards_existing": 68,
+   "skus": 706,
+   "waiting_no_stock": 0,
+   "no_photo": 0
+  },
+  "import": {
+   "sent": 6,
+   "errors": 0
+  },
+  "verify": {
+   "ok": 6,
+   "missing": 0,
+   "bad": 0,
+   "no_sklad": 6,
+   "missing_ex": [],
+   "bad_ex": []
+  },
+  "presence": 0
+ }
+]
