@@ -158,7 +158,8 @@ async function imgOk(u) {
   const chFix = rows.filter((r) => state.skus[r.sku] && state.skus[r.sku].ch !== 1);
 
   // 2) новинки
-  const fresh = rows.filter((r) => !onSite(r.sku) && !skip.has(r.sku) && r.drop > 0 && r.name);
+  // 15.12.2026: артикули, які цей скрипт уже додав, — не новинки, навіть якщо вивантаження сайту ще не оновилось
+  const fresh = rows.filter((r) => !onSite(r.sku) && !state.skus[r.sku] && !skip.has(r.sku) && r.drop > 0 && r.name);
   const groups = {};
   fresh.forEach((r) => { const k = gkey(r.name); (groups[k] = groups[k] || { name: r.name, cat: r.cat, rows: [] }).rows.push(r); });
   // представник наявної картки з такою ж назвою
@@ -173,6 +174,7 @@ async function imgOk(u) {
   const repArts = Object.values(repOf);
   for (let i = 0; i < repArts.length; i += 100) {
     const ex = await call("catalog/export", { token, expr: { article: repArts.slice(i, i + 100) } });
+    if (ex.status !== "OK" && ex.status !== "EMPTY") { log.stop = "Horoshop не віддав наявні картки (" + ex.status + " " + JSON.stringify(ex.response || "").slice(0, 120) + ") — нічого не змінюю, спробую наступного разу"; return finish(log); }
     ((ex.response && ex.response.products) || []).forEach((p) => { reps[p.article] = p; });
   }
 
@@ -242,6 +244,7 @@ async function imgOk(u) {
   const exist = new Set();
   for (let i = 0; i < arts.length; i += 100) {
     const ex = await call("catalog/export", { token, expr: { article: arts.slice(i, i + 100) } });
+    if (ex.status !== "OK" && ex.status !== "EMPTY") { log.stop = "Horoshop не підтвердив, що артикулів ще немає (" + ex.status + ") — нічого не імпортую"; return finish(log); }
     ((ex.response && ex.response.products) || []).forEach((p) => exist.add(p.article));
   }
   if (exist.size) { log.already = [...exist].slice(0, 50); todo = todo.map((p) => Object.assign({}, p, { products: p.products.filter((x) => !exist.has(x.article)) })).filter((p) => p.products.length); }
@@ -251,8 +254,9 @@ async function imgOk(u) {
   let batch = [];
   const flush = async () => {
     if (!batch.length) return;
+    if (res.limited) { res.skipped = (res.skipped || 0) + batch.length; batch = []; return; }
     const j = await call("catalog/import", { token, products: batch });
-    if (j.status !== "OK" && j.status !== "WARNING") res.errors.push(j.status + " " + JSON.stringify(j.response || j.raw || {}).slice(0, 300));
+    if (j.status !== "OK" && j.status !== "WARNING") { res.errors.push(j.status + " " + JSON.stringify(j.response || j.raw || {}).slice(0, 300)); if (/429|limit/i.test(JSON.stringify(j.response || ""))) res.limited = true; }
     else { res.sent += batch.length; const lg = (j.response && j.response.log) || []; res.warnings += lg.filter((x) => x && x.info && x.info.some && x.info.some((i) => i.code && i.code !== 0)).length; if (!res.sample_log) res.sample_log = JSON.stringify(lg.slice(0, 3)).slice(0, 600); }
     batch = [];
     await sleep(1500);
@@ -263,8 +267,14 @@ async function imgOk(u) {
   if (chFix.length) {
     const fx = [];
     for (const r of chFix.slice(0, 1200)) { const d = parseDesc(((await talviPage(r.link)) || {}).desc); fx.push({ article: r.sku, characteristics: Object.assign({ kolr: { ua: colorName(r.color) }, kranaVirobnik: { ua: "Україна" } }, d.sklad ? { sklad: { ua: d.sklad } } : {}) }); }
-    for (let i = 0; i < fx.length; i += 100) { const j = await call("catalog/import", { token, products: fx.slice(i, i + 100) }); if (j.status === "OK" || j.status === "WARNING") fx.slice(i, i + 100).forEach((x) => { state.skus[x.article].ch = 1; }); else res.errors.push("характеристики: " + j.status); }
-    log.chars_fixed = fx.length;
+    let fixed = 0;
+    for (let i = 0; i < fx.length; i += 100) {
+      const j = await call("catalog/import", { token, products: fx.slice(i, i + 100) });
+      if (j.status === "OK" || j.status === "WARNING") { fx.slice(i, i + 100).forEach((x) => { state.skus[x.article].ch = 1; }); fixed += Math.min(100, fx.length - i); }
+      else { res.errors.push("характеристики: " + j.status + " " + JSON.stringify(j.response || "").slice(0, 120)); break; }
+      await sleep(1500);
+    }
+    log.chars_fixed = fixed;
   }
   if (presUpd.length) {
     for (let i = 0; i < presUpd.length; i += 100) { const j = await call("catalog/import", { token, products: presUpd.slice(i, i + 100) }); if (j.status !== "OK" && j.status !== "WARNING") res.errors.push("наявність: " + j.status); }
@@ -277,6 +287,7 @@ async function imgOk(u) {
   for (let i = 0; i < sent.length; i += 100) {
     const part = sent.slice(i, i + 100);
     const ex = await call("catalog/export", { token, expr: { article: part.map((x) => x.article) } });
+    if (ex.status !== "OK" && ex.status !== "EMPTY") { chk.unverified = (chk.unverified || 0) + part.length; continue; }
     const got = {}; ((ex.response && ex.response.products) || []).forEach((p) => { got[p.article] = p; });
     part.forEach((x) => {
       const g = got[x.article];
@@ -290,7 +301,7 @@ async function imgOk(u) {
     });
   }
   presUpd.forEach((u) => { if (state.skus[u.article]) state.skus[u.article].p = u.presence; });
-  log.verify = { ok: chk.ok, missing: chk.missing.length, bad: chk.bad.length, no_sklad: chk.nosklad || 0, missing_ex: chk.missing.slice(0, 20), bad_ex: chk.bad.slice(0, 20) };
+  log.verify = { ok: chk.ok, missing: chk.missing.length, bad: chk.bad.length, no_sklad: chk.nosklad || 0, unverified: chk.unverified || 0, missing_ex: chk.missing.slice(0, 20), bad_ex: chk.bad.slice(0, 20) };
   log.cards = todo.map((p) => p.name + (p.existing ? " [+в наявну]" : " [нова]") + " — " + p.products.length);
   fs.writeFileSync(STATE, JSON.stringify(state));
   finish(log);
@@ -310,5 +321,5 @@ function finish(log) {
     (log.import ? " | імпорт: надіслано " + log.import.sent + ", помилок " + log.import.errors.length : "") +
     (log.verify ? " | перевірка: ок " + log.verify.ok + ", немає " + log.verify.missing + ", розбіжність " + log.verify.bad : "") +
     " | наявність доданих раніше: змін " + (log.presence_changes || 0));
-  if (log.import && log.import.errors.length) { console.log("ПОМИЛКИ: " + log.import.errors.join(" | ")); process.exitCode = 1; }
+  if (log.import && log.import.errors.length) { console.log("ПОМИЛКИ: " + log.import.errors.join(" | ")); if (!log.import.limited) process.exitCode = 1; else console.log("Ліміт запитів API Horoshop на годину — решту зробить наступний запуск"); }
 }
