@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 18:40">
+<yml_catalog date="2026-12-15 19:29">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -96446,7 +96446,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4287" available="true">
+   <offer id="4287" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -96457,7 +96457,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Пинетки-сапожки Paco теплые пинетки для холодной осени и зимы.</p><h3> Что важно</h3><ul><li> Плащевая ткань снаружи, полар-флис внутри.</li><li> Утеплитель силиконизированный синтепон.</li><li> Не пропускают ветер и холод.</li><li> Удобны с комбинезоном.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> пинетки-сапожки удобны в коляске зимой.</p><p> <strong>Цвета:</strong> черный, молочный, серый, розовый, мокко.<br> <strong>Материал:</strong> 100% полиэстер.</p>]]></description>
 <price>867</price>
 <price_old>867</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/82425121041471_%2Be520925cbc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/pinetky-chobitky-paco-rozhevi-6-12-mis.-48942678836739_%2B2ec61c74c4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/pinetky-chobitky-paco-rozhevi-6-12-mis.-70518392612075_%2B9d1299bf28.jpg</picture>
@@ -98609,7 +98609,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4387" available="true">
+   <offer id="4387" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -98620,7 +98620,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Пинетки-сапожки Buff с меховой отделкой для первых зим.</p><h3> Что важно</h3><ul><li> Плащевая ткань снаружи, искусственный мех.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Завязываются.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> удобны в коляске зимой.</p><p> <strong>Цвета:</strong> молочный, коричневый, черный.<br> <strong>Материал:</strong> 100% полиэстер.</p>]]></description>
 <price>923</price>
 <price_old>923</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/30354730746017_%2B6fadc86969.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/pinetky-chobitky-buff-korychnevi-6-12-mis.-48617185150584_%2B99dc2dcc93.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/pinetky-chobitky-buff-korychnevi-6-12-mis.-48101830494077_%2B3804ca59f2.jpg</picture>
@@ -245455,7 +245455,7 @@ SYSTEM "shops.dtd">
 <price>690</price>
 <price_old>690</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/21/31575514701219_%2B4a6cc7d2a8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/1440x1800l80mc0/31575514701219.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
 <param name="Розмір">50–52 см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
@@ -263008,7 +263008,7 @@ SYSTEM "shops.dtd">
 <picture>https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/6/1000x1000l80nn0/57708716099256.jpg</picture>
 <picture>https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/6/1000x1000l80nn0/44201246511740.jpg</picture>
 </offer>
-<offer id="98327088" available="false">
+<offer id="98327088" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>ДоРечі</vendor>
@@ -263018,7 +263018,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чорний зимовий комбінезон Аполло для дітей зі зростом 74-98 см. Практичний колір для активних прогулянок, гірок і снігу.</p><p>Зверху мембрана 7 000 мм / 5 000 г/м², всередині утеплювач Hollowsoft 300 г/м²: тепло від +5 до -20 °C. Фліс Polar на грудях і спині тримає тепло, атлас у рукавах і штанинах допомагає швидко одягнути дитину.</p><p>Штрипки не дають штанинам задиратися, світловідбивні елементи додають безпеки ввечері. Розмір 74-80 має тканинні відвороти-манжети і підходить від 6 місяців.</p><p>Обирайте розмір за зростом, із запасом близько 6 см на ріст. Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>3060</price>
 <price_old>3060</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 
 <param name="Колір">чорний</param>
 <param name="Розмір">80/86</param>
