@@ -58,6 +58,10 @@ async function send(items) {
     if (r.status !== 200) { res.failed += chunk.length; console.log("Prom: помилка " + r.status + " — " + JSON.stringify(r.j).slice(0, 300)); continue; }
     res.ok += (r.j.processed_ids || []).length;
     Object.assign(res.errors, r.j.errors || {});
+    // 15.12.2026: які id Prom не обробив (без помилки) — щоб не губились мовчки
+    const done = new Set((r.j.processed_ids || []).map(String));
+    const miss = chunk.map((i) => String(i.id)).filter((id) => !done.has(id));
+    if (miss.length) { res.miss = (res.miss || []).concat(miss); console.log("Prom: не оброблено " + miss.length + ": " + miss.slice(0, 40).join(", ") + " (processed_ids, приклад: " + JSON.stringify((r.j.processed_ids || []).slice(0, 3)) + ")"); }
     await sleep(1000);
   }
   return res;
