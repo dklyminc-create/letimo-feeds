@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 10:29">
+<yml_catalog date="2026-12-15 10:43">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -151176,7 +151176,7 @@
 <param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
 <param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
 </offer>
-<offer id="597827" available="true">
+<offer id="597827" available="false">
 <price>2754</price>
 <category code="773">Ляльки</category>
 <attribute_set code="773">Ляльки</attribute_set>
@@ -152698,7 +152698,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
 <param name="Висота" paramcode="110">26</param>
 </offer>
-<offer id="EU580881A-5" available="true">
+<offer id="EU580881A-5" available="false">
 <price>572</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -156370,7 +156370,7 @@
 <param name="Матеріал" paramcode="2481" valuecode="j5ckjeas">гума</param>
 <param name="Вік дитини" paramcode="2289" valuecode="b5bd9ae0c599f7cae943bdd094531fe4">від 2 років</param>
 </offer>
-<offer id="EU580840-2" available="true">
+<offer id="EU580840-2" available="false">
 <price>716</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -264165,6 +264165,70 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 </offer>
+<offer id="TALVI-04469-100372" available="true">
+<price>480</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">В'язана шапка з пірсингами «Тарті», світла пудра, 52–56 см</name>
+<name lang="ru">Вязаная шапка с пирсингами «Тарти», светлая пудра, 52–56 см</name>
+<picture>https://letimo.com.ua/content/images/13/62511927766937_+66e9ca459c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/13/49214708651975_+95524a7226.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана шапка з пірсингами  Тарті &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана шапка виготовлена з надм'якої пряжі&lt;/li&gt;&lt;li&gt;Двошарова щільна в'язка, з відворотом, що можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;Шапка декорована пірсингами (за бажанням можна зняти, вони розкручуються)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Вік: 2-5 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 52 см, 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Сірий, Бежевий, Світла пудра, Світлий беж, Білий, (1044) Коричневий, Пудра, Чорний, Сірий меланж, Коричневий, Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Вязаная шапка с пирсингами Тарти</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная шапка изготовлена ​​из сверхмягкой пряжи.</li><li> Двухслойная плотная вязка, с отворотом, что можно регулировать по удобству</li><li> Шапка декорирована пирсингами (по желанию можно снять, они раскручиваются)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Возраст: 2-5 лет</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Серый, Бежевый, Светлая пудра, Светлый беж, Белый, (1044) Коричневый, Пудра, Черный, Серый меланж, Коричневый, Светло-розовый</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Тарті]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТ</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,59474de511b68">віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="rlw0sagvkdvthagh">світла пудра</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+</offer>
+<offer id="TALVI-04469-104203" available="true">
+<price>480</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">В'язана шапка з пірсингами «Тарті», коричневий, 52–56 см</name>
+<name lang="ru">Вязаная шапка с пирсингами «Тарти», коричневый, 52-56 см</name>
+<picture>https://letimo.com.ua/content/images/16/52994532362276_+9c17f24f2e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/24637059577932_+1a9aa1c718.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана шапка з пірсингами  Тарті &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана шапка виготовлена з надм'якої пряжі&lt;/li&gt;&lt;li&gt;Двошарова щільна в'язка, з відворотом, що можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;Шапка декорована пірсингами (за бажанням можна зняти, вони розкручуються)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Вік: 2-5 років&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 52 см, 52 56 см&lt;/li&gt;&lt;li&gt;Кольори: Сірий, Бежевий, Світла пудра, Світлий беж, Білий, (1044) Коричневий, Пудра, Чорний, Сірий меланж, Коричневий, Світло-рожевий&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Вязаная шапка с пирсингами Тарти</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная шапка изготовлена ​​из сверхмягкой пряжи.</li><li> Двухслойная плотная вязка, с отворотом, что можно регулировать по удобству</li><li> Шапка декорирована пирсингами (по желанию можно снять, они раскручиваются)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Возраст: 2-5 лет</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Серый, Бежевый, Светлая пудра, Светлый беж, Белый, (1044) Коричневый, Пудра, Черный, Серый меланж, Коричневый, Светло-розовый</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Тарті]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТ</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,59474de511b68">віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+</offer>
 <offer id="TALVI-04745-100284" available="true">
 <price>480</price>
 <category code="3795">Шапки</category>
@@ -273812,6 +273876,34 @@
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
+<offer id="TALVI-02212-82665" available="true">
+<price>391</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">М'який в'язаний хомут «Рубчик Віскоза», помаранчевий, Універсальний</name>
+<name lang="ru">Мягкий вязаный хомут «Рубчик Вискоза», оранжевый, Универсальный.</name>
+<picture>https://letimo.com.ua/content/images/38/16353018840786_+8402362167.jpg</picture>
+<picture>https://letimo.com.ua/content/images/38/40359798582078_+3fb48751af.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;М'який в'язаний хомут  Рубчик Віскоза &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Демісезонний баф із преміальної пряжі в універсальному розмірі&lt;/li&gt;&lt;li&gt;Підійде як дітям, так і дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза-52%, еластан-26%, нейлон-22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Мягкий вязаный хомут Рубчик Вискоза</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Демисезонный баф из премиальной пряжи в универсальном размере</li><li> Подойдет как детям, так и взрослым</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: вискоза-52%, эластан-26%, нейлон-22%</li><li> Размеры: Универсальный</li><li> Цвета: Белый, Молочный, Светлый беж, Зеленый, Оранжевый, Кофе, Персиковая пудра, Капучино, Горчичный, Джинс, Светлый желтый, Бежевый, Лаванда, Бордовый, Хаки, Темная пудра, Пудра, Мята, Светло-серый, Серый, Коричневый меланж, Светло-розовый, Светлая пудра, Розовый, (289) Серый меланж, Темно-синий, Голубой, Черный, Темно-серый, Индиго</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Рубчик Віскоза]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза-52%, еластан-26%, нейлон-22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+<param name="Вид" paramcode="51" valuecode="a6oeqzzv8cjdcw6t">хомут</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="lcjfhn4e">помаранчевий</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
 <offer id="TALVI-02212-85789" available="true">
 <price>391</price>
 <category code="2418">Шарфи і снуди дитячі</category>
@@ -274061,6 +274153,34 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
 <param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
 <param name="Колір виробника" paramcode="78" valuecode="3ee673b62c0fd5bc37f09f1c9deadf40">м'ята</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-02212-87284" available="true">
+<price>391</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">М'який в'язаний хомут «Рубчик Віскоза», світлий беж, Універсальний</name>
+<name lang="ru">Мягкий вязаный хомут «Рубчик Вискоза» светлый беж Универсальный</name>
+<picture>https://letimo.com.ua/content/images/4/87642567361336_+7244a6004f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/80607878318156_+3f21a86a16.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;М'який в'язаний хомут  Рубчик Віскоза &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Демісезонний баф із преміальної пряжі в універсальному розмірі&lt;/li&gt;&lt;li&gt;Підійде як дітям, так і дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза-52%, еластан-26%, нейлон-22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;li&gt;Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Мягкий вязаный хомут Рубчик Вискоза</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Демисезонный баф из премиальной пряжи в универсальном размере</li><li> Подойдет как детям, так и взрослым</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: вискоза-52%, эластан-26%, нейлон-22%</li><li> Размеры: Универсальный</li><li> Цвета: Белый, Молочный, Светлый беж, Зеленый, Оранжевый, Кофе, Персиковая пудра, Капучино, Горчичный, Джинс, Светлый желтый, Бежевый, Лаванда, Бордовый, Хаки, Темная пудра, Пудра, Мята, Светло-серый, Серый, Коричневый меланж, Светло-розовый, Светлая пудра, Розовый, (289) Серый меланж, Темно-синий, Голубой, Черный, Темно-серый, Индиго</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Рубчик Віскоза]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза-52%, еластан-26%, нейлон-22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+<param name="Вид" paramcode="51" valuecode="a6oeqzzv8cjdcw6t">хомут</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="596687299a86c">світлий беж</param>
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
@@ -285817,6 +285937,30 @@
 <param name="Тип" paramcode="2418" valuecode="b79520bc8cfc36b93abd42bea672a0e1">плед</param>
 <param name="Розмір" paramcode="12036" valuecode="874325c53edb854bae70e2ae8730e410">80x100 см</param>
 <param name="Колір виробника" paramcode="78" valuecode="hhg1cemqqfsgodt1">темно-бежевий</param>
+<param name="Тип тканини" paramcode="5333" valuecode="oqjywatimg3j1nod,xnygifci1slbpkkj">бавовна,вовна</param>
+</offer>
+<offer id="TALVI-02893-85196" available="true">
+<price>1030</price>
+<category code="4112">Пледи і покривала дитячі</category>
+<attribute_set code="4112">Пледи і покривала дитячі</attribute_set>
+<name lang="ua">Плед в'язаний бавовняний «Малюк», молочний, 80*100см</name>
+<picture>https://letimo.com.ua/content/images/22/56175398367115_+6f0e787149.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/52654947139956_+956ceda97d.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Плед в&#39;язаний бавовняний &amp;laquo;Малюк&amp;raquo;&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;    &lt;h3&gt;Що важливо&lt;/h3&gt;    &lt;ul&gt;   &lt;li&gt;В&#39;язаний дитячий плед&lt;/li&gt;   &lt;li&gt;Плед виготовлений з м&#39;якої бавовняної нитки, яка чудово пропускає повітря, але зберігає тепло&lt;/li&gt;   &lt;li&gt;Розмір 80*100 (допустима розбіжність +- 4 см)&lt;/li&gt;   &lt;li&gt;Дозволений для немовлят, не викликає роздратування, ніжний до шкіри дитини&lt;/li&gt;   &lt;li&gt;UNISEX&lt;/li&gt;  &lt;/ul&gt;    &lt;h3&gt;Характеристики&lt;/h3&gt;    &lt;ul&gt;   &lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;   &lt;li&gt;Склад: 100% бавовна&lt;/li&gt;   &lt;li&gt;Розміри: 80*100см&lt;/li&gt;   &lt;li&gt;Кольори: Небесний, Блакитний, Гірчиця, Білий, Темно-сірий меланж, Світла пудра, Темно-бежевий, Світло-бежевий, Молочний, Кава, Пудра, Коричневий, Темно-синій, Бежевий, Світло-сірий, Світло-рожевий&lt;/li&gt;  &lt;/ul&gt;    </description>
+<description lang="ru"><![CDATA[<p><strong>Плед вязаный хлопчатобумажный «Малыш»</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаный детский плед</li><li> Плед изготовлен из мягкой хлопковой нити, которая отлично пропускает воздух, но сохраняет тепло.</li><li> Размер 80*100 (допустимое расхождение +- 4 см)</li><li> Разрешен для младенцев, не вызывает раздражение, нежный к коже ребенка</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 100% хлопок</li><li> Размеры: 80*100см</li><li> Цвета: Небесный, Голубой, Горчица, Белый, Темно-серый меланж, Светлая пудра, Темно-бежевый, Светло-бежевый, Молочный, Кофе, Пудра, Коричневый, Темно-синий, Бежевый, Светло-серый, Светло-розовый</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Малюк]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">100</param>
+<param name="Глибина" paramcode="length">400</param>
+<param name="Ширина" paramcode="width">300</param>
+<param name="Вага" paramcode="weight">700</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">100% бавовна</param>
+<param name="Тип" paramcode="2418" valuecode="b79520bc8cfc36b93abd42bea672a0e1">плед</param>
+<param name="Розмір" paramcode="12036" valuecode="874325c53edb854bae70e2ae8730e410">80x100 см</param>
+<param name="Колір виробника" paramcode="78" valuecode="m1ibfybx">молочний</param>
 <param name="Тип тканини" paramcode="5333" valuecode="oqjywatimg3j1nod,xnygifci1slbpkkj">бавовна,вовна</param>
 </offer>
 <offer id="TALVI-02893-84226" available="true">
