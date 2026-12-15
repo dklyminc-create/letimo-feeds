@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 08:38">
+<yml_catalog date="2026-12-15 09:52">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -1362,7 +1362,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1014021">80</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 </offer>
-   <offer id="578" available="false">
+   <offer id="578" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -1373,7 +1373,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Муфта-перчатки для коляски в цвете «слоновая кость» – тепло для рук родителей на зимних прогулках.</p><h3> Что важно</h3><ul><li> Раздельные перчатки - подходят и к прогулочным коляскам с раздельными ручками.</li><li> Теплые внутри.</li><li> Крепятся на ручки коляски.</li><li> Впоследствии можно носить как обычные перчатки.</li></ul><h3> Уход</h3><p> Деликатная стирка при 30 °C.</p><p> <strong>Совет:</strong> практичный подарок молодым родителям на зиму.</p>]]></description>
 <price>867</price>
 <price_old>867</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/82315454699335_%2B8e8695927a.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Плащівка; підкладка: Фліс; утеплювач: Силіконізований синтепон</param>
@@ -3431,7 +3431,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1014021">80</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 </offer>
-   <offer id="675" available="false">
+   <offer id="675" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -3442,7 +3442,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховой комбинезон «Teddy» в цвете «молочный» — теплый зимний комбинезон-медвежонок.</p><h3> Что важно</h3><ul><li> Искусственный мех снаружи.</li><li> Флисовая подкладка.</li><li> Утеплитель G-Loft.</li><li> Для морозных прогулок.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 °C, сушить расправленной.</p><p> <strong>Совет:</strong> под комбинезон надевайте хлопковый человечек и флис в сильный мороз.</p>]]></description>
 <price>3942</price>
 <price_old>3942</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/87734871455116_%2B53b2db8c49.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/khutrianyi-kombinezon-teddy-molochnyi-62-0-3-mis-68569980839149_%2B8d10b046e2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/khutrianyi-kombinezon-teddy-molochnyi-62-0-3-mis-56630786555738_%2Bd34916f6d5.jpg</picture>
@@ -26169,7 +26169,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="1377" available="false">
+   <offer id="1377" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -26180,7 +26180,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя шапка Pooh теплая шапка из плащевки на флисе.</p><h3> Что важно</h3><ul><li> Плащевая ткань снаружи.</li><li> Подкладка мягкий флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Много цветов.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> подходит к зимнему комбинезону Pooh.</p>]]></description>
 <price>698</price>
 <price_old>698</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/56748545480665_%2Bc03f153f0f.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">42-46 (6-12 міс.)</param>
@@ -28399,7 +28399,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1487" available="false">
+   <offer id="1487" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -28410,7 +28410,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/51606318490283_%2B35a736a52d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/zymova-kurtka-puffer-brick-chorna-92-18-24-mis.-47806934859114_%2B7360150d71.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/zymova-kurtka-puffer-brick-chorna-92-18-24-mis.-64917312887299_%2Bb5c2aa42f7.jpg</picture>
@@ -69166,6 +69166,7 @@ SYSTEM "shops.dtd">
 <price_old>954</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/87417215659063_%2Bf07f6e1c8b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/bavovnianyi-romper-letty-dzhyns-74-6-9-mis.-69509995836182_%2Bf2aa02d2ab.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/bavovnianyi-romper-letty-dzhyns-74-6-9-mis.-12068687908053_%2Bd8c08fda73.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/bavovnianyi-romper-letty-dzhyns-74-6-9-mis.-46619619136993_%2B8cd4c4f4c3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/bavovnianyi-romper-letty-dzhyns-74-6-9-mis.-34653485816540_%2B3d1f55596a.jpg</picture>
@@ -74307,7 +74308,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5492" available="true">
+   <offer id="5492" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -74318,7 +74319,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/68229043976678_%2B70905187df.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">74-98 см</param>
@@ -142485,7 +142486,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6569" available="true">
+   <offer id="6569" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -142496,7 +142497,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор игровых фигурок FUNKO POP! серии &#39;Re:ZERO&#39; - ЭМИЛИЯ С ПАКОМ станет отличным подарком как для коллекционеров, так и для поклонников аниме Re:ZERO? Жизнь с нуля в альтернативном мире. Набор представлен в виде волшебной полуэльфийки Эмилии и ее духа-компаньона Пака, передающих атмосферу магии, нежности и силы. Создайте свою удивительную коллекцию героев с серией фигурок Re: ZERO!</p><p> Дизайн выполнен в японском аниме-стиле чиби – персонажи с маленьким туловищем и большой головой.</p><p> Высокая детализация обеспечивает максимальное сходство с героем и позволяет сделать игровой процесс более увлекательным!</p><p> В наборе 2 виниловые фигурки</p><p> Игровые фигурки понравятся как детям, так и взрослым.</p><p> Игровые фигурки FUNKO POP! способствуют развитию воображения, умению решетки и эмоционального интеллекта.</p><p> Виниловые коллекционные фигурки имеют примерно высоту 9,6 см и 3,6 см (в зависимости от аксессуаров)</p><p> Создайте собственную коллекцию FUNKO POP!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1173</price>
 <price_old>1173</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/51806193570498_%2B6022ee1961.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/39389243096544_%2Bf64b608bc5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/58571325234012_%2Baea2802b6f.jpg</picture>
