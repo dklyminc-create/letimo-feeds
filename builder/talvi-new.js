@@ -43,6 +43,10 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 function title(n) { return String(n || "").replace(/"([^"]+)"/g, "«$1»").replace(/[“”„]([^“”„]+)[“”„]/g, "«$1»").replace(/\s+/g, " ").trim(); }
 function gkey(t) { return t.toLowerCase().replace(/[«»"'’ʼ]/g, "").replace(/\s+/g, " ").trim(); }
+function xmlUn(s) { return String(s || "").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&"); }
+// 15.12.2026: у Horoshop характеристики спільні для всієї картки (групи різновидів), тому «Колір» — перелік усіх кольорів картки,
+// а не колір одного різновиду (інакше вся картка показувала колір останнього імпортованого артикула)
+function groupColors(list) { const u = []; (list || []).forEach((c) => { const t = String(c || "").trim(); if (t && !u.some((x) => x.toLowerCase() === t.toLowerCase())) u.push(t); }); return u.map((c, i) => (i ? c.toLowerCase() : c[0].toUpperCase() + c.slice(1))).join(", "); }
 function colorName(c) { const s = String(c || "").trim().replace(/^(?:\S*\d\S*\s+)+/, "").trim(); return s ? s[0].toUpperCase() + s.slice(1) : ""; }
 function sizeName(s, cat) {
   s = String(s || "").trim();
@@ -77,16 +81,27 @@ async function siteArticles() {
   }
   if (!r || !r.ok) throw new Error("вивантаження сайту HTTP " + (r ? r.status : "—"));
   const dec = new TextDecoder(); let buf = "", n = 0; const set = new Set();
+  const grp = {}, gcol = {}, skl = {}; // 15.12.2026: групи Talvi на сайті — для спільної характеристики «Колір»
   for await (const chunk of r.body) {
     buf += dec.decode(chunk, { stream: true });
     let i;
     while ((i = buf.indexOf("</offer>")) >= 0) {
       const o = buf.slice(0, i); buf = buf.slice(i + 8); n++;
       const m = o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/);
-      if (m) set.add(m[1]);
+      if (m) {
+        set.add(m[1]);
+        if (/^TALVI-/.test(m[1])) {
+          const s0 = o.slice(o.lastIndexOf("<offer"));
+          const gid = (s0.match(/<offer\b[^>]*\bgroup_id="([^"]+)"/) || [])[1] || "s" + m[1];
+          const col = xmlUn((s0.match(/<param name="Цвет">([^<]*)<\/param>/) || [])[1] || "").trim();
+          const sk = xmlUn((s0.match(/<param name="Склад">([^<]*)<\/param>/) || [])[1] || "").trim();
+          grp[m[1]] = gid; if (sk) skl[m[1]] = sk;
+          if (col) { const a = (gcol[gid] = gcol[gid] || []); if (!a.includes(col)) a.push(col); }
+        }
+      }
     }
   }
-  return { set, n };
+  return { set, n, grp, gcol, skl };
 }
 
 const pageCache = {};
@@ -163,7 +178,6 @@ async function imgOk(u) {
     if (st.p !== want) presUpd.push({ article: r.sku, presence: want });
   });
   log.presence_changes = presUpd.length;
-  const chFix = rows.filter((r) => state.skus[r.sku] && state.skus[r.sku].ch !== 1);
 
   // 2) новинки
   // 15.12.2026: артикули, які цей скрипт уже додав, — не новинки, навіть якщо вивантаження сайту ще не оновилось
@@ -186,7 +200,7 @@ async function imgOk(u) {
     ((ex.response && ex.response.products) || []).forEach((p) => { reps[p.article] = p; });
   }
 
-  const plan = []; const pending = []; const noPhoto = [];
+  const plan = []; const pending = []; const noPhoto = []; const newCols = {}; const newKc = [];
   for (const k of Object.keys(groups)) {
     const g = groups[k];
     const rep = repOf[k] && reps[repOf[k]];
@@ -235,6 +249,12 @@ async function imgOk(u) {
         images: { links: imgs, override: true },
       });
     }
+    // «Колір» — однаковий перелік для всіх артикулів картки
+    const repGid = repOf[k] && site.grp[repOf[k]];
+    const gc = groupColors([...((repGid && site.gcol[repGid]) || []), ...prods.map((x) => x.color)]);
+    prods.forEach((x) => { x.characteristics.kolr = { ua: gc }; });
+    if (repGid) newCols[repGid] = (newCols[repGid] || []).concat(prods.map((x) => x.color));
+    newKc.push(...prods.map((x) => [x.article, gc]));
     // батьківська картка має йти першою (Horoshop групує різновиди за parent_article)
     prods.sort((a, b) => (b.article === parentArt) - (a.article === parentArt));
     if (prods.length) plan.push({ name: g.name, existing: !!rep, cat: catId, parent: parentArt, n: prods.length, in_stock: prods.filter((p) => p.presence === "В наявності").length, page: texts.page, products: prods });
@@ -245,6 +265,10 @@ async function imgOk(u) {
   let total = todo.reduce((s, p) => s + p.n, 0);
   if (total > MAX) { log.stop = "запобіжник: " + total + " артикулів > MAX " + MAX + " — нічого не імпортую"; log.sample = plan.slice(0, 3); return finish(log); }
 
+  if (DRY) {
+    const seen = {}; Object.keys(state.skus).forEach((sku) => { const gid = site.grp[sku]; if (gid && !seen[gid]) seen[gid] = sku + " → " + groupColors(site.gcol[gid] || []); });
+    log.colors_groups = Object.keys(seen).length; log.colors_sample = Object.values(seen).slice(0, 12);
+  }
   if (DRY) { log.sample = plan.slice(0, 4); log.cards = plan.map((p) => p.name + (p.existing ? " [+в наявну]" : " [нова]") + " — " + p.n + " шт, в наявн. " + p.in_stock + (p.page === false ? " (без опису Talvi)" : "")); return finish(log); }
 
   // 3) перед імпортом — ще раз: таких артикулів у Horoshop немає (навіть прихованих)
@@ -272,17 +296,35 @@ async function imgOk(u) {
   for (const p of todo) { if (batch.length + p.products.length > 100) await flush(); batch.push(...p.products); }
   await flush();
   log.import = res;
-  if (chFix.length) {
-    const fx = [];
-    for (const r of chFix.slice(0, 1200)) { const d = parseDesc(((await talviPage(r.link)) || {}).desc); fx.push({ article: r.sku, characteristics: Object.assign({ kolr: { ua: colorName(r.color) }, kranaVirobnik: { ua: "Україна" } }, d.sklad ? { sklad: { ua: d.sklad } } : {}) }); }
+  // характеристики: «Колір» = перелік кольорів усієї картки (спільний для групи), «Країна» і «Склад»
+  if (!res.limited) {
+    const rowBy = {}; rows.forEach((r) => { rowBy[r.sku] = r; });
+    // артикули цього скрипта, яких ще немає у вивантаженні сайту (воно оновлюється раз на добу), — їхні кольори теж у переліку картки
+    const gidByName = {}; rows.forEach((r) => { if (site.grp[r.sku] && !gidByName[gkey(r.name)]) gidByName[gkey(r.name)] = site.grp[r.sku]; });
+    Object.keys(state.skus).forEach((sku) => { const r = rowBy[sku]; if (!r || site.grp[sku]) return; const gid = gidByName[gkey(r.name)]; if (gid) newCols[gid] = (newCols[gid] || []).concat([colorName(r.color)]); });
+    const fx = []; const kcWant = {};
+    for (const sku of Object.keys(state.skus)) {
+      const gid = site.grp[sku]; if (!gid) continue;
+      const want = groupColors([...(site.gcol[gid] || []), ...(newCols[gid] || [])]);
+      if (!want) continue;
+      const st = state.skus[sku];
+      if (st.ch === 1 && st.kc === want) continue;
+      let sk = site.skl[sku] || "";
+      if (!sk && rowBy[sku]) sk = parseDesc(((await talviPage(rowBy[sku].link)) || {}).desc).sklad || "";
+      fx.push({ article: sku, characteristics: Object.assign({ kolr: { ua: want }, kranaVirobnik: { ua: "Україна" } }, sk ? { sklad: { ua: sk } } : {}) });
+      kcWant[sku] = want;
+      if (fx.length >= 1500) break;
+    }
     let fixed = 0;
     for (let i = 0; i < fx.length; i += 100) {
-      const j = await call("catalog/import", { token, products: fx.slice(i, i + 100) });
-      if (j.status === "OK" || j.status === "WARNING") { fx.slice(i, i + 100).forEach((x) => { state.skus[x.article].ch = 1; }); fixed += Math.min(100, fx.length - i); }
-      else { res.errors.push("характеристики: " + j.status + " " + JSON.stringify(j.response || "").slice(0, 120)); break; }
+      const part = fx.slice(i, i + 100);
+      const j = await call("catalog/import", { token, products: part });
+      if (j.status === "OK" || j.status === "WARNING") { part.forEach((x) => { state.skus[x.article].ch = 1; state.skus[x.article].kc = kcWant[x.article]; }); fixed += part.length; }
+      else { res.errors.push("характеристики: " + j.status + " " + JSON.stringify(j.response || j.raw || "").slice(0, 160)); if (/429|limit/i.test(JSON.stringify(j.response || j.raw || ""))) res.limited = true; break; }
       await sleep(1500);
     }
-    log.chars_fixed = fixed;
+    log.chars_fixed = fixed; log.chars_todo = fx.length;
+    if (fx.length) log.chars_sample = fx.slice(0, 2).map((x) => x.article + ": " + x.characteristics.kolr.ua);
   }
   if (presUpd.length) {
     for (let i = 0; i < presUpd.length; i += 100) { const j = await call("catalog/import", { token, products: presUpd.slice(i, i + 100) }); if (j.status !== "OK" && j.status !== "WARNING") res.errors.push("наявність: " + j.status); }
@@ -305,11 +347,13 @@ async function imgOk(u) {
       const chOk = !!(gch.kranaVirobnik && gch.kranaVirobnik.ua) && (!x.characteristics.sklad || !!(gch.sklad && gch.sklad.ua));
       if (!chOk) chk.nosklad = (chk.nosklad || 0) + 1;
       if (g.parent_article !== x.parent_article || Number(g.price) !== x.price || pres !== x.presence || !(g.images || []).length) chk.bad.push(x.article + " (parent " + g.parent_article + ", ціна " + g.price + ", " + pres + ", фото " + (g.images || []).length + ")");
-      else { chk.ok++; state.skus[x.article] = { p: x.presence, t: Date.now(), ch: chOk ? 1 : 0 }; }
+      else { chk.ok++; state.skus[x.article] = Object.assign({ p: x.presence, t: Date.now(), ch: chOk ? 1 : 0 }, state.skus[x.article] && state.skus[x.article].kc ? { kc: state.skus[x.article].kc } : {}); }
+      const gk = gch.kolr && gch.kolr.ua;
+      if (gk && x.characteristics.kolr && gk !== x.characteristics.kolr.ua && !(state.skus[x.article] && state.skus[x.article].kc === gk)) chk.kolr = (chk.kolr || 0) + 1;
     });
   }
   presUpd.forEach((u) => { if (state.skus[u.article]) state.skus[u.article].p = u.presence; });
-  log.verify = { ok: chk.ok, missing: chk.missing.length, bad: chk.bad.length, no_sklad: chk.nosklad || 0, unverified: chk.unverified || 0, missing_ex: chk.missing.slice(0, 20), bad_ex: chk.bad.slice(0, 20) };
+  log.verify = { ok: chk.ok, missing: chk.missing.length, bad: chk.bad.length, no_sklad: chk.nosklad || 0, kolr_mismatch: chk.kolr || 0, unverified: chk.unverified || 0, missing_ex: chk.missing.slice(0, 20), bad_ex: chk.bad.slice(0, 20) };
   log.cards = todo.map((p) => p.name + (p.existing ? " [+в наявну]" : " [нова]") + " — " + p.products.length);
   fs.writeFileSync(STATE, JSON.stringify(state));
   finish(log);
