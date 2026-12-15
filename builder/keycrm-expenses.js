@@ -1,9 +1,10 @@
 // Комісії маркетплейсів у «Витрати» замовлень KeyCRM (15.12.2026).
 // KeyCRM сам записує комісію лише з Rozetka і Prom (Prom — тільки для нових замовлень після ввімкнення «Зберігати витрати»).
 // Цей скрипт дописує решту:
-//   • Prom    — комісію з API Prom (cpa_commission) для замовлень, де KeyCRM її не записав;
-//   • Kasta   — фактичні списання з гарантійного рахунку hub.kasta.ua (комісія й послуги) + утримання при виплаті;
-//   • Епіцентр — 15% від суми замовлення (ставка Дмитра), коли замовлення передане в доставку або виконане.
+//   • Kasta   — комісія з API Kasta (/api/orders/list): Σ(new_price − supplier_price) мінус бонус Kasta (його Kasta компенсує продавцю);
+//   • Епіцентр — фактична комісія з рахунку Епіцентру (/v1/billing/orders/{uuid}/invoice → orderCommissionTotal),
+//                а якщо API її не віддає — 15% від суми (ставка Дмитра); лише коли замовлення в доставці або виконане.
+//   • Prom    — нові замовлення KeyCRM записує сам; старі (до 14.12) — разово з кабінету Prom.
 // Скасовані замовлення витрат не отримують (а автоматично додані раніше — скасовуються).
 // Свої витрати позначає в описі « · авто», щоб не чіпати ручні й ті, що записав сам KeyCRM.
 // DRY=1 — лише показати, що зробив би.
@@ -13,6 +14,7 @@ const path = require("path");
 const KEY = String(process.env.KEYCRM_API_KEY || "").trim();
 const PROM = String(process.env.PROM_API_TOKEN || "").trim();
 const KASTA = String(process.env.KASTA_API_TOKEN || "").trim();
+const EPI = String(process.env.EPICENTR_TOKEN || "").trim();
 const DRY = process.env.DRY === "1";
 const SINCE = process.env.SINCE || "2026-10-01";
 const KASTA_CONTRACT = process.env.KASTA_CONTRACT || "89de7060-8584-48d5-a7cd-ea0fc526865f";
@@ -44,14 +46,20 @@ async function promOrder(id) {
   } catch (e) { return { status: "NET " + e.message }; }
 }
 
-async function kastaTxns() {
-  const end = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
-  const u = "https://hub.kasta.ua/api/organization-account/transactions/list?amount_to_refund=true&contract_uuid=" + KASTA_CONTRACT + "&start_dt=" + SINCE + "&end_dt=" + end;
+async function kastaOrder(id) {
   try {
-    const r = await fetch(u, { headers: { Authorization: KASTA, Accept: "application/json" } });
+    const r = await fetch("https://hub.kasta.ua/api/orders/list?order_id=" + encodeURIComponent(id), { headers: { Authorization: KASTA, Accept: "application/json" } });
     const j = await r.json().catch(() => null);
-    return { status: r.status, items: (j && j.items) || null };
-  } catch (e) { return { status: "NET " + e.message, items: null }; }
+    return { status: r.status, order: j && (j.items || [])[0] };
+  } catch (e) { return { status: "NET " + e.message }; }
+}
+
+async function epiInvoice(uuid) {
+  try {
+    const r = await fetch("https://merchant-api.epicentrm.com.ua/v1/billing/orders/" + encodeURIComponent(uuid) + "/invoice", { headers: { Authorization: "Bearer " + EPI, Accept: "application/json" } });
+    const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch (e) {}
+    return { status: r.status, body: j, raw: j ? null : t.slice(0, 120) };
+  } catch (e) { return { status: "NET " + e.message }; }
 }
 
 (async () => {
@@ -61,7 +69,7 @@ async function kastaTxns() {
     fs.writeFileSync(OUT, JSON.stringify(log, null, 1));
     const s = log.summary || {};
     console.log("KeyCRM витрати" + (DRY ? " (DRY)" : "") + ": додано " + (s.added || 0) + ", скасовано " + (s.canceled || 0) + ", вже були " + (s.ok || 0) +
-      " | Prom " + JSON.stringify(log.prom || {}) + " | Kasta " + JSON.stringify(log.kasta || {}) + " | Епіцентр " + JSON.stringify(log.epi || {}));
+      " | Prom без витрат " + ((log.prom || {}).without || 0) + " | Kasta " + JSON.stringify(log.kasta || {}) + " | Епіцентр " + JSON.stringify(log.epi || {}));
     if (log.errors.length) { console.log("ПОМИЛКИ: " + log.errors.slice(0, 20).join(" | ")); process.exitCode = 1; }
   };
   if (!KEY) { log.errors.push("немає KEYCRM_API_KEY"); return finish(); }
@@ -90,20 +98,11 @@ async function kastaTxns() {
   }
   log.orders = orders.length;
 
-  // Kasta: фактичні списання по замовленнях
-  const kt = {};
-  if (orders.some((o) => o.source_id === S.kasta)) {
-    const k = await kastaTxns();
-    log.kasta = { api: k.status, rows: k.items ? k.items.length : 0 };
-    if (!k.items) log.errors.push("Kasta: не віддала історію гарантійного рахунку (" + k.status + ") — Kasta пропускаю");
-    else k.items.forEach((i) => { if (!i.order_id) return; (kt[i.order_id] = kt[i.order_id] || []).push(i); });
-  }
-
   let cache = {}; try { cache = JSON.parse(fs.readFileSync(CACHE, "utf8")); } catch (e) {}
   cache.promNone = cache.promNone || {};
   log.groups = Object.fromEntries(Object.entries(stat).map(([k, v]) => [k, v.group]));
   const plan = []; const sum = { added: 0, canceled: 0, ok: 0 };
-  const prom = { checked: 0, found: 0, none: 0, err: 0 }; const epi = { n: 0, waiting: 0 };
+  const prom = { without: 0 }; const epi = { invoice: 0, rate15: 0, waiting: 0, api: {} }; const kas = { n: 0, api: {} };
   for (const o of orders) {
     const exps = (o.expenses || []).filter((e) => e.status !== "canceled");
     const mine = exps.filter((e) => String(e.description || "").endsWith(TAG));
@@ -114,25 +113,45 @@ async function kastaTxns() {
     if (!cancelled && !native.length) {
       if (o.source_id === S.prom) {
         if (mine.length) want.push(...mine.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
-        else if (PROM && !(cache.promNone[o.id] && (grp === 5 || Date.now() - cache.promNone[o.id] < 2 * 864e5))) {
-          prom.checked++;
-          const p = await promOrder(o.source_uuid);
-          const c = p.order && p.order.cpa_commission;
-          if (p.status !== 200) prom.err++;
-          else if (c && Number(c.amount) > 0 && !c.is_refunded) { prom.found++; want.push({ key: "Комісія Prom", amount: r2(c.amount) }); }
-          else { prom.none++; cache.promNone[o.id] = Date.now(); }
-          if (prom.checked <= 3) log["prom_sample_" + prom.checked] = { order: o.id, prom: o.source_uuid, http: p.status, cpa_commission: c || null };
-          await sleep(300);
-        }
+        else prom.without++;
       } else if (o.source_id === S.epi) {
-        if (grp === 4 || grp === 5) { epi.n++; want.push({ key: "Комісія Епіцентр 15%", amount: r2(Number(o.grand_total) * EPI_RATE) }); }
-        else epi.waiting++;
-      } else if (o.source_id === S.kasta && kt[o.source_uuid]) {
-        const rows = kt[o.source_uuid];
-        if (!rows.some((i) => i.type === "Cancelled")) {
-          const main = rows.find((i) => /^(Created|Delivered|Revenue)$/.test(i.type));
-          if (main && Number(main.account) < 0) want.push({ key: "Kasta: комісія і послуги", amount: r2(-Number(main.account)) });
-          if (main && Number(main.revenue_fee) > 0 && Number(main.income_sum) > Number(main.revenue_fee)) want.push({ key: "Kasta: утримання при виплаті", amount: r2(Number(main.income_sum) - Number(main.revenue_fee)) });
+        if (grp === 4 || grp === 5) {
+          const uuid = o.global_source_uuid || o.source_uuid;
+          let amt = null, how = "";
+          const prev = mine.find((e) => /^Комісія Епіцентр/.test(String(e.description)));
+          if (prev && /рахунок/.test(String(prev.description))) { amt = r2(prev.amount); how = String(prev.description).slice(0, -TAG.length); }
+          else if (EPI && uuid) {
+            const inv = await epiInvoice(uuid);
+            epi.api[inv.status] = (epi.api[inv.status] || 0) + 1;
+            if (!log.epi_sample) log.epi_sample = { order: o.id, uuid, http: inv.status, body: JSON.stringify(inv.body || inv.raw).slice(0, 600) };
+            const b = inv.body && (inv.body.data || inv.body);
+            const c = b && Number(b.orderCommissionTotal != null ? b.orderCommissionTotal : b.order_commission_total);
+            if (inv.status === 200 && c > 0) { amt = r2(c); how = "Комісія Епіцентр (з рахунку Епіцентру)"; epi.invoice++; }
+            await sleep(400);
+          }
+          if (amt === null) { amt = r2(Number(o.grand_total) * EPI_RATE); how = "Комісія Епіцентр 15%"; epi.rate15++; }
+          want.push({ key: how, amount: amt });
+        } else epi.waiting++;
+      } else if (o.source_id === S.kasta) {
+        const prev = mine.filter((e) => /^Комісія Kasta/.test(String(e.description)));
+        if (prev.length && (grp === 5)) want.push(...prev.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
+        else if (KASTA) {
+          const k = await kastaOrder(o.source_uuid);
+          kas.api[k.status] = (kas.api[k.status] || 0) + 1;
+          const ko = k.order;
+          if (ko) {
+            let comm = 0, bonus = 0;
+            (ko.ordered_items || []).forEach((i) => {
+              const q = Math.max(0, Number(i.quantity || 0) - Number(i.returned_quantity || 0));
+              comm += (Number(i.new_price) - Number(i.supplier_price)) * q;
+              (i.bonuses || []).forEach((b) => { if (b.type === "kasta") bonus += Number(b.amount) * (Number(i.quantity) ? q / Number(i.quantity) : 1); });
+            });
+            comm = r2(comm); bonus = r2(bonus);
+            if (!log.kasta_sample) log.kasta_sample = { order: o.id, kasta: o.source_uuid, total: o.grand_total, comm, bonus };
+            const net = r2(comm - bonus);
+            if (net > 0) { kas.n++; want.push({ key: bonus > 0 ? "Комісія Kasta " + comm + " − бонус Kasta " + bonus + " (Kasta його компенсує)" : "Комісія Kasta", amount: net }); }
+          }
+          await sleep(300);
         }
       }
     }
@@ -145,7 +164,7 @@ async function kastaTxns() {
     }
     mine.filter((e) => !keep.has(e.id)).forEach((e) => plan.push({ op: "cancel", order: o.id, expense: e.id, amount: e.amount, desc: e.description }));
   }
-  log.prom = prom; log.epi = epi;
+  log.prom = prom; log.epi = epi; log.kasta = kas;
   log.plan_sample = plan.slice(0, 25);
   log.plan_by = plan.reduce((a, x) => { const k = x.op + ":" + (x.src === S.prom ? "prom" : x.src === S.kasta ? "kasta" : x.src === S.epi ? "epi" : "?"); a[k] = (a[k] || 0) + 1; return a; }, {});
 
