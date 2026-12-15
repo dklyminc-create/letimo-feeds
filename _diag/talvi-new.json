@@ -1,26 +1,26 @@
 {
- "at": "15.12.2026, 16:03:25",
+ "at": "15.12.2026, 16:58:17",
  "dry": false,
  "talvi": 7977,
- "site_offers": 15535,
- "presence_changes": 0,
+ "site_offers": 16241,
+ "presence_changes": 3,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
+  "cards_existing": 6,
+  "skus": 11,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 0,
+  "sent": 11,
   "errors": [],
-  "warnings": 0
+  "warnings": 11,
+  "sample_log": "[{\"article\":\"TALVI-04334-106610\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7356_106610_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7356_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7356_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04334-968"
  },
- "chars_fixed": 6,
  "verify": {
-  "ok": 0,
+  "ok": 11,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -28,5 +28,12 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": []
+ "cards": [
+  "Двошарова бавовняна шапка «Луні» [+в наявну] — 3",
+  "В’язана шапка з вушками «Лола» [+в наявну] — 1",
+  "Шапка з тедді-вушками «Падді» [+в наявну] — 1",
+  "Демісезонна шапка «Рубчик» [+в наявну] — 1",
+  "Зимовий комплект «Рубчик+фліс» [+в наявну] — 2",
+  "Демісезонний комплект «Рубчик» [+в наявну] — 3"
+ ]
 }
