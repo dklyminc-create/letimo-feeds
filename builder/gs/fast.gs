@@ -98,6 +98,7 @@ function publishEpicentr() {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   xml = shoeEpiBarcode_(xml); // штрихкоди взуття (23.10.2026)
   xml = epiMinPrice_(xml); // 15.12.2026: рішення Дмитра — на Епіцентрі нічого дешевше 400 грн
+  xml = tvNameCode_(xml); // 16.12.2026 (Дмитро: «коди кольору видали») — «l035 малина» → «малина»
   epiMissingDiag_(xml); // 15.12.2026: список товарів сайту, яких немає у фіді Епіцентру (для «розмістити все»)
   ghPublish_({ 'epicentr.xml': xml }, 'epicentr ' + stamp);
   return 'OK ' + stamp + ' epicentr offers=' + n + ' bytes=' + xml.length;
@@ -2005,8 +2006,8 @@ function tvNameCode_(xml) {
   let n = 0;
   const re = /(,\s*|\s)(?:-\d{3,4}|[Ll]\d{3})\s+(?=[^\s,<\]])/g;
   xml = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, function (o) {
-    if (!/<vendorCode>(?:<!\[CDATA\[)?\s*(?:TALVI-|TV-)/.test(o) && !/<vendor>(?:<!\[CDATA\[)?\s*Talvi/.test(o)) return o;
-    return o.replace(/(<name(?:_ua)?>(?:<!\[CDATA\[)?)([^<\]]*)/g, function (a, h, t) {
+    if (!/<vendorCode>(?:<!\[CDATA\[)?\s*(?:TALVI-|TV-)/.test(o) && !/<vendor>(?:<!\[CDATA\[)?\s*Talvi/.test(o) && !/^<offer\b[^>]*\bid="(?:TALVI-|TV-)/.test(o)) return o;
+    return o.replace(/(<name(?:_ua)?(?:\s+lang="[a-z]+")?>(?:<!\[CDATA\[)?)([^<\]]*)/g, function (a, h, t) {
       const c = t.replace(re, function (m, p) { return p; });
       if (c !== t) n++;
       return h + c;
@@ -2014,4 +2015,15 @@ function tvNameCode_(xml) {
   });
   Logger.log('Talvi: коди кольору прибрано з назв: ' + n);
   return xml;
+}
+
+// 16.12.2026 (Дмитро): товар є у KeyCRM, але свій залишок 0 — якщо він є у постачальника, продаємо як дроп.
+// Talvi: залишок у таблиці Talvi_залишки > 0. ДоРечі: оффер постачальника в наявності і не «під замовлення».
+function ownDropOk_(vc, body) {
+  vc = String(vc || '').trim();
+  const sd = sdStock_();
+  if (!vc || !sd || !Object.prototype.hasOwnProperty.call(sd, vc) || Number(sd[vc]) > 0) return false;
+  if (/^TALVI-/.test(vc)) { const m = tvDropMap_(); return !!(m && Number(m[vc]) > 0); }
+  if (/^DR-/.test(vc)) return !/\(під замовлення\)/.test(body || '');
+  return false;
 }

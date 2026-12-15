@@ -1507,6 +1507,7 @@ const DROP_QTY_MIN_ = 2;
 function isOwnStock_(vc, body) {
   vc = String(vc || '').trim();
   if (!vc) return true; // без артикула — не чіпаємо
+  if (typeof ownDropOk_ === 'function' && ownDropOk_(vc, body)) return false; // 16.12.2026 (Дмитро): свій склад скінчився, є у постачальника — це дроп
   const sd = sdStock_(); if (sd && Object.prototype.hasOwnProperty.call(sd, vc)) return true; // є у KeyCRM = власний склад
   if (tvOwnQty_(vc) > 0) return true;
   if (DR_OWN_.indexOf(vc) >= 0) return true;
@@ -1544,12 +1545,19 @@ function buildFeed_() {
 // а не зі статусу на сайті: продане/зарезервоване одразу «немає в наявності», решта — з реальною кількістю.
 function ownStockProm_(xml) {
   const sd = sdStock_(); if (!sd) return xml;
-  let off = 0, on = 0;
+  let off = 0, on = 0, drp = 0;
   const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, attrs, body) {
     const vc = (body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1];
     if (!vc || !Object.prototype.hasOwnProperty.call(sd, vc)) return all;
     const q = sd[vc];
     if (q <= 0) {
+      // 16.12.2026 (Дмитро: «Лолі спочатку була у мене на складі, а потім закінчилась — треба брати тепер у постачальника»):
+      // свій склад 0, але товар є у постачальника (Talvi / ДоРечі не під замовлення) — лишаємо в наявності як дроп, 2 шт.
+      if (/available="true"/.test(attrs) && typeof ownDropOk_ === 'function' && ownDropOk_(vc, body)) {
+        drp++;
+        body = /<quantity_in_stock>/.test(body) ? body.replace(/<quantity_in_stock>[^<]*<\/quantity_in_stock>/, '<quantity_in_stock>' + DROP_QTY_MIN_ + '</quantity_in_stock>') : body + '<quantity_in_stock>' + DROP_QTY_MIN_ + '</quantity_in_stock>\n';
+        return '<offer' + attrs + '>' + body + '</offer>';
+      }
       if (/available="false"/.test(attrs) && /<quantity_in_stock>0</.test(body)) return all;
       off++;
       attrs = attrs.replace(/available="[^"]*"/, 'available="false"').replace(/\sin_stock="[^"]*"/, '');
@@ -1562,7 +1570,7 @@ function ownStockProm_(xml) {
     }
     return '<offer' + attrs + '>' + body + '</offer>';
   });
-  Logger.log('Prom: власний склад за CRM — немає в наявності ' + off + ', в наявності з кількістю ' + on);
+  Logger.log('Prom: власний склад за CRM — немає в наявності ' + off + ', в наявності з кількістю ' + on + ', свій 0 → з постачальника ' + drp);
   return out;
 }
 
