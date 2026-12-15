@@ -262,7 +262,7 @@ async function imgOk(u) {
   log.import = res;
   if (chFix.length) {
     const fx = [];
-    for (const r of chFix.slice(0, 300)) { const d = parseDesc(((await talviPage(r.link)) || {}).desc); fx.push({ article: r.sku, characteristics: Object.assign({ kolr: { ua: colorName(r.color) }, kranaVirobnik: { ua: "Україна" } }, d.sklad ? { sklad: { ua: d.sklad } } : {}) }); }
+    for (const r of chFix.slice(0, 1200)) { const d = parseDesc(((await talviPage(r.link)) || {}).desc); fx.push({ article: r.sku, characteristics: Object.assign({ kolr: { ua: colorName(r.color) }, kranaVirobnik: { ua: "Україна" } }, d.sklad ? { sklad: { ua: d.sklad } } : {}) }); }
     for (let i = 0; i < fx.length; i += 100) { const j = await call("catalog/import", { token, products: fx.slice(i, i + 100) }); if (j.status === "OK" || j.status === "WARNING") fx.slice(i, i + 100).forEach((x) => { state.skus[x.article].ch = 1; }); else res.errors.push("характеристики: " + j.status); }
     log.chars_fixed = fx.length;
   }
