@@ -44,5 +44,8 @@ const MAXP = 8;
     console.log("PIC-FILL " + label + ": додано фото " + n + " офферам " + JSON.stringify(ex)); return out; };
   const rz = fill(fs.readFileSync(rzF, "utf8"), "rozetka");
   prom = fill(prom, "prom");
-  if (!DRY) { fs.writeFileSync(rzF, rz); fs.writeFileSync(promGz, zlib.gzipSync(Buffer.from(prom, "utf8"), { level: 9 })); }
+  // 15.12.2026: Kasta відхиляла 152 оффери «Не вказано картинок в оффері, нема тегу <picture>» (ДоРечі тощо) — те саме доповнення і для kasta.xml
+  const kaF = path.join(ROOT, "kasta.xml");
+  const ka = fs.existsSync(kaF) ? fill(fs.readFileSync(kaF, "utf8"), "kasta") : null;
+  if (!DRY) { fs.writeFileSync(rzF, rz); fs.writeFileSync(promGz, zlib.gzipSync(Buffer.from(prom, "utf8"), { level: 9 })); if (ka) fs.writeFileSync(kaF, ka); }
 })();
