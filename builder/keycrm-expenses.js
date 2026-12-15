@@ -144,7 +144,7 @@ async function epiInvoice(uuid) {
           // точні дані з кабінету Kasta (виплачене замовлення): переказ + списання з гарантійного рахунку − бонус Kasta (Kasta його доплачує)
           const net = r2(ex.fee + ex.debit - ex.bonus);
           kas.exact = (kas.exact || 0) + 1;
-          if (net > 0) want.push({ key: "Kasta: комісія " + r2(ex.debit) + " + переказ " + r2(ex.fee) + (ex.bonus ? " − бонус Kasta " + r2(ex.bonus) : "") + " (з кабінету Kasta)", amount: net });
+          if (net > 0) want.push({ key: "Kasta: комісія і доставка " + r2(ex.debit) + " + переказ " + r2(ex.fee) + (ex.bonus ? " − бонус Kasta " + r2(ex.bonus) : "") + " (з кабінету Kasta)", amount: net });
         }
         else if (prev.length && (grp === 5)) want.push(...prev.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
         else if (KASTA) {
