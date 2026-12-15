@@ -31,7 +31,8 @@ const MAXP = 8;
   }
   const fill = (xml, label) => { let n = 0; const ex = [];
     const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (w, a, b) => {
-      if (!/available="true"/.test(a) || /<picture>/.test(b)) return w;
+      // 15.12.2026 (Дмитро: «фото візьми з сайту»): Prom позначає «Без фото» і товари не в наявності — дописуємо фото всім офферам без фото.
+      if (/<picture>/.test(b)) return w;
       const id = (a.match(/\bid="([^"]+)"/) || [])[1]; const vc = vcById[id] || ((b.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1] || "").trim();
       const u = pics[vc]; if (!u) return w;
       n++; if (ex.length < 5) ex.push(id + "←" + vc);

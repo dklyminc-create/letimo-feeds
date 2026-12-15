@@ -330,13 +330,13 @@ function main() {
     const VMAP = { "Timi Tex": "Timi", "Battat Lite": "Battat", "Miniverse": "MGA's Miniverse", "Bunch O Bubbles": "Zuru", "Bitzee": "Spin Master", "Curlimals": "Golden Bear" };
     const VUNK = new Set(["Midirik", "ChikiBoom", "Jelly Blox", "Nanomals", "MIGHTY JAXX", "Mini House", "Slime Mart", "REAL FX", "Mirror Mi", "QT Bunnies", "QT Puppies",
       "4SF Manga Dolls", "Bloopies", "Peekapets", "STITCH", "Pixel Petz", "Stretch Armstrong", "Dream Seekers", "Super Mario", "Lummiville"]);
-    const CB = { "Talvi": "Україна", "Timi Tex": "Україна", "LETIMO": "Україна" }; // LETIMO — Україна (Дмитро, 15.12.2026)
+    const CB = { "Talvi": "Україна", "Timi Tex": "Україна", "LETIMO": "Україна", "ЛІО": "Україна", "Findik": "Туреччина", "Midirik": "Туреччина" }; // LETIMO, ЛІО — Україна; Findik, Midirik — Туреччина (Дмитро, 15.12.2026)
     const CK = { "КНР": "Китай", "В'єтнам": "В'єтнам", "Індонезія": "Індонезія", "ІТАЛІЯ": "Італія", "ЯПОНІЯ": "Японія", "Тайвань": "Тайвань", "Таїланд": "Таїланд", "Швеція": "Швеція", "Бангладеш": "Бангладеш" };
     out = out.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (w, at, b) => {
       let nb = b;
       const vend = unx((b.match(/<vendor>([\s\S]*?)<\/vendor>/) || [])[1]);
       const vc = unx((b.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]);
-      if (!/<country>/.test(nb)) { const c = CB[vend] || (kd[vc] ? CK[String(kd[vc]["Страна происхождения"] || "").trim()] : null);
+      if (!/<country>/.test(nb)) { const brand0 = unx((b.match(/<param name="Бренд">([\s\S]*?)<\/param>/) || [])[1]); const c = CB[vend] || CB[brand0] || (kd[vc] ? CK[String(kd[vc]["Страна происхождения"] || "").trim()] : null);
         if (c) { nb = nb.replace(/\s*$/, "\n<country>" + esc(c) + "</country>\n"); bump("країна: " + c); } }
       if (lockBySku[vc]) { const L0 = lockBySku[vc], it = L0.it, ax = L0.axes;
         const put = (n, v) => { nb = nb.replace(new RegExp('\\s*<param name="' + n + '"[^>]*>[\\s\\S]*?<\\/param>', "g"), ""); if (v) nb = nb.replace(/\s*$/, "\n<param name=\"" + n + "\">" + esc(v) + "</param>\n"); };
