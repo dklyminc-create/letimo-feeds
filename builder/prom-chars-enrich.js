@@ -355,7 +355,12 @@ function main() {
           if (!cur) { nb = nb.replace(/\s*$/, "\n<portal_category_id>" + cc + "</portal_category_id>\n"); bump("додано portal_category_id з кабінету"); }
           else if (cur !== cc) { nb = nb.replace(/<portal_category_id>\d+<\/portal_category_id>/, "<portal_category_id>" + cc + "</portal_category_id>"); bump("portal_category_id як у кабінеті"); } } }
       nb = nb.replace(/<vendorCode>([\s\S]*?)<\/vendorCode>/, (m0, v) => { const s = unx(v); if (s.length <= 25) return m0; bump("артикул скорочено для Prom (>25)"); return "<vendorCode>" + esc(s.replace(/-/g, "").slice(0, 25)) + "</vendorCode>"; });
-      return nb === b ? w : "<offer" + at + ">" + nb + "</offer>";
+      // 15.12.2026 (Дмитро: «хіба всі в наявності?»): товари «(під замовлення)» (ДоРечі шиє ~5–15 роб. днів) не можна позначати
+      // «Готово до відправки» (in_stock="true" = товар точно є і готовий до відправки; Prom рахує по них показник успішних замовлень).
+      // Лишаємо «В наявності» (available="true") з позначкою в назві й строком в описі.
+      let at2 = at; const nmU = unx((nb.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) || unx((nb.match(/<name>([\s\S]*?)<\/name>/) || [])[1]);
+      if (/під замовлення|под заказ/i.test(nmU) && /\sin_stock="true"/.test(at2)) { at2 = at2.replace(/\sin_stock="true"/, ' in_stock="false"'); bump("під замовлення: без «Готово до відправки»"); }
+      return nb === b && at2 === at ? w : "<offer" + at2 + ">" + nb + "</offer>";
     });
   }
   // 14.12.2026: основний товар групи в кабінеті Prom = товар із map (список товарів кабінету містить лише основні). Prom вважає
