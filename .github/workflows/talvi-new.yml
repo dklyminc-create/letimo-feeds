@@ -1,0 +1,48 @@
+name: Сайт — новинки Talvi (автоматично)
+# 15.12.2026: нові моделі/кольори/розміри Talvi → letimo.com.ua (далі самі йдуть у фіди маркетплейсів).
+# Запуск: щойно Apps Script викладає свіжу таблицю Talvi (кожні ~2 год) + резервний розклад + вручну (dry/test).
+on:
+  push:
+    branches: [main]
+    paths: ["_data/sheets/1ZAh8By5KHTX_YDADrLq9kYtFds8yiW_1GLaPp1TAT3I.json"]
+  schedule:
+    - cron: "55 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: '1 = лише план, нічого не змінювати'
+        required: false
+        default: '0'
+      test:
+        description: 'скільки карток імпортувати (0 = усі)'
+        required: false
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: talvi-new
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Новинки Talvi
+        env:
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+          TEST: ${{ github.event.inputs.test || '0' }}
+        run: node builder/talvi-new.js
+      - name: Зберегти журнал і стан
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/talvi-new.json _data/talvi-new-log.json _data/talvi-new-skus.json 2>/dev/null || true
+          git commit -m "talvi-new $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
