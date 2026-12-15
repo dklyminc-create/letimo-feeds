@@ -69,7 +69,7 @@ async function epiInvoice(uuid) {
     fs.writeFileSync(OUT, JSON.stringify(log, null, 1));
     const s = log.summary || {};
     console.log("KeyCRM витрати" + (DRY ? " (DRY)" : "") + ": додано " + (s.added || 0) + ", скасовано " + (s.canceled || 0) + ", вже були " + (s.ok || 0) +
-      " | Prom без витрат " + ((log.prom || {}).without || 0) + " | Kasta " + JSON.stringify(log.kasta || {}) + " | Епіцентр " + JSON.stringify(log.epi || {}));
+      " | Prom: з кабінету " + ((log.prom || {}).fromCabinet || 0) + ", без витрат " + ((log.prom || {}).without || 0) + " | Kasta " + JSON.stringify(log.kasta || {}) + " | Епіцентр " + JSON.stringify(log.epi || {}));
     if (log.errors.length) { console.log("ПОМИЛКИ: " + log.errors.slice(0, 20).join(" | ")); process.exitCode = 1; }
   };
   if (!KEY) { log.errors.push("немає KEYCRM_API_KEY"); return finish(); }
@@ -99,6 +99,8 @@ async function epiInvoice(uuid) {
   log.orders = orders.length;
 
   let cache = {}; try { cache = JSON.parse(fs.readFileSync(CACHE, "utf8")); } catch (e) {}
+  // комісії старих замовлень Prom (до 14.12), зібрані разово з кабінету Prom; is_refunded — комісію повернули (повернення)
+  let promFile = {}; try { promFile = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-commission.json"), "utf8")).orders || {}; } catch (e) {}
   cache.promNone = cache.promNone || {};
   log.groups = Object.fromEntries(Object.entries(stat).map(([k, v]) => [k, v.group]));
   const plan = []; const sum = { added: 0, canceled: 0, ok: 0 };
@@ -112,7 +114,9 @@ async function epiInvoice(uuid) {
     const want = [];
     if (!cancelled && !native.length) {
       if (o.source_id === S.prom) {
-        if (mine.length) want.push(...mine.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
+        const pc = promFile[String(o.source_uuid)];
+        if (pc && !pc.refunded && pc.c > 0) { want.push({ key: "Комісія Prom", amount: r2(pc.c) }); prom.fromCabinet = (prom.fromCabinet || 0) + 1; }
+        else if (mine.length) want.push(...mine.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
         else prom.without++;
       } else if (o.source_id === S.epi) {
         if (grp === 4 || grp === 5) {
