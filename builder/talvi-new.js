@@ -46,7 +46,9 @@ function gkey(t) { return t.toLowerCase().replace(/[«»"'’ʼ]/g, "").replace(
 function xmlUn(s) { return String(s || "").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&"); }
 // 15.12.2026: у Horoshop характеристики спільні для всієї картки (групи різновидів), тому «Колір» — перелік усіх кольорів картки,
 // а не колір одного різновиду (інакше вся картка показувала колір останнього імпортованого артикула)
-function groupColors(list) { const u = []; (list || []).forEach((c) => { const t = String(c || "").trim(); if (t && !u.some((x) => x.toLowerCase() === t.toLowerCase())) u.push(t); }); return u.map((c, i) => (i ? c.toLowerCase() : c[0].toUpperCase() + c.slice(1))).join(", "); }
+// назви кольорів на старих картках бувають з кодами: «(1044) коричневий», «SM Темно-сірий», «/03 сірий меланж», «vez антрацит»
+function cleanCol(c) { let t = String(c || "").trim(); for (let k = 0; k < 3; k++) t = t.replace(/^(?:\([^)]*\)|\/\d+|[A-Za-z]{2,4}\.?|\d+)\s+/, "").trim(); return t.replace(/ый$/i, "ий"); }
+function groupColors(list) { const u = []; (list || []).forEach((c) => { const t = cleanCol(c); if (t && !u.some((x) => x.toLowerCase() === t.toLowerCase())) u.push(t); }); return u.map((c, i) => (i ? c.toLowerCase() : c[0].toUpperCase() + c.slice(1))).join(", "); }
 function colorName(c) { const s = String(c || "").trim().replace(/^(?:\S*\d\S*\s+)+/, "").trim(); return s ? s[0].toUpperCase() + s.slice(1) : ""; }
 function sizeName(s, cat) {
   s = String(s || "").trim();
