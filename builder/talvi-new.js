@@ -306,7 +306,7 @@ async function imgOk(u) {
     Object.keys(state.skus).forEach((sku) => { const r = rowBy[sku]; if (!r || site.grp[sku]) return; const gid = gidByName[gkey(r.name)]; if (gid) newCols[gid] = (newCols[gid] || []).concat([colorName(r.color)]); });
     const fx = []; const kcWant = {};
     for (const sku of Object.keys(state.skus)) {
-      const gid = site.grp[sku]; if (!gid) continue;
+      const gid = site.grp[sku] || (rowBy[sku] && gidByName[gkey(rowBy[sku].name)]); if (!gid) continue;
       const want = groupColors([...(site.gcol[gid] || []), ...(newCols[gid] || [])]);
       if (!want) continue;
       const st = state.skus[sku];
