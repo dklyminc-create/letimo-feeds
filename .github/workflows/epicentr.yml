@@ -85,8 +85,9 @@ jobs:
           git checkout -- . 2>/dev/null || true
           git clean -fdq -e epicentr.xml -e epi-cache.json -e _test/ -e _data/epi-stock-push.json -e _data/epi-stock-log.json -e _data/mb-stock.json -e _data/mb-alert.txt -e _data/pic-check.json -e _data/epi-missing.json 2>/dev/null || true
           for i in 1 2 3 4 5 6; do
-            if git push; then exit 0; fi
-            git pull --rebase --autostash -X theirs || { git rebase --abort 2>/dev/null || true; git pull --no-rebase --autostash -X ours || true; }
+            # 15.12.2026: push/pull великого репозиторію зависав і тримав чергу feeds-build до 30-хв ліміту — тепер з обмеженням часу
+            if timeout 120 git push origin HEAD:main; then exit 0; fi
+            timeout 240 git pull --rebase --autostash -X theirs origin main || { git rebase --abort 2>/dev/null || true; timeout 240 git pull --no-rebase --autostash -X ours origin main || true; }
             sleep $((i*5))
           done
           exit 1
