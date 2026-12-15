@@ -66,8 +66,16 @@ async function call(fn, body) {
 
 // артикули TALVI-… з вивантаження сайту (потоково, файл ~60 МБ)
 async function siteArticles() {
-  const r = await fetch(SRC);
-  if (!r.ok) throw new Error("вивантаження сайту HTTP " + r.status);
+  // 15.12.2026: Хорошоп інколи віддає 403, коли кілька workflow одночасно тягнуть 60-МБ вивантаження — повтори з паузою
+  let r = null;
+  for (let a = 0; a < 6; a++) {
+    try { r = await fetch(SRC, { headers: { "Accept-Encoding": "identity" } }); } catch (e) { r = null; if (a === 5) throw new Error("вивантаження сайту: " + e.message); }
+    if (r && r.ok) break;
+    console.log("вивантаження сайту: спроба " + (a + 1) + " — " + (r ? "HTTP " + r.status : "мережа") + ", повтор через " + 30 * (a + 1) + " с");
+    if (r && r.body) { try { await r.body.cancel(); } catch (e) {} }
+    if (a < 5) await sleep(30000 * (a + 1));
+  }
+  if (!r || !r.ok) throw new Error("вивантаження сайту HTTP " + (r ? r.status : "—"));
   const dec = new TextDecoder(); let buf = "", n = 0; const set = new Set();
   for await (const chunk of r.body) {
     buf += dec.decode(chunk, { stream: true });
