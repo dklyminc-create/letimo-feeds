@@ -1,6 +1,6 @@
 {
- "at": "15.12.2026, 18:09:17",
- "dry": true,
+ "at": "15.12.2026, 18:10:47",
+ "dry": false,
  "since": "2026-10-01",
  "errors": [],
  "sources": {
@@ -266,6 +266,11 @@
  ],
  "plan_by": {
   "add:prom": 122
+ },
+ "verify": {
+  "ok": 122,
+  "bad": 0,
+  "bad_ex": []
  },
  "summary": {
   "added": 122,
