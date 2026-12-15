@@ -8,6 +8,10 @@ on:
         description: "1 — лише показати план"
         required: false
         default: "0"
+      kasta_exact:
+        description: "JSON з кабінету Kasta {\"S5…\": [переказ, списання, бонус]}"
+        required: false
+        default: ""
 concurrency:
   group: keycrm-expenses
   cancel-in-progress: false
@@ -29,13 +33,14 @@ jobs:
           KASTA_API_TOKEN: ${{ secrets.KASTA_API_TOKEN }}
           EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
           DRY: ${{ github.event.inputs.dry || '0' }}
+          KASTA_EXACT_JSON: ${{ github.event.inputs.kasta_exact }}
         run: node builder/keycrm-expenses.js
       - name: Зберегти журнал
         if: always()
         run: |
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
-          for f in _diag/keycrm-expenses.json _data/keycrm-expenses-cache.json; do [ -f "$f" ] && git add "$f"; done
+          for f in _diag/keycrm-expenses.json _data/keycrm-expenses-cache.json _data/kasta-exact.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "keycrm-expenses $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5 6 7 8; do

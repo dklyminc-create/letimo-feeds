@@ -100,7 +100,17 @@ async function epiInvoice(uuid) {
 
   let cache = {}; try { cache = JSON.parse(fs.readFileSync(CACHE, "utf8")); } catch (e) {}
   // комісії старих замовлень Prom (до 14.12), зібрані разово з кабінету Prom; is_refunded — комісію повернули (повернення)
-  let kastaExact = {}; try { kastaExact = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "kasta-exact.json"), "utf8")).orders || {}; } catch (e) {}
+  const KX = path.join(ROOT, "_data", "kasta-exact.json");
+  let kastaExact = {}; try { kastaExact = JSON.parse(fs.readFileSync(KX, "utf8")).orders || {}; } catch (e) {}
+  // свіжі точні дані з кабінету Kasta, передані щотижневим завданням: {"S5…": [переказ, списання, бонус], …}
+  if (process.env.KASTA_EXACT_JSON) {
+    try {
+      const add = JSON.parse(process.env.KASTA_EXACT_JSON); let n = 0;
+      for (const [id, v] of Object.entries(add)) { if (!/^S5[A-Z0-9]+$/.test(id) || !Array.isArray(v) || v.length !== 3 || v.some((x) => !isFinite(Number(x)))) continue; kastaExact[id] = { fee: r2(v[0]), debit: r2(v[1]), bonus: r2(v[2]) }; n++; }
+      log.kasta_exact_added = n;
+      if (!DRY) fs.writeFileSync(KX, JSON.stringify({ source: "hub.kasta.ua → Рахунки → Гарантійний рахунок; оновлено " + log.at, orders: kastaExact }, null, 0));
+    } catch (e) { log.errors.push("KASTA_EXACT_JSON не читається: " + e.message); }
+  }
   let promFile = {}; try { promFile = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-commission.json"), "utf8")).orders || {}; } catch (e) {}
   cache.promNone = cache.promNone || {};
   log.groups = Object.fromEntries(Object.entries(stat).map(([k, v]) => [k, v.group]));
