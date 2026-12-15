@@ -14,7 +14,8 @@ const MAXP = 8;
 
 (async () => {
   const promGz = path.join(ROOT, "prom.xml.gz"), rzF = path.join(ROOT, "rozetka.xml");
-  if (!fs.existsSync(promGz) || !fs.existsSync(rzF)) { console.log("PIC-FILL пропуск: немає фідів"); return; }
+  const EPI_ONLY = process.env.EPI_ONLY === "1"; // 16.12.2026: окремий запуск у workflow Епіцентру — лише epicentr.xml
+  if (!fs.existsSync(promGz) || (!EPI_ONLY && !fs.existsSync(rzF))) { console.log("PIC-FILL пропуск: немає фідів"); return; }
   let g = "";
   try { const r = await fetch(GFEED, { headers: { "User-Agent": "Mozilla/5.0 LETIMO-feeds" } }); g = await r.text(); } catch (e) { console.log("PIC-FILL: не вдалося взяти фід сайту — " + e); g = ""; }
   const siteOk = g.length >= 1e6 && g.indexOf("<g:id>") >= 0;
@@ -37,11 +38,21 @@ const MAXP = 8;
       // 15.12.2026 (Дмитро: «фото візьми з сайту»): Prom позначає «Без фото» і товари не в наявності — дописуємо фото всім офферам без фото.
       if (/<picture>/.test(b)) return w;
       const id = (a.match(/\bid="([^"]+)"/) || [])[1]; const vc = vcById[id] || ((b.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1] || "").trim();
-      const u = pics[vc]; if (!u) return w;
+      const u = pics[vc] || (label === "epicentr" ? pics[id] : null); if (!u) return w;
       n++; if (ex.length < 5) ex.push(id + "←" + vc);
-      return `<offer${a}>${b.replace(/\s*$/, "\n" + u.map((x) => "<picture>" + x.replace(/&/g, "&amp;") + "</picture>").join("\n") + "\n")}</offer>`;
+      const P = u.map((x) => "<picture>" + x.replace(/&/g, "&amp;") + "</picture>").join("\n");
+      if (label === "epicentr" && /<description\b/.test(b)) return `<offer${a}>${b.replace(/<description\b/, P + "\n<description")}</offer>`;
+      return `<offer${a}>${b.replace(/\s*$/, "\n" + P + "\n")}</offer>`;
     });
     console.log("PIC-FILL " + label + ": додано фото " + n + " офферам " + JSON.stringify(ex)); return out; };
+  // 16.12.2026 (аудит 20 карток): у epicentr.xml усі 145 офферів ДоРечі без жодного фото (на Prom/Rozetka/Kasta — 8 фото з сайту).
+  if (EPI_ONLY) {
+    const epF = path.join(ROOT, "epicentr.xml");
+    if (!fs.existsSync(epF)) { console.log("PIC-FILL: немає epicentr.xml"); return; }
+    const ep = fill(fs.readFileSync(epF, "utf8"), "epicentr");
+    if (!DRY) fs.writeFileSync(epF, ep);
+    return;
+  }
   const rz = fill(fs.readFileSync(rzF, "utf8"), "rozetka");
   prom = fill(prom, "prom");
   // 15.12.2026: Kasta відхиляла 152 оффери «Не вказано картинок в оффері, нема тегу <picture>» (ДоРечі тощо) — те саме доповнення і для kasta.xml

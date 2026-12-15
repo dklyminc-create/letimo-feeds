@@ -63,6 +63,12 @@ jobs:
       - name: Набори карток Епіцентру (09.12.2026 — картки, які Епіцентр тримає в іншому наборі, ніж фід)
         run: node builder/epi-card-overrides.js
 
+      - name: Фото для карток без фото (ДоРечі — з сайту, 16.12.2026)
+        continue-on-error: true
+        env:
+          EPI_ONLY: "1"
+        run: node builder/pic-fill.js
+
       - name: Наявність на Епіцентрі через API (одразу, не чекаючи нічного імпорту)
         continue-on-error: true
         env:
