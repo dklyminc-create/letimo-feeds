@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 16:38">
+<yml_catalog date="2026-12-15 17:08">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -65950,7 +65950,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3857" available="false">
+   <offer id="3857" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1110</categoryId>
 <vendor>MagBaby</vendor>
@@ -65959,7 +65959,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Комплект у пологовий  Trudy  з боді   комплект на перші дні після народження з легким доступом до пупкової ранки.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Пупкова ранка контактує з повітрям і швидше гоїться; згодом речі носяться як звичайні.</li><li>Боді для пологових, де просять саме боді.</li><li>Розрахований на перші дні в пологовому.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> перед пологовим виперіть комплект дитячим засобом.</p>]]></description_ua>
 <price>1038</price>
 <price_old>1038</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/91093281255190_%2B8824075115.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/24397274467475_%2Bf21a76bb0b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/17420564061918_%2Bcc049a30da.jpg</picture>
@@ -117328,7 +117328,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="6803" available="true">
+   <offer id="6803" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1179</categoryId>
 <vendor>YaGo</vendor>
@@ -117337,7 +117337,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Настільна гра - Сortex Challenge 'Гаррі Поттер' кидає новий виклик Вашому розуму! Поринайте у магічний світ Гоґвортса та починайте цікаву гру!</p><p>Спробуйте швидше за інших суперників порахувати чарівні предмети, знайти унікальний патронус та виграти битву заклинань!</p><p>Мета гри - гравці змагаються один із одним, виконуючи завдання та отримуючи за це фішки. Гравець, якому вдасться першим зібрати 4 різнокольорові фішки Гоґвортса, перемагає у грі.</p><p>У грі 8 різних типів завдань, наприклад:</p><ul> <li>Тайні стежки   йдіть чітко по слідам Гаррі Поттера та знайдіть чарівний предмет (тренуємо просторове мислення)</li> <li>Гонка за золотим Сничем   прослідкуйте за гонкою та знайдіть переможця за кольором форми (тренуємо логіку)</li> <li>Гуртожитки Гоґвортса   знайдіть один із гербів, який має відмінність (тренуємо уважність)</li> <li>Що це? Спробуйте визначити на дотик чарівні артефакти (тренуємо тактильне сприйняття)</li> <li>Та інші</li></ul><p>Особливості інтелектуальної настільної гри полягають в наступному:</p><ul> <li>Тренування уважності, логіки, просторового мислення та пам яті.</li> <li>Завдання на швидкість мислення, швидкість реакції та координацію.</li> <li>Спеціальні тактильні картки.</li></ul><p>Комплектація:</p><ul> <li>90 карток (74 картки зі звичайними завданнями, 6 карток із завданнями для тактильних карток, 10 тактильних карток);</li> <li>6 головоломок Гоґвортса (24 фішки).</li></ul><p>Грайте в команді від 2-х до 6 осіб.</p><p>Розвиваюча настільна гра Сortex Challenge 'Гаррі Поттер' рекомендована від 8 років.</p>]]></description_ua>
 <price>906</price>
 <price_old>906</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/32751667170151_%2Be279081e4e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/42474191032368_%2Bc3261ad778.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/34607034174387_%2B3f49748274.jpg</picture>
@@ -121428,7 +121428,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7002" available="true">
+   <offer id="7002" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1179</categoryId>
 <vendor>Rubik's</vendor>
@@ -121437,7 +121437,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Киньте виклик своїй логіці! Влаштуйте захоплююче змагання на швидкість з головоломкою 'Кольоринки S2' від Rubik's.</p><p>Особливості гри:</p><ul> <li>Принцип головоломки ідентичний грі п'ятнашки - фішки потрібно рухати по полю, але не можна брати в руки і перекладати.</li> <li>У 'Кольоринки' можна грати як в поодинці, так і влаштувати змагання між двома гравцями - для цього спеціально передбачено два ігрових поля і рамка з віконцем для швидкого визначення переможця.</li> <li>На початку гри потрібно струснути прозорий бокс з дев'ятьма різнобарвними кубиками.</li> <li>Мета гри - першим зібрати в центрі свого ігрового поля малюнок з 9 фішок, аналогічний малюнку, який випав на прозорому боксі.</li> <li>Перший гравець, який зібрав малюнок вірно і опустив рамку, стає переможцем.</li></ul><p>У комплект входить:</p><ul> <li>ігрове поле з рамкою (3 частини);</li> <li>48 різнокольорових фішок;</li> <li>прозорий бокс з 9-ю різнокольоровими мінікубиками.</li></ul><p>Рекомендовано для дітей віком від 7 років.</p>]]></description_ua>
 <price>732</price>
 <price_old>732</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/94009679293381_%2Bea76e91a54.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/87378222783557_%2B24c3c99b70.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/38015188509330_%2B3f814621b3.jpg</picture>
