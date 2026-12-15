@@ -1,34 +1,43 @@
 {
- "at": "15.12.2026, 17:21:44",
+ "at": "15.12.2026, 18:37:55",
  "dry": false,
- "talvi": 7977,
+ "talvi": 8003,
  "site_offers": 16241,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
+  "cards_existing": 3,
+  "skus": 26,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 0,
+  "sent": 26,
   "errors": [],
-  "warnings": 0
+  "warnings": 26,
+  "sample_log": "[{\"article\":\"TALVI-04169-106636\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7192_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7192_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04169-106633\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_719"
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 11,
+ "chars_todo": 11,
+ "chars_sample": [
+  "TALVI-04334-106610: L135 Темний беж, темна фріза, l012 світлий беж, світлий беж, темний беж",
+  "TALVI-04334-96885: L135 Темний беж, темна фріза, l012 світлий беж, світлий беж, темний беж"
+ ],
  "verify": {
-  "ok": 0,
+  "ok": 26,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 0,
+  "kolr_mismatch": 1,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": []
+ "cards": [
+  "Муслінова панамка «Анді» з вушками [+в наявну] — 24",
+  "Демісезонний комплект «Рубчик» [+в наявну] — 1",
+  "Комплект демісезонний «Спейс» [+в наявну] — 1"
+ ]
 }
