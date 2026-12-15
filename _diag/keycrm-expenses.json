@@ -1,0 +1,142 @@
+{
+ "at": "15.12.2026, 17:52:10",
+ "dry": true,
+ "since": "2026-10-01",
+ "errors": [
+  "Kasta: не віддала історію гарантійного рахунку (403) — Kasta пропускаю"
+ ],
+ "sources": {
+  "prom": 4,
+  "kasta": 6,
+  "epi": 7
+ },
+ "expense_type": "dictionaries.expense_types.marketplace_fee",
+ "orders": 230,
+ "kasta": {
+  "api": 403,
+  "rows": 0
+ },
+ "groups": {
+  "1": 1,
+  "2": 2,
+  "3": 2,
+  "4": 2,
+  "5": 3,
+  "6": 3,
+  "7": 3,
+  "8": 4,
+  "9": 4,
+  "10": 4,
+  "11": 4,
+  "12": 5,
+  "13": 6,
+  "14": 6,
+  "15": 6,
+  "16": 6,
+  "17": 6,
+  "18": 6,
+  "19": 6
+ },
+ "prom_sample_1": {
+  "order": 377,
+  "prom": "447239356",
+  "http": 403,
+  "cpa_commission": null
+ },
+ "prom_sample_2": {
+  "order": 376,
+  "prom": "447199816",
+  "http": 403,
+  "cpa_commission": null
+ },
+ "prom_sample_3": {
+  "order": 375,
+  "prom": "447190166",
+  "http": 403,
+  "cpa_commission": null
+ },
+ "prom": {
+  "checked": 129,
+  "found": 0,
+  "none": 0,
+  "err": 129
+ },
+ "epi": {
+  "n": 8,
+  "waiting": 3
+ },
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 369,
+   "src": 7,
+   "amount": 49.95,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 333
+  },
+  {
+   "op": "add",
+   "order": 349,
+   "src": 7,
+   "amount": 251.4,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 1676
+  },
+  {
+   "op": "add",
+   "order": 288,
+   "src": 7,
+   "amount": 161.1,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 1074
+  },
+  {
+   "op": "add",
+   "order": 252,
+   "src": 7,
+   "amount": 56.85,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 379
+  },
+  {
+   "op": "add",
+   "order": 239,
+   "src": 7,
+   "amount": 120.75,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 805
+  },
+  {
+   "op": "add",
+   "order": 236,
+   "src": 7,
+   "amount": 277.5,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 1850
+  },
+  {
+   "op": "add",
+   "order": 175,
+   "src": 7,
+   "amount": 277.5,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 1850
+  },
+  {
+   "op": "add",
+   "order": 156,
+   "src": 7,
+   "amount": 213,
+   "desc": "Комісія Епіцентр 15% · авто",
+   "total": 1420
+  }
+ ],
+ "plan_by": {
+  "add:epi": 8
+ },
+ "summary": {
+  "added": 8,
+  "canceled": 0,
+  "ok": 0
+ }
+}
