@@ -43,6 +43,6 @@ jobs:
         run: |
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
-          git add _diag/talvi-new.json _data/talvi-new-log.json _data/talvi-new-skus.json 2>/dev/null || true
+          for f in _diag/talvi-new.json _data/talvi-new-log.json _data/talvi-new-skus.json; do [ -f "$f" ] && git add "$f"; done
           git commit -m "talvi-new $(TZ=Europe/Kyiv date '+%Y-%m-%d %H:%M')" || exit 0
           for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
