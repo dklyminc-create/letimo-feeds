@@ -374,6 +374,7 @@ function finish(log) {
     ", чекають наявності " + (p.waiting_no_stock || 0) + ", без фото " + (p.no_photo || 0) +
     (log.import ? " | імпорт: надіслано " + log.import.sent + ", помилок " + log.import.errors.length : "") +
     (log.verify ? " | перевірка: ок " + log.verify.ok + ", немає " + log.verify.missing + ", розбіжність " + log.verify.bad : "") +
-    " | наявність доданих раніше: змін " + (log.presence_changes || 0));
+    " | наявність доданих раніше: змін " + (log.presence_changes || 0) +
+    (log.chars_todo !== undefined ? " | «Колір»/характеристики: оновлено " + (log.chars_fixed || 0) + " з " + log.chars_todo : ""));
   if (log.import && log.import.errors.length) { console.log("ПОМИЛКИ: " + log.import.errors.join(" | ")); if (!log.import.limited) process.exitCode = 1; else console.log("Ліміт запитів API Horoshop на годину — решту зробить наступний запуск"); }
 }
