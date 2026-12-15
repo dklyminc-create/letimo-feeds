@@ -1,5 +1,7 @@
 name: KeyCRM — комісії маркетплейсів у витрати замовлень
 on:
+  schedule:
+    - cron: "20 * * * *"
   workflow_dispatch:
     inputs:
       dry:
