@@ -323,7 +323,7 @@ function main() {
     const VMAP = { "Timi Tex": "Timi", "Battat Lite": "Battat", "Miniverse": "MGA's Miniverse", "Bunch O Bubbles": "Zuru", "Bitzee": "Spin Master", "Curlimals": "Golden Bear" };
     const VUNK = new Set(["Midirik", "ChikiBoom", "Jelly Blox", "Nanomals", "MIGHTY JAXX", "Mini House", "Slime Mart", "REAL FX", "Mirror Mi", "QT Bunnies", "QT Puppies",
       "4SF Manga Dolls", "Bloopies", "Peekapets", "STITCH", "Pixel Petz", "Stretch Armstrong", "Dream Seekers", "Super Mario", "Lummiville"]);
-    const CB = { "Talvi": "Україна", "Timi Tex": "Україна" };
+    const CB = { "Talvi": "Україна", "Timi Tex": "Україна", "LETIMO": "Україна" }; // LETIMO — Україна (Дмитро, 15.12.2026)
     const CK = { "КНР": "Китай", "В'єтнам": "В'єтнам", "Індонезія": "Індонезія", "ІТАЛІЯ": "Італія", "ЯПОНІЯ": "Японія", "Тайвань": "Тайвань", "Таїланд": "Таїланд", "Швеція": "Швеція", "Бангладеш": "Бангладеш" };
     out = out.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (w, at, b) => {
       let nb = b;
