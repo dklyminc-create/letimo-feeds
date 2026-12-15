@@ -61,6 +61,16 @@ function epiGet_(path) {
   return { code: res.getResponseCode(), body: res.getContentText('UTF-8') };
 }
 
+// 15.12.2026 (рішення Дмитра): усі товари, дешевші за 400 грн, на Епіцентрі продаються по 400 грн.
+// Стосується лише фіду Епіцентру (стара ціна у фіді Епіцентру не передається). Решта цін — без змін.
+const EPI_MIN_PRICE_ = 400;
+function epiMinPrice_(xml) {
+  let n = 0;
+  xml = xml.replace(/<price>\s*([\d.]+)\s*<\/price>/g, function (m, p) { if (Number(p) < EPI_MIN_PRICE_) { n++; return '<price>' + EPI_MIN_PRICE_ + '</price>'; } return m; });
+  Logger.log('epi: мінімальна ціна ' + EPI_MIN_PRICE_ + ' грн — піднято ' + n);
+  return xml;
+}
+
 function publishEpicentr() {
   let xml;
   try { xml = buildEpicentr_('xml'); }
@@ -70,6 +80,7 @@ function publishEpicentr() {
   if (n < 100) throw new Error('Епіцентр: у фіді лише ' + n + ' товарів — не публікую');
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   xml = shoeEpiBarcode_(xml); // штрихкоди взуття (23.10.2026)
+  xml = epiMinPrice_(xml); // 15.12.2026: рішення Дмитра — на Епіцентрі нічого дешевше 400 грн
   ghPublish_({ 'epicentr.xml': xml }, 'epicentr ' + stamp);
   return 'OK ' + stamp + ' epicentr offers=' + n + ' bytes=' + xml.length;
 }
