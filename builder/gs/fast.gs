@@ -1002,6 +1002,45 @@ function kastaOwnSale_(xml) {
   Logger.log('Kasta own sale: ' + n);
   return xml;
 }
+// 15.12.2026: Kasta відхиляє другий офер з тим самим hub_sku (бренд|артикул|колір|розмір).
+// Шапки Talvi 50–52 і 52–54 обидві ставали «50-54» → другій даємо «52см» (сітка Kasta), третій «54см».
+// Інші збіги — справжні дублі на сайті (та сама модель і колір під двома моделями Talvi, той самий розмір): лишаємо перший офер
+// (саме його Kasta вже має); якщо він не в наявності, а дубль є — ставимо наявність і залишок дубля.
+function kastaDedupe_(xml) {
+  const offers = xml.match(/<offer\b[^>]*>[\s\S]*?<\/offer>/g) || [];
+  const g = function (o, re) { return ((o.match(re) || [])[1] || '').trim().toLowerCase(); };
+  const keyOf = function (o, size) { return [g(o, /<vendor>(?:<!\[CDATA\[)?([^<\]]*)/), g(o, /<article>(?:<!\[CDATA\[)?([^<\]]*)/), g(o, /<param name="Колір"[^>]*>([^<]*)/), size].join('|'); };
+  const first = {}, extra = {}, drop = {}, resize = {};
+  offers.forEach(function (o) {
+    const id = g(o, /<offer\b[^>]*\bid="([^"]+)"/); const size = g(o, /<param name="Розмір"[^>]*>([^<]*)/);
+    if (!id || !size || !g(o, /<article>(?:<!\[CDATA\[)?([^<\]]*)/)) return;
+    let k = keyOf(o, size);
+    if (!first[k]) { first[k] = id; return; }
+    if (size === '50-54') { // шапки: наступні сітки обхвату голови
+      const alt = ['52см', '54см', '56см'].filter(function (x) { return !first[keyOf(o, x)]; })[0];
+      if (alt) { first[keyOf(o, alt)] = id; resize[id] = alt; return; }
+    }
+    drop[id] = 1;
+    const av = /<offer\b[^>]*available="true"/.test(o), q = Number(g(o, /<stock_quantity>(\d+)/) || 0);
+    const e = extra[first[k]] = extra[first[k]] || { av: false, q: 0 };
+    if (av) { e.av = true; e.q = Math.max(e.q, q); } // дроп має залишок 2 (правило Дмитра) — не сумуємо
+  });
+  let nd = 0, nr = 0;
+  xml = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) {
+    const id = g(o, /<offer\b[^>]*\bid="([^"]+)"/);
+    if (drop[id]) { nd++; return ''; }
+    if (resize[id]) { nr++; o = o.replace(/(<param name="Розмір"[^>]*>)[^<]*(<\/param>)/, '$1' + resize[id] + '$2'); }
+    const e = extra[id];
+    if (e && e.av) {
+      o = o.replace(/(<offer\b[^>]*available=")false(")/, '$1true$2');
+      o = /<stock_quantity>/.test(o) ? o.replace(/<stock_quantity>(\d+)<\/stock_quantity>/, function (a, n) { return '<stock_quantity>' + Math.max(Number(n), e.q) + '</stock_quantity>'; }) : o;
+    }
+    return o;
+  });
+  if (typeof Logger !== 'undefined') Logger.log('Kasta: дублі hub_sku — прибрано ' + nd + ', новий розмір шапки ' + nr);
+  return xml;
+}
+
 function kastaSizeFix_(xml) {
   const map = { '0-3 міс': '62см', '3-6 міс': '68см' };
   xml = xml.replace(/(<param name="Розмір"[^>]*>)(0-3 міс|3-6 міс)(<\/param>)/g, function (a, b, s, c) { return b + map[s] + c; });
@@ -1050,6 +1089,8 @@ function kastaSizeFix_(xml) {
   });
   // 31.10.2026: шапки Talvi «світлий хакі» (6088, 6103) — Kasta не співставляє колір «світлий» → «хакі».
   xml = xml.replace(/(<offer id="(?:6088|6103)"(?:(?!<\/offer>)[\s\S])*?<param name="Колір">)світлий(<\/param>)/g, '$1хакі$2');
+  // 15.12.2026: звіт Kasta IMPORT_SKU_ERROR (117) — однаковий hub_sku (бренд|артикул|колір|розмір) у кількох оферах.
+  xml = kastaDedupe_(xml);
   return xml;
 }
 function testKastaOwn() {
