@@ -133,7 +133,7 @@ function publishRozetka() {
 function publishJob_(job) {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   if (job === 'kasta') { MP_PCT_ = MP_MARKUP.kasta; ghPublishLean_('kasta.xml', function () { const kx = tvCapChars_(tvDropOnlyAvail_(kastaOwnSale_(kastaSizeFix_(tvBarcode_(kastaSplit_(buildKasta_()))))), 24000000); kastaPriceGuard_(kx); return kx; }, 'kasta ' + stamp); return 'kasta OK'; }
-  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', tvCapChars_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_())))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
+  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_()))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
   if (job === 'epicentr') return publishEpicentr();
   if (job === 'episetinfo') { const out = {}; ['6871', '9092', '796', '2419', '787', '794'].forEach(function (S) { out[S] = epiSetAttrs_(S).filter(function (x) { return x.r; }).map(function (x) { let opt = ''; if ((x.t === 'select' || x.t === 'multiselect') && x.c !== 'brand') { try { opt = Object.keys(epiOptions_(S, x.c)).slice(0, 80).join('|'); } catch (e) { opt = 'ERR'; } } return x.c + ' ' + x.t + ' ' + x.n + (opt ? ' :: ' + opt : ''); }); }); ghPublish_({ '_diag/epi-setinfo.json': JSON.stringify(out, null, 1) }, 'diag epi setinfo'); console.log('SETINFO ' + JSON.stringify(out)); return 'episetinfo OK'; } // 11.12.2026: обов'язкові поля наборів для нових товарів
   if (job === 'epidiagdr') { EPI_DIAG_ = /KO-2100000472024|KO-2100000509843/; const r = buildEpicentr_('report'); ghPublish_({ '_diag/epi-dr.json': r }, 'diag epi dr'); return 'epidiagdr OK'; } // 11.12.2026: чому Аполло Мамонт та ін. не йдуть на Епіцентр
@@ -1995,5 +1995,23 @@ function ruCholXml_(xml) {
     return o.replace(/(<name>(?:<!\[CDATA\[)?\s*)(?:Мужчина|Мужик|Мужской|Человек)(?=[\s,])/, function (m, b) { n++; return b + 'Человечек'; });
   });
   Logger.log('Prom: «Человечек» у RU-назвах — ' + n);
+  return xml;
+}
+
+// 16.12.2026 (аудит 20 карток): у назвах Talvi на Prom лишались коди кольору постачальника — «, l035 малина,», «, -0110 світлий хакі,»
+// (Talvi пише «L035 Малина», «15-0110 …»; на сайті «15» губиться). Rozetka/Kasta будують назву самі — там чисто.
+// Прибираємо код лише в назвах і «Відтінку» офферів Talvi (vendorCode TALVI-/TV- або vendor Talvi).
+function tvNameCode_(xml) {
+  let n = 0;
+  const re = /(,\s*|\s)(?:-\d{3,4}|[Ll]\d{3})\s+(?=[^\s,<\]])/g;
+  xml = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, function (o) {
+    if (!/<vendorCode>(?:<!\[CDATA\[)?\s*(?:TALVI-|TV-)/.test(o) && !/<vendor>(?:<!\[CDATA\[)?\s*Talvi/.test(o)) return o;
+    return o.replace(/(<name(?:_ua)?>(?:<!\[CDATA\[)?)([^<\]]*)/g, function (a, h, t) {
+      const c = t.replace(re, function (m, p) { return p; });
+      if (c !== t) n++;
+      return h + c;
+    }).replace(/(<param name="Відтінок"[^>]*>)\s*(?:-\d{3,4}|[Ll]\d{3})\s+([^<]+)/, function (a, h, v) { return h + v.charAt(0).toUpperCase() + v.slice(1); });
+  });
+  Logger.log('Talvi: коди кольору прибрано з назв: ' + n);
   return xml;
 }
