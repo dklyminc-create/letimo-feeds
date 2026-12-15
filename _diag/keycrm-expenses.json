@@ -1,6 +1,6 @@
 {
- "at": "15.12.2026, 18:04:11",
- "dry": false,
+ "at": "15.12.2026, 18:09:17",
+ "dry": true,
  "since": "2026-10-01",
  "errors": [],
  "sources": {
@@ -45,7 +45,8 @@
   "body": "{\"orderId\":\"fb364a30-fe8d-4c4a-a3d2-bfe82036873b\",\"orderNumber\":\"59535182\",\"orderTotal\":333,\"orderCommissionTotal\":\"49.95\",\"accountType\":\"main\",\"orderItems\":[{\"productId\":\"38496270\",\"externalId\":\"2953025175\",\"title\":\"Прорізувач-рукавичка силіконовий Mag Baby Lion Гірчичний (2953025175)\",\"price\":\"333\",\"quantity\":\"1\",\"subtotal\":\"333\",\"ratio\":1,\"commissionRate\":\"15\",\"commissionSubtotal\":\"49.95\",\"category\":\"Прорізувачі\"}]}"
  },
  "prom": {
-  "without": 129
+  "without": 7,
+  "fromCabinet": 122
  },
  "epi": {
   "invoice": 8,
@@ -56,225 +57,219 @@
   }
  },
  "kasta": {
-  "n": 23,
+  "n": 5,
   "api": {
-   "200": 29
+   "200": 11
   }
  },
  "plan_sample": [
   {
    "op": "add",
-   "order": 387,
-   "src": 6,
-   "amount": 14.68,
-   "desc": "Комісія Kasta 143.68 − бонус Kasta 129 (Kasta його компенсує) · авто",
-   "total": 673
+   "order": 377,
+   "src": 4,
+   "amount": 39.12,
+   "desc": "Комісія Prom · авто",
+   "total": 401
   },
   {
    "op": "add",
-   "order": 385,
-   "src": 6,
-   "amount": 105.6,
-   "desc": "Комісія Kasta · авто",
-   "total": 480
+   "order": 376,
+   "src": 4,
+   "amount": 23.04,
+   "desc": "Комісія Prom · авто",
+   "total": 238
   },
   {
    "op": "add",
-   "order": 383,
-   "src": 6,
-   "amount": 237.42,
-   "desc": "Комісія Kasta · авто",
-   "total": 1319
-  },
-  {
-   "op": "add",
-   "order": 370,
-   "src": 6,
-   "amount": 0.98,
-   "desc": "Комісія Kasta 144.98 − бонус Kasta 144 (Kasta його компенсує) · авто",
-   "total": 515
-  },
-  {
-   "op": "add",
-   "order": 369,
-   "src": 7,
-   "amount": 49.95,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 333
-  },
-  {
-   "op": "add",
-   "order": 365,
-   "src": 6,
-   "amount": 55,
-   "desc": "Комісія Kasta · авто",
-   "total": 250
-  },
-  {
-   "op": "add",
-   "order": 350,
-   "src": 6,
-   "amount": 0.74,
-   "desc": "Комісія Kasta 190.74 − бонус Kasta 190 (Kasta його компенсує) · авто",
-   "total": 677
-  },
-  {
-   "op": "add",
-   "order": 349,
-   "src": 7,
-   "amount": 251.4,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 1676
-  },
-  {
-   "op": "add",
-   "order": 327,
-   "src": 6,
-   "amount": 108,
-   "desc": "Комісія Kasta 132 − бонус Kasta 24 (Kasta його компенсує) · авто",
-   "total": 576
-  },
-  {
-   "op": "add",
-   "order": 308,
-   "src": 6,
-   "amount": 538.92,
-   "desc": "Комісія Kasta · авто",
-   "total": 2994
-  },
-  {
-   "op": "add",
-   "order": 293,
-   "src": 6,
-   "amount": 71.96,
-   "desc": "Комісія Kasta · авто",
-   "total": 632
-  },
-  {
-   "op": "add",
-   "order": 288,
-   "src": 7,
-   "amount": 161.1,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 1074
-  },
-  {
-   "op": "add",
-   "order": 252,
-   "src": 7,
-   "amount": 56.85,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 379
-  },
-  {
-   "op": "add",
-   "order": 249,
-   "src": 6,
-   "amount": 159.5,
-   "desc": "Комісія Kasta · авто",
-   "total": 725
-  },
-  {
-   "op": "add",
-   "order": 239,
-   "src": 7,
-   "amount": 120.75,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 805
-  },
-  {
-   "op": "add",
-   "order": 236,
-   "src": 7,
-   "amount": 259,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
+   "order": 375,
+   "src": 4,
+   "amount": 167.33,
+   "desc": "Комісія Prom · авто",
    "total": 1850
   },
   {
    "op": "add",
-   "order": 232,
-   "src": 6,
-   "amount": 34.9,
-   "desc": "Комісія Kasta 86.9 − бонус Kasta 52 (Kasta його компенсує) · авто",
+   "order": 363,
+   "src": 4,
+   "amount": 46.53,
+   "desc": "Комісія Prom · авто",
+   "total": 500
+  },
+  {
+   "op": "add",
+   "order": 362,
+   "src": 4,
+   "amount": 22.63,
+   "desc": "Комісія Prom · авто",
+   "total": 232
+  },
+  {
+   "op": "add",
+   "order": 361,
+   "src": 4,
+   "amount": 23.04,
+   "desc": "Комісія Prom · авто",
+   "total": 238
+  },
+  {
+   "op": "add",
+   "order": 360,
+   "src": 4,
+   "amount": 23.04,
+   "desc": "Комісія Prom · авто",
+   "total": 238
+  },
+  {
+   "op": "add",
+   "order": 358,
+   "src": 4,
+   "amount": 21.6,
+   "desc": "Комісія Prom · авто",
+   "total": 248
+  },
+  {
+   "op": "add",
+   "order": 356,
+   "src": 4,
+   "amount": 44.53,
+   "desc": "Комісія Prom · авто",
    "total": 460
   },
   {
    "op": "add",
-   "order": 227,
-   "src": 6,
-   "amount": 53.78,
-   "desc": "Комісія Kasta 65.78 − бонус Kasta 12 (Kasta його компенсує) · авто",
-   "total": 287
+   "order": 354,
+   "src": 4,
+   "amount": 82.63,
+   "desc": "Комісія Prom · авто",
+   "total": 888
   },
   {
    "op": "add",
-   "order": 190,
-   "src": 6,
-   "amount": 229.76,
-   "desc": "Комісія Kasta 280.76 − бонус Kasta 51 (Kasta його компенсує) · авто",
-   "total": 1601
+   "order": 352,
+   "src": 4,
+   "amount": 23.04,
+   "desc": "Комісія Prom · авто",
+   "total": 238
   },
   {
    "op": "add",
-   "order": 187,
-   "src": 6,
-   "amount": 206.94,
-   "desc": "Комісія Kasta 251.94 − бонус Kasta 45 (Kasta його компенсує) · авто",
-   "total": 1437
+   "order": 347,
+   "src": 4,
+   "amount": 34.53,
+   "desc": "Комісія Prom · авто",
+   "total": 354
   },
   {
    "op": "add",
-   "order": 175,
-   "src": 7,
-   "amount": 259,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
+   "order": 343,
+   "src": 4,
+   "amount": 64.48,
+   "desc": "Комісія Prom · авто",
+   "total": 693
+  },
+  {
+   "op": "add",
+   "order": 337,
+   "src": 4,
+   "amount": 21.6,
+   "desc": "Комісія Prom · авто",
+   "total": 248
+  },
+  {
+   "op": "add",
+   "order": 336,
+   "src": 4,
+   "amount": 493.86,
+   "desc": "Комісія Prom · авто",
+   "total": 5460
+  },
+  {
+   "op": "add",
+   "order": 331,
+   "src": 4,
+   "amount": 61.95,
+   "desc": "Комісія Prom · авто",
+   "total": 640
+  },
+  {
+   "op": "add",
+   "order": 329,
+   "src": 4,
+   "amount": 54.21,
+   "desc": "Комісія Prom · авто",
+   "total": 560
+  },
+  {
+   "op": "add",
+   "order": 328,
+   "src": 4,
+   "amount": 54.71,
+   "desc": "Комісія Prom · авто",
+   "total": 588
+  },
+  {
+   "op": "add",
+   "order": 326,
+   "src": 4,
+   "amount": 34.53,
+   "desc": "Комісія Prom · авто",
+   "total": 354
+  },
+  {
+   "op": "add",
+   "order": 320,
+   "src": 4,
+   "amount": 98.1,
+   "desc": "Комісія Prom · авто",
+   "total": 1090
+  },
+  {
+   "op": "add",
+   "order": 319,
+   "src": 4,
+   "amount": 167.33,
+   "desc": "Комісія Prom · авто",
    "total": 1850
   },
   {
    "op": "add",
-   "order": 156,
-   "src": 7,
-   "amount": 198.8,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 1420
+   "order": 316,
+   "src": 4,
+   "amount": 34.53,
+   "desc": "Комісія Prom · авто",
+   "total": 354
   },
   {
    "op": "add",
-   "order": 153,
-   "src": 6,
-   "amount": 101.2,
-   "desc": "Комісія Kasta · авто",
-   "total": 460
+   "order": 314,
+   "src": 4,
+   "amount": 34.53,
+   "desc": "Комісія Prom · авто",
+   "total": 354
   },
   {
    "op": "add",
-   "order": 152,
-   "src": 6,
-   "amount": 142,
-   "desc": "Комісія Kasta · авто",
-   "total": 1420
+   "order": 297,
+   "src": 4,
+   "amount": 21.6,
+   "desc": "Комісія Prom · авто",
+   "total": 248
   },
   {
    "op": "add",
-   "order": 151,
-   "src": 6,
-   "amount": 45.72,
-   "desc": "Комісія Kasta · авто",
-   "total": 846
+   "order": 291,
+   "src": 4,
+   "amount": 34.53,
+   "desc": "Комісія Prom · авто",
+   "total": 354
   }
  ],
  "plan_by": {
-  "add:kasta": 23,
-  "add:epi": 8
- },
- "verify": {
-  "ok": 31,
-  "bad": 0,
-  "bad_ex": []
+  "add:prom": 122
  },
  "summary": {
-  "added": 31,
+  "added": 122,
   "canceled": 0,
-  "ok": 0
+  "ok": 31
  }
 }
