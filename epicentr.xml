@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 23:23">
+<yml_catalog date="2026-12-15 23:30">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -203921,8 +203921,8 @@
 </offer>
 <offer id="TALVI-02978-106293" available="true">
 <price>400</price>
-<category code="7889">Рукавички</category>
-<attribute_set code="7889">Рукавички</attribute_set>
+<category code="2419">Дитячі рукавиці</category>
+<attribute_set code="2419">Дитячі рукавиці</attribute_set>
 <name lang="ua">В'язані тоненькі мітенки «Хантер», чорний, дитячі</name>
 <name lang="ru">Вязаные тоненькие митенки «Хантер», черный, детские.</name>
 <picture>https://letimo.com.ua/content/images/5/76727405408849_+084e5ab4c6.jpg</picture>
@@ -203940,15 +203940,17 @@
 <param name="Ширина" paramcode="width">100</param>
 <param name="Вага" paramcode="weight">50</param>
 <param lang="ua" paramcode="5123" name="Склад тканини">50% акрил, 28% ПБТ, 22% нейлон</param>
+<param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5112c1">акрил</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 <param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
-<param name="Вид" paramcode="51" valuecode="59474de50f51c">мітенки</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5112c1,59474de511b68,59474de5121ec">акрил,нейлон,трикотаж</param>
-<param name="Тип" paramcode="50" valuecode="gaax344wnjhtzgno,qc9xjhgohcm7je0p">в'язані,дитячі</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,77e9f945d07e0156186bbc3bfb392a2a,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,весна,осінь</param>
+<param name="Розмір" paramcode="2293" valuecode="2reqhte3tvuyd8of">5/6</param>
 </offer>
 <offer id="TALVI-02978-106294" available="true">
 <price>400</price>
-<category code="7889">Рукавички</category>
-<attribute_set code="7889">Рукавички</attribute_set>
+<category code="2419">Дитячі рукавиці</category>
+<attribute_set code="2419">Дитячі рукавиці</attribute_set>
 <name lang="ua">В'язані тоненькі мітенки «Хантер», бузок, дитячі</name>
 <name lang="ru">Вязаные тоненькие митенки «Хантер», сирень, детские</name>
 <picture>https://letimo.com.ua/content/images/6/89270813245585_+9b2a69172b.jpg</picture>
@@ -203966,10 +203968,12 @@
 <param name="Ширина" paramcode="width">100</param>
 <param name="Вага" paramcode="weight">50</param>
 <param lang="ua" paramcode="5123" name="Склад тканини">50% акрил, 28% ПБТ, 22% нейлон</param>
+<param name="Базовий колір" paramcode="12097" valuecode="57d9544692d9901c663d9372664e0288">фіолетовий</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5112c1">акрил</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
 <param name="Колір виробника" paramcode="78" valuecode="ct2lhsxt">фіолетовий</param>
-<param name="Вид" paramcode="51" valuecode="59474de50f51c">мітенки</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5112c1,59474de511b68,59474de5121ec">акрил,нейлон,трикотаж</param>
-<param name="Тип" paramcode="50" valuecode="gaax344wnjhtzgno,qc9xjhgohcm7je0p">в'язані,дитячі</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,77e9f945d07e0156186bbc3bfb392a2a,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,весна,осінь</param>
+<param name="Розмір" paramcode="2293" valuecode="2reqhte3tvuyd8of">5/6</param>
 </offer>
 <offer id="TALVI-04341-96953" available="true">
 <price>400</price>
@@ -314416,8 +314420,8 @@
 </offer>
 <offer id="TALVI-11194-106386" available="true">
 <price>450</price>
-<category code="7889">Рукавички</category>
-<attribute_set code="7889">Рукавички</attribute_set>
+<category code="2419">Дитячі рукавиці</category>
+<attribute_set code="2419">Дитячі рукавиці</attribute_set>
 <name lang="ua">Зимові рукавиці «Лензі», квіти на молочному, 1–3 роки</name>
 <name lang="ru">Зимние варежки «Лензи», цветы на молочном, 1–3 года</name>
 <picture>https://letimo.com.ua/content/images/45/77191879453160_+fa29353865.jpg</picture>
@@ -314435,15 +314439,17 @@
 <param name="Ширина" paramcode="width">100</param>
 <param name="Вага" paramcode="weight">50</param>
 <param lang="ua" paramcode="5123" name="Склад тканини">100% поліестер</param>
-<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
-<param name="Декор" paramcode="4818" valuecode="cpr10i1xfindooxu">квіти</param>
-<param name="Вид" paramcode="51" valuecode="59474de51023e">рукавички</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 <param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua">поліестер</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
+<param name="Розмір" paramcode="2293" valuecode="habsrspxi5s236ce">1/2</param>
 </offer>
 <offer id="TALVI-11195-106389" available="true">
 <price>450</price>
-<category code="7889">Рукавички</category>
-<attribute_set code="7889">Рукавички</attribute_set>
+<category code="2419">Дитячі рукавиці</category>
+<attribute_set code="2419">Дитячі рукавиці</attribute_set>
 <name lang="ua">Зимові рукавиці «Лензі», квіти на молочному, 3–6 роки</name>
 <name lang="ru">Зимние варежки «Лензи», цветы на молочном, 3–6 года</name>
 <picture>https://letimo.com.ua/content/images/46/39907976375512_+3057fdfc0b.jpg</picture>
@@ -314461,10 +314467,12 @@
 <param name="Ширина" paramcode="width">100</param>
 <param name="Вага" paramcode="weight">50</param>
 <param lang="ua" paramcode="5123" name="Склад тканини">100% поліестер</param>
-<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
-<param name="Декор" paramcode="4818" valuecode="cpr10i1xfindooxu">квіти</param>
-<param name="Вид" paramcode="51" valuecode="59474de51023e">рукавички</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 <param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua">поліестер</param>
+<param name="Стать" paramcode="2469" valuecode="c1d4ea0359dbad82a0910641f07e4dfd">унісекс</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Сезон" paramcode="2295" valuecode="de6d5cc818b5178c70e98676a7225c34,34599b6fc5a568ddbc6f1f0386aa00e3">зима,осінь</param>
+<param name="Розмір" paramcode="2293" valuecode="vbe9lmwstlq4q3b5">3/4</param>
 </offer>
 <offer id="TALVI-04833-101007" available="true">
 <price>420</price>
