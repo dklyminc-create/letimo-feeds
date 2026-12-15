@@ -1971,6 +1971,10 @@ function kastaOffer_(attrs, body, nameMap) {
   const group = (attrs.match(/group_id="(\d+)"/) || [])[1];
   const id = (attrs.match(/\bid="(\d+)"/) || [])[1];
   let avail = /available="true"/.test(attrs);
+  // 16.12.2026 (Дмитро): свій склад (KeyCRM) 0 — на Kasta/Rozetka «немає», крім Talvi, який є у постачальника (ownDropOk_).
+  // Раніше ДоРечі з нулем у KeyCRM ішли «в наявності» за даними постачальника (Аполло 80/86).
+  { const vcO = (body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], sdO = vcO ? sdStock_() : null;
+    if (avail && sdO && Object.prototype.hasOwnProperty.call(sdO, vcO) && Number(sdO[vcO]) <= 0 && !(typeof ownDropOk_ === 'function' && ownDropOk_(vcO, body))) avail = false; }
   const sz = (body.match(/<param name="Розмір">([^<]*)<\/param>/) || [])[1];
   const nameUa = (body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || body.match(/<name>([\s\S]*?)<\/name>/) || [])[1] || '';
   // 26.11.2026: власний бренд LETIMO на сайті не має характеристики «Колір» — колір лише в назві («…LETIMO, рожевий, 62 см»).

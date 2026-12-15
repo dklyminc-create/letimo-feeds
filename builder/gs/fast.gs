@@ -1718,7 +1718,7 @@ function tvDropEpiRule_(cat, nl, size) {
   if (cat === '1128' || cat === '1136') return [cat, /./, '166', 'Головні убори для новонароджених', 'small'];
   if (cat === '1122') return [cat, /./, '2418', 'Шарфи і снуди дитячі', 'small'];
   if (cat === '1108') return [cat, /./, '4112', 'Пледи і покривала дитячі', 'big'];
-  if (cat === '1088') { try { if (tvMitSize_(size, epiOptions_('2419', '2293')).length) return [cat, /./, '2419', 'Дитячі рукавиці', 'small']; } catch (e) {} return [cat, /./, '7889', 'Рукавички', 'small']; } // 05.11.2026: у наборі «Рукавички» розмір не обов'язковий (раніше пропускали)
+  if (cat === '1088') { try { if (tvMitSize_(size, epiOptions_('2419', '2293')).length) return [cat, /./, '2419', 'Дитячі рукавиці', 'small']; } catch (e) {} return false; } /* 16.12.2026: набір 7889 Епіцентр не приймає («Значення 7889 … не додано») — без розміру з довідника 2419 не вивантажуємо */ // 05.11.2026: у наборі «Рукавички» розмір не обов'язковий (раніше пропускали)
   if (cat === '1088-old') return false; // рукавички: розміри Talvi (0–12 міс, універсальний) не мають відповідника в довіднику Епіцентру
   if (cat === '1150') {
     if (/сукн|плать/.test(nl)) return [cat, /./, '797', 'Плаття дитячі', 'light'];
@@ -1728,7 +1728,7 @@ function tvDropEpiRule_(cat, nl, size) {
   return undefined;
 }
 // 27.11.2026: розмір рукавичок Talvi для «Дитячі рукавиці» (2419): «0–12 міс» → «1» (рік); універсальні не підбираємо
-function tvMitSize_(size, opts) { const n = tvSizeNorm_(size); if (/^0-?12міс/.test(n) && opts['1']) return ['1']; if (/універс/i.test(String(size || '')) && opts['5/6']) return ['5/6']; /* 28.11.2026: мітенки «Флаффі»/«Хантер» «Універсальний» — без розміру падали в набір 7889 (не прив'язаний до категорії) → Чернетка */ return tvSizePick_(size, opts); }
+function tvMitSize_(size, opts) { const n = tvSizeNorm_(size); if (/^1-3р/.test(n) && opts['1/2']) return ['1/2']; if (/^3-6р/.test(n) && opts['3/4']) return ['3/4']; if (/^дитяч/.test(n) && opts['5/6']) return ['5/6']; /* 16.12.2026: «Лензі» 1–3/3–6 роки, мітенки «Хантер» «дитячі» — падали в неіснуючий набір 7889 */ if (/^0-?12міс/.test(n) && opts['1']) return ['1']; if (/універс/i.test(String(size || '')) && opts['5/6']) return ['5/6']; /* 28.11.2026: мітенки «Флаффі»/«Хантер» «Універсальний» — без розміру падали в набір 7889 (не прив'язаний до категорії) → Чернетка */ return tvSizePick_(size, opts); }
 function tvDropEpiVals_(a, S, opts, P, nameUa) {
   const nm = String(nameUa || '').toLowerCase(), keys = Object.keys(opts || {});
   const pick = function (list) { const o = []; list.forEach(function (v) { v = String(v || '').toLowerCase().trim(); if (v && keys.indexOf(v) >= 0 && o.indexOf(v) < 0) o.push(v); }); return o; };
@@ -2018,12 +2018,11 @@ function tvNameCode_(xml) {
 }
 
 // 16.12.2026 (Дмитро): товар є у KeyCRM, але свій залишок 0 — якщо він є у постачальника, продаємо як дроп.
-// Talvi: залишок у таблиці Talvi_залишки > 0. ДоРечі: оффер постачальника в наявності і не «під замовлення».
+// Лише Talvi (Дмитро, 16.12.2026 23:23: «щоб це стосувалося тільки Талві»): залишок у таблиці Talvi_залишки > 0.
 function ownDropOk_(vc, body) {
   vc = String(vc || '').trim();
   const sd = sdStock_();
   if (!vc || !sd || !Object.prototype.hasOwnProperty.call(sd, vc) || Number(sd[vc]) > 0) return false;
   if (/^TALVI-/.test(vc)) { const m = tvDropMap_(); return !!(m && Number(m[vc]) > 0); }
-  if (/^DR-/.test(vc)) return !/\(під замовлення\)/.test(body || '');
   return false;
 }
