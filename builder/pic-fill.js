@@ -16,14 +16,17 @@ const MAXP = 8;
   const promGz = path.join(ROOT, "prom.xml.gz"), rzF = path.join(ROOT, "rozetka.xml");
   if (!fs.existsSync(promGz) || !fs.existsSync(rzF)) { console.log("PIC-FILL пропуск: немає фідів"); return; }
   let g = "";
-  try { const r = await fetch(GFEED, { headers: { "User-Agent": "Mozilla/5.0 LETIMO-feeds" } }); g = await r.text(); } catch (e) { console.log("PIC-FILL: не вдалося взяти фід сайту — " + e); return; }
-  if (g.length < 1e6 || g.indexOf("<g:id>") < 0) { console.log("PIC-FILL: фід сайту не схожий на справжній (" + g.length + " б), пропуск"); return; }
+  try { const r = await fetch(GFEED, { headers: { "User-Agent": "Mozilla/5.0 LETIMO-feeds" } }); g = await r.text(); } catch (e) { console.log("PIC-FILL: не вдалося взяти фід сайту — " + e); g = ""; }
+  const siteOk = g.length >= 1e6 && g.indexOf("<g:id>") >= 0;
+  if (!siteOk) console.log("PIC-FILL: фід сайту недоступний/не схожий на справжній (" + g.length + " б) — лише фото з _data/dr-pics.json");
   const pics = {};
   for (const m of g.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
     const it = m[1]; const id = ((it.match(/<g:id>([^<]*)<\/g:id>/) || [])[1] || "").trim(); if (!id) continue;
     const u = [...it.matchAll(/<g:(?:image_link|additional_image_link)>([^<]+)<\/g:(?:image_link|additional_image_link)>/g)].map((z) => z[1].trim()).filter(Boolean);
     if (u.length) pics[id] = u.slice(0, MAXP);
   }
+  // 15.12.2026 (Дмитро: «так» — фото з сайту ДоРечі): товари в наявності, яких немає ні у фіді постачальника, ні на letimo.com.ua.
+  try { const X = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "dr-pics.json"), "utf8")); for (const [vc, arr] of Object.entries(X.p || {})) if (!pics[vc] && arr.length) pics[vc] = arr.map((x) => X.base + x).slice(0, MAXP); } catch (e) { console.log("PIC-FILL: dr-pics.json — " + e); }
   let prom = zlib.gunzipSync(fs.readFileSync(promGz)).toString("utf8");
   const vcById = {};
   for (const m of prom.matchAll(/<offer\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g)) {
