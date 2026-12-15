@@ -1,0 +1,32 @@
+name: Сайт — зразок карток Talvi (діагностика, лише читання)
+on:
+  workflow_dispatch:
+    inputs:
+      arts:
+        description: 'артикули через кому'
+        required: true
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Експорт
+        env:
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+          ARTS: ${{ github.event.inputs.arts }}
+        run: node builder/hs-talvi-sample.js
+      - name: Зберегти
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/hs-talvi-sample.json || true
+          git commit -m "diag: hs talvi sample" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
