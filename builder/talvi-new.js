@@ -150,11 +150,12 @@ async function imgOk(u) {
   // 1) наявність артикулів, які додав цей скрипт раніше
   const presUpd = [];
   rows.forEach((r) => {
-    const st = state.skus[r.sku]; if (!st || !onSite(r.sku)) return;
+    const st = state.skus[r.sku]; if (!st) return;
     const want = r.q > 0 ? "В наявності" : "Немає в наявності";
     if (st.p !== want) presUpd.push({ article: r.sku, presence: want });
   });
   log.presence_changes = presUpd.length;
+  const chFix = rows.filter((r) => state.skus[r.sku] && state.skus[r.sku].ch !== 1);
 
   // 2) новинки
   const fresh = rows.filter((r) => !onSite(r.sku) && !skip.has(r.sku) && r.drop > 0 && r.name);
@@ -220,7 +221,7 @@ async function imgOk(u) {
         price: Math.round(r.drop * 2), currency: "UAH", presence: r.q > 0 ? "В наявності" : "Немає в наявності", display_in_showcase: 1,
         description: { ua: texts.description }, h1_title: { ua: texts.h1 }, seo_title: { ua: texts.seot }, seo_description: { ua: texts.seod },
         color: col, rozmir: sz, brand: "Talvi", condition: "Новий", export_to_marketplace: MP,
-        kolr: { ua: col }, kranaVirobnik: { ua: "Україна" }, ...(texts.sklad ? { sklad: { ua: texts.sklad } } : {}),
+        characteristics: Object.assign({ kolr: { ua: col }, kranaVirobnik: { ua: "Україна" } }, texts.sklad ? { sklad: { ua: texts.sklad } } : {}),
         images: { links: imgs, override: true },
       });
     }
@@ -259,6 +260,12 @@ async function imgOk(u) {
   for (const p of todo) { if (batch.length + p.products.length > 100) await flush(); batch.push(...p.products); }
   await flush();
   log.import = res;
+  if (chFix.length) {
+    const fx = [];
+    for (const r of chFix.slice(0, 300)) { const d = parseDesc(((await talviPage(r.link)) || {}).desc); fx.push({ article: r.sku, characteristics: Object.assign({ kolr: { ua: colorName(r.color) }, kranaVirobnik: { ua: "Україна" } }, d.sklad ? { sklad: { ua: d.sklad } } : {}) }); }
+    for (let i = 0; i < fx.length; i += 100) { const j = await call("catalog/import", { token, products: fx.slice(i, i + 100) }); if (j.status === "OK" || j.status === "WARNING") fx.slice(i, i + 100).forEach((x) => { state.skus[x.article].ch = 1; }); else res.errors.push("характеристики: " + j.status); }
+    log.chars_fixed = fx.length;
+  }
   if (presUpd.length) {
     for (let i = 0; i < presUpd.length; i += 100) { const j = await call("catalog/import", { token, products: presUpd.slice(i, i + 100) }); if (j.status !== "OK" && j.status !== "WARNING") res.errors.push("наявність: " + j.status); }
   }
@@ -276,9 +283,10 @@ async function imgOk(u) {
       if (!g) { chk.missing.push(x.article); return; }
       const pres = g.presence && g.presence.value && g.presence.value.ua;
       const gch = g.characteristics || {};
-      if (x.sklad && !(gch.sklad && gch.sklad.ua)) chk.nosklad = (chk.nosklad || 0) + 1;
+      const chOk = !!(gch.kranaVirobnik && gch.kranaVirobnik.ua) && (!x.characteristics.sklad || !!(gch.sklad && gch.sklad.ua));
+      if (!chOk) chk.nosklad = (chk.nosklad || 0) + 1;
       if (g.parent_article !== x.parent_article || Number(g.price) !== x.price || pres !== x.presence || !(g.images || []).length) chk.bad.push(x.article + " (parent " + g.parent_article + ", ціна " + g.price + ", " + pres + ", фото " + (g.images || []).length + ")");
-      else { chk.ok++; state.skus[x.article] = { p: x.presence, t: Date.now() }; }
+      else { chk.ok++; state.skus[x.article] = { p: x.presence, t: Date.now(), ch: chOk ? 1 : 0 }; }
     });
   }
   presUpd.forEach((u) => { if (state.skus[u.article]) state.skus[u.article].p = u.presence; });
