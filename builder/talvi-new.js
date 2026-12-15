@@ -109,11 +109,13 @@ function parseDesc(d) {
   const lines = String(d || "")
     .replace(/<[^>]+>/g, "\n")
     .replace(/([а-яіїєґa-z0-9.)!%])([А-ЯІЇЄҐ])/g, "$1\n$2")
+    .replace(/\s*(Склад\s*:|UNISEX|Unisex)/g, "\n$1")
     .split(/\n|\r/).map((s) => s.replace(/\s+/g, " ").trim()).filter(Boolean);
   let sklad = "", age = ""; const bullets = [];
   lines.forEach((l) => {
     if (/^склад\s*[:\-]/i.test(l)) { if (!sklad) sklad = l.replace(/^склад\s*[:\-]\s*/i, ""); }
     else if (/^(для діток|для дітей|вік)\b/i.test(l)) { if (!age) age = l.replace(/^(для діток|для дітей|вік)\s*[:\-]?\s*/i, ""); }
+    else if (/^unisex$/i.test(l)) bullets.push("Підходить і хлопчикам, і дівчаткам (unisex)");
     else if (l.length > 3 && l.length < 220 && bullets.length < 6) bullets.push(l);
   });
   return { sklad, age, bullets };
@@ -184,7 +186,8 @@ async function imgOk(u) {
     let parentArt = rep ? (rep.parent_article || rep.article) : null;
     let texts = null;
     if (rep) {
-      texts = { title: rep.title && rep.title.ua || g.name, description: rep.description && rep.description.ua || "", h1: rep.h1_title && rep.h1_title.ua || "", seot: rep.seo_title && rep.seo_title.ua || "", seod: rep.seo_description && rep.seo_description.ua || "" };
+      const ch = rep.characteristics || {};
+      texts = { title: rep.title && rep.title.ua || g.name, description: rep.description && rep.description.ua || "", h1: rep.h1_title && rep.h1_title.ua || "", seot: rep.seo_title && rep.seo_title.ua || "", seod: rep.seo_description && rep.seo_description.ua || "", sklad: ch.sklad && ch.sklad.ua || "" };
     } else {
       const pg = await talviPage((g.rows.find((r) => r.link) || {}).link);
       const d = parseDesc(pg && pg.desc);
@@ -201,7 +204,7 @@ async function imgOk(u) {
       texts = {
         title: g.name, description: html, h1: g.name + " Talvi", seot: g.name + " Talvi — купити | LETIMO",
         seod: g.name + " від українського виробника Talvi." + (d.sklad ? " Склад: " + d.sklad.split(";")[0].trim().replace(/\.$/, "") + "." : "") + " Розміри " + sz + ", " + plural(colors.length) + ". Доставка Новою Поштою, обмін і повернення 14 днів.",
-        page: !!(pg && pg.desc),
+        page: !!(pg && pg.desc), sklad: d.sklad,
       };
     }
     const prods = [];
@@ -217,6 +220,7 @@ async function imgOk(u) {
         price: Math.round(r.drop * 2), currency: "UAH", presence: r.q > 0 ? "В наявності" : "Немає в наявності", display_in_showcase: 1,
         description: { ua: texts.description }, h1_title: { ua: texts.h1 }, seo_title: { ua: texts.seot }, seo_description: { ua: texts.seod },
         color: col, rozmir: sz, brand: "Talvi", condition: "Новий", export_to_marketplace: MP,
+        kolr: { ua: col }, kranaVirobnik: { ua: "Україна" }, ...(texts.sklad ? { sklad: { ua: texts.sklad } } : {}),
         images: { links: imgs, override: true },
       });
     }
@@ -271,12 +275,14 @@ async function imgOk(u) {
       const g = got[x.article];
       if (!g) { chk.missing.push(x.article); return; }
       const pres = g.presence && g.presence.value && g.presence.value.ua;
+      const gch = g.characteristics || {};
+      if (x.sklad && !(gch.sklad && gch.sklad.ua)) chk.nosklad = (chk.nosklad || 0) + 1;
       if (g.parent_article !== x.parent_article || Number(g.price) !== x.price || pres !== x.presence || !(g.images || []).length) chk.bad.push(x.article + " (parent " + g.parent_article + ", ціна " + g.price + ", " + pres + ", фото " + (g.images || []).length + ")");
       else { chk.ok++; state.skus[x.article] = { p: x.presence, t: Date.now() }; }
     });
   }
   presUpd.forEach((u) => { if (state.skus[u.article]) state.skus[u.article].p = u.presence; });
-  log.verify = { ok: chk.ok, missing: chk.missing.length, bad: chk.bad.length, missing_ex: chk.missing.slice(0, 20), bad_ex: chk.bad.slice(0, 20) };
+  log.verify = { ok: chk.ok, missing: chk.missing.length, bad: chk.bad.length, no_sklad: chk.nosklad || 0, missing_ex: chk.missing.slice(0, 20), bad_ex: chk.bad.slice(0, 20) };
   log.cards = todo.map((p) => p.name + (p.existing ? " [+в наявну]" : " [нова]") + " — " + p.products.length);
   fs.writeFileSync(STATE, JSON.stringify(state));
   finish(log);
