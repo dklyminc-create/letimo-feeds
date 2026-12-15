@@ -5,6 +5,10 @@ on:
       arts:
         description: 'артикули через кому'
         required: true
+      ch:
+        description: 'JSON полів для імпорту (необов’язково)'
+        required: false
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -21,6 +25,7 @@ jobs:
           HS_LOGIN: ${{ secrets.HS_LOGIN }}
           HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
           ARTS: ${{ github.event.inputs.arts }}
+          CH: ${{ github.event.inputs.ch }}
         run: node builder/hs-talvi-sample.js
       - name: Зберегти
         if: always()

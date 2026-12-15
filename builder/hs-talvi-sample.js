@@ -13,8 +13,11 @@ async function call(fn, body) {
   const a = await call("auth", { login: LOGIN, password: PASS });
   if (a.status !== "OK") throw new Error("auth " + a.status);
   const token = a.response.token;
+  // 15.12.2026: перевірка формату характеристик при імпорті (CH = JSON з полями для кожного артикула)
+  let imp = null;
+  if (process.env.CH) { const ch = JSON.parse(process.env.CH); imp = await call("catalog/import", { token, products: ARTS.map((x) => Object.assign({ article: x }, ch)) }); await new Promise((r) => setTimeout(r, 8000)); }
   const ex = await call("catalog/export", { token, expr: { article: ARTS } });
-  const out = { at: new Date().toISOString(), arts: ARTS, status: ex.status, products: ex.response && ex.response.products };
+  const out = { at: new Date().toISOString(), arts: ARTS, imp, status: ex.status, products: ex.response && ex.response.products };
   // батьківські картки
   const par = [...new Set((out.products || []).map((p) => p.parent_article).filter(Boolean))].filter((x) => !ARTS.includes(x));
   if (par.length) { const e2 = await call("catalog/export", { token, expr: { article: par } }); out.parents = e2.response && e2.response.products; }
