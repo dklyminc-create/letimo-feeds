@@ -2691,6 +2691,14 @@ function epiMbVals_(a, mbP, opts) {
   if (!k) return [];
   return String(mbP[k]).split(/\s*[|,;]\s*/).map(function (v) { return v.toLowerCase().trim(); }).filter(function (v) { return v && opts[v]; });
 }
+// 15.12.2026 (Дмитро): пінетки за віком → довжина стопи: «0-6 міс» = 12 см, «6-12 міс» = 14 см.
+// Розмір взуття (EU) — за стандартною дитячою таблицею для цієї довжини стопи: 12 см → 20, 14 см → 23.
+function epiBootie_(s) {
+  const t = String(s || '').toLowerCase().replace(/\s+/g, '');
+  if (/(^|[^0-9])0-6м/.test(t)) return { cm: 12, eu: '20', txt: '0-6 міс' };
+  if (/(^|[^0-9])6-12м/.test(t)) return { cm: 14, eu: '23', txt: '6-12 міс' };
+  return null;
+}
 function epiNum_(s) { return (String(s || '').match(/\d+/g) || []).map(Number); }
 function epiEsc_(s) { return s.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&'); }
 
@@ -2924,6 +2932,12 @@ function buildEpicentr_(mode, from) {
     let attrsList; try { attrsList = epiSetAttrs_(S); } catch (e) { skip('API: ' + e.message); return all; }
     attrsList.forEach(function (a) {
       if (EPI_SYS.indexOf(a.c) > -1) return;
+      if (S === '794') { const bt_ = epiBootie_(size || nameUa); if (bt_) { // 15.12.2026: пінетки — розміри за рішенням Дмитра
+        if (a.c === '2357') { parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="2357">' + bt_.cm + '</param>'); return; }
+        if (a.c === '2294') { parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="2294">' + bt_.eu + '</param>'); return; }
+        if (a.c === '5106') { parts.push('<param lang="ua" name="' + xmlEsc_(a.n) + '" paramcode="5106">' + xmlEsc_(bt_.txt) + '</param>'); return; }
+        if (a.c === '12016') { let o_; try { o_ = epiOptions_(S, '12016'); } catch (e) {} const pp_ = o_ && epiParam_(a.n, a.c, o_, [bt_.eu]); if (pp_) { parts.push(pp_); return; } }
+      } }
       if (a.t !== 'select' && a.t !== 'multiselect') { if (a.c === '7286' && /^TALVI-/.test(art) && size) { parts.push('<param lang="ua" paramcode="7286" name="' + xmlEsc_(a.n) + '">' + xmlEsc_(/універс/i.test(size) ? 'Універсальний' : String(size).replace(/(\s*см)+$/, ' см')) + '</param>'); return; } if (a.r && a.c === '2437') { const qn = (nameUa.match(/(\d+)\s*(?:шт|од\.|пелюш)/i) || nameUa.match(/набір\s+з\s+(\d+)/i) || [])[1] || '1'; parts.push('<param name="' + xmlEsc_(a.n) + '" paramcode="2437">' + qn + '</param>'); return; } /* 26.11.2026: Кількість в упаковці */ if (a.r) miss.push(a.n); return; } // 05.11.2026: «Розмір виробника» (текст) для Talvi
       let opts; try { opts = epiOptions_(S, a.c); } catch (e) { if (a.r) miss.push(a.n + ' (API)'); return; }
       if (ctx.dr && a.c === '78') opts = Object.assign({}, opts, DR_EPI_COLOR78); // ДоРечі: базові кольори довідника
