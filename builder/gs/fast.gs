@@ -149,7 +149,7 @@ if (PUB_JOBS.indexOf('rozetka') < 0) PUB_JOBS.push('rozetka');
 function publishRozetka() {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   MP_PCT_ = MP_MARKUP.rozetka;
-  const n = ghPublishLean_('rozetka.xml', function () { return tvCapChars_(rzRuTail_(rzRuGloss_(rzHideFix_(tvDropOnlyAvail_(rzgDedupe_(rzGroup_(rzModFix_(tvBarcode_(rzPics_(noLetimo_(addExtraRz_(rzEnrich_(buildRozetka_())))))))))))), 24000000); /* 17.11.2026: + rzHideFix_ — виправлення прихованих модератором */ }, 'rozetka ' + stamp); // 04.11.2026: економна публікація
+  const n = ghPublishLean_('rozetka.xml', function () { return tvCapChars_(rzNameFix_(rzRuTail_(rzRuGloss_(rzHideFix_(tvDropOnlyAvail_(rzgDedupe_(rzGroup_(rzModFix_(tvBarcode_(rzPics_(noLetimo_(addExtraRz_(rzEnrich_(buildRozetka_()))))))))))))), 24000000); /* 17.11.2026: + rzHideFix_ — виправлення прихованих модератором */ }, 'rozetka ' + stamp); // 04.11.2026: економна публікація
   return 'rozetka OK ' + n;
 }
 
@@ -2118,6 +2118,36 @@ function rzRuTail_(xml) {
     return '<offer' + at + '>' + nb + '</offer>';
   });
   Logger.log('Rozetka: RU-назви з обрізаним підзаголовком відновлено ' + n);
+  return xml;
+}
+// 16.12.2026 (Дмитро: «подивися відхилені на розетка і виправ»): відхилені оновлення назв.
+// 1) Іграшки: у живій картці Rozetka бренд стоїть перед «(id)» і в UA, і в RU; фід прибрав його лише з UA (або з обох) —
+//    модерація відхиляє. Повертаємо бренд перед «(id)», щоб назви збігались між собою і з живою карткою.
+const RZ_VEND_IN_ = {'7552':1,'6261':1,'6330':1,'6734':1,'6882':1,'6865':1,'6434':1,'6669':1,'6534':1,'6938':1,'7356':1,'7407':1,'6482':1,'7103':1,'6665':1,'6265':1,'6786':1,'6365':1,'6461':1,'6728':1,'6492':1,'6675':1,'6692':1,'7617':1,'7213':1,'6765':1,'6569':1,'6334':1,'6582':1,'6555':1,'7162':1};
+// 2) Точкові виправлення RU, через які «Назва і Назва (ua) не співпадають».
+const RZ_RU_FIX_ = {'6555': [[/Мотрая/, 'Мотра']], '7162': [[/KS Drive р-к/, 'KS Drive на р/к']]};
+function rzNameFix_(xml) {
+  let nv = 0, nd = 0, np = 0, nr = 0;
+  xml = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, at, b) {
+    const id = (at.match(/\bid="([^"]+)"/) || [])[1];
+    let nb = b;
+    // «для дівчат для дівчинки» (подвійна стать у назві) → «для дівчинки»; RU «для девочек «Лори».» → «для девочки «Лори»»
+    nb = nb.replace(/(<name_ua>(?:<!\[CDATA\[)?[^<\]]*?)для дівчат для дівчинки/, function (a, h) { nd++; return h + 'для дівчинки'; });
+    if (/<name_ua>(?:<!\[CDATA\[)?[^<\]]*для дівчинки/.test(nb)) nb = nb.replace(/(<name>(?:<!\[CDATA\[)?[^<\]]*?)для девочек «/, '$1для девочки «');
+    // RU «…». Talvi» при UA «…» Talvi»
+    if (/<name_ua>(?:<!\[CDATA\[)?[^<\]]*» Talvi/.test(nb)) nb = nb.replace(/(<name>(?:<!\[CDATA\[)?[^<\]]*?»)\. Talvi/, function (a, h) { np++; return h + ' Talvi'; });
+    if (RZ_RU_FIX_[id]) RZ_RU_FIX_[id].forEach(function (r) { nb = nb.replace(/(<name>(?:<!\[CDATA\[)?)([^<\]]*)/, function (a, h, t) { const c = t.replace(r[0], r[1]); if (c !== t) nr++; return h + c; }); });
+    if (RZ_VEND_IN_[id]) {
+      const v = ((nb.match(/<vendor>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || '').trim();
+      if (v) ['name_ua', 'name'].forEach(function (tag) {
+        nb = nb.replace(new RegExp('(<' + tag + '>(?:<!\\[CDATA\\[)?)([^<\\]]*?)\\s*\\((\\d+)\\)\\s*((?:\\]\\]>)?</' + tag + '>)'), function (a, h, t, num, e) {
+          if (t.slice(-v.length) === v) return a; nv++; return h + t + ' ' + v + ' (' + num + ')' + e;
+        });
+      });
+    }
+    return nb === b ? all : '<offer' + at + '>' + nb + '</offer>';
+  });
+  Logger.log('Rozetka: бренд у назві повернуто ' + nv + ', подвійна стать ' + nd + ', крапка в RU ' + np + ', RU-виправлення ' + nr);
   return xml;
 }
 function rzRuGloss_(xml) {
