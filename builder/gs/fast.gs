@@ -134,7 +134,7 @@ function publishRozetka() {
 function publishJob_(job) {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   if (job === 'kasta') { MP_PCT_ = MP_MARKUP.kasta; ghPublishLean_('kasta.xml', function () { const kx = tvCapChars_(tvDropOnlyAvail_(kastaOwnSale_(kastaSizeFix_(tvBarcode_(kastaSplit_(buildKasta_()))))), 24000000); kastaPriceGuard_(kx); return kx; }, 'kasta ' + stamp); return 'kasta OK'; }
-  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_()))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
+  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', promDedupe_(tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_())))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
   if (job === 'epicentr') return publishEpicentr();
   if (job === 'episetinfo') { const out = {}; ['6871', '9092', '796', '2419', '787', '794'].forEach(function (S) { out[S] = epiSetAttrs_(S).filter(function (x) { return x.r; }).map(function (x) { let opt = ''; if ((x.t === 'select' || x.t === 'multiselect') && x.c !== 'brand') { try { opt = Object.keys(epiOptions_(S, x.c)).slice(0, 80).join('|'); } catch (e) { opt = 'ERR'; } } return x.c + ' ' + x.t + ' ' + x.n + (opt ? ' :: ' + opt : ''); }); }); ghPublish_({ '_diag/epi-setinfo.json': JSON.stringify(out, null, 1) }, 'diag epi setinfo'); console.log('SETINFO ' + JSON.stringify(out)); return 'episetinfo OK'; } // 11.12.2026: обов'язкові поля наборів для нових товарів
   if (job === 'epidiagdr') { EPI_DIAG_ = /KO-2100000472024|KO-2100000509843/; const r = buildEpicentr_('report'); ghPublish_({ '_diag/epi-dr.json': r }, 'diag epi dr'); return 'epidiagdr OK'; } // 11.12.2026: чому Аполло Мамонт та ін. не йдуть на Епіцентр
@@ -1998,6 +1998,28 @@ function ruCholXml_(xml) {
     return o.replace(/(<name>(?:<!\[CDATA\[)?\s*)(?:Мужчина|Мужик|Мужской|Человек)(?=[\s,])/, function (m, b) { n++; return b + 'Человечек'; });
   });
   Logger.log('Prom: «Человечек» у RU-назвах — ' + n);
+  return xml;
+}
+
+// 16.12.2026: Prom при імпорті відкидає різновид, що в межах group_id має ті самі характеристики варіації
+// (Відтінок/Колір + Розмір/Зріст/Вік), що й інший («дублює характеристики…», «немає унікальних значень») — 31 позиція
+// у звіті, Talvi дає один колір+розмір під двома артикулами. Prom лишає ПЕРШИЙ, навіть якщо його немає, а другий є.
+// Лишаємо по одному офферу на (group_id + варіація): той, що в наявності; за рівності — перший. Решту з Prom-фіду прибираємо.
+function promDedupe_(xml) {
+  const VAR = /Відтінок|Колір|Розмір|Зріст|Вік/;
+  const key = function (o) {
+    const g = /^<offer\b[^>]*\bgroup_id="([^"]+)"/.exec(o); if (!g) return null;
+    const ps = []; const re = /<param\s+name="([^"]+)"[^>]*>([\s\S]*?)<\/param>/g; let m;
+    while ((m = re.exec(o))) if (VAR.test(m[1])) ps.push(m[1].trim().toLowerCase() + '=' + m[2].replace(/<!\[CDATA\[|\]\]>/g, '').trim().toLowerCase());
+    return g[1] + '|' + ps.sort().join('|');
+  };
+  const av = function (o) { return /^<offer\b[^>]*\bavailable="true"/.test(o); };
+  const best = {};
+  const offers = xml.match(/<offer\b[^>]*>[\s\S]*?<\/offer>/g) || [];
+  offers.forEach(function (o, i) { const k = key(o); if (k === null) return; if (!(k in best) || (av(o) && !av(offers[best[k]]))) best[k] = i; });
+  let n = 0, i = -1;
+  xml = xml.replace(/[ \t]*<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) { i++; const k = key(o.trim()); if (k === null || best[k] === i) return o; n++; return ''; });
+  Logger.log('Prom: прибрано дублів різновидів — ' + n);
   return xml;
 }
 
