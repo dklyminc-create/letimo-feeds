@@ -1,15 +1,15 @@
 {
  "mode": "live",
- "at": "2026-12-16T17:08:14.405Z",
+ "at": "2026-12-16T19:08:11.578Z",
  "resolved": [
   {
-   "order": 391,
-   "sku": "LT3578451",
-   "name": "Теплий зимовий шолом «Мімі» Talvi хакі 44–46 см",
-   "price": 520,
-   "cost": 241.8,
-   "art": "TALVI-02424-85920",
-   "why": "каталог KeyCRM (TALVI-02424-85920)"
+   "order": 393,
+   "sku": "TALVI-02403-84674",
+   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
+   "price": 238,
+   "cost": 45,
+   "art": "TALVI-02403-84674",
+   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
   }
  ],
  "unresolved": [
@@ -25,13 +25,13 @@
  ],
  "write": [
   {
-   "order": 391,
+   "order": 393,
    "status": 202,
    "okItems": true,
    "okTotal": true,
    "okCost": true,
-   "before_total": 520,
-   "after_total": 520,
+   "before_total": 238,
+   "after_total": 238,
    "err": ""
   }
  ],
