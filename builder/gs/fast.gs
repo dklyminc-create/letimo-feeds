@@ -2160,8 +2160,8 @@ function promBoost_(xml) {
     const e = cfg.skus && cfg.skus[vc];
     if (!e || ex[vc]) return o;
     const k = cfg.factor ? Number(cfg.factor) : (1 - e / 100) / (1 - 2.5 * e / 100);
-    o = o.replace(/<price>([\d.]+)<\/price>/, function (m, p) { return '<price>' + Math.ceil(Number(p) * k) + '</price>'; });
-    o = o.replace(/<oldprice>([\d.]+)<\/oldprice>/, function (m, p) { return '<oldprice>' + Math.ceil(Number(p) * k) + '</oldprice>'; });
+    o = o.replace(/<price>([\d.]+)<\/price>/, function (m, p) { return '<price>' + Math.ceil(Number(p) * k - 1e-6) + '</price>'; });
+    o = o.replace(/<oldprice>([\d.]+)<\/oldprice>/, function (m, p) { return '<oldprice>' + Math.ceil(Number(p) * k - 1e-6) + '</oldprice>'; });
     n++;
     return o;
   });
