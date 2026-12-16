@@ -1,0 +1,36 @@
+name: Prom — довантажити фото для конкретних оферів (разово)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_diag/prom-photo-fix.run']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Міні-файл
+        run: IDS=$(sed -n 1p _diag/prom-photo-fix.run | tr -d '\r ') STEP=build node builder/prom-photo-fix.js
+      - name: Опублікувати міні-файл
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add prom-photofix.xml
+          git commit -m "prom: міні-файл для довантаження фото" || true
+          for i in 1 2 3 4 5; do git push && break; git pull --rebase -X theirs || true; sleep $((i*5)); done
+      - name: Імпорт фото
+        env:
+          PROM_API_TOKEN: ${{ secrets.PROM_API_TOKEN }}
+        run: IDS=$(sed -n 1p _diag/prom-photo-fix.run | tr -d '\r ') STEP=import node builder/prom-photo-fix.js
+      - name: Зберегти
+        if: always()
+        run: |
+          git add _diag/prom-photo-fix.json || true
+          git commit -m "diag: prom photo fix" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs || true; sleep $((i*5)); done
