@@ -1119,6 +1119,13 @@ function kastaSizeFix_(xml) {
     const cat = (o.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
     return o.replace(/(<param name="Розмір"[^>]*>)([^<]*)(<\/param>)/, function (a, b, v, c) {
       const s = String(v).trim();
+      // 16.12.2026: ДоРечі без розміру на сайті («-») — розмір з dorechi.ua: рукавички з вовною мериноса — «від народження до 2 років»,
+      // мембранні — «до 24 місяців» → 2 р. = 92см; комбінезон «Діскавері» — «на зріст до 74 см» → 74см (сітка Kasta за зростом).
+      if (s === '-' || s === '') {
+        const nm = (o.match(/<name(?:_ua)?>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || '';
+        if (/Рукавички з вовною мериноса|Рукавички зимові мембранні/i.test(nm)) return b + '92см' + c;
+        if (/Комбінезон зимовий Діскавері/i.test(nm)) return b + '74см' + c;
+      }
       if (KS_CAT_[cat] && KS_CAT_[cat][s]) return b + KS_CAT_[cat][s] + c;
       if (KS_ANY_[s]) return b + KS_ANY_[s] + c;
       // 16.12.2026: нові шоломи Talvi «Лензі» — «44рр» (обхват голови) → SIZE_NOT_FOUND (5 шт). Kasta вже приймає «44см»…«52см» у шапках.
