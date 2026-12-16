@@ -43,12 +43,12 @@ async function siteExport() {
 (async () => {
   const out = { mode: MODE, at: new Date().toISOString(), resolved: [], unresolved: [], write: [] };
   // каталог KeyCRM
-  const cat = new Map();
+  const cat = new Map(); const catList = [];
   let page = 1, last = 1;
   do {
     const r = await call("GET", "/offers?limit=50&include=product&page=" + page);
     const j = r.body || {}; last = j.last_page || 1;
-    (j.data || []).forEach((o) => { if (Number(o.purchased_price) > 0) cat.set(String(o.sku || ""), { pp: Number(o.purchased_price), sku: o.sku }); });
+    (j.data || []).forEach((o) => { if (Number(o.purchased_price) > 0) { const e = { pp: Number(o.purchased_price), sku: o.sku, price: Number(o.price) || 0, name: norm(((o.product && o.product.name) || "") + " " + (o.sku || "")) }; cat.set(String(o.sku || ""), e); catList.push(e); } });
     page++;
   } while (page <= last);
   Object.keys(ALIAS).forEach((k) => { if (cat.has(k) && !cat.has(ALIAS[k])) cat.set(ALIAS[k], cat.get(k)); });
@@ -72,31 +72,49 @@ async function siteExport() {
   offersOf(siteXml).forEach(([id, b]) => { const v = tag(b, "vendorCode"); const p = Number(tag(b, "price")) || 0; if (v && p) sitePrice.set(v, p); });
   out.site_export = sitePrice.size;
   function costByArt(a) {
-    if (cat.has(a)) return { v: cat.get(a).pp, why: "каталог KeyCRM (" + cat.get(a).sku + ")" };
+    if (cat.has(a)) { const e = cat.get(a); if (e.price && e.pp < e.price * 0.2) return { susp: "закупка в каталозі " + e.pp + " при ціні " + e.price + " (" + e.sku + ") — перевірити" }; return { v: e.pp, why: "каталог KeyCRM (" + e.sku + ")" }; }
     if (mb[a] && Number(mb[a][2]) > 0) return { v: Math.round(Number(mb[a][2]) * 100) / 100, why: "MagBaby кабінет" };
     if (kd[a] && Number(kd[a][1]) > 0) return { v: Math.round(Number(kd[a][1]) * 100) / 100, why: "Kiddisvit дроп" };
     if (/^(TALVI-|DR-|TV-)/.test(a) && sitePrice.get(a) > 0) return { v: Math.round(sitePrice.get(a) / 2), why: "сайт " + sitePrice.get(a) + " ÷ 2" };
     return null;
   }
+  function byName(it) {
+    // запасний шлях: модель у лапках / код моделі взуття → товари каталогу з тією ж моделлю (і кольором, якщо вказаний); лише якщо закупка однакова
+    const raw = String(it.name || "");
+    const mm = raw.match(/[«"“]([^»"”]{2,40})[»"”]/) || raw.match(/\b(ABD\d{4}R|ABQ\d{4}R|KA799-4|HA828-3|FD120|I3603R-A)\b/i);
+    if (!mm) return null;
+    const model = norm(mm[1]);
+    let c = catList.filter((e) => e.name.includes(model));
+    if (!c.length) return null;
+    const words = norm(raw).split(/[\s,()]+/).filter((w) => w.length > 3);
+    const colour = c.filter((e) => words.some((w) => /(чорн|біл|беж|сір|рож|син|пудр|молоч|кав|корич|black|beige|pink|navy|fuchsia|camel|brown|white)/.test(w) && e.name.includes(w)));
+    if (colour.length) c = colour;
+    const vals = [...new Set(c.map((e) => e.pp))];
+    if (vals.length === 1 && !(c[0].price && c[0].pp < c[0].price * 0.2)) return { v: vals[0], why: "каталог за назвою моделі (" + c[0].sku + ")", art: c[0].sku };
+    return null;
+  }
   function resolve(it) {
-    const sku = String(it.sku || "").trim();
+    let sku = String(it.sku || "").trim();
     const direct = sku && costByArt(sku);
     if (direct) return { ...direct, art: sku };
+    if (!mpByArt.has(sku) && /^LT\d+-\w+$/.test(sku)) sku = sku.replace(/-\w+$/, "");
     const cand = mpByArt.get(sku) || [];
-    if (!cand.length) return null;
+    if (!cand.length) return byName(it);
     let pick = cand;
     const nm = norm(it.name);
     const byName = cand.filter((c) => c.name && c.name === nm);
     if (byName.length) pick = byName;
-    const costs = pick.map((c) => { const a = idArt.get(c.id); const k = a && costByArt(a); return k ? { ...k, art: a, price: c.price } : null; }).filter(Boolean);
-    if (!costs.length) return null;
+    const costs = pick.map((c) => { const a = idArt.get(c.id); const k = a && costByArt(a); return k && k.v > 0 ? { ...k, art: a, price: c.price } : null; }).filter(Boolean);
+    if (!costs.length) { const susp = pick.map((c) => { const a = idArt.get(c.id); return a && costByArt(a); }).find((k) => k && k.susp); return susp || byName(it); }
     const uniq = [...new Set(costs.map((c) => c.v))];
     if (uniq.length === 1) return costs[0];
     const pr = Number(it.price_sold || it.price) || 0;
     const byPrice = costs.filter((c) => c.price === pr);
     const vals = [...new Set(byPrice.map((c) => c.v))];
     if (vals.length === 1) return { ...byPrice[0], why: byPrice[0].why + ", розмір за ціною " + pr };
-    return { amb: costs.map((c) => c.art + "=" + c.v).slice(0, 6) };
+    const near = costs.map((c) => ({ c, d: Math.abs(c.price - pr) })).sort((a, b) => a.d - b.d);
+    if (pr && near[0].d <= pr * 0.08 && (near.length < 2 || near[1].d > near[0].d)) return { ...near[0].c, why: near[0].c.why + ", розмір за найближчою ціною " + near[0].c.price + "≈" + pr };
+    return { amb: costs.map((c) => c.art + "=" + c.v + "@" + c.price).slice(0, 6) };
   }
   // замовлення
   const plan = new Map(); // orderId → {items:[...], upd:[...]}
@@ -110,7 +128,7 @@ async function siteExport() {
         if (Number(it.purchased_price) > 0) continue;
         const res = resolve(it);
         if (res && res.v > 0) { upd.push({ id: it.id, v: res.v }); out.resolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, cost: res.v, art: res.art, why: res.why }); }
-        else out.unresolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, amb: res && res.amb });
+        else out.unresolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, amb: res && res.amb, susp: res && res.susp });
       }
       if (upd.length) plan.set(x.id, { products: x.products, upd });
     }
