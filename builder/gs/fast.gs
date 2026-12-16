@@ -88,6 +88,27 @@ function epiMinPrice_(xml) {
   return xml;
 }
 
+// 16.12.2026: модератори Епіцентру повертають картки Talvi на «Наповнення контентом»:
+// 1) «не можна в одній картці писати про весь асортимент» — в описі рядки «Кольори: …» і «Розміри: …» з переліком усієї моделі → прибираємо ці рядки, коли в них перелік (є кома);
+// 2) «Дубль товару» — Talvi дає той самий колір+розмір під двома артикулами (однакова назва) → лишаємо одну картку: в наявності, за рівності — першу (вже існуючу).
+function epiModerFix_(xml) {
+  let li = 0, dup = 0;
+  xml = xml.replace(/&lt;li&gt;\s*(?:Кольори|Розміри[^:&]{0,40}):[^&]*?,[^&]*?&lt;\/li&gt;/g, function () { li++; return ''; });
+  const offers = xml.match(/<offer\b[^>]*>[\s\S]*?<\/offer>/g) || [];
+  const key = function (o) {
+    if (!/^<offer\b[^>]*\bid="TALVI-/.test(o)) return null;
+    const n = (o.match(/<name lang="ua">(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1];
+    return n ? n.trim().toLowerCase() : null;
+  };
+  const av = function (o) { return /^<offer\b[^>]*\bavailable="true"/.test(o); };
+  const best = {};
+  offers.forEach(function (o, i) { const k = key(o); if (k === null) return; if (!(k in best) || (av(o) && !av(offers[best[k]]))) best[k] = i; });
+  let i = -1;
+  xml = xml.replace(/[ \t]*<offer\b[^>]*>[\s\S]*?<\/offer>\s*/g, function (o) { i++; const k = key(o.trim()); if (k === null || best[k] === i) return o; dup++; return ''; });
+  Logger.log('epi: прибрано рядків асортименту ' + li + ', дублів Talvi ' + dup);
+  return xml;
+}
+
 function publishEpicentr() {
   let xml;
   try { xml = buildEpicentr_('xml'); }
@@ -99,6 +120,7 @@ function publishEpicentr() {
   xml = shoeEpiBarcode_(xml); // штрихкоди взуття (23.10.2026)
   xml = epiMinPrice_(xml); // 15.12.2026: рішення Дмитра — на Епіцентрі нічого дешевше 400 грн
   xml = tvNameCode_(xml); // 16.12.2026 (Дмитро: «коди кольору видали») — «l035 малина» → «малина»
+  xml = epiModerFix_(xml); // 16.12.2026: коментарі модератора Епіцентру — «весь асортимент в одній картці», «Дубль товару»
   epiMissingDiag_(xml); // 15.12.2026: список товарів сайту, яких немає у фіді Епіцентру (для «розмістити все»)
   ghPublish_({ 'epicentr.xml': xml }, 'epicentr ' + stamp);
   return 'OK ' + stamp + ' epicentr offers=' + n + ' bytes=' + xml.length;
