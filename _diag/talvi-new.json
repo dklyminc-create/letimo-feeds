@@ -1,28 +1,31 @@
 {
- "at": "16.12.2026, 14:37:58",
+ "at": "16.12.2026, 16:38:01",
  "dry": false,
  "talvi": 8051,
  "site_offers": 16278,
  "presence_changes": 3,
  "plan": {
-  "cards_new": 1,
-  "cards_existing": 3,
-  "skus": 28,
+  "cards_new": 0,
+  "cards_existing": 0,
+  "skus": 0,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 28,
+  "sent": 0,
   "errors": [],
-  "warnings": 28,
-  "sample_log": "[{\"article\":\"TALVI-03040-106700\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6065_106700_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6065_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6065_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-03040-953"
+  "warnings": 0
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 24,
+ "chars_todo": 24,
+ "chars_sample": [
+  "TALVI-03112-106703: Зелений, антрацит, темно-синій, яскравий рожевий, індиго, світло-бежевий, чорний, світлий джинс",
+  "TALVI-03112-86808: Зелений, антрацит, темно-синій, яскравий рожевий, індиго, світло-бежевий, чорний, світлий джинс"
+ ],
  "verify": {
-  "ok": 28,
+  "ok": 0,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -31,10 +34,5 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": [
-  "Шапка для малюків «Оклі» + фліс [нова] — 4",
-  "Демісезонна шапка «Умка» unisex [+в наявну] — 18",
-  "В’язана шапка з вушками «Лола» [+в наявну] — 5",
-  "Демісезонна шапка «Денді» unisex [+в наявну] — 1"
- ]
+ "cards": []
 }
