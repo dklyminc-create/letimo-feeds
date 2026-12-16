@@ -2157,7 +2157,7 @@ function promBoost_(xml) {
     const vc = (o.match(/<vendorCode>([^<]*)/) || [])[1] || '';
     const e = cfg.skus && cfg.skus[vc];
     if (!e || ex[vc]) return o;
-    const k = (1 - e / 100) / (1 - 2.5 * e / 100);
+    const k = cfg.factor ? Number(cfg.factor) : (1 - e / 100) / (1 - 2.5 * e / 100);
     o = o.replace(/<price>([\d.]+)<\/price>/, function (m, p) { return '<price>' + Math.ceil(Number(p) * k) + '</price>'; });
     o = o.replace(/<oldprice>([\d.]+)<\/oldprice>/, function (m, p) { return '<oldprice>' + Math.ceil(Number(p) * k) + '</oldprice>'; });
     n++;
