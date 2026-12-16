@@ -1,6 +1,6 @@
 {
- "mode": "dry",
- "at": "2026-12-16T09:43:26.874Z",
+ "mode": "live",
+ "at": "2026-12-16T09:44:57.382Z",
  "offers_total": 597,
  "zero_total": 1,
  "zero": [
@@ -23,40 +23,136 @@
  ],
  "show": [
   {
-   "id": 84,
-   "pid": 84,
-   "sku": "KA799-4-PINK-27",
-   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 27",
+   "id": 586,
+   "pid": 534,
+   "sku": "MB-BAG-POLOG",
+   "name": "Сумка в пологовий MagBaby",
    "props": "",
-   "price": 1400,
-   "purchased_price": 681,
+   "price": 175,
+   "purchased_price": 0,
    "qty": 1,
    "reserve": 0,
-   "cat": 3
+   "cat": null
   },
   {
-   "id": 85,
-   "pid": 85,
-   "sku": "KA799-4-PINK-26",
-   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 26",
+   "id": 303,
+   "pid": 303,
+   "sku": "LETIMO-020",
+   "name": "Ромпер флісовий з вушками на капюшоні LETIMO, сірий, 74 см",
    "props": "",
-   "price": 1400,
-   "purchased_price": 681,
-   "qty": 1,
+   "price": 758,
+   "purchased_price": 360.95,
+   "qty": 4,
    "reserve": 0,
-   "cat": 3
+   "cat": null
   },
   {
-   "id": 86,
-   "pid": 86,
-   "sku": "KA799-4-PINK-25",
-   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 25",
+   "id": 304,
+   "pid": 304,
+   "sku": "LETIMO-021",
+   "name": "Ромпер флісовий з вушками на капюшоні LETIMO, сірий, 80 см",
    "props": "",
-   "price": 1400,
-   "purchased_price": 681,
-   "qty": 1,
+   "price": 840,
+   "purchased_price": 400,
+   "qty": 5,
    "reserve": 0,
-   "cat": 3
+   "cat": null
+  },
+  {
+   "id": 305,
+   "pid": 305,
+   "sku": "LETIMO-022",
+   "name": "Ромпер флісовий з вушками на капюшоні LETIMO, сірий, 86 см",
+   "props": "",
+   "price": 884,
+   "purchased_price": 420.95,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 318,
+   "pid": 318,
+   "sku": "LETIMO-023",
+   "name": "Костюм утеплений «Смайлик» LETIMO, персиковий, 68 см",
+   "props": "",
+   "price": 596,
+   "purchased_price": 283.81,
+   "qty": 4,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 319,
+   "pid": 319,
+   "sku": "LETIMO-024",
+   "name": "Костюм утеплений «Смайлик» LETIMO, персиковий, 74 см",
+   "props": "",
+   "price": 630,
+   "purchased_price": 300,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 320,
+   "pid": 320,
+   "sku": "LETIMO-025",
+   "name": "Костюм утеплений «Смайлик» LETIMO, персиковий, 86 см",
+   "props": "",
+   "price": 693,
+   "purchased_price": 330,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 321,
+   "pid": 321,
+   "sku": "LETIMO-026",
+   "name": "Костюм утеплений «Смайлик» LETIMO, персиковий, 92 см",
+   "props": "",
+   "price": 767,
+   "purchased_price": 365.24,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 322,
+   "pid": 322,
+   "sku": "LETIMO-027",
+   "name": "Костюм утеплений «Смайлик» LETIMO, персиковий, 98 см",
+   "props": "",
+   "price": 844,
+   "purchased_price": 401.9,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 323,
+   "pid": 323,
+   "sku": "LETIMO-028",
+   "name": "Костюм утеплений «Смайлик» LETIMO, персиковий, 110 см",
+   "props": "",
+   "price": 935,
+   "purchased_price": 445.24,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
+  },
+  {
+   "id": 324,
+   "pid": 324,
+   "sku": "LETIMO-029",
+   "name": "Костюм утеплений «Смайлик» LETIMO, білий, 74 см",
+   "props": "",
+   "price": 630,
+   "purchased_price": 300,
+   "qty": 5,
+   "reserve": 0,
+   "cat": null
   },
   {
    "id": 87,
@@ -67,102 +163,6 @@
    "price": 1400,
    "purchased_price": 681,
    "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 88,
-   "pid": 88,
-   "sku": "KA799-4-PINK-23",
-   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 23",
-   "props": "",
-   "price": 1400,
-   "purchased_price": 681,
-   "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 89,
-   "pid": 89,
-   "sku": "KA799-4-PINK-22",
-   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 22",
-   "props": "",
-   "price": 1400,
-   "purchased_price": 681,
-   "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 65,
-   "pid": 65,
-   "sku": "HA828-3-PINK-28",
-   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 28",
-   "props": "",
-   "price": 1570,
-   "purchased_price": 782,
-   "qty": 0,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 66,
-   "pid": 66,
-   "sku": "HA828-3-PINK-27",
-   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 27",
-   "props": "",
-   "price": 1570,
-   "purchased_price": 782,
-   "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 67,
-   "pid": 67,
-   "sku": "HA828-3-PINK-26",
-   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 26",
-   "props": "",
-   "price": 1570,
-   "purchased_price": 782,
-   "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 68,
-   "pid": 68,
-   "sku": "HA828-3-PINK-25",
-   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 25",
-   "props": "",
-   "price": 1570,
-   "purchased_price": 782,
-   "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 69,
-   "pid": 69,
-   "sku": "HA828-3-PINK-24",
-   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 24",
-   "props": "",
-   "price": 1570,
-   "purchased_price": 782,
-   "qty": 1,
-   "reserve": 0,
-   "cat": 3
-  },
-  {
-   "id": 70,
-   "pid": 70,
-   "sku": "HA828-3-PINK-23",
-   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 23",
-   "props": "",
-   "price": 1570,
-   "purchased_price": 782,
-   "qty": 0,
    "reserve": 0,
    "cat": 3
   }
@@ -191,6 +191,66 @@
    ],
    "expenses": [
     332.64
+   ]
+  },
+  {
+   "id": 387,
+   "source": 6,
+   "status": 9,
+   "total": 673,
+   "products": [
+    {
+     "sku": "LT3660451",
+     "name": "Костюм утеплений «Смайлик»",
+     "price": 673,
+     "purchased_price": 0,
+     "qty": 1,
+     "offer": null,
+     "keys": "id,sku,variation_id,publication_source_uuid,name,upsale,price,discount_amount,discount_percent,individual_discount,loyalty_discount,total_discount,purchased_price,price_sold,quantity,unit_type,stock_status,picture,comment,properties,product_status_id,created_at,updated_at,offer,shipment_type"
+    }
+   ],
+   "expenses": [
+    14.68
+   ]
+  },
+  {
+   "id": 386,
+   "source": 4,
+   "status": 9,
+   "total": 238,
+   "products": [
+    {
+     "sku": "TALVI-02403-84964",
+     "name": "Хутряна шапка «Вушанка», світло-сірий, 54–58 см",
+     "price": 238,
+     "purchased_price": 0,
+     "qty": 1,
+     "offer": null,
+     "keys": "id,sku,variation_id,publication_source_uuid,name,upsale,price,discount_amount,discount_percent,individual_discount,loyalty_discount,total_discount,purchased_price,price_sold,quantity,unit_type,stock_status,picture,comment,properties,product_status_id,created_at,updated_at,offer,shipment_type"
+    }
+   ],
+   "expenses": [
+    23.04
+   ]
+  },
+  {
+   "id": 376,
+   "source": 4,
+   "status": 9,
+   "total": 238,
+   "products": [
+    {
+     "sku": "TALVI-02403-84964",
+     "name": "Хутряна шапка «Вушанка», світло-сірий, 54–58 см",
+     "price": 238,
+     "purchased_price": 0,
+     "qty": 1,
+     "offer": null,
+     "keys": "id,sku,variation_id,publication_source_uuid,name,upsale,price,discount_amount,discount_percent,individual_discount,loyalty_discount,total_discount,purchased_price,price_sold,quantity,unit_type,stock_status,picture,comment,properties,product_status_id,created_at,updated_at,offer,shipment_type"
+    }
+   ],
+   "expenses": [
+    23.04
    ]
   }
  ],
@@ -4558,5 +4618,25 @@
    "price": 580,
    "purchased_price": 0
   }
- ]
+ ],
+ "write": [
+  {
+   "n": 1,
+   "status": 202,
+   "body": "{\"status\":true}"
+  }
+ ],
+ "verify": {
+  "total": 1,
+  "ok": 0,
+  "bad": [
+   {
+    "id": 586,
+    "sku": "MB-BAG-POLOG",
+    "want": 88,
+    "got": 0,
+    "ok": false
+   }
+  ]
+ }
 }
