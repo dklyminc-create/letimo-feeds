@@ -112,8 +112,19 @@ async function siteExport() {
     const byPrice = costs.filter((c) => c.price === pr);
     const vals = [...new Set(byPrice.map((c) => c.v))];
     if (vals.length === 1) return { ...byPrice[0], why: byPrice[0].why + ", розмір за ціною " + pr };
+    // розмір із властивостей позиції (Kasta/Rozetka передають «Розмір»)
+    const props = (it.properties || []).map((p) => norm(p.value || "")).filter(Boolean);
+    if (props.length) {
+      const bySize = costs.filter((c) => props.some((v) => { const n = v.replace(/\s*см$/, ""); return new RegExp("(^|[^0-9])" + n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^0-9]|$)").test(norm(c.art + " " + ((cat.get(c.art) || {}).name || ""))); }));
+      const v2 = [...new Set(bySize.map((c) => c.v))];
+      if (v2.length === 1) return { ...bySize[0], why: bySize[0].why + ", розмір із замовлення " + props.join("/") };
+    }
     const near = costs.map((c) => ({ c, d: Math.abs(c.price - pr) })).sort((a, b) => a.d - b.d);
-    if (pr && near[0].d <= pr * 0.08 && (near.length < 2 || near[1].d > near[0].d)) return { ...near[0].c, why: near[0].c.why + ", розмір за найближчою ціною " + near[0].c.price + "≈" + pr };
+    if (pr && near.length && near[0].d <= pr * 0.08) {
+      const tie = near.filter((n) => n.d === near[0].d && n.c.v !== near[0].c.v);
+      const second = near.find((n) => n.c.v !== near[0].c.v);
+      if (!tie.length && (!second || second.d > near[0].d)) return { ...near[0].c, why: near[0].c.why + ", розмір за найближчою ціною " + near[0].c.price + "≈" + pr };
+    }
     return { amb: costs.map((c) => c.art + "=" + c.v + "@" + c.price).slice(0, 6) };
   }
   // замовлення
@@ -127,8 +138,10 @@ async function siteExport() {
       for (const it of x.products || []) {
         if (Number(it.purchased_price) > 0) continue;
         const res = resolve(it);
+        const pr0 = Number(it.price_sold || it.price) || 0;
+        if (res && res.v > 0 && pr0 && res.v >= pr0) { out.unresolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: pr0, susp: "закупка " + res.v + " ≥ ціни продажу (" + res.why + ") — перевірити" }); continue; }
         if (res && res.v > 0) { upd.push({ id: it.id, v: res.v }); out.resolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, cost: res.v, art: res.art, why: res.why }); }
-        else out.unresolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, amb: res && res.amb, susp: res && res.susp });
+        else out.unresolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, amb: res && res.amb, susp: res && res.susp, props: (it.properties || []).map((p) => p.name + "=" + p.value).join("; ") });
       }
       if (upd.length) plan.set(x.id, { products: x.products, upd });
     }
