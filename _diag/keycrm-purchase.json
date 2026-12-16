@@ -1,6 +1,6 @@
 {
  "mode": "dry",
- "at": "2026-12-16T09:39:17.770Z",
+ "at": "2026-12-16T09:40:58.696Z",
  "offers_total": 597,
  "zero_total": 1,
  "zero": [
@@ -19,6 +19,174 @@
     "v": 88,
     "why": "ціна ÷ 2 (правило ×2)"
    }
+  }
+ ],
+ "show": [
+  {
+   "id": 84,
+   "pid": 84,
+   "sku": "KA799-4-PINK-27",
+   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 27",
+   "props": "",
+   "price": 1400,
+   "purchased_price": 681,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 85,
+   "pid": 85,
+   "sku": "KA799-4-PINK-26",
+   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 26",
+   "props": "",
+   "price": 1400,
+   "purchased_price": 681,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 86,
+   "pid": 86,
+   "sku": "KA799-4-PINK-25",
+   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 25",
+   "props": "",
+   "price": 1400,
+   "purchased_price": 681,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 87,
+   "pid": 87,
+   "sku": "KA799-4-PINK-24",
+   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 24",
+   "props": "",
+   "price": 1400,
+   "purchased_price": 681,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 88,
+   "pid": 88,
+   "sku": "KA799-4-PINK-23",
+   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 23",
+   "props": "",
+   "price": 1400,
+   "purchased_price": 681,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 89,
+   "pid": 89,
+   "sku": "KA799-4-PINK-22",
+   "name": "Дитячі черевики Clibee KA799-4 Pink, розмір 22",
+   "props": "",
+   "price": 1400,
+   "purchased_price": 681,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 65,
+   "pid": 65,
+   "sku": "HA828-3-PINK-28",
+   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 28",
+   "props": "",
+   "price": 1570,
+   "purchased_price": 782,
+   "qty": 0,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 66,
+   "pid": 66,
+   "sku": "HA828-3-PINK-27",
+   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 27",
+   "props": "",
+   "price": 1570,
+   "purchased_price": 782,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 67,
+   "pid": 67,
+   "sku": "HA828-3-PINK-26",
+   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 26",
+   "props": "",
+   "price": 1570,
+   "purchased_price": 782,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 68,
+   "pid": 68,
+   "sku": "HA828-3-PINK-25",
+   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 25",
+   "props": "",
+   "price": 1570,
+   "purchased_price": 782,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 69,
+   "pid": 69,
+   "sku": "HA828-3-PINK-24",
+   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 24",
+   "props": "",
+   "price": 1570,
+   "purchased_price": 782,
+   "qty": 1,
+   "reserve": 0,
+   "cat": 3
+  },
+  {
+   "id": 70,
+   "pid": 70,
+   "sku": "HA828-3-PINK-23",
+   "name": "Дитячі зимові черевики Clibee HA828-3 Pink, розмір 23",
+   "props": "",
+   "price": 1570,
+   "purchased_price": 782,
+   "qty": 0,
+   "reserve": 0,
+   "cat": 3
+  }
+ ],
+ "order_detail": [
+  {
+   "id": 388,
+   "source": 5,
+   "status": 1,
+   "total": 1400,
+   "products": [
+    {
+     "sku": "LT1597451",
+     "name": "Дитячі черевики для дівчинки Clibee KA799-4 24",
+     "price": 1400,
+     "purchased_price": 0,
+     "qty": 1,
+     "offer": null,
+     "keys": "id,sku,variation_id,publication_source_uuid,name,upsale,price,discount_amount,discount_percent,individual_discount,loyalty_discount,total_discount,purchased_price,price_sold,quantity,unit_type,stock_status,picture,comment,properties,product_status_id,created_at,updated_at,offer,shipment_type"
+    }
+   ],
+   "expenses": [
+    332.64
+   ]
   }
  ],
  "orders_zero_total": 345,
