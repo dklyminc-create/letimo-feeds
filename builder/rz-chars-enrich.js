@@ -80,9 +80,44 @@ function main() {
     return nb;
   };
 
+  // 16.12.2026 (Дмитро: «подивися відхилені на розетка і виправ»): Rozetka відхилила «Колір товару на фото не відповідає назві /
+  // характеристикам». Колір у назві й характеристиці — за фото картки (перевірено очима; фото = фото варіанта на talvi-ukraine.com).
+  const PHOTO_COLOR = {
+    "8572": ["пудровий", "пудровый", ["Пудровий", "Рожевий"]], "8482": ["пудровий", "пудровый", ["Пудровий", "Рожевий"]],
+    "13050": ["пудровий", "пудровый", ["Пудровий", "Рожевий"]], "9525": ["молочний", "молочный", ["Молочний", "Білий"]],
+    "9538": ["рожевий", "розовый", ["Рожевий", "Пудровий"]], "9533": ["рожевий", "розовый", ["Рожевий", "Пудровий"]],
+    "9530": ["помаранчевий", "оранжевый", ["Помаранчевий"]], "9526": ["помаранчевий", "оранжевый", ["Помаранчевий"]],
+    "8414": ["блакитний", "голубой", ["Блакитний"]], "11799": ["синій", "синий", ["Синій"]], "11041": ["бежевий", "бежевый", ["Бежевий"]],
+    "9601": ["ліловий", "лиловый", ["Ліловий", "Бузковий"]], "8816": ["сливовий", "сливовый", ["Сливовий", "Фіолетовий"]],
+    "8589": ["теракотовий", "терракотовый", ["Теракотовий", "Цегляний"]], "15422": ["кавовий", "кофейный", ["Кавовий", "Коричневий"]],
+    "6097": ["темно-пудровий", "темно-пудровый", ["Пудровий"]],
+  };
+  // повні назви там, де колір стоїть не одразу після «Talvi» або RU-назва не перекладена
+  const PHOTO_NAME = {
+    "15422": ["Плед в'язаний бавовняний «Малюк» Talvi кавовий 80*100см", "Плед вязаный хлопковый «Малыш» Talvi кофейный 80*100см"],
+    "6097": ["Комплект для дівчинки Talvi \"Освін\": шапка з помпоном на флісі і хомут темно-пудровий 50-52см", "Комплект для девочки Talvi \"Освин\": шапка с помпоном на флисе и хомут темно-пудровый 50-52см"],
+  };
+  const photoColor = (attrs, body) => {
+    const id = (attrs.match(/\bid="(\d+)"/) || [])[1]; const c = PHOTO_COLOR[id]; if (!c) return body;
+    let nb = body;
+    const setName = (tag, val) => { nb = nb.replace(new RegExp("(<" + tag + ">(?:<!\\[CDATA\\[)?)[^<\\]]*?(\\s*\\(\\d+\\))?((?:\\]\\]>)?</" + tag + ">)"), (a, h, num, e) => h + val + (num || "") + e); };
+    if (PHOTO_NAME[id]) { setName("name_ua", PHOTO_NAME[id][0]); setName("name", PHOTO_NAME[id][1]); }
+    else {
+      nb = nb.replace(/(<name_ua>(?:<!\[CDATA\[)?[^<\]]*?Talvi )[^\s<\]]+/, "$1" + c[0]);
+      nb = nb.replace(/(<name>(?:<!\[CDATA\[)?[^<\]]*?Talvi )[^\s<\]]+/, "$1" + c[1]);
+    }
+    nb = nb.replace(/(<name>(?:<!\[CDATA\[)?[^<\]]*?), разноцветный/, "$1");
+    const cat = (body.match(/<categoryId>(\d+)/) || [])[1]; const g = dict[rzOf[cat]]; const opt = g && g["Колір"];
+    let v = null; if (opt) for (const cand of c[2]) { v = pick(opt, cand); if (v) break; }
+    const tag = v ? `<param name="Колір" paramid="${opt.id}" valueid="${v.id}">${esc(v.n)}</param>` : `<param name="Колір">${esc(c[2][0])}</param>`;
+    nb = /<param name="Колір"/.test(nb) ? nb.replace(/<param name="Колір"[^>]*>[\s\S]*?<\/param>/, tag) : nb.replace(/\s*$/, "\n" + tag + "\n");
+    bump("колір за фото (відхилені Rozetka)" + (v ? "" : " — без valueid"));
+    return nb;
+  };
+
   let changed = 0;
   x = x.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (whole0, attrs, body0) => {
-    const body = tvColor(attrs, body0); const whole = body === body0 ? whole0 : `<offer${attrs}>${body}</offer>`; if (body !== body0) changed++;
+    const body = photoColor(attrs, tvColor(attrs, body0)); const whole = body === body0 ? whole0 : `<offer${attrs}>${body}</offer>`; if (body !== body0) changed++;
     const cat = (body.match(/<categoryId>(\d+)/) || [])[1]; const g = dict[rzOf[cat]]; if (!g) return whole;
     const params = {}, bound = {}; for (const m of body.matchAll(/<param name="([^"]+)"([^>]*)>([\s\S]*?)<\/param>/g)) { params[m[1].trim()] = unx(m[3]); if (/paramid=/.test(m[2])) bound[m[1].trim()] = 1; }
     const name = unx((body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) + " " + unx((body.match(/<name>([\s\S]*?)<\/name>/) || [])[1]);
