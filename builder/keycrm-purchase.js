@@ -53,9 +53,9 @@ function propose(o) {
   const zero = offers.filter((o) => !(Number(o.purchased_price) > 0));
   out.zero_total = zero.length;
   out.zero = zero.map((o) => ({ ...o, proposed: propose(o) }));
-  const SHOW = new RegExp(process.env.SHOW || "KA799|HA828", "i");
+  const SHOW = new RegExp(process.env.SHOW || "KA799-4-PINK-24|MB-BAG|LETIMO-02[0-9]", "i");
   out.show = offers.filter((o) => SHOW.test(o.sku + " " + o.name));
-  for (const id of String(process.env.ORDERS || "388").split(",").filter(Boolean)) {
+  for (const id of String(process.env.ORDERS || "388,387,386,376").split(",").filter(Boolean)) {
     const r = await call("GET", "/order/" + id.trim() + "?include=products.offer,expenses");
     const x = r.body || {};
     (out.order_detail = out.order_detail || []).push({ id: x.id, source: x.source_id, status: x.status_id, total: x.grand_total, products: (x.products || []).map((it) => ({ sku: it.sku, name: it.name, price: it.price_sold || it.price, purchased_price: it.purchased_price, qty: it.quantity, offer: it.offer ? { id: it.offer.id, sku: it.offer.sku, purchased_price: it.offer.purchased_price, qty: it.offer.quantity } : null, keys: Object.keys(it).join(",") })), expenses: (x.expenses || []).map((e) => e.amount) });
