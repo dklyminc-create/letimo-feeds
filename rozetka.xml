@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 17:44">
+<yml_catalog date="2026-12-16 18:15">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -42658,7 +42658,7 @@ SYSTEM "shops.dtd">
 <param name="Сезон">Всесезонний</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2102" available="false">
+   <offer id="2102" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -42669,7 +42669,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка Abel на завязках мягкая шапочка для малыша, которую можно носить круглый год в зависимости от погоды.</p><h3> Что важно</h3><ul><li> Приятная к телу ткань.</li><li> Завязка шапочка не съезжает.</li><li> Можно носить дома после купания или на прогулке.</li><li> Подходит к человечкам в том же стиле.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить разложенной.</p><p> <strong>Совет:</strong> размер выбирайте по обхвату головы малыша.</p>]]></description>
 <price>260</price>
 <price_old>260</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/50666811356764_%2B3aaae8d4bf.jpg</picture>
 <param name="Колір">жовтий</param>
 <param name="Розмір">62 (0-3 міс.)</param>
