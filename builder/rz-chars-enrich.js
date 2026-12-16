@@ -38,8 +38,51 @@ function main() {
   const FABRIC = { "хлопок": "Бавовна", "бавовна": "Бавовна", "плащевка": "Плащівка", "вязання": "В'язка", "в'язання": "В'язка", "лен": "Льон", "хутро": "Штучне хутро",
     "трехнитка з начосом": "Тринитка начісна", "трьохнитка з начосом": "Тринитка начісна", "тринитка з начосом": "Тринитка начісна" };
 
+  // 16.12.2026: Talvi «комбінований» -> справжній колір варіанта (з talvi-ukraine.com, _data/talvi-colors.json).
+  // Rozetka відхиляла «Колір на фото не відповідає назві / характеристикам»: на фото один колір (крем, пудра…), а в назві «комбінований» і в фільтрі «Різнобарвний».
+  // Принти та справді багатоколірні варіанти (нема в TV_COLOR) лишаються «комбінований».
+  const TV_COLOR = {
+    "Світла пудра": ["світло-пудровий", "светло-пудровый", ["Пудровий", "Рожевий"]], "Пудра": ["пудровий", "пудровый", ["Пудровий", "Рожевий"]],
+    "Темна пудра": ["темно-пудровий", "темно-пудровый", ["Пудровий", "Рожевий"]], "Темна пудр": ["темно-пудровий", "темно-пудровый", ["Пудровий", "Рожевий"]],
+    "Малина": ["малиновий", "малиновый", ["Малиновий", "Рожевий"]], "Крем": ["кремовий", "кремовый", ["Кремовий", "Молочний", "Бежевий"]],
+    "Темна гірчиця": ["темно-гірчичний", "темно-горчичный", ["Гірчичний", "Жовтий"]], "Гірчиця": ["гірчичний", "горчичный", ["Гірчичний", "Жовтий"]],
+    "Персик": ["персиковий", "персиковый", ["Персиковий"]], "Бузок": ["бузковий", "сиреневый", ["Бузковий", "Ліловий", "Фіолетовий"]],
+    "Світлий бузок": ["світло-бузковий", "светло-сиреневый", ["Бузковий", "Ліловий", "Фіолетовий"]], "Орхідея": ["ліловий", "лиловый", ["Ліловий", "Фіолетовий", "Бузковий"]],
+    "Кава": ["кавовий", "кофейный", ["Кавовий", "Коричневий"]], "Капучіно": ["капучино", "капучино", ["Капучино", "Сіро-коричневий", "Коричневий", "Сірий"]],
+    "М'ята": ["м'ятний", "мятный", ["М'ятний", "Зелений"]], "Темна м'ята": ["темно-м'ятний", "темно-мятный", ["М'ятний", "Зелений"]],
+    "Світлий джинс": ["світло-блакитний", "светло-голубой", ["Блакитний", "Синій"]], "Блакитний": ["блакитний", "голубой", ["Блакитний", "Синій"]],
+    "Джинс": ["джинсовий", "джинсовый", ["Синій", "Блакитний"]], "Джинсовий меланж": ["джинсовий", "джинсовый", ["Синій", "Блакитний"]],
+    "Темний джинс": ["темно-синій", "темно-синий", ["Темно-синій", "Синій"]], "Антрацит": ["антрацитовий", "антрацитовый", ["Графітовий", "Графіт", "Темно-сірий", "Чорний"]],
+    "Фріза": ["рожевий", "розовый", ["Рожевий", "Пудровий"]], "Темна фріза": ["темно-рожевий", "темно-розовый", ["Рожевий", "Пудровий"]],
+  };
+  const tvMap = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "talvi-colors.json"), "utf8")).map || {}; } catch (e) { return {}; } })();
+  const tvVar = {}; // offer id -> id варіанта Talvi (з vendorCode у prom.xml.gz, зібраного в цьому ж запуску)
+  try { const pz = require("zlib").gunzipSync(fs.readFileSync(path.join(ROOT, "prom.xml.gz"))).toString("utf8");
+    for (const m of pz.matchAll(/<offer id="(\d+)"[^>]*>([\s\S]*?)<\/offer>/g)) {
+      const vc = (m[2].match(/<vendorCode>(?:<!\[CDATA\[)?\s*TALVI-\d+-(\d+)\s*(?:\]\]>)?<\/vendorCode>/) || [])[1]; if (!vc) continue; tvVar[m[1]] = vc;
+      // запасне джерело для нових товарів: у назві Prom колір постачальника вже є («Афіна», крем, 80–86) — збігся з сайтом Talvi на всіх 707 перевірених
+      const nu = (m[2].match(/<name_ua>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || ""; const pc = nu.match(/»(?:\s+unisex)?,\s*([^,]+),/);
+      if (pc && !tvMap[vc]) tvMap[vc] = pc[1].trim().replace(/^./, (ch) => ch.toUpperCase());
+    } } catch (e) { console.log("RZE Talvi-колір: prom.xml.gz не прочитано — " + e.message); }
+  const tvNoColor = {};
+  const tvColor = (attrs, body) => {
+    if (!/Talvi комбінований/.test(body)) return body;
+    const id = (attrs.match(/\bid="(\d+)"/) || [])[1]; const raw = tvMap[tvVar[id]];
+    if (!raw) { bump("Talvi колір: нема на talvi-ukraine.com"); tvNoColor[id] = 1; return body; }
+    const key0 = raw.replace(/^\(\d+\)\s*/, "").replace(/^[A-Za-z]{0,3}\d+[\d-]*\s+/, "").trim(); const key = Object.keys(TV_COLOR).find((k) => k.toLowerCase() === key0.toLowerCase()) || key0; const c = TV_COLOR[key];
+    if (!c) { bump("Talvi колір: лишився комбінований (" + key + ")"); return body; }
+    let nb = body.replace(/(<name_ua>[\s\S]*?Talvi )комбінований/, "$1" + c[0]).replace(/(<name>[\s\S]*?Talvi )комбинированный/, "$1" + c[1]);
+    const cat = (body.match(/<categoryId>(\d+)/) || [])[1]; const g = dict[rzOf[cat]]; const opt = g && g["Колір"];
+    let v = null; if (opt) for (const cand of c[2]) { v = pick(opt, cand); if (v) break; }
+    const tag = v ? `<param name="Колір" paramid="${opt.id}" valueid="${v.id}">${esc(v.n)}</param>` : `<param name="Колір">${esc(c[2][0])}</param>`;
+    nb = /<param name="Колір"/.test(nb) ? nb.replace(/<param name="Колір"[^>]*>[\s\S]*?<\/param>/, tag) : nb.replace(/\s*$/, "\n" + tag + "\n");
+    bump("Talvi колір: " + key + (v ? "" : " (без valueid)"));
+    return nb;
+  };
+
   let changed = 0;
-  x = x.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (whole, attrs, body) => {
+  x = x.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (whole0, attrs, body0) => {
+    const body = tvColor(attrs, body0); const whole = body === body0 ? whole0 : `<offer${attrs}>${body}</offer>`; if (body !== body0) changed++;
     const cat = (body.match(/<categoryId>(\d+)/) || [])[1]; const g = dict[rzOf[cat]]; if (!g) return whole;
     const params = {}, bound = {}; for (const m of body.matchAll(/<param name="([^"]+)"([^>]*)>([\s\S]*?)<\/param>/g)) { params[m[1].trim()] = unx(m[3]); if (/paramid=/.test(m[2])) bound[m[1].trim()] = 1; }
     const name = unx((body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) + " " + unx((body.match(/<name>([\s\S]*?)<\/name>/) || [])[1]);
