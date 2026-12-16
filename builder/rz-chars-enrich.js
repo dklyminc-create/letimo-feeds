@@ -145,6 +145,11 @@ function main() {
       const cands = []; if (tt) cands.push(FABRIC[tt] || params["Тип тканини"]);
       if (/^(100%\s*бавовна|бавовна\s*100%)$/.test(sk)) cands.push("Бавовна");
       if (cands.length) { want("Вид тканини", cands); want("Матеріал", cands); } }
+    // 16.12.2026: Rozetka відхилила «Відсутній параметр для групування» — розмір «6–24 міс» не розпізнається як зріст.
+    // Бренд лишаємо «Без бренду» (Дмитро: «лиши безбренд»). Зріст і вік — за нижньою межею розміру (6 міс ≈ 68 см).
+    { const GROUP_FIX = { "15993": { "Зріст": "68", "Дитячий вік": "6 місяців" } };
+      const gid = (attrs.match(/\bid="(\d+)"/) || [])[1]; const gf = GROUP_FIX[gid];
+      if (gf) for (const k of Object.keys(gf)) want(k, [gf[k]]); }
     if (!adds.length && !repl.length) return whole;
     changed++;
     let nb = body;
