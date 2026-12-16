@@ -183,8 +183,21 @@ function fetchOne(url, opt) {
   if (code >= 400 && !opt.muteHttpExceptions) throw new Error('Request failed for ' + url.replace(/\?.*/, '') + ' returned code ' + code + '. ' + body.toString('utf8').slice(0, 200));
   return resp;
 }
+// 16.12.2026: запуск 08:37 упав — експорт Horoshop разово віддав HTTP 403 (анти-бот), о 09:07 вже 200.
+// Для експорту сайту повторюємо до 3 разів з паузою 20/40 с на 403/429/5xx, щоб фіди не пропускали оновлення.
+function fetchSrc(url, opt) {
+  let r;
+  for (let a = 0; a < 3; a++) {
+    r = fetchOne(url, Object.assign({}, opt, { muteHttpExceptions: true }));
+    const c = r.getResponseCode();
+    if (![403, 429, 500, 502, 503, 504].includes(c)) break;
+    if (a < 2) { console.log('Експорт сайту HTTP ' + c + ' — повтор через ' + 20 * (a + 1) + ' с'); Utilities.sleep(20000 * (a + 1)); }
+  }
+  if (r.getResponseCode() >= 400 && !(opt && opt.muteHttpExceptions)) throw new Error('Request failed for ' + String(url).replace(/\?.*/, '') + ' returned code ' + r.getResponseCode());
+  return r;
+}
 const UrlFetchApp = {
-  fetch: (url, opt) => fetchOne(url, opt),
+  fetch: (url, opt) => (/letimo\.com\.ua\/content\/export\//.test(String(url)) ? fetchSrc(url, opt) : fetchOne(url, opt)),
   fetchAll: (reqs) => reqs.map(q => fetchOne(typeof q === 'string' ? q : q.url, typeof q === 'string' ? {} : q)),
 };
 
