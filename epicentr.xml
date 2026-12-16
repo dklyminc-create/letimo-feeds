@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 10:23">
+<yml_catalog date="2026-12-16 10:51">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -49805,7 +49805,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2328913662" available="false">
+<offer id="2328913662" available="true">
 <price>1990</price>
 <category code="2427">Костюми дитячі</category>
 <attribute_set code="2427">Костюми дитячі</attribute_set>
@@ -103617,7 +103617,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="2742002821" available="true">
+<offer id="2742002821" available="false">
 <price>806</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -150252,7 +150252,7 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
-<offer id="427810" available="true">
+<offer id="427810" available="false">
 <price>1799</price>
 <category code="773">Ляльки</category>
 <attribute_set code="773">Ляльки</attribute_set>
@@ -245083,6 +245083,38 @@
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="bb2cdbcc657af3ddad8c2eed3c72859c">жовтий</param>
 </offer>
+<offer id="TALVI-02471-86248" available="true">
+<price>414</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з декором minecraft «Андерсон», темний беж, 52–54 см</name>
+<name lang="ru">Шапка с декором minecraft "Андерсон", темный беж, 52-54 см</name>
+<picture>https://letimo.com.ua/content/images/4/65378432743974_+b9cea7206e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/13636580296297_+058892e8b7.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з декором minecraft  Андерсон &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка із подвійного трикотажу в рубчик з сучасною нашивкою&lt;/li&gt;&lt;li&gt;Для хлопчиків на 3-5 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: бавовна 97%, еластан 3%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Гірчичний, L110 Зелений, Темно-синій, Кава, L046 Помаранчеви, Світло-сірий меланж, KZ050 Сірий, Електрик синій, Хакі, Чорний, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка с декором Андерсон minecraft</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапочка из двойного трикотажа в рубчике с современной нашивкой</li><li> Для мальчиков на 3-5 лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: хлопок 97%, эластан 3%</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Горчичный, L110 Зеленый, Темно-синий, Кофе, L046 Оранжевый, Светло-серый меланж, KZ050 Серый, Электрик синий, Хаки, Черный, L135 Темный беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Андерсон]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">бавовна 97% , еластан 3%</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="596687299a834">темний беж</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+</offer>
 <offer id="TALVI-02471-98409" available="true">
 <price>414</price>
 <category code="3795">Шапки</category>
@@ -245115,6 +245147,38 @@
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
 </offer>
+<offer id="TALVI-02471-95858" available="true">
+<price>414</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з декором minecraft «Андерсон», світло-сірий меланж, 52–54 см</name>
+<name lang="ru">Шапка с декором minecraft "Андерсон", светло-серый меланж, 52-54 см.</name>
+<picture>https://letimo.com.ua/content/images/6/31127796913690_+101e800489.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/38930603750133_+44adff576f.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з декором minecraft  Андерсон &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка із подвійного трикотажу в рубчик з сучасною нашивкою&lt;/li&gt;&lt;li&gt;Для хлопчиків на 3-5 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: бавовна 97%, еластан 3%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Гірчичний, L110 Зелений, Темно-синій, Кава, L046 Помаранчеви, Світло-сірий меланж, KZ050 Сірий, Електрик синій, Хакі, Чорний, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка с декором Андерсон minecraft</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапочка из двойного трикотажа в рубчике с современной нашивкой</li><li> Для мальчиков на 3-5 лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: хлопок 97%, эластан 3%</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Горчичный, L110 Зеленый, Темно-синий, Кофе, L046 Оранжевый, Светло-серый меланж, KZ050 Серый, Электрик синий, Хаки, Черный, L135 Темный беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Андерсон]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">бавовна 97% , еластан 3%</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="59521b6cc8b32">світло-сірий меланж</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+</offer>
 <offer id="TALVI-02471-95152" available="true">
 <price>414</price>
 <category code="3795">Шапки</category>
@@ -245146,6 +245210,38 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
+<offer id="TALVI-02471-95053" available="true">
+<price>414</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з декором minecraft «Андерсон», хакі, 52–54 см</name>
+<name lang="ru">Шапка с декором minecraft "Андерсон", хаки, 52-54 см</name>
+<picture>https://letimo.com.ua/content/images/10/76486232366287_+8494d8a32f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/10/21480003135468_+ff7dc8c965.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з декором minecraft  Андерсон &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка із подвійного трикотажу в рубчик з сучасною нашивкою&lt;/li&gt;&lt;li&gt;Для хлопчиків на 3-5 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: бавовна 97%, еластан 3%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Гірчичний, L110 Зелений, Темно-синій, Кава, L046 Помаранчеви, Світло-сірий меланж, KZ050 Сірий, Електрик синій, Хакі, Чорний, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка с декором Андерсон minecraft</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапочка из двойного трикотажа в рубчике с современной нашивкой</li><li> Для мальчиков на 3-5 лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: хлопок 97%, эластан 3%</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Горчичный, L110 Зеленый, Темно-синий, Кофе, L046 Оранжевый, Светло-серый меланж, KZ050 Серый, Электрик синий, Хаки, Черный, L135 Темный беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Андерсон]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">бавовна 97% , еластан 3%</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="2jxjeu2a">хакі</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="4f06e3a687481542b424687ecf8d0e8e">зелений</param>
 </offer>
 <offer id="TALVI-02471-95153" available="true">
 <price>414</price>
@@ -245594,6 +245690,68 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+</offer>
+<offer id="TALVI-02471-105932" available="true">
+<price>414</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з декором minecraft «Андерсон», сірий, 52–54 см</name>
+<name lang="ru">Шапка с декором minecraft "Андерсон", серый, 52-54 см</name>
+<picture>https://letimo.com.ua/content/images/5/85568730855510_+7ab7f99476.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з декором minecraft  Андерсон &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка із подвійного трикотажу в рубчик з сучасною нашивкою&lt;/li&gt;&lt;li&gt;Для хлопчиків на 3-5 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: бавовна 97%, еластан 3%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Гірчичний, L110 Зелений, Темно-синій, Кава, L046 Помаранчеви, Світло-сірий меланж, KZ050 Сірий, Електрик синій, Хакі, Чорний, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка с декором Андерсон minecraft</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапочка из двойного трикотажа в рубчике с современной нашивкой</li><li> Для мальчиков на 3-5 лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: хлопок 97%, эластан 3%</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Горчичный, L110 Зеленый, Темно-синий, Кофе, L046 Оранжевый, Светло-серый меланж, KZ050 Серый, Электрик синий, Хаки, Черный, L135 Темный беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Андерсон]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">бавовна 97% , еластан 3%</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+</offer>
+<offer id="TALVI-02471-106502" available="true">
+<price>414</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка з декором minecraft «Андерсон», індиго, 52–54 см</name>
+<name lang="ru">Шапка с декором minecraft "Андерсон", индиго, 52-54 см</name>
+<picture>https://letimo.com.ua/content/images/8/56321896003078_+ce2ae66e27.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка з декором minecraft  Андерсон &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Шапочка із подвійного трикотажу в рубчик з сучасною нашивкою&lt;/li&gt;&lt;li&gt;Для хлопчиків на 3-5 рочки&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: бавовна 97%, еластан 3%&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 50 52 см, 52 54 см&lt;/li&gt;&lt;li&gt;Кольори: Гірчичний, L110 Зелений, Темно-синій, Кава, L046 Помаранчеви, Світло-сірий меланж, KZ050 Сірий, Електрик синій, Хакі, Чорний, L135 Темний беж&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка с декором Андерсон minecraft</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Шапочка из двойного трикотажа в рубчике с современной нашивкой</li><li> Для мальчиков на 3-5 лет</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: хлопок 97%, эластан 3%</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Горчичный, L110 Зеленый, Темно-синий, Кофе, L046 Оранжевый, Светло-серый меланж, KZ050 Серый, Электрик синий, Хаки, Черный, L135 Темный беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Андерсон]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">бавовна 97% , еластан 3%</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="d0e14e93e24eab2881b49cb4cacb0159">індиго</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 </offer>
 <offer id="TALVI-02746-106599" available="true">
 <price>400</price>
@@ -257200,37 +257358,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
-</offer>
-<offer id="TALVI-03253-86906" available="true">
-<price>700</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Шапка зимова для дівчинки з помпончиком «Сімо», рожевий, 44–46 см</name>
-<name lang="ru">Шапка зимняя для девочки с помпончиком «Симо», розовый, 44–46 см.</name>
-<picture>https://letimo.com.ua/content/images/3/31277000395816_+76cf7da360.jpg</picture>
-<picture>https://letimo.com.ua/content/images/3/84475181355093_+cea7024885.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка зимова з помпончиком  Сімо &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'якесенька шапка на зав'язках з пряжі преміальної пряжі для діток&lt;/li&gt;&lt;li&gt;Щільна в'язка + утеплення флісом по всій площині зсередини&lt;/li&gt;&lt;li&gt;Декорована трикотажним помпончиком (пришивним) та мінімалістичною фірмовою нашивкою&lt;/li&gt;&lt;li&gt;Відворот на шапці пришитий&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;Cклад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Вік: 1-3 міс&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см, 46 48 см&lt;/li&gt;&lt;li&gt;Кольори: Білий, Малиновий, Пудра, Чорний, Світлий хакі, Рожевий, Коричневий, Темно-синій, Світлий беж, Джинс, Кава, Світла пудра, Молочний, Світло-рожевий, Блакитний, Сірий&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Шапка зимняя с помпончиком Симо</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкая шапка на завязках из пряжи премиальной пряжи для детей</li><li> Плотная вязка + утепление флисом по всей плоскости изнутри</li><li> Декорированная трикотажным помпончиком (пришивным) и минималистической фирменной нашивкой</li><li> Отворот на шапке пришит</li><li> UNISEX</li><li> Состав: основа – 52% вискоза, 26% эластан, 22% нейлон; подклад- 100% полиэстер (флис)</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Возраст: 1-3 мес</li><li> Размеры (обхват головы): 40 42 см, 42 44 см, 44 46 см, 46 48 см.</li><li> Цвета: Белый, Малиновый, Пудра, Черный, Светлый хаки, Розовый, Коричневый, Темно-синий, Светлый беж, Джинс, Кофе, Светлая пудра, Молочный, Светло-розовый, Голубой, Серый</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Сімо]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,gaslt0maz3oaouua,59474de512e74">еластан,поліестер,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">44–46 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="c24c1a524dbfa40df41ace2dc4068703,037c46443341b974735dea64b49b327d,7e02ea9f55dfa7f3a905104f9b38b33e">44,45,46</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59518e603789c">для дівчаток,дитячі</param>
-<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
 </offer>
 <offer id="TALVI-03253-89159" available="true">
 <price>700</price>
@@ -300093,7 +300220,7 @@
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 <param name="Зріст" paramcode="11972" valuecode="4911">74</param>
 </offer>
-<offer id="2930600335" available="false">
+<offer id="2930600335" available="true">
 <price>466</price>
 <category code="791">Повзунки для новонароджених</category>
 <attribute_set code="791">Повзунки для новонароджених</attribute_set>
