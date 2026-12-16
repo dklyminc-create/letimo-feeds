@@ -17,6 +17,24 @@ async function api(method, url, body) {
   return { status: r.status, j, t: t.slice(0, 400) };
 }
 (async () => {
+  if (process.env.STEP === "download") {
+    // завантажити фото оферів у _photofix/<sku>/N.jpg (для ручного довантаження в кабінеті Prom)
+    const x = zlib.gunzipSync(fs.readFileSync("prom.xml.gz")).toString("utf8");
+    const re = /<offer id="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g; let m; const rep = [];
+    while ((m = re.exec(x))) {
+      if (!IDS.includes(m[1])) continue;
+      const sku = (m[2].match(/<vendorCode>([^<]+)/) || [])[1] || m[1];
+      const pics = [...m[2].matchAll(/<picture>([^<]+)<\/picture>/g)].map((z) => z[1]);
+      fs.mkdirSync("_photofix/" + sku, { recursive: true });
+      let n = 0;
+      for (const u of pics) {
+        try { const r = await fetch(u); if (r.ok) { n++; fs.writeFileSync("_photofix/" + sku + "/" + n + ".jpg", Buffer.from(await r.arrayBuffer())); } } catch (e) {}
+      }
+      rep.push(sku + " " + n + "/" + pics.length);
+    }
+    console.log(rep.join("\n"));
+    return;
+  }
   if (process.env.STEP === "build") {
     const x = zlib.gunzipSync(fs.readFileSync("prom.xml.gz")).toString("utf8");
     const head = x.slice(0, x.indexOf("<offers>") + "<offers>".length);

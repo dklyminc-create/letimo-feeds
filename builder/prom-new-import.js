@@ -90,7 +90,9 @@ function onePerGroup(ids, cur) {
     for (const id of c.ids) {
       const r = await api("GET", "/products/by_external_id/" + encodeURIComponent(id));
       const p = (r.j && r.j.product) || null;
-      const has = p && (p.main_image || (Array.isArray(p.images) && p.images.length));
+      // 16.12.2026: Prom віддає main_image-заглушку «no-image-…» для товару без фото — це НЕ фото
+      const realMain = p && p.main_image && !/no-image/i.test(String(p.main_image));
+      const has = p && (realMain || (Array.isArray(p.images) && p.images.length));
       if (!has) miss.push(id + (r.status !== 200 ? "(HTTP " + r.status + ")" : ""));
       await sleep(350);
     }

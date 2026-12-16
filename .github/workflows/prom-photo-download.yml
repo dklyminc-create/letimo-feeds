@@ -1,0 +1,24 @@
+name: Prom — завантажити фото оферів у репозиторій (разово)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_diag/prom-photo-download.run']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: IDS=$(sed -n 1p _diag/prom-photo-download.run | tr -d '\r ') STEP=download node builder/prom-photo-fix.js
+      - run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _photofix
+          git commit -m "prom: фото для ручного довантаження" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs || true; sleep $((i*5)); done
