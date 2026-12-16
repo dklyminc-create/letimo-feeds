@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 07:40">
+<yml_catalog date="2026-12-16 08:08">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -10622,6 +10622,7 @@ SYSTEM "shops.dtd">
 <price_old>1107</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/39/17323893940753_%2B053788780d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/39/lnianyi-kostium-land-korychnevyi-62-0-3-mis-12329241326210_%2Bb5dbb98555.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/lnianyi-kostium-land-korychnevyi-62-0-3-mis-27108406505298_%2Ba30a418468.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/lnianyi-kostium-land-korychnevyi-62-0-3-mis-52433385680889_%2Bad4beaebed.jpg</picture>
 <param name="Колір">коричневий</param>
@@ -57959,7 +57960,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5496" available="true">
+   <offer id="5496" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57968,7 +57969,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок   легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/79301515676945_%2B4e9ea02863.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">92см</param>
@@ -171978,7 +171979,7 @@ SYSTEM "shops.dtd">
 <price_old>317</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/14521859208662_%2B0b2b50b143.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/37569752359078_%2B78692abe22.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/1440x1800l80mc0/37569752359078.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/31360959268404_%2B2eb7d7614c.jpg</picture>
 <param name="Колір">помаранчевий</param>
 <param name="Розмір">UNI</param>
