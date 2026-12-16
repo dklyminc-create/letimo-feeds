@@ -2143,6 +2143,8 @@ function rzRuTail_(xml) {
 const RZ_VEND_IN_ = {'7552':1,'6261':1,'6330':1,'6734':1,'6882':1,'6865':1,'6434':1,'6669':1,'6534':1,'6938':1,'7356':1,'7407':1,'6482':1,'7103':1,'6665':1,'6265':1,'6786':1,'6365':1,'6461':1,'6728':1,'6492':1,'6675':1,'6692':1,'7617':1,'7213':1,'6765':1,'6569':1,'6334':1,'6582':1,'6555':1,'7162':1};
 // 2) Точкові виправлення RU, через які «Назва і Назва (ua) не співпадають».
 const RZ_RU_FIX_ = {'6555': [[/Мотрая/, 'Мотра']], '7162': [[/KS Drive р-к/, 'KS Drive на р/к']]};
+// 16.12.2026 23:20: «Лорі» — після зміни UA-назви RU взялася з постачальника без розміру («…«Лори», розовый Talvi»): задаємо RU повністю як переклад UA.
+const RZ_RU_SET_ = {'8767': 'светло-розовый', '8768': 'розовый', '8769': 'лавандовый', '8770': 'бежевый', '8773': 'малиновый', '8774': 'серый', '8775': 'черный'};
 function rzNameFix_(xml) {
   let nv = 0, nd = 0, np = 0, nr = 0;
   xml = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, at, b) {
@@ -2153,6 +2155,7 @@ function rzNameFix_(xml) {
     if (/<name_ua>(?:<!\[CDATA\[)?[^<\]]*для дівчинки/.test(nb)) nb = nb.replace(/(<name>(?:<!\[CDATA\[)?[^<\]]*?)для девочек «/, '$1для девочки «');
     // RU «…». Talvi» при UA «…» Talvi»
     if (/<name_ua>(?:<!\[CDATA\[)?[^<\]]*» Talvi/.test(nb)) nb = nb.replace(/(<name>(?:<!\[CDATA\[)?[^<\]]*?»)\. Talvi/, function (a, h) { np++; return h + ' Talvi'; });
+    if (RZ_RU_SET_[id] && /<name_ua>(?:<!\[CDATA\[)?Зимовий комплект для дівчинки «Лорі» Talvi \S+ 52–54 см/.test(nb)) nb = nb.replace(/(<name>(?:<!\[CDATA\[)?)[^<\]]*/, function (a, h) { nr++; return h + 'Зимний комплект для девочки «Лори» Talvi ' + RZ_RU_SET_[id] + ' 52–54 см'; });
     if (RZ_RU_FIX_[id]) RZ_RU_FIX_[id].forEach(function (r) { nb = nb.replace(/(<name>(?:<!\[CDATA\[)?)([^<\]]*)/, function (a, h, t) { const c = t.replace(r[0], r[1]); if (c !== t) nr++; return h + c; }); });
     if (RZ_VEND_IN_[id]) {
       const v = ((nb.match(/<vendor>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || '').trim();
