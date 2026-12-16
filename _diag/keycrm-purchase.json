@@ -1,26 +1,9 @@
 {
- "mode": "live",
- "at": "2026-12-16T09:44:57.382Z",
+ "mode": "dry",
+ "at": "2026-12-16T09:46:44.756Z",
  "offers_total": 597,
- "zero_total": 1,
- "zero": [
-  {
-   "id": 586,
-   "pid": 534,
-   "sku": "MB-BAG-POLOG",
-   "name": "Сумка в пологовий MagBaby",
-   "props": "",
-   "price": 175,
-   "purchased_price": 0,
-   "qty": 1,
-   "reserve": 0,
-   "cat": null,
-   "proposed": {
-    "v": 88,
-    "why": "ціна ÷ 2 (правило ×2)"
-   }
-  }
- ],
+ "zero_total": 0,
+ "zero": [],
  "show": [
   {
    "id": 586,
@@ -29,7 +12,7 @@
    "name": "Сумка в пологовий MagBaby",
    "props": "",
    "price": 175,
-   "purchased_price": 0,
+   "purchased_price": 88,
    "qty": 1,
    "reserve": 0,
    "cat": null
@@ -443,7 +426,7 @@
  ],
  "stats": {
   "with_qty": 526,
-  "with_qty_zero_purchase": 1
+  "with_qty_zero_purchase": 0
  },
  "statuses": {
   "1": {
@@ -4618,25 +4601,5 @@
    "price": 580,
    "purchased_price": 0
   }
- ],
- "write": [
-  {
-   "n": 1,
-   "status": 202,
-   "body": "{\"status\":true}"
-  }
- ],
- "verify": {
-  "total": 1,
-  "ok": 0,
-  "bad": [
-   {
-    "id": 586,
-    "sku": "MB-BAG-POLOG",
-    "want": 88,
-    "got": 0,
-    "ok": false
-   }
-  ]
- }
+ ]
 }
