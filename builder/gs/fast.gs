@@ -156,7 +156,7 @@ function publishRozetka() {
 function publishJob_(job) {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   if (job === 'kasta') { MP_PCT_ = MP_MARKUP.kasta; ghPublishLean_('kasta.xml', function () { const kx = tvCapChars_(tvDropOnlyAvail_(kastaOwnSale_(kastaSizeFix_(tvBarcode_(kastaSplit_(buildKasta_()))))), 24000000); kastaPriceGuard_(kx); return kx; }, 'kasta ' + stamp); return 'kasta OK'; }
-  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', promDedupe_(tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_())))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
+  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', promKindFix_(promDedupe_(tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_()))))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
   if (job === 'epicentr') return publishEpicentr();
   if (job === 'episetinfo') { const out = {}; ['6871', '9092', '796', '2419', '787', '794'].forEach(function (S) { out[S] = epiSetAttrs_(S).filter(function (x) { return x.r; }).map(function (x) { let opt = ''; if ((x.t === 'select' || x.t === 'multiselect') && x.c !== 'brand') { try { opt = Object.keys(epiOptions_(S, x.c)).slice(0, 80).join('|'); } catch (e) { opt = 'ERR'; } } return x.c + ' ' + x.t + ' ' + x.n + (opt ? ' :: ' + opt : ''); }); }); ghPublish_({ '_diag/epi-setinfo.json': JSON.stringify(out, null, 1) }, 'diag epi setinfo'); console.log('SETINFO ' + JSON.stringify(out)); return 'episetinfo OK'; } // 11.12.2026: обов'язкові поля наборів для нових товарів
   if (job === 'epidiagdr') { EPI_DIAG_ = /KO-2100000472024|KO-2100000509843/; const r = buildEpicentr_('report'); ghPublish_({ '_diag/epi-dr.json': r }, 'diag epi dr'); return 'epidiagdr OK'; } // 11.12.2026: чому Аполло Мамонт та ін. не йдуть на Епіцентр
@@ -2107,5 +2107,29 @@ function rzRuGloss_(xml) {
     return h + c;
   });
   Logger.log('Rozetka: RU-назви за глосарієм франшиз виправлено ' + n);
+  return xml;
+}
+
+// ===== PROM: виправлення автозаповнення «Вид виробу» (16.12.2026) =====
+// Prom сам поставив «Шапка» комплектам Talvi і «Футболка» комплекту «Сонік». Надсилаємо точне значення з довідника Prom,
+// щоб імпорт його перезаписав: шапка+хомут → «Шапка і снуд» (кат. 32705); «Сонік» (футболка+штанці) → кат. 31016 «Комплект».
+function promKindFix_(xml) {
+  let nSet = 0, nSon = 0, nBr = 0;
+  xml = xml.replace(/<offer [^>]*>[\s\S]*?<\/offer>/g, function (o) {
+    const vc = (o.match(/<vendorCode>([^<]*)/) || [])[1] || '';
+    const nm = (o.match(/<name_ua>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || '';
+    const setKind = function (v) { return o.replace(/<param name="Вид виробу">[^<]*<\/param>\s*/g, '').replace(/<\/offer>$/, '<param name="Вид виробу">' + v + '</param>\n</offer>'); };
+    if (/^TALVI-/.test(vc) && o.indexOf('<portal_category_id>32705</portal_category_id>') >= 0 && /комплект/i.test(nm)) {
+      const dm = o.match(/<description_ua>([\s\S]*?)<\/description_ua>/); const t = dm ? dm[1] : '';
+      if (/хомут|снуд/i.test(t) && !/шарф|рукавич|рукавиц|маніш/i.test(t)) { o = setKind('Шапка і снуд'); nSet++; }
+    }
+    if (/^TALVI-03902-/.test(vc)) {
+      o = o.replace('<portal_category_id>3111703</portal_category_id>', '<portal_category_id>31016</portal_category_id>');
+      o = setKind('Комплект'); nSon++;
+    }
+    if (/Wow Stuff/i.test(nm) && o.indexOf('<param name="Бренд">REAL FX</param>') >= 0) { o = o.replace('<param name="Бренд">REAL FX</param>', '<param name="Бренд">Wow Stuff</param>'); nBr++; }
+    return o;
+  });
+  Logger.log('Prom: «Вид виробу» — Шапка і снуд ' + nSet + ', «Сонік» → Комплект ' + nSon + ', бренд Wow Stuff ' + nBr);
   return xml;
 }
