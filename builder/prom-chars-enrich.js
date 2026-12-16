@@ -68,6 +68,23 @@ function main() {
     if (GROUP_TO[o.vc] && gidByVc[GROUP_TO[o.vc]]) { o.attrs = o.attrs.replace(/group_id="[^"]+"/, 'group_id="' + gidByVc[GROUP_TO[o.vc]] + '"'); o.gid = gidByVc[GROUP_TO[o.vc]]; o.force = 1; o.after = GROUP_TO[o.vc]; bump("ДоРечі: переведено в групу кабінету"); }
     else if (UNGROUP.has(o.vc) && /group_id=/.test(o.attrs)) { o.attrs = o.attrs.replace(/\s*group_id="[^"]+"/, ""); o.gid = "s" + o.vc; o.force = 1; bump("ДоРечі: окрема позиція"); }
   });
+  // 16.12.2026 (Дмитро: «так, тільки щоб фід не поламався»): розділення унісекс-груп за кольором на «для дівчаток» / «для хлопчиків».
+  // У кабінеті Prom різновид від групи не від'єднати, тому за довідкою Prom («Як полагодити поламані різновиди») у два кроки:
+  //  phase "ungroup" — прибираємо group_id у відібраних різновидів → імпорт робить їх окремими товарами;
+  //  phase "regroup" — даємо їм спільний новий group_id (основний — "main", першим у групі) і категорію "cat".
+  // Конфіг: _data/prom-split.json. Решта групи лишається як є, зі своїм основним товаром.
+  { let SPLIT = {}; try { SPLIT = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-split.json"), "utf8")).groups || {}; } catch (e) {}
+    offers.forEach((o) => {
+      const s = SPLIT[o.gid]; if (!s) return;
+      const nm = unx((o.body.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) || unx((o.body.match(/<name>([\s\S]*?)<\/name>/) || [])[1]);
+      if (!new RegExp(s.match, "i").test(nm) || (s.not && new RegExp(s.not, "i").test(nm))) return;
+      if (s.phase === "ungroup") { o.attrs = o.attrs.replace(/\s*group_id="[^"]+"/, ""); o.gid = "s" + (o.attrs.match(/\bid="([^"]+)"/) || [])[1]; bump("розділення " + s.name + ": окремий товар"); }
+      else if (s.phase === "regroup") { o.attrs = o.attrs.replace(/group_id="[^"]+"/, 'group_id="' + s.new_group + '"'); o.gid = String(s.new_group); bump("розділення " + s.name + ": нова група"); }
+      else return;
+      o.force = 1; if (s.cat) { ccat[o.gid] = String(s.cat); if (dict[String(s.cat)]) gcat[o.gid] = String(s.cat); }
+    });
+    // у новій групі основний товар (s.main) має йти першим: кладемо його в map — крок «основний товар кабінету першим у групі» внизу переставить
+    for (const s of Object.values(SPLIT)) if (s.phase === "regroup" && s.main && s.cat) map[s.main] = Number(s.cat); }
   // 2-й прохід: що змінити в кожному оффері
   const plan = offers.map((o) => {
     const cat = gcat[o.gid]; const D = cat && dict[cat]; if (!D) return null;
