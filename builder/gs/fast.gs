@@ -1118,6 +1118,9 @@ function kastaSizeFix_(xml) {
       const s = String(v).trim();
       if (KS_CAT_[cat] && KS_CAT_[cat][s]) return b + KS_CAT_[cat][s] + c;
       if (KS_ANY_[s]) return b + KS_ANY_[s] + c;
+      // 16.12.2026: нові шоломи Talvi «Лензі» — «44рр» (обхват голови) → SIZE_NOT_FOUND (5 шт). Kasta вже приймає «44см»…«52см» у шапках.
+      const rr = (cat === '1128' || cat === '1136') && s.match(/^(\d{2})\s*р{1,2}\.?$/);
+      if (rr) return b + rr[1] + 'см' + c;
       const m = s.match(/^(\d{2,3})\s+см(?:\s*\(\d{1,2}\s*міс\))?$/); // «74 см», «74 см (9 міс)», «56 см»
       if (m) return b + m[1] + 'см' + c;
       return a;
