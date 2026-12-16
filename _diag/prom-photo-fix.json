@@ -1,0 +1,101 @@
+{
+ "at": "2026-12-16T10:33:35.658Z",
+ "ids": [
+  "16746",
+  "16743",
+  "16654",
+  "16636",
+  "16337",
+  "16286",
+  "16176"
+ ],
+ "diag": [
+  {
+   "id": "16746",
+   "http": 200,
+   "prom_id": 3317474475,
+   "sku": "TALVI-04833-101007",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16746"
+  },
+  {
+   "id": "16743",
+   "http": 200,
+   "prom_id": 3317474472,
+   "sku": "TALVI-11188-106382",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16743"
+  },
+  {
+   "id": "16654",
+   "http": 200,
+   "prom_id": 3317474467,
+   "sku": "TALVI-11193-106388",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16654"
+  },
+  {
+   "id": "16636",
+   "http": 200,
+   "prom_id": 3317474455,
+   "sku": "TALVI-04958-102105",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16636"
+  },
+  {
+   "id": "16337",
+   "http": 200,
+   "prom_id": 3317474348,
+   "sku": "TALVI-04986-102346",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16337"
+  },
+  {
+   "id": "16286",
+   "http": 200,
+   "prom_id": 3317474331,
+   "sku": "TALVI-04917-101752",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16286"
+  },
+  {
+   "id": "16176",
+   "http": 200,
+   "prom_id": 3317473835,
+   "sku": "TALVI-04949-102096",
+   "main_image": "any_site/no-image-200-hc252cdfad79520566ddd81d53cbe8fe19.png",
+   "images": 0,
+   "external_id": "16176"
+  }
+ ],
+ "import": {
+  "http": 200,
+  "body": {
+   "status": "success",
+   "id": "6b226950dc46ba696f17822b"
+  }
+ },
+ "status": [
+  {
+   "status": "PARTIAL",
+   "total": 7,
+   "imported": 0,
+   "created": 0,
+   "updated": 0,
+   "not_changed": 7,
+   "actualized": 0,
+   "not_in_file": 0,
+   "created_active": 0,
+   "created_hidden": 0,
+   "errors": [],
+   "with_errors_count": 0
+  }
+ ],
+ "pages_ready": true
+}
