@@ -156,7 +156,7 @@ function publishRozetka() {
 function publishJob_(job) {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   if (job === 'kasta') { MP_PCT_ = MP_MARKUP.kasta; ghPublishLean_('kasta.xml', function () { const kx = tvCapChars_(tvDropOnlyAvail_(kastaOwnSale_(kastaSizeFix_(tvBarcode_(kastaSplit_(buildKasta_()))))), 24000000); kastaPriceGuard_(kx); return kx; }, 'kasta ' + stamp); return 'kasta OK'; }
-  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', promKindFix_(promDedupe_(tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_()))))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
+  if (job === 'prom') { MP_PCT_ = MP_MARKUP.prom; TV_DROP_MAX_ = 2300; TV_KEEP_OOS_ = true; try { ghPublishBig_('prom.xml', promBoost_(promKindFix_(promDedupe_(tvCapChars_(tvNameCode_(ruCholXml_(tvPromDropFilter_(kwV3_(toysKw_(promFix_(promEnrich_(buildFeed_())))))))))), 28000000), 'prom ' + stamp); } finally { TV_KEEP_OOS_ = false; } return 'prom OK'; }
   if (job === 'epicentr') return publishEpicentr();
   if (job === 'episetinfo') { const out = {}; ['6871', '9092', '796', '2419', '787', '794'].forEach(function (S) { out[S] = epiSetAttrs_(S).filter(function (x) { return x.r; }).map(function (x) { let opt = ''; if ((x.t === 'select' || x.t === 'multiselect') && x.c !== 'brand') { try { opt = Object.keys(epiOptions_(S, x.c)).slice(0, 80).join('|'); } catch (e) { opt = 'ERR'; } } return x.c + ' ' + x.t + ' ' + x.n + (opt ? ' :: ' + opt : ''); }); }); ghPublish_({ '_diag/epi-setinfo.json': JSON.stringify(out, null, 1) }, 'diag epi setinfo'); console.log('SETINFO ' + JSON.stringify(out)); return 'episetinfo OK'; } // 11.12.2026: обов'язкові поля наборів для нових товарів
   if (job === 'epidiagdr') { EPI_DIAG_ = /KO-2100000472024|KO-2100000509843/; const r = buildEpicentr_('report'); ghPublish_({ '_diag/epi-dr.json': r }, 'diag epi dr'); return 'epidiagdr OK'; } // 11.12.2026: чому Аполло Мамонт та ін. не йдуть на Епіцентр
@@ -2131,5 +2131,38 @@ function promKindFix_(xml) {
     return o;
   });
   Logger.log('Prom: «Вид виробу» — Шапка і снуд ' + nSet + ', «Сонік» → Комплект ' + nSon + ', бренд Wow Stuff ' + nBr);
+  return xml;
+}
+
+// ===== PROM: ціни для кампанії «Більше продажів» (16.12.2026, Дмитро: «на ці товари потрібно збільшити ціну, інакше не залишається маржі») =====
+// _data/prom-boost.json: { active, exclude[], skus: {артикул: ставка «Економ», %} }. Коли active — ціна на Prom множиться на (1−e)/(1−2,5e):
+// комісія «Більше продажів» = стандартна ×1,25 = «Економ» ×2,5, і чистий дохід з продажу лишається таким, як був в «Економі».
+var PROM_BOOST_ = null;
+function promBoostCfg_() {
+  if (PROM_BOOST_) return PROM_BOOST_;
+  PROM_BOOST_ = { active: false, skus: {} };
+  try {
+    const p = PropertiesService.getScriptProperties();
+    const r = UrlFetchApp.fetch('https://api.github.com/repos/' + p.getProperty('GH_REPO') + '/contents/_data/prom-boost.json?ref=' + GH_BRANCH, { muteHttpExceptions: true, headers: { Authorization: 'Bearer ' + p.getProperty('GH_TOKEN'), Accept: 'application/vnd.github.raw' } });
+    if (r.getResponseCode() === 200) PROM_BOOST_ = JSON.parse(r.getContentText());
+  } catch (e) { Logger.log('prom-boost: ' + e.message); }
+  return PROM_BOOST_;
+}
+function promBoost_(xml) {
+  const cfg = promBoostCfg_();
+  if (!cfg.active) { Logger.log('Prom «Більше продажів»: націнку вимкнено'); return xml; }
+  const ex = {}; (cfg.exclude || []).forEach(function (s) { ex[s] = 1; });
+  let n = 0;
+  xml = xml.replace(/<offer [^>]*>[\s\S]*?<\/offer>/g, function (o) {
+    const vc = (o.match(/<vendorCode>([^<]*)/) || [])[1] || '';
+    const e = cfg.skus && cfg.skus[vc];
+    if (!e || ex[vc]) return o;
+    const k = (1 - e / 100) / (1 - 2.5 * e / 100);
+    o = o.replace(/<price>([\d.]+)<\/price>/, function (m, p) { return '<price>' + Math.ceil(Number(p) * k) + '</price>'; });
+    o = o.replace(/<oldprice>([\d.]+)<\/oldprice>/, function (m, p) { return '<oldprice>' + Math.ceil(Number(p) * k) + '</oldprice>'; });
+    n++;
+    return o;
+  });
+  Logger.log('Prom «Більше продажів»: ціну піднято на ' + n + ' оферах');
   return xml;
 }
