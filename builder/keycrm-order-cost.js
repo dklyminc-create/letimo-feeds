@@ -28,6 +28,8 @@ async function call(method, url, body) {
   return { status: 429 };
 }
 const ALIAS = { "TV-VUSHANKA-MOL-5458": "TALVI-02403-84674", "TV-VUSHANKA-SVSIRYI-5458": "TALVI-02403-84964", "TV-MALIUK-NEBES-80100": "TALVI-03215-96834", "TV-MALIUK-MOL-80100": "TALVI-03215-83088", "TV-MALIUK-SVROZH-80100": "TALVI-03215-102923", "TV-TOTO-VESELKY-10080": "TALVI-04924-102309", "TV-04806-SBEZH-5052": "TALVI-04796-100737" };
+// Закупки, які Дмитро підтвердив попри низьке відношення до ціни (16.12.2026: вушанки Talvi — 45 грн)
+const CONFIRMED = new Set(["TV-VUSHANKA-SVSIRYI-5458", "TV-VUSHANKA-MOL-5458"]);
 const cdata = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").trim();
 const norm = (s) => cdata(s).toLowerCase().replace(/[«»"'`’]/g, "").replace(/\s+/g, " ").trim();
 function readJSON(p, d) { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return d; } }
@@ -74,7 +76,7 @@ async function siteExport() {
     out.site_export = sitePrice.size;
   }
   function costByArt(a) {
-    if (cat.has(a)) { const e = cat.get(a); if (e.price && e.pp < e.price * 0.2) return { susp: "закупка в каталозі " + e.pp + " при ціні " + e.price + " (" + e.sku + ") — перевірити" }; return { v: e.pp, why: "каталог KeyCRM (" + e.sku + ")" }; }
+    if (cat.has(a)) { const e = cat.get(a); if (e.price && e.pp < e.price * 0.2 && !CONFIRMED.has(e.sku)) return { susp: "закупка в каталозі " + e.pp + " при ціні " + e.price + " (" + e.sku + ") — перевірити" }; return { v: e.pp, why: "каталог KeyCRM (" + e.sku + ")" }; }
     if (mb[a] && Number(mb[a][2]) > 0) return { v: Math.round(Number(mb[a][2]) * 100) / 100, why: "MagBaby кабінет" };
     if (kd[a] && Number(kd[a][1]) > 0) return { v: Math.round(Number(kd[a][1]) * 100) / 100, why: "Kiddisvit дроп" };
     if (/^(TALVI-|DR-|TV-)/.test(a) && !siteLoaded) { needSite = true; return null; }
