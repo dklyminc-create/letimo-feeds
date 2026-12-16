@@ -78,7 +78,7 @@ async function siteExport() {
     if (/^(TALVI-|DR-|TV-)/.test(a) && sitePrice.get(a) > 0) return { v: Math.round(sitePrice.get(a) / 2), why: "сайт " + sitePrice.get(a) + " ÷ 2" };
     return null;
   }
-  function byName(it) {
+  function byModel(it) {
     // запасний шлях: модель у лапках / код моделі взуття → товари каталогу з тією ж моделлю (і кольором, якщо вказаний); лише якщо закупка однакова
     const raw = String(it.name || "");
     const mm = raw.match(/[«"“]([^»"”]{2,40})[»"”]/) || raw.match(/\b(ABD\d{4}R|ABQ\d{4}R|KA799-4|HA828-3|FD120|I3603R-A)\b/i);
@@ -99,13 +99,13 @@ async function siteExport() {
     if (direct) return { ...direct, art: sku };
     if (!mpByArt.has(sku) && /^LT\d+-\w+$/.test(sku)) sku = sku.replace(/-\w+$/, "");
     const cand = mpByArt.get(sku) || [];
-    if (!cand.length) return byName(it);
+    if (!cand.length) return byModel(it);
     let pick = cand;
     const nm = norm(it.name);
     const byName = cand.filter((c) => c.name && c.name === nm);
     if (byName.length) pick = byName;
     const costs = pick.map((c) => { const a = idArt.get(c.id); const k = a && costByArt(a); return k && k.v > 0 ? { ...k, art: a, price: c.price } : null; }).filter(Boolean);
-    if (!costs.length) { const susp = pick.map((c) => { const a = idArt.get(c.id); return a && costByArt(a); }).find((k) => k && k.susp); return susp || byName(it); }
+    if (!costs.length) { const susp = pick.map((c) => { const a = idArt.get(c.id); return a && costByArt(a); }).find((k) => k && k.susp); return susp || byModel(it); }
     const uniq = [...new Set(costs.map((c) => c.v))];
     if (uniq.length === 1) return costs[0];
     const pr = Number(it.price_sold || it.price) || 0;
