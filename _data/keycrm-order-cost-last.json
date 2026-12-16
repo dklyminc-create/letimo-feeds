@@ -1,39 +1,30 @@
 {
  "mode": "live",
- "at": "2026-12-16T20:08:25.746Z",
+ "at": "2026-12-16T20:38:13.304Z",
  "resolved": [
   {
-   "order": 394,
-   "sku": "TALVI-02403-84964",
-   "name": "Хутряна шапка «Вушанка», світло-сірий, 54–58 см",
-   "price": 238,
-   "cost": 45,
-   "art": "TALVI-02403-84964",
-   "why": "каталог KeyCRM (TV-VUSHANKA-SVSIRYI-5458)"
+   "order": 395,
+   "sku": "LT3559451",
+   "name": "Комплект з флісом «Освін» Talvi помаранчевий 48–50 см",
+   "price": 720,
+   "cost": 360,
+   "art": "TALVI-05293-104451",
+   "why": "сайт 720 ÷ 2"
   }
  ],
- "unresolved": [
-  {
-   "order": 295,
-   "sku": "LT3548451-beac1",
-   "name": "Теплий в'язаний шолом «Мілітарі» Talvi темно-сірий 46–48 см",
-   "price": 293,
-   "amb": null,
-   "susp": null,
-   "props": ""
-  }
- ],
+ "unresolved": [],
  "write": [
   {
-   "order": 394,
+   "order": 395,
    "status": 202,
    "okItems": true,
    "okTotal": true,
    "okCost": true,
-   "before_total": 238,
-   "after_total": 238,
+   "before_total": 720,
+   "after_total": 720,
    "err": ""
   }
  ],
+ "site_export": 16278,
  "orders_to_update": 1
 }
