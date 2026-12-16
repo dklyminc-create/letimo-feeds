@@ -71,6 +71,29 @@ function propose(o) {
     if (p >= (j.last_page || 1)) break;
   }
   out.orders_zero_total = ord.length;
+  // правдоподібність закупки в каталозі
+  out.suspicious = offers.filter((o) => Number(o.purchased_price) > 0 && Number(o.price) > 0 && (Number(o.purchased_price) >= Number(o.price) * 0.75 || Number(o.purchased_price) < Number(o.price) * 0.3)).map((o) => ({ id: o.id, sku: o.sku, name: o.name.slice(0, 60), price: o.price, purchased_price: o.purchased_price, qty: o.quantity === undefined ? o.qty : o.qty }));
+  out.stats = { with_qty: offers.filter((o) => Number(o.qty) > 0).length, with_qty_zero_purchase: offers.filter((o) => Number(o.qty) > 0 && !(Number(o.purchased_price) > 0)).length };
+  // відкриті замовлення з неприв'язаними позиціями
+  const st = await call("GET", "/order/status?limit=50");
+  const sn = {}; ((st.body && st.body.data) || []).forEach((x) => { sn[x.id] = { name: x.name, group: x.group_id }; });
+  out.statuses = sn;
+  const words = (t) => String(t || "").toLowerCase().replace(/[«»"'(),.]/g, " ").split(/\s+/).filter((w) => w.length > 3);
+  const openUnlinked = [];
+  for (let p = 1; p <= 4; p++) {
+    const r = await call("GET", "/order?limit=50&page=" + p + "&include=products.offer&sort=-id");
+    for (const x of ((r.body && r.body.data) || [])) {
+      const g = (sn[x.status_id] || {}).group;
+      if (g === 5 || g === 6 || /викон|скас|повер|відмов/i.test((sn[x.status_id] || {}).name || "")) continue;
+      for (const it of x.products || []) {
+        if (it.offer) continue;
+        const w = words(it.name);
+        const cand = offers.filter((o) => Number(o.qty) > 0).map((o) => ({ o, sc: words(o.name + " " + o.sku + " " + o.props).filter((t) => w.includes(t)).length })).filter((c) => c.sc >= 2).sort((a, b) => b.sc - a.sc).slice(0, 3).map((c) => c.o.id + " " + c.o.sku + " | " + c.o.name.slice(0, 50) + " | к-сть " + c.o.qty + " | sc " + c.sc);
+        openUnlinked.push({ order: x.id, status: (sn[x.status_id] || {}).name, source: x.source_id, created: x.created_at, sku: it.sku, name: it.name, cand });
+      }
+    }
+  }
+  out.open_unlinked = openUnlinked;
   out.orders_zero = ord;
   if (MODE === "live") {
     const re = ONLY ? new RegExp(ONLY, "i") : null;
