@@ -14,6 +14,11 @@ const TOKEN = String(process.env.PROM_API_TOKEN || "").trim();
 const MODE = String(process.env.PROM_NEW_IMPORT || "live").trim();
 const API = "https://my.prom.ua/api/v1";
 const FEED_URL = "https://dklyminc-create.github.io/letimo-feeds/prom.xml.gz";
+// 16.12.2026 (Дмитро: «чому кожен раз іде імпорт з фото?»): імпорт з фото — ЛИШЕ міні-файлом з новими оферами та їхніми групами.
+// Раніше робот запускав повний фід з images_urls → Prom перевіряв фото всіх 13 тис. товарів (години) і блокував інші імпорти.
+const MINI_FILE = path.join(ROOT, "prom-new.xml");
+const MINI_URL = "https://dklyminc-create.github.io/letimo-feeds/prom-new.xml";
+const MINI_MAX = 400;
 const ST = path.join(ROOT, "_data", "prom-new-import.json");
 const ALERT = path.join(ROOT, "_data", "prom-photo-alert.txt");
 // Ті самі поля, що увімкнені в налаштуваннях імпорту кабінету (усі), — щоб API-імпорт не відрізнявся від ручного.
@@ -109,22 +114,37 @@ function onePerGroup(ids, cur) {
   }
   st.checks = st.checks.filter((c) => !c.done);
 
-  // 3) Запуск імпорту, якщо є нові офери і опублікований фід (GitHub Pages) уже їх містить
+  // 3) Нові офери → міні-файл prom-new.xml (лише вони + усі офери їхніх груп різновидів, щоб група була цілісна).
+  //    Наступний запуск, коли GitHub Pages уже віддає цей файл, запускає імпорт САМЕ його з фото.
+  //    ЗАПОБІЖНИК: mark_missing_product_as ЗАВЖДИ "none" — товари, яких немає в міні-файлі, Prom не чіпає (інакше зняв би з наявності весь магазин).
   if (st.pending.length) {
+    const xml = zlib.gunzipSync(fs.readFileSync(path.join(ROOT, "prom.xml.gz"))).toString("utf8");
+    const groups = new Set(st.pending.map((id) => (cur.get(id) || {}).g).filter(Boolean));
+    const pend = new Set(st.pending);
+    const head = xml.slice(0, xml.indexOf("<offers>") + "<offers>".length), tail = xml.slice(xml.lastIndexOf("</offers>"));
+    const picked = [];
+    for (const m of xml.matchAll(/<offer\b([^>]*)>[\s\S]*?<\/offer>/g)) {
+      const id = (m[1].match(/\bid="([^"]+)"/) || [])[1], g = (m[1].match(/\bgroup_id="([^"]+)"/) || [])[1];
+      if (pend.has(id) || (g && groups.has(g))) picked.push(m[0]);
+    }
+    if (picked.length > MINI_MAX) console.log("PNI: міні-файл " + picked.length + " оферів > " + MINI_MAX + " — все одно лише міні-файл (повний фід з фото не запускаю)");
+    const mini = head + "\n" + picked.join("\n") + "\n" + tail;
+    let old = ""; try { old = fs.readFileSync(MINI_FILE, "utf8"); } catch (e) {}
+    if (old !== mini) { fs.writeFileSync(MINI_FILE, mini); console.log("PNI: prom-new.xml — " + picked.length + " оферів (нових " + st.pending.length + ", груп " + groups.size + ")"); }
     let served = null;
-    try { const r = await fetch(FEED_URL + "?t=" + Date.now(), { cache: "no-store" }); if (r.ok) served = offers(zlib.gunzipSync(Buffer.from(await r.arrayBuffer())).toString("utf8")); } catch (e) { console.log("PNI: не вдалося прочитати опублікований фід: " + e.message); }
-    const ready = served && st.pending.every((id) => served.has(id));
+    try { const r = await fetch(MINI_URL + "?t=" + Date.now(), { cache: "no-store" }); if (r.ok) served = await r.text(); } catch (e) { console.log("PNI: не вдалося прочитати опублікований міні-файл: " + e.message); }
+    const ready = served && st.pending.every((id) => served.includes('<offer id="' + id + '"'));
     const busy = last && !last.final && ageMin(last.t) < 180;
-    if (!ready) console.log("PNI: опублікований фід ще без " + st.pending.length + " нових оферів — чекаю наступного запуску");
+    if (!ready) console.log("PNI: опублікований prom-new.xml ще не той — чекаю наступного запуску");
     else if (busy) console.log("PNI: наш імпорт " + last.id + " ще йде — чекаю");
-    else if (MODE !== "live") console.log("PNI: DRY — запустив би імпорт для " + st.pending.length + " оферів");
+    else if (MODE !== "live") console.log("PNI: DRY — запустив би імпорт міні-файлу (" + picked.length + " оферів)");
     else {
-      const body = { url: FEED_URL, force_update: false, only_available: false, only_update: false, mark_missing_product_as: "not_available", updated_fields: FIELDS };
+      const body = { url: MINI_URL, force_update: false, only_available: false, only_update: false, mark_missing_product_as: "none", updated_fields: FIELDS };
       const r = await api("POST", "/products/import_url", body);
       if (r.status === 200 && r.j && r.j.status === "success" && r.j.id) {
-        st.imports.unshift({ id: String(r.j.id), t: now(), n: st.pending.length });
+        st.imports.unshift({ id: String(r.j.id), t: now(), n: st.pending.length, mini: picked.length });
         st.checks.push({ ids: onePerGroup(st.pending, cur), t: now(), tries: 0 });
-        st.log.unshift(kyiv() + " запущено імпорт Prom " + r.j.id + " (з фото) для " + st.pending.length + " нових оферів");
+        st.log.unshift(kyiv() + " запущено імпорт Prom " + r.j.id + " (міні-файл з фото: " + picked.length + " оферів) для " + st.pending.length + " нових");
         st.pending = [];
       } else st.log.unshift(kyiv() + " імпорт Prom не запустився (повторю за 30 хв): HTTP " + r.status + " " + r.t);
       console.log("PNI: " + st.log[0]);
