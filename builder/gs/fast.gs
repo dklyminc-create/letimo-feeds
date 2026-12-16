@@ -149,7 +149,7 @@ if (PUB_JOBS.indexOf('rozetka') < 0) PUB_JOBS.push('rozetka');
 function publishRozetka() {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   MP_PCT_ = MP_MARKUP.rozetka;
-  const n = ghPublishLean_('rozetka.xml', function () { return tvCapChars_(rzRuGloss_(rzHideFix_(tvDropOnlyAvail_(rzgDedupe_(rzGroup_(rzModFix_(tvBarcode_(rzPics_(noLetimo_(addExtraRz_(rzEnrich_(buildRozetka_()))))))))))), 24000000); /* 17.11.2026: + rzHideFix_ — виправлення прихованих модератором */ }, 'rozetka ' + stamp); // 04.11.2026: економна публікація
+  const n = ghPublishLean_('rozetka.xml', function () { return tvCapChars_(rzRuTail_(rzRuGloss_(rzHideFix_(tvDropOnlyAvail_(rzgDedupe_(rzGroup_(rzModFix_(tvBarcode_(rzPics_(noLetimo_(addExtraRz_(rzEnrich_(buildRozetka_())))))))))))), 24000000); /* 17.11.2026: + rzHideFix_ — виправлення прихованих модератором */ }, 'rozetka ' + stamp); // 04.11.2026: економна публікація
   return 'rozetka OK ' + n;
 }
 
@@ -2098,6 +2098,25 @@ const RZ_RU_GLOSS_ = [
   [/Чужие против Хищника/g, 'Чужой против Хищника'], [/FunkoPOP!eries Magic Battle/g, 'Funko POP! серии Магическая битва'],
   [/POP!eries /g, 'POP! серии '], [/Найтверь/g, 'Найтвивер'], [/ -найтбайт/g, ' - Найтбайт']
 ];
+// 16.12.2026: Rozetka відхиляє «Назва і Назва (ua) не співпадають» — машинний RU-переклад обрізав підзаголовок після тире
+// («…серии Ван-Пис. MIGHTY JAXX» при UA «…серії Великий куш - Морська варта MIGHTY JAXX»). Відновлюємо RU-хвіст за UA (переклад вручну).
+const RZ_RU_TAIL_ = {'6180': ['Намі', 'Нами'], '6192': ['Морська варта', 'Морской дозор'], '6196': ['Вправний молоточок', 'Ловкий молоточек'], '6286': ['Велетенські кристали', 'Гигантские кристаллы'], '6307': ['Чарівний світ', 'Волшебный мир'], '6415': ['Водні забави', 'Водные забавы'], '6466': ['Дана', 'Дана'], '6498': ['Весілля', 'Свадьба'], '6535': ['Казковий сон', 'Сказочный сон'], '6581': ['Кубики Африка', 'Кубики Африка'], '6626': ['Веселка', 'Радуга'], '6658': ['Розкішні самоцвіти', 'Роскошные самоцветы'], '6742': ['Котусики', 'Котики'], '6889': ['Барво-заврики', 'Цветозаврики'], '6896': ['Романтична крихітка', 'Романтичная малышка'], '6910': ['Чарівний портал', 'Волшебный портал'], '7118': ['Зайчик', 'Зайчик'], '7204': ['М\'Ятні', 'Мятные'], '7368': ['Лісові тварини', 'Лесные животные'], '7374': ['СОЛОДКІ СНИ', 'Сладкие сны'], '7399': ['Музичні барви', 'Музыкальные краски'], '7437': ['Намалюй тварину', 'Нарисуй животное'], '7582': ['Кристалія', 'Кристалия']};
+function rzRuTail_(xml) {
+  let n = 0;
+  xml = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, function (all, at, b) {
+    const id = (at.match(/\bid="([^"]+)"/) || [])[1]; const t = RZ_RU_TAIL_[id]; if (!t) return all;
+    const nu = (b.match(/<name_ua>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || ''; const parts = nu.split(/\s[-–—]\s/); if (parts.length < 2) return all;
+    const tailUa = parts.slice(1).join(' - '); if (tailUa.indexOf(t[0]) < 0) return all;
+    const nb = b.replace(/(<name>(?:<!\[CDATA\[)?)([^<\]]*)/, function (a, h, ru) {
+      const m = ru.match(/^(.*?)\.\s/); if (!m) return a;
+      return h + m[1] + ' - ' + tailUa.replace(t[0], t[1]);
+    });
+    if (nb !== b) n++;
+    return '<offer' + at + '>' + nb + '</offer>';
+  });
+  Logger.log('Rozetka: RU-назви з обрізаним підзаголовком відновлено ' + n);
+  return xml;
+}
 function rzRuGloss_(xml) {
   let n = 0;
   xml = xml.replace(/[\u200b\ufeff]/g, '').replace(/([\s>«(])c(ерії|ерии)/g, '$1с$2');
