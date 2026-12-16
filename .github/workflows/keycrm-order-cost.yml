@@ -1,0 +1,32 @@
+name: KeyCRM — закупка в замовленнях (разовий/діагностика)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_diag/keycrm-order-cost.run']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Закупка
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: |
+          MODE=$(sed -n 1p _diag/keycrm-order-cost.run | tr -d '\r ')
+          ORDERS=$(sed -n 2p _diag/keycrm-order-cost.run | tr -d '\r ')
+          PAGES=$(sed -n 3p _diag/keycrm-order-cost.run | tr -d '\r ')
+          MODE="$MODE" ORDERS="$ORDERS" PAGES="${PAGES:-3}" node builder/keycrm-order-cost.js
+      - name: Зберегти
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/keycrm-order-cost.json
+          git commit -m "diag: keycrm order cost" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done

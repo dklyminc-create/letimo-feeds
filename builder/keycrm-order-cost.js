@@ -1,0 +1,140 @@
+"use strict";
+// Робот «Закупка в замовленнях KeyCRM» (16.12.2026).
+// Для позицій замовлень, де «Ціна закупівлі» = 0, ставить закупку (лише поле purchased_price, без прив'язки до каталогу
+// і без руху залишків):
+//   1) товар власного складу (є в каталозі KeyCRM за артикулом сайту або ALIAS) — закупка з каталогу;
+//   2) MagBaby — закупка з кабінету MagBaby (_data/mb-stock.json);
+//   3) Kiddisvit — дроп-ціна Kiddisvit (_data/kd-prices.json);
+//   4) Talvi / ДоРечі дропшип — ціна на сайті ÷ 2 (правило «сайт = дроп × 2»).
+// Артикул маркетплейсу (LT… з Rozetka/Kasta) переводиться в артикул сайту через rozetka.xml / kasta.xml → prom.xml.gz (спільні id пропозицій).
+// MODE=dry — лише звіт у _diag/keycrm-order-cost.json; MODE=live — запис PUT /order/{id} + повторне читання для перевірки.
+const fs = require("fs");
+const zlib = require("zlib");
+const KEY = String(process.env.KEYCRM_API_KEY || "").trim();
+const MODE = String(process.env.MODE || "dry").trim();
+const ONLY = String(process.env.ORDERS || "").split(",").map((s) => s.trim()).filter(Boolean).map(Number);
+const PAGES = Number(process.env.PAGES || 3); // сторінок по 50 замовлень (нові спершу); для історії — більше
+const B = "https://openapi.keycrm.app/v1";
+const H = { Authorization: "Bearer " + KEY, Accept: "application/json", "Content-Type": "application/json" };
+const SITE = "https://letimo.com.ua/content/export/9aec9cbbb7b577072f1ee03a1e75285a.xml";
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function call(method, url, body) {
+  for (let a = 0; a < 5; a++) {
+    const r = await fetch(B + url, { method, headers: H, body: body ? JSON.stringify(body) : undefined });
+    if (r.status === 429) { await sleep(4000 * (a + 1)); continue; }
+    const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch (e) {}
+    return { status: r.status, body: j, raw: j ? "" : t.slice(0, 300) };
+  }
+  return { status: 429 };
+}
+const ALIAS = { "TV-VUSHANKA-MOL-5458": "TALVI-02403-84674", "TV-VUSHANKA-SVSIRYI-5458": "TALVI-02403-84964", "TV-MALIUK-NEBES-80100": "TALVI-03215-96834", "TV-MALIUK-MOL-80100": "TALVI-03215-83088", "TV-MALIUK-SVROZH-80100": "TALVI-03215-102923", "TV-TOTO-VESELKY-10080": "TALVI-04924-102309", "TV-04806-SBEZH-5052": "TALVI-04796-100737" };
+const cdata = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").trim();
+const norm = (s) => cdata(s).toLowerCase().replace(/[«»"'`’]/g, "").replace(/\s+/g, " ").trim();
+function readJSON(p, d) { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return d; } }
+function offersOf(xml) { const out = []; const re = /<offer id="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g; let m; while ((m = re.exec(xml))) out.push([m[1], m[2]]); return out; }
+const tag = (b, t) => { const m = b.match(new RegExp("<" + t + ">([\\s\\S]*?)</" + t + ">")); return m ? cdata(m[1]) : ""; };
+async function siteExport() {
+  for (let a = 0; a < 3; a++) {
+    try { const r = await fetch(SITE, { signal: AbortSignal.timeout(120000) }); if (r.ok) return await r.text(); } catch (e) {}
+    await sleep(20000 * (a + 1));
+  }
+  return "";
+}
+(async () => {
+  const out = { mode: MODE, at: new Date().toISOString(), resolved: [], unresolved: [], write: [] };
+  // каталог KeyCRM
+  const cat = new Map();
+  let page = 1, last = 1;
+  do {
+    const r = await call("GET", "/offers?limit=50&include=product&page=" + page);
+    const j = r.body || {}; last = j.last_page || 1;
+    (j.data || []).forEach((o) => { if (Number(o.purchased_price) > 0) cat.set(String(o.sku || ""), { pp: Number(o.purchased_price), sku: o.sku }); });
+    page++;
+  } while (page <= last);
+  Object.keys(ALIAS).forEach((k) => { if (cat.has(k) && !cat.has(ALIAS[k])) cat.set(ALIAS[k], cat.get(k)); });
+  // фіди: id пропозиції → артикул сайту
+  const prom = zlib.gunzipSync(fs.readFileSync("prom.xml.gz")).toString("utf8");
+  const idArt = new Map();
+  offersOf(prom).forEach(([id, b]) => { const v = tag(b, "vendorCode"); if (v) idArt.set(id, v); });
+  const mpByArt = new Map(); // LT… → [{id, name, price}]
+  for (const f of ["rozetka.xml", "kasta.xml"]) {
+    let x = ""; try { x = fs.readFileSync(f, "utf8"); } catch (e) { continue; }
+    offersOf(x).forEach(([id, b]) => {
+      const a = tag(b, "article") || tag(b, "vendorCode"); if (!a) return;
+      const arr = mpByArt.get(a) || []; arr.push({ id, name: norm(tag(b, "name_ua")), price: Number(tag(b, "price")) || 0, src: f }); mpByArt.set(a, arr);
+    });
+  }
+  // постачальники
+  const mb = (readJSON("_data/mb-stock.json", {}).items) || {};
+  const kd = (readJSON("_data/kd-prices.json", {}).p) || {};
+  const siteXml = await siteExport();
+  const sitePrice = new Map();
+  offersOf(siteXml).forEach(([id, b]) => { const v = tag(b, "vendorCode"); const p = Number(tag(b, "price")) || 0; if (v && p) sitePrice.set(v, p); });
+  out.site_export = sitePrice.size;
+  function costByArt(a) {
+    if (cat.has(a)) return { v: cat.get(a).pp, why: "каталог KeyCRM (" + cat.get(a).sku + ")" };
+    if (mb[a] && Number(mb[a][2]) > 0) return { v: Math.round(Number(mb[a][2]) * 100) / 100, why: "MagBaby кабінет" };
+    if (kd[a] && Number(kd[a][1]) > 0) return { v: Math.round(Number(kd[a][1]) * 100) / 100, why: "Kiddisvit дроп" };
+    if (/^(TALVI-|DR-|TV-)/.test(a) && sitePrice.get(a) > 0) return { v: Math.round(sitePrice.get(a) / 2), why: "сайт " + sitePrice.get(a) + " ÷ 2" };
+    return null;
+  }
+  function resolve(it) {
+    const sku = String(it.sku || "").trim();
+    const direct = sku && costByArt(sku);
+    if (direct) return { ...direct, art: sku };
+    const cand = mpByArt.get(sku) || [];
+    if (!cand.length) return null;
+    let pick = cand;
+    const nm = norm(it.name);
+    const byName = cand.filter((c) => c.name && c.name === nm);
+    if (byName.length) pick = byName;
+    const costs = pick.map((c) => { const a = idArt.get(c.id); const k = a && costByArt(a); return k ? { ...k, art: a, price: c.price } : null; }).filter(Boolean);
+    if (!costs.length) return null;
+    const uniq = [...new Set(costs.map((c) => c.v))];
+    if (uniq.length === 1) return costs[0];
+    const pr = Number(it.price_sold || it.price) || 0;
+    const byPrice = costs.filter((c) => c.price === pr);
+    const vals = [...new Set(byPrice.map((c) => c.v))];
+    if (vals.length === 1) return { ...byPrice[0], why: byPrice[0].why + ", розмір за ціною " + pr };
+    return { amb: costs.map((c) => c.art + "=" + c.v).slice(0, 6) };
+  }
+  // замовлення
+  const plan = new Map(); // orderId → {items:[...], upd:[...]}
+  for (let p = 1; p <= PAGES; p++) {
+    const r = await call("GET", "/order?limit=50&page=" + p + "&include=products&sort=-id");
+    const j = r.body || {};
+    for (const x of j.data || []) {
+      if (ONLY.length && !ONLY.includes(x.id)) continue;
+      const upd = [];
+      for (const it of x.products || []) {
+        if (Number(it.purchased_price) > 0) continue;
+        const res = resolve(it);
+        if (res && res.v > 0) { upd.push({ id: it.id, v: res.v }); out.resolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, cost: res.v, art: res.art, why: res.why }); }
+        else out.unresolved.push({ order: x.id, sku: it.sku, name: String(it.name || "").slice(0, 60), price: it.price_sold || it.price, amb: res && res.amb });
+      }
+      if (upd.length) plan.set(x.id, { products: x.products, upd });
+    }
+    if (p >= (j.last_page || 1)) break;
+  }
+  out.orders_to_update = plan.size;
+  if (MODE === "live") {
+    for (const [oid, pl] of plan) {
+      const before = await call("GET", "/order/" + oid + "?include=products");
+      const b = before.body || {};
+      const m = new Map(pl.upd.map((u) => [u.id, u.v]));
+      const products = (b.products || []).map((it) => ({ id: it.id, sku: it.sku, price: it.price, quantity: it.quantity, purchased_price: m.has(it.id) ? m.get(it.id) : it.purchased_price }));
+      const w = await call("PUT", "/order/" + oid, { products });
+      await sleep(700);
+      const after = await call("GET", "/order/" + oid + "?include=products");
+      const a = after.body || {};
+      const okItems = (a.products || []).length === (b.products || []).length;
+      const okTotal = Number(a.grand_total) === Number(b.grand_total);
+      const okCost = pl.upd.every((u) => { const it = (a.products || []).find((y) => y.id === u.id); return it && Number(it.purchased_price) === Number(u.v); });
+      out.write.push({ order: oid, status: w.status, okItems, okTotal, okCost, before_total: b.grand_total, after_total: a.grand_total, err: w.status >= 300 ? (w.body ? JSON.stringify(w.body).slice(0, 200) : w.raw) : "" });
+      if (!okItems || !okTotal) { out.stopped = "зупинено: після запису змінились позиції або сума в замовленні " + oid; break; }
+    }
+  }
+  fs.mkdirSync("_diag", { recursive: true });
+  fs.writeFileSync("_diag/keycrm-order-cost.json", JSON.stringify(out, null, 1));
+  console.log("KeyCRM закупка в замовленнях:", MODE, "знайдено", out.resolved.length, "не визначено", out.unresolved.length, "замовлень", plan.size, out.write.length ? "записано " + out.write.filter((w) => w.okCost).length + "/" + out.write.length : "", out.stopped || "");
+})();
