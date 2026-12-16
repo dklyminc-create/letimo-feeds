@@ -113,7 +113,7 @@ async function siteExport() {
     const vals = [...new Set(byPrice.map((c) => c.v))];
     if (vals.length === 1) return { ...byPrice[0], why: byPrice[0].why + ", розмір за ціною " + pr };
     // розмір із властивостей позиції (Kasta/Rozetka передають «Розмір»)
-    const props = (it.properties || []).map((p) => norm(p.value || "")).filter(Boolean);
+    const props = (it.properties || []).filter((p) => /size|розмір|зріст/i.test(p.name || "")).map((p) => norm(p.value || "")).filter((v) => /\d/.test(v));
     if (props.length) {
       const bySize = costs.filter((c) => props.some((v) => { const n = v.replace(/\s*см$/, ""); return new RegExp("(^|[^0-9])" + n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^0-9]|$)").test(norm(c.art + " " + ((cat.get(c.art) || {}).name || ""))); }));
       const v2 = [...new Set(bySize.map((c) => c.v))];
