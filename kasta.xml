@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-16 03:10">
+<yml_catalog date="2026-12-16 03:30">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -5807,7 +5807,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/83125087883023_%2B8bd45bf1cc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/cholovichok-tony-svitlo-lymonnyi-74-6-9-mis-21354827345439_%2Bd11c5366e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/cholovichok-tony-svitlo-lymonnyi-74-6-9-mis-13452857340802_%2Bdb57e56ec7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/38/cholovichok-tony-svitlo-lymonnyi-74-6-9-mis-14605272762373_%2B8fd125c8a8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/cholovichok-tony-svitlo-lymonnyi-74-6-9-mis-94824807084831_%2Bbc8f2a5edb.jpg</picture>
 <param name="Колір">світло-жовтий</param>
 <param name="Розмір">74см</param>
@@ -19815,7 +19814,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1337" available="true">
+   <offer id="1337" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -19824,7 +19823,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Євро пелюшка  Капітон  молочна на липучці   тепла пелюшка-кокон із капітону для прохолодної пори.</p><h3>Що важливо</h3><ul><li>Капітон: два шари стьобаного трикотажу з тонким шаром синтепону.</li><li>Застібка: липучка.</li><li>Шапочка в комплекті.</li><li>Гріє, не перегріваючи.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> утеплений кокон зручний восени й узимку.</p>]]></description_ua>
 <price>654</price>
 <price_old>654</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/83891851243959_%2Bfa61f9f770.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-kapitone-molochna-3-6-mis-74518836449393_%2B2e9496a85d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-kapitone-molochna-3-6-mis-44382891655045_%2B34283fecdb.jpg</picture>
