@@ -2123,7 +2123,9 @@ function promKindFix_(xml) {
       const dm = o.match(/<description_ua>([\s\S]*?)<\/description_ua>/); const t = dm ? dm[1] : '';
       if (/хомут|снуд/i.test(t) && !/шарф|рукавич|рукавиц|маніш/i.test(t)) { o = setKind('Шапка і снуд'); nSet++; }
     }
-    if (/^TALVI-03902-/.test(vc)) {
+    // 16.12.2026: «Вид виробу» ставимо ВСІЙ групі «Сонік» (36 оферів), а не лише TALVI-03902-*: інакше Prom вважає параметр,
+    // який є лише в частини групи, віссю різновиду і відкидає решту (звіт імпорту 13:17 — 30 позицій «відсутні характеристики різновиду»).
+    if (/^TALVI-/.test(vc) && /«Сонік»/.test(nm)) {
       o = o.replace('<portal_category_id>3111703</portal_category_id>', '<portal_category_id>31016</portal_category_id>');
       o = setKind('Комплект'); nSon++;
     }
