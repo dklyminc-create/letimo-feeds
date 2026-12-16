@@ -1,0 +1,27 @@
+name: KeyCRM — замовлення за період (діагностика, лише читання)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_diag/keycrm-orders.run']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: FROM=$(sed -n 1p _diag/keycrm-orders.run | tr -d '\r ') node builder/keycrm-orders-diag.js
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+      - name: Зберегти
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/keycrm-orders.json
+          git commit -m "diag: keycrm orders" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs || true; sleep $((i*5)); done
