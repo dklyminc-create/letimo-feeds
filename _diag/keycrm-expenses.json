@@ -1,6 +1,6 @@
 {
- "at": "15.12.2026, 18:27:40",
- "dry": true,
+ "at": "16.12.2026, 09:44:34",
+ "dry": false,
  "since": "2026-10-01",
  "errors": [],
  "sources": {
@@ -10,7 +10,6 @@
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
  "orders": 230,
- "kasta_exact_added": 1,
  "groups": {
   "1": 1,
   "2": 2,
@@ -66,6 +65,11 @@
  },
  "plan_sample": [],
  "plan_by": {},
+ "verify": {
+  "ok": 0,
+  "bad": 0,
+  "bad_ex": []
+ },
  "summary": {
   "added": 0,
   "canceled": 0,
