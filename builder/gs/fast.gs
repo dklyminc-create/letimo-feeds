@@ -127,7 +127,7 @@ if (PUB_JOBS.indexOf('rozetka') < 0) PUB_JOBS.push('rozetka');
 function publishRozetka() {
   const stamp = Utilities.formatDate(new Date(), 'Europe/Kyiv', 'yyyy-MM-dd HH:mm');
   MP_PCT_ = MP_MARKUP.rozetka;
-  const n = ghPublishLean_('rozetka.xml', function () { return tvCapChars_(rzHideFix_(tvDropOnlyAvail_(rzgDedupe_(rzGroup_(rzModFix_(tvBarcode_(rzPics_(noLetimo_(addExtraRz_(rzEnrich_(buildRozetka_())))))))))), 24000000); /* 17.11.2026: + rzHideFix_ — виправлення прихованих модератором */ }, 'rozetka ' + stamp); // 04.11.2026: економна публікація
+  const n = ghPublishLean_('rozetka.xml', function () { return tvCapChars_(rzRuGloss_(rzHideFix_(tvDropOnlyAvail_(rzgDedupe_(rzGroup_(rzModFix_(tvBarcode_(rzPics_(noLetimo_(addExtraRz_(rzEnrich_(buildRozetka_()))))))))))), 24000000); /* 17.11.2026: + rzHideFix_ — виправлення прихованих модератором */ }, 'rozetka ' + stamp); // 04.11.2026: економна публікація
   return 'rozetka OK ' + n;
 }
 
@@ -2027,4 +2027,28 @@ function ownDropOk_(vc, body) {
   if (!vc || !sd || !Object.prototype.hasOwnProperty.call(sd, vc) || Number(sd[vc]) > 0) return false;
   if (/^TALVI-/.test(vc)) { const m = tvDropMap_(); return !!(m && Number(m[vc]) > 0); }
   return false;
+}
+
+// 16.12.2026: перевірка 488 відхилених Rozetka-назв (UA/RU): машинний переклад кривив офіційні назви франшиз і залишав сміття.
+// Правимо лише RU-назву (<name>) + невидимі символи і латинську «c» у «cерії» в обох мовах.
+const RZ_RU_GLOSS_ = [
+  [/Большой куш/g, 'Ван-Пис'], [/Обладатели Вселенной/g, 'Властелины вселенной'], [/Обладатель колец/g, 'Властелин колец'],
+  [/Приспешники/g, 'Миньоны'], [/(?:Удивительные|Странные|Чудные) чудеса/g, 'Очень странные дела'], [/Ворота Балдура/g, 'Врата Балдура'],
+  [/Ничтожный я/g, 'Гадкий я'], [/Мнениями наизнанку/g, 'Головоломка'], [/Как укротить дракона/g, 'Как приручить дракона'],
+  [/Квадратные Брюки/g, 'Квадратные Штаны'], [/Жемчужины дракона/g, 'Жемчуг дракона'], [/Зоотрополис/g, 'Зверополис'],
+  [/Аватар: Последний защитник/g, 'Аватар: Легенда об Аанге'], [/Подземелья вкусности/g, 'Подземелье вкусностей'],
+  [/Причудливые приключения ДжоДжо/g, 'Невероятные приключения ДжоДжо'], [/Магия и Мышцы/g, 'Магия и мускулы'],
+  [/Чужие против Хищника/g, 'Чужой против Хищника'], [/FunkoPOP!eries Magic Battle/g, 'Funko POP! серии Магическая битва'],
+  [/POP!eries /g, 'POP! серии '], [/Найтверь/g, 'Найтвивер'], [/ -найтбайт/g, ' - Найтбайт']
+];
+function rzRuGloss_(xml) {
+  let n = 0;
+  xml = xml.replace(/[\u200b\ufeff]/g, '').replace(/([\s>«(])c(ерії|ерии)/g, '$1с$2');
+  xml = xml.replace(/(<name>(?:<!\[CDATA\[)?)([^<\]]*)/g, function (a, h, t) {
+    let c = t; RZ_RU_GLOSS_.forEach(function (r) { c = c.replace(r[0], r[1]); });
+    if (c !== t) n++;
+    return h + c;
+  });
+  Logger.log('Rozetka: RU-назви за глосарієм франшиз виправлено ' + n);
+  return xml;
 }
