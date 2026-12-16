@@ -109,6 +109,22 @@ function epiModerFix_(xml) {
   return xml;
 }
 
+// 16.12.2026 (Дмитро: «так» — видалити дублі): Епіцентр не дає продавцю видаляти картки (access.not_allowed_by_permission).
+// Для двох пар Talvi опублікована картка має старий артикул, якого вже немає в постачальника, а актуальний артикул висить дублем.
+// Тому актуальний товар шлемо під артикулом опублікованої картки — вона отримує ціну й наявність, дубль лишається поза продажем.
+const EPI_SKU_ALIAS_ = { 'TALVI-02533-87518': 'TALVI-02533-84376', 'TALVI-02212-83568': 'TALVI-02212-85789' };
+function epiSkuAlias_(xml) {
+  let n = 0;
+  Object.keys(EPI_SKU_ALIAS_).forEach(function (from) {
+    const to = EPI_SKU_ALIAS_[from];
+    if (xml.indexOf('<offer id="' + to + '"') >= 0) return; // старий артикул повернувся у фід — нічого не міняємо
+    const re = new RegExp('<offer id="' + from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '"');
+    if (re.test(xml)) { xml = xml.replace(re, '<offer id="' + to + '"'); n++; }
+  });
+  Logger.log('epi: артикул опублікованої картки для дублів Talvi — ' + n);
+  return xml;
+}
+
 function publishEpicentr() {
   let xml;
   try { xml = buildEpicentr_('xml'); }
@@ -120,6 +136,7 @@ function publishEpicentr() {
   xml = shoeEpiBarcode_(xml); // штрихкоди взуття (23.10.2026)
   xml = epiMinPrice_(xml); // 15.12.2026: рішення Дмитра — на Епіцентрі нічого дешевше 400 грн
   xml = tvNameCode_(xml); // 16.12.2026 (Дмитро: «коди кольору видали») — «l035 малина» → «малина»
+  xml = epiSkuAlias_(xml); // 16.12.2026: дублі Talvi — шлемо на опубліковану картку з її старим артикулом
   xml = epiModerFix_(xml); // 16.12.2026: коментарі модератора Епіцентру — «весь асортимент в одній картці», «Дубль товару»
   epiMissingDiag_(xml); // 15.12.2026: список товарів сайту, яких немає у фіді Епіцентру (для «розмістити все»)
   ghPublish_({ 'epicentr.xml': xml }, 'epicentr ' + stamp);
