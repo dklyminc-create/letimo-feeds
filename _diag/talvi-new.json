@@ -1,27 +1,32 @@
 {
- "at": "17.12.2026, 02:38:02",
+ "at": "17.12.2026, 10:37:52",
  "dry": false,
- "talvi": 8025,
- "site_offers": 16278,
+ "talvi": 8041,
+ "site_offers": 16321,
  "presence_changes": 0,
  "plan": {
-  "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
+  "cards_new": 1,
+  "cards_existing": 1,
+  "skus": 6,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 0,
+  "sent": 6,
   "errors": [],
-  "warnings": 0
+  "warnings": 6,
+  "sample_log": "[{\"article\":\"TALVI-02357-83349\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_83349_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-02357-85263"
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 4,
+ "chars_todo": 4,
+ "chars_sample": [
+  "TALVI-03040-106700: Молочний, світлий хакі, пудра, чорний",
+  "TALVI-03040-95335: Молочний, світлий хакі, пудра, чорний"
+ ],
  "verify": {
-  "ok": 0,
+  "ok": 6,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -30,5 +35,8 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": []
+ "cards": [
+  "Тепла зимова шапка «Гудвін» [нова] — 5",
+  "В'язана манішка «Юта» unisex [+в наявну] — 1"
+ ]
 }
