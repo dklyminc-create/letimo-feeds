@@ -12,7 +12,7 @@ jobs:
         with: { fetch-depth: 1 }
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - run: FROM=2026-12-16 node builder/keycrm-fiscal-diag.js
+      - run: node builder/keycrm-fiscal-diag.js
         env:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
       - name: Зберегти через API
