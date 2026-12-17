@@ -85,6 +85,26 @@ function main() {
     });
     // у новій групі основний товар (s.main) має йти першим: кладемо його в map — крок «основний товар кабінету першим у групі» внизу переставить
     for (const s of Object.values(SPLIT)) if (s.phase === "regroup" && s.main && s.cat) map[s.main] = Number(s.cat); }
+  // 17.12.2026 (Дмитро: «колір кофти на дитині має бути таким, яким виконана річ», на хлопчачих — хлопчик): у Монно і Реймі фото
+  // моделі скрізь було одне й те саме (дівчинка в молочному). Згенеровані нові кадри лежать в img/prom-fix/. Конфіг: _data/prom-photos.json.
+  // Правило: група + колір → перша фото (товар на білому) лишається, решта замінюється на models (за порядком). first_from_size — перша
+  // фото беремо з варіанта цього розміру (де на сайті фото першого кадру не того кольору). Якщо немає файлу конфігу — нічого не робить.
+  { let PH = []; try { PH = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-photos.json"), "utf8")).rules || []; } catch (e) {}
+    const picsOf = (b) => [...b.matchAll(/<picture>([\s\S]*?)<\/picture>/g)].map((z) => z[1]);
+    const colOf = (b) => unx((b.match(/<param name="(?:Відтінок|Колір)"[^>]*>([\s\S]*?)<\/param>/) || [])[1]);
+    const szOf = (b) => unx((b.match(/<param name="Розмір"[^>]*>([\s\S]*?)<\/param>/) || [])[1]);
+    const orig = offers.map((o) => ({ gid: o.gid, col: colOf(o.body), sz: szOf(o.body), pics: picsOf(o.body) }));
+    offers.forEach((o, i) => {
+      const r = PH.find((q) => String(q.group) === String(o.gid) && q.col === orig[i].col); if (!r) return;
+      const old = orig[i].pics; let first = r.keep_first === false ? [] : old.slice(0, 1);
+      if (r.first_from_size && (!r.first_for_sizes || r.first_for_sizes.includes(orig[i].sz))) { const src = orig.find((q) => q.gid === orig[i].gid && q.col === orig[i].col && q.sz === r.first_from_size); if (src && src.pics[0]) first = [src.pics[0]]; }
+      const next = first.concat(r.models);
+      const blk = next.map((u) => "<picture>" + u + "</picture>").join("\n    ");
+      let done = false;
+      o.body = o.body.replace(/(<picture>[\s\S]*?<\/picture>\s*)+/, () => { done = true; return blk + "\n    "; });
+      if (done) { o.force = 1; bump("фото моделі: " + r.name); }
+    });
+  }
   // 2-й прохід: що змінити в кожному оффері
   const plan = offers.map((o) => {
     const cat = gcat[o.gid]; const D = cat && dict[cat]; if (!D) return null;
