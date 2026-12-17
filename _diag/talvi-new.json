@@ -1,32 +1,31 @@
 {
- "at": "17.12.2026, 10:37:52",
+ "at": "17.12.2026, 12:37:59",
  "dry": false,
- "talvi": 8041,
+ "talvi": 8020,
  "site_offers": 16321,
- "presence_changes": 0,
+ "presence_changes": 4,
  "plan": {
   "cards_new": 1,
   "cards_existing": 1,
-  "skus": 6,
+  "skus": 4,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 6,
+  "sent": 4,
   "errors": [],
-  "warnings": 6,
-  "sample_log": "[{\"article\":\"TALVI-02357-83349\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_83349_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-02357-85263"
+  "warnings": 4,
+  "sample_log": "[{\"article\":\"TALVI-02357-106729\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_106729_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5392_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-03200-866"
  },
- "chars_fixed": 4,
- "chars_todo": 4,
+ "chars_fixed": 1,
+ "chars_todo": 1,
  "chars_sample": [
-  "TALVI-03040-106700: Молочний, світлий хакі, пудра, чорний",
-  "TALVI-03040-95335: Молочний, світлий хакі, пудра, чорний"
+  "TALVI-04551-106292: Темний беж, світлий хакі, білий, джинс, чорний, коричневий, сірий меланж, молочний, світло-рожевий, пудра, світлий беж, бежевий"
  ],
  "verify": {
-  "ok": 6,
+  "ok": 4,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -36,7 +35,7 @@
   "bad_ex": []
  },
  "cards": [
-  "Тепла зимова шапка «Гудвін» [нова] — 5",
-  "В'язана манішка «Юта» unisex [+в наявну] — 1"
+  "Тепла зимова шапка «Гудвін» [нова] — 1",
+  "В'язана демісезонна шапка «Еміра» [+в наявну] — 3"
  ]
 }
