@@ -31,6 +31,19 @@ const UA = [
   [/^Кепка\s+([А-ЯІЇЄҐ][а-яіїєґ']+),/, 'Дитяча кепка «$1»,'],
   [/^Пов'язка\s+([А-ЯІЇЄҐ][а-яіїєґ']+),/, "Дитяча пов'язка на голову «$1»,"],
   [/^Сатинова пелюшка\s+Антарктида$/, 'Сатинова пелюшка для новонароджених «Антарктида»'],
+  [/(\d)\s*міс\s+см(?![А-Яа-яІіЇїЄє])/g, '$1 міс'],
+  [/,\s*(\d{2,3}\s*[–\-\/]\s*\d{2,3})$/, ', $1 см'],
+  [/,\s*Універсальний$/, ', універсальний розмір'],
+  [/\bunisex\b/gi, 'унісекс'],
+  [re('^Светрик@@'), 'Светр'],
+  [re('^Хомут@@'), 'Хомут-снуд'],
+  [/\bшолом(?![а-яіїєґ'])/i, (m) => m + ' (балаклава)'],
+  [/Євро\s+пелюшка/, 'Євро-пелюшка для новонароджених'],
+  [/євро\s+пелюшка/, 'євро-пелюшка для новонароджених'],
+  [re('^Безрозмірна пелюшка@@'), 'Безрозмірна пелюшка для новонароджених'],
+  [/^Набір (?=["«])/, 'Набір одягу '],
+  [/^Комплект в пологовий(?=\s)/, 'Комплект одягу у пологовий будинок'],
+  [/^Сумка в пологовий(?=,|\s)/, 'Сумка в пологовий будинок для мами і малюка'],
   [TAILS, ''],
 ];
 const RU = [
@@ -38,28 +51,98 @@ const RU = [
   [re('^Царапки@@'), 'Царапки-антицарапки для новорожденных'],
   [re('^Ниблер@@'), 'Ниблер для прикорма (кормилка-сеточка)'],
   [re('^Снуд@@'), 'Детский снуд (шарф-хомут)'],
+  [/(\d)\s*мес\s+см(?![А-Яа-я])/g, '$1 мес'],
+  [/,\s*(\d{2,3}\s*[–\-\/]\s*\d{2,3})$/, ', $1 см'],
+  [/,\s*Универсальный$/, ', универсальный размер'],
+  [/\bunisex\b/gi, 'унисекс'],
+  [re('^Светрик@@'), 'Свитер'],
+  [re('^Хомут@@'), 'Хомут-снуд'],
+  [/Евро\s+пеленка/, 'Евро-пеленка для новорожденных'],
+  [/евро\s+пеленка/, 'евро-пеленка для новорожденных'],
   [TAILS, ''],
 ];
 
-function apply(rules, s) {
+// «Для кого»: покупець шукає «дитяча шапка», «дитячі колготки» — додаємо слово «дитячий» у правильному роді.
+// Вебінар Prom: назва — головний чинник показів; «для кого/для чого» має бути в самій назві.
+const KID_UA = /дитяч|малюк|новонародж|немовл|для дівч|для хлопч|для дітей|для мам|підліт/i;
+const KID_RU = /детск|малыш|новорожд|младен|для девоч|для мальч|для детей|для мам|подрост/i;
+const SKIP_UA = /^(Жіноч|Чоловіч(?!ок)|Підліт|Сумка|Накидка для годування|Вафельний халат|Зростаючий|Контейнер)|жіноч|L-XL|XL\b/i;
+const SKIP_RU = /^(Женск|Мужск|Подрост|Сумка|Накидка для кормления|Вафельный халат|Растущий|Контейнер)|женск|для девуш|L-XL|XL\b/i;
+const KID_FORMS = {
+  ua: { m: 'Дитячий', f: 'Дитяча', p: 'Дитячі', n: 'Дитяче' },
+  ru: { m: 'Детский', f: 'Детская', p: 'Детские', n: 'Детское' },
+};
+const NEUTER_EXC = /^(боді|худі|боди|худи)$/i;
+function gender(word, lang) {
+  let w = word.replace(/["«»“”„]/g, '').toLowerCase();
+  const parts = w.split('-');
+  w = NEUTER_EXC.test(parts[0]) && parts.length > 1 ? parts[parts.length - 1] : parts[0];
+  if (NEUTER_EXC.test(w)) return 'n';
+  if (lang === 'ua') {
+    if (/(ий|ій)$/.test(w)) return 'm';
+    if (/(а|я)$/.test(w)) return 'f';
+    if (/(і|ї|и)$/.test(w)) return 'p';
+    if (/(о|е|є)$/.test(w)) return 'n';
+    return 'm';
+  }
+  if (/(ый|ой|ий)$/.test(w)) return 'm';
+  if (/(ая|яя|а|я)$/.test(w)) return 'f';
+  if (/(ые|ие|ы|и)$/.test(w)) return 'p';
+  if (/(ое|ее|о|е)$/.test(w)) return 'n';
+  return 'm';
+}
+function kidify(x, lang) {
+  if ((lang === 'ua' ? KID_UA : KID_RU).test(x) || (lang === 'ua' ? SKIP_UA : SKIP_RU).test(x)) return x;
+  const first = x.split(/[\s,]/)[0];
+  if (!first || /^["«]/.test(first) || /^[A-Za-z0-9]/.test(first)) return x;
+  const kid = KID_FORMS[lang][gender(first, lang)];
+  const y = kid + ' ' + x.charAt(0).toLowerCase() + x.slice(1);
+  return y.length > 100 && x.length <= 100 ? x : y;
+}
+
+// «92 (18-24 роки)» → «92 (18-24 міс.)»; «4-5 роки» → «4-5 років»; рос.: «4-5 года» → «4-5 лет»
+function fixAges(x, lang) {
+  const w = lang === 'ua' ? ['рік', 'роки', 'років', 'міс.'] : ['год', 'года', 'лет', 'мес.'];
+  const re = lang === 'ua' ? /(\d{2,3})?(\s*\()?(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*(?:роки|років|рік)(?=[\s,)]|$)/g
+                           : /(\d{2,3})?(\s*\()?(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*(?:года|лет|год)(?=[\s,)]|$)/g;
+  return x.replace(re, (m, cm, par, a, b) => {
+    const last = +(b || a);
+    if (cm && +cm <= 98 && last >= 12) return (cm || '') + (par || '') + a + (b ? '-' + b : '') + ' ' + w[3];
+    const f = last % 10 === 1 && last !== 11 ? w[0] : (last % 10 >= 2 && last % 10 <= 4 && (last < 12 || last > 14) ? w[1] : w[2]);
+    return (cm || '') + (par || '') + a + (b ? '-' + b : '') + ' ' + f;
+  });
+}
+const JUNK_TAIL = /^(Шапка|Трусики|Унісекс|Унисекс|Кнопки|В'язання|Вязание|Вшитий|Вшитый|Фліс|Флис|Комбінезон|Комбинезон|Шорти|Шорты|Плащівка|Плащевка|Силіконізований синтепон|Силиконизированный синтепон|Лосини|Лосины|Літо|Лето|Плотная ткань)$/i;
+function cleanTail(x) {
+  const i = x.lastIndexOf(')');
+  if (i < 0) return x;
+  const tail = x.slice(i + 1);
+  if (!tail.startsWith(',')) return x;
+  const keep = tail.split(',').slice(1).map((t) => t.trim()).filter((t) => t && !JUNK_TAIL.test(t));
+  return x.slice(0, i + 1) + (keep.length ? ', ' + keep.join(', ') : '');
+}
+
+function apply(rules, s, lang) {
   let x = s; for (const [r, to] of rules) x = x.replace(r, to);
   x = x.replace(JUNK, '');
   // дубль типу товару в кінці («…, Комбінезон»)
   const w = (x.match(/^[^\s,]+/) || [''])[0].toLowerCase();
   if (w) { const t = x.match(/,\s*([^,]+)$/); if (t && t[1].trim().toLowerCase() === w) x = x.slice(0, t.index); }
-  return x.replace(/\s{2,}/g, ' ').trim();
+  x = cleanTail(fixAges(x, lang));
+  x = x.replace(/\s{2,}/g, ' ').trim();
+  return kidify(x, lang);
 }
 
-const VENDORS = /^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Apawwa|Findik)$/i;
+const VENDORS = /^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Apawwa|Findik|Clibee)$/i;
 
 function fix(text, stats) {
   return text.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, (o) => {
     const vend = (o.match(/<vendor>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/vendor>/) || [])[1] || '';
     if (!VENDORS.test(vend.trim())) return o;   // іграшки (Funko, Battat тощо) не чіпаємо
     let out = o;
-    for (const [tag, rules] of [['name_ua', UA], ['name', RU]]) {
+    for (const [tag, rules, lang] of [['name_ua', UA, 'ua'], ['name', RU, 'ru']]) {
       out = out.replace(new RegExp('<' + tag + '>(<!\\[CDATA\\[)?([\\s\\S]*?)(\\]\\]>)?</' + tag + '>'), (m, a, v) => {
-        const nv = apply(rules, v);
+        const nv = apply(rules, v, lang);
         if (nv === v) return m;
         if (stats) { stats.n++; stats.ex.push(v + '  →  ' + nv); }
         return '<' + tag + '><![CDATA[' + nv.replace(/\]\]>/g, '') + ']]></' + tag + '>';
