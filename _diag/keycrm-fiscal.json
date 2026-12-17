@@ -1,246 +1,101 @@
 {
- "at": "2026-12-17T13:24:11.027Z",
- "from": "2026-12-16",
- "sources": [
-  [
-   1,
-   "Бутик LETIMO"
-  ],
-  [
-   2,
-   "Сайт letimo.com.ua"
-  ],
-  [
-   3,
-   "SalesDrive"
-  ],
-  [
-   4,
-   "Prom LETIMO"
-  ],
-  [
-   5,
-   "Rozetka LETIMO"
-  ],
-  [
-   6,
-   "Kasta LETIMO"
-  ],
-  [
-   7,
-   "Епіцентр LETIMO"
-  ],
-  [
-   9,
-   "Instagram"
-  ]
- ],
- "orders": [
-  {
-   "id": 397,
-   "ext": "915943135",
-   "created": "2026-12-17T13:04:28.000000Z",
-   "source": 5,
-   "total": 1850,
-   "paid": 0,
-   "status": "presence_confirmed",
-   "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 641,
-     "amount": 1850,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LT3583451 Дитячі зимові дутики Apawwa I3603R-A 26 ×1 1850"
-   ]
-  },
-  {
-   "id": 396,
-   "ext": "915868179",
-   "created": "2026-12-16T21:10:41.000000Z",
-   "source": 5,
-   "total": 1030,
-   "paid": 0,
-   "status": "Передано в доставку",
-   "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 639,
-     "amount": 1030,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LT3566451 Плед в'язаний бавовняний «Малюк» Talvi білий 80*100см ×1 1030"
-   ]
-  },
-  {
-   "id": 395,
-   "ext": "915864651",
-   "created": "2026-12-16T20:37:29.000000Z",
-   "source": 5,
-   "total": 720,
-   "paid": 0,
-   "status": "Передано в доставку",
-   "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 637,
-     "amount": 720,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LT3559451 Комплект з флісом «Освін» Talvi помаранчевий 48–50 см ×1 720"
-   ]
-  },
-  {
-   "id": 394,
-   "ext": "447771973",
-   "created": "2026-12-16T19:45:16.000000Z",
-   "source": 4,
-   "total": 238,
-   "paid": 0,
-   "status": "Передано в доставку",
-   "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 635,
-     "amount": 238,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "TALVI-02403-84964 Хутряна шапка «Вушанка», світло-сірий, 54–58 см ×1 238"
-   ]
-  },
-  {
-   "id": 393,
-   "ext": "447763355",
-   "created": "2026-12-16T18:59:20.000000Z",
-   "source": 4,
-   "total": 238,
-   "paid": 238,
-   "status": "Передано в доставку",
-   "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 633,
-     "amount": 238,
-     "status": "paid",
-     "fiscal": {
-      "url": "https://cabinet.tax.gov.ua/cashregs/check?id=9g8gflQitF8&date=20261216&time=20%3A59%3A23&fn=4001543187&sm=238.00&mac=68b38a00bd35ac182eb22827f1bc91de7b4386bf693e0e70dbf85feac661cbb1",
-      "uuid": "869b4e93-0444-4391-8aff-7c9a9c5ca76d",
-      "amount": 238,
-      "fiscal_url": "https://check.checkbox.ua/869b4e93-0444-4391-8aff-7c9a9c5ca76d",
-      "fiscal_code": "9g8gflQitF8",
-      "payment_cash": false,
-      "payment_name": "Безготівкова",
-      "payment_type": "full"
-     },
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "TALVI-02403-84674 Хутряна шапка «Вушанка», молочний, 54–58 см ×1 238"
-   ]
-  },
-  {
-   "id": 392,
-   "ext": "49",
-   "created": "2026-12-16T18:57:47.000000Z",
-   "source": 2,
-   "total": 811,
-   "paid": 811,
-   "status": "Передано в доставку",
-   "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 631,
-     "amount": 811,
-     "status": "paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LETIMO-037 Ромпер флісовий з кишенями LETIMO, рожевий, 86 см ×1 811"
-   ]
-  },
-  {
+ "at": "2026-12-17T13:31:30.778Z",
+ "orders": {
+  "391": {
    "id": 391,
-   "ext": "915834237",
-   "created": "2026-12-16T16:58:17.000000Z",
-   "source": 5,
-   "total": 520,
-   "paid": 520,
-   "status": "Передано в доставку",
-   "tags": [],
-   "custom": [],
+   "source_uuid": "915834237",
+   "global_source_uuid": "915834237",
+   "status_on_source": "Заплановано передачу перевізникові",
+   "source_id": 5,
+   "client_id": 325,
+   "grand_total": 520,
+   "total_discount": 0,
+   "margin_sum": 149.03,
+   "expenses_sum": 129.17,
+   "discount_amount": null,
+   "discount_percent": null,
+   "shipping_price": null,
+   "taxes": null,
+   "register_id": null,
+   "fiscal_result": [],
+   "fiscal_status": "done",
+   "shipping_type_id": null,
+   "status_group_id": 4,
+   "status_id": 8,
+   "closed_from": null,
+   "status_expired_at": "2026-12-18T18:56:25.000000Z",
+   "status_changed_at": "2026-12-16T18:56:25.000000Z",
+   "parent_id": null,
+   "manager_comment": null,
+   "client_comment": "Передзвонити: так",
+   "discount_data": null,
+   "is_gift": false,
+   "promocode": null,
+   "wrap_price": null,
+   "gift_wrap": false,
+   "payment_status": "paid",
+   "gift_message": null,
+   "last_synced_at": "2026-12-16 19:32:23",
+   "created_at": "2026-12-16T16:58:17.000000Z",
+   "updated_at": "2026-12-16T19:32:23.000000Z",
+   "closed_at": null,
+   "ordered_at": "2026-12-16T16:47:31.000000Z",
+   "source_updated_at": "2026-12-16T16:47:44.000000Z",
+   "deleted_at": null,
+   "payments_total": 520,
+   "products_total": 520,
+   "is_expired": false,
+   "has_reserves": false,
+   "buyer_comment": "Передзвонити: так",
+   "products": [
+    {
+     "id": 438,
+     "sku": "LT3578451",
+     "variation_id": null,
+     "publication_source_uuid": "639494189",
+     "name": "Теплий зимовий шолом «Мімі» Talvi хакі 44–46 см",
+     "upsale": false,
+     "price": 520,
+     "discount_amount": 0,
+     "discount_percent": 0,
+     "individual_discount": 0,
+     "loyalty_discount": 0,
+     "total_discount": 0,
+     "purchased_price": 241.8,
+     "price_sold": 520,
+     "quantity": 1,
+     "unit_type": null,
+     "stock_status": null,
+     "picture": {
+      "thumbnail": "https://letimo.api.keycrm.app/file-storage/remote?url=https%3A%2F%2Fcontent2.rozetka.com.ua%2Fgoods%2Fimages%2Foriginal%2F407879963.jpg"
+     },
+     "comment": null,
+     "properties": [],
+     "product_status_id": null,
+     "created_at": "2026-12-16T16:58:17.000000Z",
+     "updated_at": "2026-12-16T17:08:18.000000Z",
+     "shipment_type": null
+    }
+   ],
    "payments": [
     {
      "id": 630,
+     "destination_id": 391,
+     "destination_type": "order",
      "amount": 520,
-     "status": "paid",
-     "fiscal": {
+     "source_currency": "UAH",
+     "actual_amount": 520,
+     "actual_currency": "UAH",
+     "is_expense": false,
+     "payment_method_id": 15,
+     "expense_type_id": null,
+     "transaction_uuid": "1050056214",
+     "invoice_url": null,
+     "register_id": 1,
+     "bill_id": null,
+     "bill_type": null,
+     "related_payment_id": null,
+     "fiscal_result": {
       "url": "https://cabinet.tax.gov.ua/cashregs/check?id=F5uILj49SF4&date=20261216&time=19%3A20%3A37&fn=4001543187&sm=520.00&mac=0de5b6acfa9c8eabd4a470a45d2136958920dc3c951a2f6455092395027a22a1",
       "uuid": "08670e46-ba2a-4830-a137-18f8c9723333",
       "amount": 520,
@@ -250,109 +105,482 @@
       "payment_name": "Безготівкова",
       "payment_type": "full"
      },
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
+     "fiscal_status": "done",
+     "description": "",
+     "status": "paid",
+     "payment_date": "2026-12-16T16:47:31.000000Z",
+     "created_at": "2026-12-16T16:58:17.000000Z",
+     "updated_at": "2026-12-16T17:31:15.000000Z"
     }
    ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LT3578451 Теплий зимовий шолом «Мімі» Talvi хакі 44–46 см ×1 520"
-   ]
-  },
-  {
-   "id": 390,
-   "ext": "447731858",
-   "created": "2026-12-16T16:33:08.000000Z",
-   "source": 4,
-   "total": 1428,
-   "paid": 0,
-   "status": "Передано в доставку",
+   "status": {
+    "id": 8,
+    "name": "Передано в доставку",
+    "alias": "peredano_v_dostavku",
+    "is_active": true,
+    "group_id": 4,
+    "is_closing_order": false,
+    "is_reserved": false,
+    "expiration_period": 172800,
+    "created_at": "2026-08-20T06:47:21.000000Z",
+    "updated_at": "2026-11-30T08:44:29.000000Z",
+    "deleted_at": null
+   },
+   "custom_fields": [],
    "tags": [],
-   "custom": [],
+   "manager": {
+    "id": 4,
+    "first_name": "Дмитро",
+    "last_name": "Климович",
+    "email": "dklym.inc@gmail.com",
+    "username": null,
+    "phone": "380938857172",
+    "role_id": 1,
+    "avatar_id": null,
+    "status": "active",
+    "last_logged_at": "2026-12-17T13:15:23.000000Z",
+    "ready_at": null,
+    "is_ready": true,
+    "use_2fa": false,
+    "created_at": "2026-11-24T19:14:39.000000Z",
+    "updated_at": "2026-12-17T13:15:23.000000Z",
+    "deleted_at": null,
+    "full_name": "Дмитро Климович"
+   },
+   "shipping": {
+    "delivery_service_id": 1,
+    "shipping_status": "invoice",
+    "shipping_date_actual": null
+   },
+   "buyer": {
+    "id": 325
+   },
+   "assigned": []
+  },
+  "392": {
+   "id": 392,
+   "source_uuid": "49",
+   "global_source_uuid": "49",
+   "status_on_source": "В обробці",
+   "source_id": 2,
+   "client_id": 326,
+   "grand_total": 811,
+   "total_discount": 0,
+   "margin_sum": 424.81,
+   "expenses_sum": 0,
+   "discount_amount": 0,
+   "discount_percent": null,
+   "shipping_price": null,
+   "taxes": "0.00",
+   "register_id": null,
+   "fiscal_result": [],
+   "fiscal_status": null,
+   "shipping_type_id": null,
+   "status_group_id": 4,
+   "status_id": 8,
+   "closed_from": null,
+   "status_expired_at": "2026-12-18T20:49:51.000000Z",
+   "status_changed_at": "2026-12-16T20:49:51.000000Z",
+   "parent_id": null,
+   "manager_comment": null,
+   "client_comment": "Передзвонити: так",
+   "discount_data": null,
+   "is_gift": false,
+   "promocode": "",
+   "wrap_price": null,
+   "gift_wrap": false,
+   "payment_status": "paid",
+   "gift_message": null,
+   "last_synced_at": "2026-12-16 21:10:25",
+   "created_at": "2026-12-16T18:57:47.000000Z",
+   "updated_at": "2026-12-16T21:10:25.000000Z",
+   "closed_at": null,
+   "ordered_at": "2026-12-16T18:57:45.000000Z",
+   "source_updated_at": "2026-12-16T18:57:45.000000Z",
+   "deleted_at": null,
+   "payments_total": 811,
+   "products_total": 811,
+   "is_expired": false,
+   "has_reserves": false,
+   "buyer_comment": "Передзвонити: так",
+   "products": [
+    {
+     "id": 439,
+     "sku": "LETIMO-037",
+     "variation_id": null,
+     "publication_source_uuid": "LETIMO-037",
+     "name": "Ромпер флісовий з кишенями LETIMO, рожевий, 86 см",
+     "upsale": false,
+     "price": 811,
+     "discount_amount": 0,
+     "discount_percent": 0,
+     "individual_discount": 0,
+     "loyalty_discount": 0,
+     "total_discount": 0,
+     "purchased_price": 386.19,
+     "price_sold": 811,
+     "quantity": 1,
+     "unit_type": null,
+     "stock_status": "reserved",
+     "picture": {
+      "thumbnail": "https://letimo.api.keycrm.app/file-storage/remote?url=https%3A%2F%2Fletimo.com.ua%2Fcontent%2Fimages%2F50%2F72442462386488_%2B49b24e9b80.jpg"
+     },
+     "comment": null,
+     "properties": [],
+     "product_status_id": null,
+     "created_at": "2026-12-16T18:57:47.000000Z",
+     "updated_at": "2026-12-16T18:57:47.000000Z",
+     "shipment_type": "warehouse",
+     "warehouse": {
+      "id": 1,
+      "name": "Бутик LETIMO (Роксолани, 3)",
+      "description": "Єдиний власний склад: бутик + відвантаження онлайн-замовлень",
+      "is_active": true,
+      "is_default": true,
+      "address_id": 1,
+      "created_at": "2026-08-20T06:47:22.000000Z",
+      "updated_at": "2026-11-24T19:36:04.000000Z",
+      "deleted_at": null
+     }
+    }
+   ],
    "payments": [
     {
-     "id": 628,
-     "amount": 1428,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
+     "id": 631,
+     "destination_id": 392,
+     "destination_type": "order",
+     "amount": 811,
+     "source_currency": "UAH",
+     "actual_amount": 811,
+     "actual_currency": "UAH",
+     "is_expense": false,
+     "payment_method_id": 27,
+     "expense_type_id": null,
+     "transaction_uuid": "2_49",
+     "invoice_url": null,
+     "register_id": null,
+     "bill_id": null,
+     "bill_type": null,
+     "related_payment_id": null,
+     "fiscal_result": [],
+     "fiscal_status": null,
+     "description": "",
+     "status": "paid",
+     "payment_date": "2026-12-16T18:57:57.000000Z",
+     "created_at": "2026-12-16T18:57:47.000000Z",
+     "updated_at": "2026-12-16T18:57:57.000000Z"
     }
    ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "TALVI-02403-84674 Хутряна шапка «Вушанка», молочний, 54–58 см ×6 238"
-   ]
-  },
-  {
-   "id": 389,
-   "ext": "915777890",
-   "created": "2026-12-16T10:32:56.000000Z",
-   "source": 5,
-   "total": 341,
-   "paid": 0,
-   "status": "Доставляється",
+   "status": {
+    "id": 8,
+    "name": "Передано в доставку",
+    "alias": "peredano_v_dostavku",
+    "is_active": true,
+    "group_id": 4,
+    "is_closing_order": false,
+    "is_reserved": false,
+    "expiration_period": 172800,
+    "created_at": "2026-08-20T06:47:21.000000Z",
+    "updated_at": "2026-11-30T08:44:29.000000Z",
+    "deleted_at": null
+   },
+   "custom_fields": [],
    "tags": [],
-   "custom": [],
+   "manager": {
+    "id": 4,
+    "first_name": "Дмитро",
+    "last_name": "Климович",
+    "email": "dklym.inc@gmail.com",
+    "username": null,
+    "phone": "380938857172",
+    "role_id": 1,
+    "avatar_id": null,
+    "status": "active",
+    "last_logged_at": "2026-12-17T13:15:23.000000Z",
+    "ready_at": null,
+    "is_ready": true,
+    "use_2fa": false,
+    "created_at": "2026-11-24T19:14:39.000000Z",
+    "updated_at": "2026-12-17T13:15:23.000000Z",
+    "deleted_at": null,
+    "full_name": "Дмитро Климович"
+   },
+   "shipping": {
+    "delivery_service_id": 1,
+    "shipping_status": "invoice",
+    "shipping_date_actual": null
+   },
+   "buyer": {
+    "id": 326
+   },
+   "assigned": [],
+   "warehouse": {
+    "id": 1,
+    "name": "Бутик LETIMO (Роксолани, 3)",
+    "description": "Єдиний власний склад: бутик + відвантаження онлайн-замовлень",
+    "is_active": true,
+    "is_default": true,
+    "address_id": 1,
+    "created_at": "2026-08-20T06:47:22.000000Z",
+    "updated_at": "2026-11-24T19:36:04.000000Z",
+    "deleted_at": null
+   }
+  },
+  "393": {
+   "id": 393,
+   "source_uuid": "447763355",
+   "global_source_uuid": "447763355",
+   "status_on_source": "Принят",
+   "source_id": 4,
+   "client_id": 327,
+   "grand_total": 238,
+   "total_discount": 0,
+   "margin_sum": 169.96,
+   "expenses_sum": 23.04,
+   "discount_amount": null,
+   "discount_percent": null,
+   "shipping_price": null,
+   "taxes": null,
+   "register_id": null,
+   "fiscal_result": [],
+   "fiscal_status": "done",
+   "shipping_type_id": null,
+   "status_group_id": 4,
+   "status_id": 8,
+   "closed_from": null,
+   "status_expired_at": "2026-12-18T20:49:51.000000Z",
+   "status_changed_at": "2026-12-16T20:49:51.000000Z",
+   "parent_id": null,
+   "manager_comment": "Дешевая доставка. 10 грн — продавец, при заказах от 200 грн;. 30 грн — продавец, при заказах от 700 грн;. Остаток — Prom..",
+   "client_comment": "Передзвонити: так",
+   "discount_data": null,
+   "is_gift": false,
+   "promocode": null,
+   "wrap_price": null,
+   "gift_wrap": false,
+   "payment_status": "paid",
+   "gift_message": null,
+   "last_synced_at": "2026-12-16 19:10:28",
+   "created_at": "2026-12-16T18:59:20.000000Z",
+   "updated_at": "2026-12-16T20:49:51.000000Z",
+   "closed_at": null,
+   "ordered_at": "2026-12-16T18:52:43.000000Z",
+   "source_updated_at": "2026-12-16T18:53:25.000000Z",
+   "deleted_at": null,
+   "payments_total": 238,
+   "products_total": 238,
+   "is_expired": false,
+   "has_reserves": false,
+   "buyer_comment": "Передзвонити: так",
+   "products": [
+    {
+     "id": 440,
+     "sku": "TALVI-02403-84674",
+     "variation_id": null,
+     "publication_source_uuid": "3264464037",
+     "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
+     "upsale": false,
+     "price": 238,
+     "discount_amount": 0,
+     "discount_percent": 0,
+     "individual_discount": 0,
+     "loyalty_discount": 0,
+     "total_discount": 0,
+     "purchased_price": 45,
+     "price_sold": 238,
+     "quantity": 1,
+     "unit_type": "шт.",
+     "stock_status": null,
+     "picture": {
+      "thumbnail": "https://letimo.api.keycrm.app/file-storage/remote?url=https%3A%2F%2Fimages.prom.ua%2F7864171937_w100_h100_mehovaya-shapka-ushanka.jpg"
+     },
+     "comment": null,
+     "properties": [],
+     "product_status_id": null,
+     "created_at": "2026-12-16T18:59:20.000000Z",
+     "updated_at": "2026-12-16T19:08:15.000000Z",
+     "shipment_type": null
+    }
+   ],
    "payments": [
     {
-     "id": 626,
-     "amount": 341,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
+     "id": 633,
+     "destination_id": 393,
+     "destination_type": "order",
+     "amount": 238,
+     "source_currency": "UAH",
+     "actual_amount": 238,
+     "actual_currency": "UAH",
+     "is_expense": false,
+     "payment_method_id": 12,
+     "expense_type_id": null,
+     "transaction_uuid": "447763355",
+     "invoice_url": null,
+     "register_id": 1,
+     "bill_id": null,
+     "bill_type": null,
+     "related_payment_id": null,
+     "fiscal_result": {
+      "url": "https://cabinet.tax.gov.ua/cashregs/check?id=9g8gflQitF8&date=20261216&time=20%3A59%3A23&fn=4001543187&sm=238.00&mac=68b38a00bd35ac182eb22827f1bc91de7b4386bf693e0e70dbf85feac661cbb1",
+      "uuid": "869b4e93-0444-4391-8aff-7c9a9c5ca76d",
+      "amount": 238,
+      "fiscal_url": "https://check.checkbox.ua/869b4e93-0444-4391-8aff-7c9a9c5ca76d",
+      "fiscal_code": "9g8gflQitF8",
+      "payment_cash": false,
+      "payment_name": "Безготівкова",
+      "payment_type": "full"
+     },
+     "fiscal_status": "done",
+     "description": "",
+     "status": "paid",
+     "payment_date": "2026-12-16T18:52:57.000000Z",
+     "created_at": "2026-12-16T18:59:20.000000Z",
+     "updated_at": "2026-12-16T18:59:23.000000Z"
     }
    ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LT3429451-1gika Шапка з вушками «Ніккі» + фліс Talvi хакі 36–38 см ×1 341"
-   ]
-  },
-  {
-   "id": 388,
-   "ext": "915766891",
-   "created": "2026-12-16T09:26:45.000000Z",
-   "source": 5,
-   "total": 1400,
-   "paid": 0,
-   "status": "Доставляється",
+   "status": {
+    "id": 8,
+    "name": "Передано в доставку",
+    "alias": "peredano_v_dostavku",
+    "is_active": true,
+    "group_id": 4,
+    "is_closing_order": false,
+    "is_reserved": false,
+    "expiration_period": 172800,
+    "created_at": "2026-08-20T06:47:21.000000Z",
+    "updated_at": "2026-11-30T08:44:29.000000Z",
+    "deleted_at": null
+   },
+   "custom_fields": [],
    "tags": [],
-   "custom": [],
-   "payments": [
-    {
-     "id": 624,
-     "amount": 1400,
-     "status": "not_paid",
-     "fiscal": [],
-     "keys": [
-      "fiscal_result",
-      "fiscal_status"
-     ]
-    }
-   ],
-   "okeys": [
-    "fiscal_result",
-    "fiscal_status"
-   ],
-   "items": [
-    "LT1597451 Дитячі черевики для дівчинки Clibee KA799-4 24 ×1 1400"
-   ]
+   "manager": {
+    "id": 4,
+    "first_name": "Дмитро",
+    "last_name": "Климович",
+    "email": "dklym.inc@gmail.com",
+    "username": null,
+    "phone": "380938857172",
+    "role_id": 1,
+    "avatar_id": null,
+    "status": "active",
+    "last_logged_at": "2026-12-17T13:15:23.000000Z",
+    "ready_at": null,
+    "is_ready": true,
+    "use_2fa": false,
+    "created_at": "2026-11-24T19:14:39.000000Z",
+    "updated_at": "2026-12-17T13:15:23.000000Z",
+    "deleted_at": null,
+    "full_name": "Дмитро Климович"
+   },
+   "shipping": {
+    "delivery_service_id": 1,
+    "shipping_status": "invoice",
+    "shipping_date_actual": null
+   },
+   "buyer": {
+    "id": 327
+   },
+   "assigned": []
   }
+ },
+ "payment_methods": {
+  "message": "The route v1/payment-method could not be found."
+ },
+ "statuses": [
+  [
+   1,
+   "new",
+   1
+  ],
+  [
+   2,
+   "presence_confirmed",
+   2
+  ],
+  [
+   3,
+   "waiting_for_email_response",
+   2
+  ],
+  [
+   4,
+   "waiting_for_prepayment",
+   2
+  ],
+  [
+   5,
+   "transferred_to_production",
+   3
+  ],
+  [
+   6,
+   "manufacturing",
+   3
+  ],
+  [
+   7,
+   "manufactured",
+   3
+  ],
+  [
+   8,
+   "Передано в доставку",
+   4
+  ],
+  [
+   9,
+   "Доставляється",
+   4
+  ],
+  [
+   10,
+   "departing",
+   4
+  ],
+  [
+   11,
+   "in_transit",
+   4
+  ],
+  [
+   12,
+   "completed",
+   5
+  ],
+  [
+   13,
+   "incorrect_data",
+   6
+  ],
+  [
+   14,
+   "underbid",
+   6
+  ],
+  [
+   15,
+   "not_available",
+   6
+  ],
+  [
+   16,
+   "bought_elsewhere",
+   6
+  ],
+  [
+   17,
+   "delivery_did_not_arrange",
+   6
+  ],
+  [
+   18,
+   "did_not_arrange_price",
+   6
+  ],
+  [
+   19,
+   "canceled",
+   6
+  ]
  ]
 }
