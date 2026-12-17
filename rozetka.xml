@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-17 15:44">
+<yml_catalog date="2026-12-17 16:14">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -22299,7 +22299,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3394" available="true">
+   <offer id="3394" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -22310,7 +22310,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков помогает при приучении к горшку. Это не замена подгузника: малыш чувствует, что мокро, и побыстрее учится проситься.</p><h3> Что важно</h3><ul><li> Четыре слоя: хлопчатобумажная махра к телу, поглотительный слой, махра на мембране и хлопковый трикотаж снаружи.</li><li> Мембрана задерживает влажный пол и мебель остается сухой.</li><li> Без кнопок и липучек: ребенок учится снимать трусики сам.</li><li> Размер по весу: 1611 кг, 2915 кг, 31217 кг.</li></ul><h3> Уход</h3><p> Стирать в стиральной машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно, иначе подтекают трусики. Если требуется полная сухость, лучше выбрать многоразовые подгузники.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/99448533600946_%2B6edb250930.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/73210802947084_%2Bdef2308621.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/14845065254274_%2B3bfebcfe63.jpg</picture>
