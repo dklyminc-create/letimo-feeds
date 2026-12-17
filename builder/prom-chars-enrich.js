@@ -97,7 +97,9 @@ function main() {
     // раніше брався перший за порядком і 41 різновид Монно не збігся з правилом. Спершу шукаємо за «Відтінок», потім за «Колір».
     const nc = (x) => String(x || "").toLowerCase().replace(/[\s\-‐‑–—]+/g, "").replace(/[ʼ'’`]/g, "").replace(/ё/g, "е");
     const ruleOf = (o) => { const sh = pvOf(o.body, "Відтінок"), ko = pvOf(o.body, "Колір");
-      return PH.find((q) => String(q.group) === String(o.gid) && sh && nc(q.col) === nc(sh)) || PH.find((q) => String(q.group) === String(o.gid) && ko && nc(q.col) === nc(ko)) || null; };
+      return PH.find((q) => String(q.group) === String(o.gid) && sh && nc(q.col) === nc(sh)) || PH.find((q) => String(q.group) === String(o.gid) && ko && nc(q.col) === nc(ko))
+        // 17.12.2026: правило без поля col діє на всю групу (взуття Apawwa без кольору в параметрах; додаткові кадри до єдиного фото)
+        || PH.find((q) => String(q.group) === String(o.gid) && !q.col) || null; };
     const rl = offers.map(ruleOf);
     { const un = {}; offers.forEach((o, i) => { if (rl[i] || !PH.some((q) => String(q.group) === String(o.gid))) return; const k = o.gid + " | Відтінок=" + pvOf(o.body, "Відтінок") + " | Колір=" + pvOf(o.body, "Колір"); un[k] = (un[k] || 0) + 1; });
       const ks = Object.keys(un); console.log("PHOTO-RULES: без правила " + ks.length + " комбінацій кольору" + (ks.length ? ": " + ks.map((k) => k + " ×" + un[k]).join("; ") : "")); }
