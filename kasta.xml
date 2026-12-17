@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-17 17:40">
+<yml_catalog date="2026-12-17 17:53">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -26348,7 +26348,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2419" available="true">
+   <offer id="2419" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -26357,7 +26357,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чоловічок &laquo;Kappi&raquo; з тканини &laquo;капітоні&raquo; &mdash; теплий і зручний.</p>    <h3>Що важливо</h3>    <ul>   <li>Склад: 100% бавовна; два шари трикотажу, простьобані разом.</li>   <li>Застібка в обидві ніжки.</li>   <li>Теплий і натуральний.</li>   <li>Для сну й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Прати при 30&ndash;40 &deg;C, сушити природним способом.</p>    <p><strong>Порада LETIMO:</strong> двошаровий трикотаж замінює кофту в прохолодну погоду.</p>  ]]></description_ua>
 <price>834</price>
 <price_old>834</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/39429734180037_%2B3e5e1f4d10.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-kappi-vanilnyi-68-3-6-mis.-95246721233782_%2B1e72ca12d6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-kappi-vanilnyi-68-3-6-mis.-19214649467259_%2B00f5cde68f.jpg</picture>
