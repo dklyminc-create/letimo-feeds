@@ -350,14 +350,26 @@ function main() {
     const base = (shade, cv) => { const s = low(shade).replace(/^[a-z]?-?\d+\s+/i, "").replace(/^-?\d+\s+/, "").trim(); if (!s || /,|\/| і | з |принт|квіт|зірк|смуж|клітин|горош|ведмед|сердеч|різнокол/.test(s)) return null;
       const ex = cv.find((v) => low(v) === s); if (ex) return ex;
       for (const [re, c] of FAM) if (re.test(s)) { for (const x of c) if (cv.includes(x)) return x; return null; } return null; };
+    // 17.12.2026 (Дмитро: «разом все»): розширені відповідники відтінків → колір довідника: коди-префікси «(1044) Коричневий», «KZ050 Сірий»,
+    // «меланж», сизий/попелястий → Сірий, світла оливка, ніжно-/темно-рожевий, ліловий, м'ята/корал (лише значення, що є в довіднику категорії).
+    // ЛИШЕ для НОВИХ груп (жодного офферу немає в кабінеті, _data/prom-cats.json): у наявних групах кабінету вісь — «Відтінок»
+    // (перевірено: 4 пробні групи), і Prom не дає перебудувати вісь імпортом на «Колір» («різновиди у файлі та кабінеті побудовані на різних характеристиках»).
+    let CAB = new Set(); try { for (const r of JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-cats.json"), "utf8")).rows || []) CAB.add(String(r[1])); } catch (e) {}
+    const FAMX = [[/^((світл\S*|ніжн\S*|темн\S*)[- ]?)?(молочн|айвор|слонов)/, ["Молочний", "Білий"]], [/^капучі/, ["Капучино", "Бежевий"]],
+      [/^(сизий|попелят)/, ["Сірий"]], [/^(ніжно-рожев|темно-рожев|темн\S* рожев)/, ["Рожевий"]], [/^((світл\S*|темн\S*|пастельн\S*) )?олив/, ["Оливковий", "Хакі"]],
+      [/^((світл\S*|темн\S*|яскрав\S*)[- ]?)?лілов/, ["Ліловий", "Бузковий", "Фіолетовий"]], [/^аметист/, ["Фіолетовий"]], [/^світл\S* (бузок|бузков|лаванд)/, ["Бузковий", "Фіолетовий"]],
+      [/^(світло-|темна? )?(м'ят|ментол)/, ["Ментоловий", "М'ятний"]], [/^корал/, ["Кораловий"]]];
+    const baseX = (shade, cv) => { const s = low(shade).replace(/^\(\s*[a-z0-9]+\s*\)\s*/i, "").replace(/^[a-z]{1,4}\d+\s+/i, "").replace(/ меланж$/, "").trim();
+      for (const [re, c] of FAMX) if (re.test(s)) { for (const x of c) if (cv.includes(x)) return x; return null; }
+      return base(s, cv); };
     const re = /<offer\b([^>]*)>([\s\S]*?)<\/offer>/g; const grp = {}; let mm;
     const pv = (b, n) => { const r = b.match(new RegExp('<param name="' + n + '"[^>]*>([\\s\\S]*?)</param>')); return r ? unx(r[1]) : null; };
-    while ((mm = re.exec(out))) { const at = mm[1], b = mm[2]; const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; (grp[g] = grp[g] || []).push({ sh: pv(b, "Відтінок"), co: pv(b, "Колір") }); }
+    while ((mm = re.exec(out))) { const at = mm[1], b = mm[2]; const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; (grp[g] = grp[g] || []).push({ id: (at.match(/\bid="([^"]+)"/) || [])[1], sh: pv(b, "Відтінок"), co: pv(b, "Колір") }); }
     const dec = {}; let nSw = 0, nSame = 0, nNo = 0;
     for (const [g, L] of Object.entries(grp)) {
       const D = dict[gcat[g]]; const cv = D && D["Колір"] ? Object.keys(D["Колір"].v || {}).filter(Boolean) : []; if (!cv.length) continue;
       if (lockedG.has(g) || L.some((x) => !x.sh) || L.some((x) => x.co)) continue; // або без відтінку, або колір уже є — не чіпаємо
-      const m = L.map((x) => base(x.sh, cv)); if (m.some((x) => !x)) { nNo++; continue; }
+      let m = L.map((x) => base(x.sh, cv)); if (m.some((x) => !x) && CAB.size > 1000 && L.every((x) => !CAB.has(String(x.id)))) m = L.map((x) => baseX(x.sh, cv)); if (m.some((x) => !x)) { nNo++; continue; }
       const shades = new Set(L.map((x) => x.sh)), cols = new Set(m);
       if (cols.size === 1) { dec[g] = { mode: "same", map: Object.fromEntries(L.map((x, i) => [x.sh, m[i]])) }; nSame++; }
       else if (cols.size === shades.size) { dec[g] = { mode: "switch", map: Object.fromEntries(L.map((x, i) => [x.sh, m[i]])) }; nSw++; }
