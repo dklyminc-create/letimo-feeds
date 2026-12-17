@@ -1,296 +1,401 @@
 {
- "_про": "17.12.2026: нові кадри моделі (колір одягу = колір варіанта; на хлопчачих картках хлопчик). Файли в img/prom-fix/. Перше фото (товар на білому) лишається, крім keep_first=false.",
- "rules": [
-  {
-   "name": "Монно хлопчик Блакитний",
-   "group": "93561451",
-   "col": "Блакитний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-01.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Світлий джинс",
-   "group": "93561451",
-   "col": "Світлий джинс",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-02.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Білий",
-   "group": "93561451",
-   "col": "Білий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-03.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Світло-бежевий",
-   "group": "93561451",
-   "col": "Світло-бежевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-04.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Небесний",
-   "group": "93561451",
-   "col": "Небесний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-05.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Джинс",
-   "group": "93561451",
-   "col": "Джинс",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-06.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Коричневий",
-   "group": "93561451",
-   "col": "Коричневий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-07.jpg"
-   ],
-   "first_from_size": "80–86",
-   "first_for_sizes": [
-    "74–80"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Світлий хакі",
-   "group": "93561451",
-   "col": "Світлий хакі",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-08.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Чорний",
-   "group": "93561451",
-   "col": "Чорний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-09.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Темно-бежевий",
-   "group": "93561451",
-   "col": "Темно-бежевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-10.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Молочний",
-   "group": "93561451",
-   "col": "Молочний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-11.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Кавовий",
-   "group": "93561451",
-   "col": "Кавовий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-12.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Світло-сірий",
-   "group": "93561451",
-   "col": "Світло-сірий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-13.jpg"
-   ]
-  },
-  {
-   "name": "Монно хлопчик Бежевий",
-   "group": "93561451",
-   "col": "Бежевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-14.jpg"
-   ],
-   "keep_first": false
-  },
-  {
-   "name": "Монно хлопчик Червоний",
-   "group": "93561451",
-   "col": "Червоний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-15.jpg"
-   ],
-   "keep_first": false
-  },
-  {
-   "name": "Монно хлопчик Темно-сірий",
-   "group": "93561451",
-   "col": "Темно-сірий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-16.jpg"
-   ],
-   "keep_first": false
-  },
-  {
-   "name": "Монно дівчинка Рожевий",
-   "group": "3561451",
-   "col": "Рожевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-01.jpg"
-   ]
-  },
-  {
-   "name": "Монно дівчинка Лавандовий",
-   "group": "3561451",
-   "col": "Лавандовий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-02.jpg"
-   ]
-  },
-  {
-   "name": "Монно дівчинка Пудра",
-   "group": "3561451",
-   "col": "Пудра",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-03.jpg"
-   ]
-  },
-  {
-   "name": "Монно дівчинка Світло-рожевий",
-   "group": "3561451",
-   "col": "Світло-рожевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-04.jpg"
-   ]
-  },
-  {
-   "name": "Монно дівчинка Світла пудра",
-   "group": "3561451",
-   "col": "Світла пудра",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-05.jpg"
-   ],
-   "keep_first": false
-  },
-  {
-   "name": "Реймі Чорний",
-   "group": "3738451",
-   "col": "Чорний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-01.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Молочний",
-   "group": "3738451",
-   "col": "Молочний",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-02.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-02.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Світло-бежевий",
-   "group": "3738451",
-   "col": "Світло-бежевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-03.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-03.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Бежевий",
-   "group": "3738451",
-   "col": "Бежевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-04.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-04.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Капучино",
-   "group": "3738451",
-   "col": "Капучино",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-05.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-05.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Сірий меланж",
-   "group": "3738451",
-   "col": "Сірий меланж",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-06.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-06.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Рожевий",
-   "group": "93738451",
-   "col": "Рожевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-07.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Темно-сірий",
-   "group": "3738451",
-   "col": "Темно-сірий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-08.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-08.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Темно-бежевий",
-   "group": "3738451",
-   "col": "Темно-бежевий",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-09.jpg"
-   ]
-  },
-  {
-   "name": "Реймі Айворі",
-   "group": "3738451",
-   "col": "Айворі",
-   "models": [
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-10.jpg",
-    "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-10.jpg"
-   ]
-  },
-  {
-   "name": "Apawwa ABD5521R чорні (2-й кадр)",
-   "group": "1589451",
-   "models": [
-    "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_101226_d8c263fc-23b6-44ae-8051-1c77303a8d81.bd297e78802761b54c48306bba5c023d15132f0b7a0b974514bc92937ebf4392.png"
-   ]
-  },
-  {
-   "name": "Apawwa ABD0166R чорні (2-й кадр)",
-   "group": "1590451",
-   "models": [
-    "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_100531_c44f3ff7-78cd-4826-b03a-62077e37ebfb.d5f6cdcb6d8a956b03f10d250a9f1860782f53f611f6933551b4981042e6f19e.png"
-   ]
-  },
-  {
-   "name": "Apawwa ABQ0771R (2-й кадр)",
-   "group": "1591451",
-   "models": [
-    "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_101229_0d6114fd-3453-4c2d-85fa-86bc35661bde.6e41279fa0c7bb87e99a2b65c33c5dfafe5455ef64883bfc406ba6b3884dd57d.png"
-   ]
-  },
-  {
-   "name": "Apawwa ABD0026R чорні (2-й кадр)",
-   "group": "1592451",
-   "models": [
-    "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_101234_6170e18b-f9d1-47fc-a570-57a2f58b99c4.954eb0c867681bf4fe1ccf65014732ca0d67a039680b63a31db0ee94e1eaa074.png"
-   ]
-  }
- ]
+  "_про": "17.12.2026: нові кадри моделі (колір одягу = колір варіанта; на хлопчачих картках хлопчик). Файли в img/prom-fix/. Перше фото (товар на білому) лишається, крім keep_first=false.",
+  "rules": [
+    {
+      "name": "Монно хлопчик Блакитний",
+      "group": "93561451",
+      "col": "Блакитний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-01.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Світлий джинс",
+      "group": "93561451",
+      "col": "Світлий джинс",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-02.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Білий",
+      "group": "93561451",
+      "col": "Білий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-03.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Світло-бежевий",
+      "group": "93561451",
+      "col": "Світло-бежевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-04.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Небесний",
+      "group": "93561451",
+      "col": "Небесний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-05.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Джинс",
+      "group": "93561451",
+      "col": "Джинс",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-06.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Коричневий",
+      "group": "93561451",
+      "col": "Коричневий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-07.jpg"
+      ],
+      "first_from_size": "80–86",
+      "first_for_sizes": [
+        "74–80"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Світлий хакі",
+      "group": "93561451",
+      "col": "Світлий хакі",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-08.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Чорний",
+      "group": "93561451",
+      "col": "Чорний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-09.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Темно-бежевий",
+      "group": "93561451",
+      "col": "Темно-бежевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-10.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Молочний",
+      "group": "93561451",
+      "col": "Молочний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-11.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Кавовий",
+      "group": "93561451",
+      "col": "Кавовий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-12.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Світло-сірий",
+      "group": "93561451",
+      "col": "Світло-сірий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-13.jpg"
+      ]
+    },
+    {
+      "name": "Монно хлопчик Бежевий",
+      "group": "93561451",
+      "col": "Бежевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-14.jpg"
+      ],
+      "keep_first": false
+    },
+    {
+      "name": "Монно хлопчик Червоний",
+      "group": "93561451",
+      "col": "Червоний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-15.jpg"
+      ],
+      "keep_first": false
+    },
+    {
+      "name": "Монно хлопчик Темно-сірий",
+      "group": "93561451",
+      "col": "Темно-сірий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mb-16.jpg"
+      ],
+      "keep_first": false
+    },
+    {
+      "name": "Монно дівчинка Рожевий",
+      "group": "3561451",
+      "col": "Рожевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-01.jpg"
+      ]
+    },
+    {
+      "name": "Монно дівчинка Лавандовий",
+      "group": "3561451",
+      "col": "Лавандовий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-02.jpg"
+      ]
+    },
+    {
+      "name": "Монно дівчинка Пудра",
+      "group": "3561451",
+      "col": "Пудра",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-03.jpg"
+      ]
+    },
+    {
+      "name": "Монно дівчинка Світло-рожевий",
+      "group": "3561451",
+      "col": "Світло-рожевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-04.jpg"
+      ]
+    },
+    {
+      "name": "Монно дівчинка Світла пудра",
+      "group": "3561451",
+      "col": "Світла пудра",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/mg-05.jpg"
+      ],
+      "keep_first": false
+    },
+    {
+      "name": "Реймі Чорний",
+      "group": "3738451",
+      "col": "Чорний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-01.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Молочний",
+      "group": "3738451",
+      "col": "Молочний",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-02.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-02.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Світло-бежевий",
+      "group": "3738451",
+      "col": "Світло-бежевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-03.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-03.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Бежевий",
+      "group": "3738451",
+      "col": "Бежевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-04.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-04.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Капучино",
+      "group": "3738451",
+      "col": "Капучино",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-05.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-05.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Сірий меланж",
+      "group": "3738451",
+      "col": "Сірий меланж",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-06.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-06.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Рожевий",
+      "group": "93738451",
+      "col": "Рожевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-07.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Темно-сірий",
+      "group": "3738451",
+      "col": "Темно-сірий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-08.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-08.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Темно-бежевий",
+      "group": "3738451",
+      "col": "Темно-бежевий",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-09.jpg"
+      ]
+    },
+    {
+      "name": "Реймі Айворі",
+      "group": "3738451",
+      "col": "Айворі",
+      "models": [
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/ra-10.jpg",
+        "https://dklyminc-create.github.io/letimo-feeds/img/prom-fix/rb-10.jpg"
+      ]
+    },
+    {
+      "name": "Apawwa ABD5521R чорні (2-й кадр)",
+      "group": "1589451",
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_101226_d8c263fc-23b6-44ae-8051-1c77303a8d81.bd297e78802761b54c48306bba5c023d15132f0b7a0b974514bc92937ebf4392.png"
+      ]
+    },
+    {
+      "name": "Apawwa ABD0166R чорні (2-й кадр)",
+      "group": "1590451",
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_100531_c44f3ff7-78cd-4826-b03a-62077e37ebfb.d5f6cdcb6d8a956b03f10d250a9f1860782f53f611f6933551b4981042e6f19e.png"
+      ]
+    },
+    {
+      "name": "Apawwa ABQ0771R (2-й кадр)",
+      "group": "1591451",
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_101229_0d6114fd-3453-4c2d-85fa-86bc35661bde.6e41279fa0c7bb87e99a2b65c33c5dfafe5455ef64883bfc406ba6b3884dd57d.png"
+      ]
+    },
+    {
+      "name": "Apawwa ABD0026R чорні (2-й кадр)",
+      "group": "1592451",
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_101234_6170e18b-f9d1-47fc-a570-57a2f58b99c4.954eb0c867681bf4fe1ccf65014732ca0d67a039680b63a31db0ee94e1eaa074.png"
+      ]
+    },
+    {
+      "name": "MagBaby 17451",
+      "group": 17451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102129_f9a8cd24-445b-4d89-b904-10452f273db1.ff81415234873217dbfb5f724f6562428f6ee505e2f27b29b6b13afd061d6560.png"
+      ]
+    },
+    {
+      "name": "MagBaby 18451",
+      "group": 18451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102131_e32ec3db-195c-4ea1-9353-33f9d58e1e09.69f3db338c25d37931b4456f971ce9227fb00619c38992e1696fd5a4928ba46f.png"
+      ]
+    },
+    {
+      "name": "MagBaby 34451",
+      "group": 34451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102133_bea95c75-0c26-4cad-b0b9-b2a40581c1fd.7c43e049d7aa099854b37b5f7b9aa2ed09ae334ce6063c014e87de526496c0e8.png"
+      ]
+    },
+    {
+      "name": "MagBaby 65451",
+      "group": 65451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102136_cccdfb34-f13a-4535-82e0-52b77f57ca3a.0e22505d5d46cc1f13e6c60c33087c7b9e8aa3f19c219b05c344e5be086148a3.png"
+      ]
+    },
+    {
+      "name": "MagBaby 73451",
+      "group": 73451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102138_e2ce705d-3c7d-45c0-aaf8-c35d50ea48ee.b1c4eb00d6aca39f396b81cbcf0b5d4649618ba4d51bd50f37d7727da0f02fbc.png"
+      ]
+    },
+    {
+      "name": "MagBaby 123451",
+      "group": 123451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102151_d87bf502-5ba8-4bd4-8de4-a040c0e8c27f.78adaf84a71b51d01878ccc1907a534b439c3401de438940faf96a0a01f4c8bc.png"
+      ]
+    },
+    {
+      "name": "MagBaby 124451",
+      "group": 124451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102153_fa49b8ee-e142-4ebd-b7ca-8e3768062748.6b0782ba57762162559b328f4bb51ab61518becd6abf611d70e0f99660ee6a80.png"
+      ]
+    },
+    {
+      "name": "MagBaby 663451",
+      "group": 663451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102157_21ef958e-1a1c-4059-b403-3054b65c6ba2.dfcbd2750ac1a31ade578d82849021e3163bb5f3eaf2a099e8004f869bb34097.png"
+      ]
+    },
+    {
+      "name": "MagBaby 744451",
+      "group": 744451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102159_88f9a2a8-9cd0-44c2-8c1f-7a7dce413a95.ba3e4203ac7efdac49d023cfabe3eac3dfe6bc3c2aa364fe7b5e92bdafe7c1fe.png"
+      ]
+    },
+    {
+      "name": "MagBaby 746451",
+      "group": 746451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102203_7eb4d515-53eb-4e8d-b7ca-3859e07fbb27.f15015d32e4049d6fc57ab703c7063d458ec1c072235a529dd3fdf2a526e3ba5.png"
+      ]
+    },
+    {
+      "name": "MagBaby 902451",
+      "group": 902451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102214_cb5782a9-7673-4127-accb-5e79b9dfb8f5.6b7bb94624be0c5922ec385930318f42ed775c5d306be20c6e2e4dc8518a2640.png"
+      ]
+    },
+    {
+      "name": "MagBaby 905451",
+      "group": 905451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102216_033df06b-a3c9-41f5-acd1-0009a6d5668e.423094486035b91f6c55b8f6a17c2a98eee14bdf3ec27f8b680eb5f42ebd6619.png"
+      ]
+    },
+    {
+      "name": "MagBaby 1249451",
+      "group": 1249451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102221_abe4a638-1e52-4119-88bb-c53d3f39f024.7f15b2844686d94b16a9ff2db6ccf35cbb249382f692d091886af0268713b843.png"
+      ]
+    },
+    {
+      "name": "MagBaby 1250451",
+      "group": 1250451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102224_23895396-817a-4461-ae08-a288871c2d00.6211fc858d888b0d2536e98fd21781cd300d53358b3b09dc4e0c61f6788de21a.png"
+      ]
+    },
+    {
+      "name": "MagBaby 1251451",
+      "group": 1251451,
+      "models": [
+        "https://d8j0ntlcm91z4.cloudfront.net/user_3L25UGJgYE0Ow5V3oAWDkwqiEds/hf_20261217_102226_4b65b05e-0630-400c-8d9e-62e7d2afe594.8ce1fd1fb53e22e4136086947eb36da2043b777d8271647137055d2f5fe38388.png"
+      ]
+    }
+  ]
 }
