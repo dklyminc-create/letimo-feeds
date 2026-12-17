@@ -1,0 +1,358 @@
+{
+ "at": "2026-12-17T13:24:11.027Z",
+ "from": "2026-12-16",
+ "sources": [
+  [
+   1,
+   "Бутик LETIMO"
+  ],
+  [
+   2,
+   "Сайт letimo.com.ua"
+  ],
+  [
+   3,
+   "SalesDrive"
+  ],
+  [
+   4,
+   "Prom LETIMO"
+  ],
+  [
+   5,
+   "Rozetka LETIMO"
+  ],
+  [
+   6,
+   "Kasta LETIMO"
+  ],
+  [
+   7,
+   "Епіцентр LETIMO"
+  ],
+  [
+   9,
+   "Instagram"
+  ]
+ ],
+ "orders": [
+  {
+   "id": 397,
+   "ext": "915943135",
+   "created": "2026-12-17T13:04:28.000000Z",
+   "source": 5,
+   "total": 1850,
+   "paid": 0,
+   "status": "presence_confirmed",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 641,
+     "amount": 1850,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LT3583451 Дитячі зимові дутики Apawwa I3603R-A 26 ×1 1850"
+   ]
+  },
+  {
+   "id": 396,
+   "ext": "915868179",
+   "created": "2026-12-16T21:10:41.000000Z",
+   "source": 5,
+   "total": 1030,
+   "paid": 0,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 639,
+     "amount": 1030,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LT3566451 Плед в'язаний бавовняний «Малюк» Talvi білий 80*100см ×1 1030"
+   ]
+  },
+  {
+   "id": 395,
+   "ext": "915864651",
+   "created": "2026-12-16T20:37:29.000000Z",
+   "source": 5,
+   "total": 720,
+   "paid": 0,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 637,
+     "amount": 720,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LT3559451 Комплект з флісом «Освін» Talvi помаранчевий 48–50 см ×1 720"
+   ]
+  },
+  {
+   "id": 394,
+   "ext": "447771973",
+   "created": "2026-12-16T19:45:16.000000Z",
+   "source": 4,
+   "total": 238,
+   "paid": 0,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 635,
+     "amount": 238,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "TALVI-02403-84964 Хутряна шапка «Вушанка», світло-сірий, 54–58 см ×1 238"
+   ]
+  },
+  {
+   "id": 393,
+   "ext": "447763355",
+   "created": "2026-12-16T18:59:20.000000Z",
+   "source": 4,
+   "total": 238,
+   "paid": 238,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 633,
+     "amount": 238,
+     "status": "paid",
+     "fiscal": {
+      "url": "https://cabinet.tax.gov.ua/cashregs/check?id=9g8gflQitF8&date=20261216&time=20%3A59%3A23&fn=4001543187&sm=238.00&mac=68b38a00bd35ac182eb22827f1bc91de7b4386bf693e0e70dbf85feac661cbb1",
+      "uuid": "869b4e93-0444-4391-8aff-7c9a9c5ca76d",
+      "amount": 238,
+      "fiscal_url": "https://check.checkbox.ua/869b4e93-0444-4391-8aff-7c9a9c5ca76d",
+      "fiscal_code": "9g8gflQitF8",
+      "payment_cash": false,
+      "payment_name": "Безготівкова",
+      "payment_type": "full"
+     },
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "TALVI-02403-84674 Хутряна шапка «Вушанка», молочний, 54–58 см ×1 238"
+   ]
+  },
+  {
+   "id": 392,
+   "ext": "49",
+   "created": "2026-12-16T18:57:47.000000Z",
+   "source": 2,
+   "total": 811,
+   "paid": 811,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 631,
+     "amount": 811,
+     "status": "paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LETIMO-037 Ромпер флісовий з кишенями LETIMO, рожевий, 86 см ×1 811"
+   ]
+  },
+  {
+   "id": 391,
+   "ext": "915834237",
+   "created": "2026-12-16T16:58:17.000000Z",
+   "source": 5,
+   "total": 520,
+   "paid": 520,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 630,
+     "amount": 520,
+     "status": "paid",
+     "fiscal": {
+      "url": "https://cabinet.tax.gov.ua/cashregs/check?id=F5uILj49SF4&date=20261216&time=19%3A20%3A37&fn=4001543187&sm=520.00&mac=0de5b6acfa9c8eabd4a470a45d2136958920dc3c951a2f6455092395027a22a1",
+      "uuid": "08670e46-ba2a-4830-a137-18f8c9723333",
+      "amount": 520,
+      "fiscal_url": "https://check.checkbox.ua/08670e46-ba2a-4830-a137-18f8c9723333",
+      "fiscal_code": "F5uILj49SF4",
+      "payment_cash": false,
+      "payment_name": "Безготівкова",
+      "payment_type": "full"
+     },
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LT3578451 Теплий зимовий шолом «Мімі» Talvi хакі 44–46 см ×1 520"
+   ]
+  },
+  {
+   "id": 390,
+   "ext": "447731858",
+   "created": "2026-12-16T16:33:08.000000Z",
+   "source": 4,
+   "total": 1428,
+   "paid": 0,
+   "status": "Передано в доставку",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 628,
+     "amount": 1428,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "TALVI-02403-84674 Хутряна шапка «Вушанка», молочний, 54–58 см ×6 238"
+   ]
+  },
+  {
+   "id": 389,
+   "ext": "915777890",
+   "created": "2026-12-16T10:32:56.000000Z",
+   "source": 5,
+   "total": 341,
+   "paid": 0,
+   "status": "Доставляється",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 626,
+     "amount": 341,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LT3429451-1gika Шапка з вушками «Ніккі» + фліс Talvi хакі 36–38 см ×1 341"
+   ]
+  },
+  {
+   "id": 388,
+   "ext": "915766891",
+   "created": "2026-12-16T09:26:45.000000Z",
+   "source": 5,
+   "total": 1400,
+   "paid": 0,
+   "status": "Доставляється",
+   "tags": [],
+   "custom": [],
+   "payments": [
+    {
+     "id": 624,
+     "amount": 1400,
+     "status": "not_paid",
+     "fiscal": [],
+     "keys": [
+      "fiscal_result",
+      "fiscal_status"
+     ]
+    }
+   ],
+   "okeys": [
+    "fiscal_result",
+    "fiscal_status"
+   ],
+   "items": [
+    "LT1597451 Дитячі черевики для дівчинки Clibee KA799-4 24 ×1 1400"
+   ]
+  }
+ ]
+}
