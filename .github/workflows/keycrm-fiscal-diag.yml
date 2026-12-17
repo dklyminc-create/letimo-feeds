@@ -2,7 +2,7 @@ name: KeyCRM — оплати та фіскалізація (діагности�
 on:
   workflow_dispatch: {}
 permissions:
-  contents: read
+  contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -15,7 +15,10 @@ jobs:
       - run: FROM=2026-12-16 node builder/keycrm-fiscal-diag.js
         env:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: keycrm-fiscal
-          path: _diag/keycrm-fiscal.json
+      - name: Зберегти через API
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          B64=$(base64 -w0 _diag/keycrm-fiscal.json)
+          SHA=$(gh api repos/${{ github.repository }}/contents/_diag/keycrm-fiscal.json --jq .sha 2>/dev/null || true)
+          if [ -n "$SHA" ]; then gh api -X PUT repos/${{ github.repository }}/contents/_diag/keycrm-fiscal.json -f message="diag: keycrm fiscal" -f content="$B64" -f branch=main -f sha="$SHA"; else gh api -X PUT repos/${{ github.repository }}/contents/_diag/keycrm-fiscal.json -f message="diag: keycrm fiscal" -f content="$B64" -f branch=main; fi
