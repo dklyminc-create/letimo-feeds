@@ -1,5 +1,5 @@
 {
- "at": "17.12.2026, 17:12:58",
+ "at": "17.12.2026, 21:48:49",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 233,
+ "orders": 234,
  "groups": {
   "1": 1,
   "2": 2,
@@ -45,7 +45,7 @@
   "body": "{\"orderId\":\"fb364a30-fe8d-4c4a-a3d2-bfe82036873b\",\"orderNumber\":\"59535182\",\"orderTotal\":333,\"orderCommissionTotal\":\"49.95\",\"accountType\":\"main\",\"orderItems\":[{\"productId\":\"38496270\",\"externalId\":\"2953025175\",\"title\":\"Прорізувач-рукавичка силіконовий Mag Baby Lion Гірчичний (2953025175)\",\"price\":\"333\",\"quantity\":\"1\",\"subtotal\":\"333\",\"ratio\":1,\"commissionRate\":\"15\",\"commissionSubtotal\":\"49.95\",\"category\":\"Прорізувачі\"}]}"
  },
  "prom": {
-  "without": 3,
+  "without": 2,
   "fromCabinet": 122
  },
  "epi": {
