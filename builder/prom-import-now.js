@@ -15,6 +15,9 @@ async function api(method, url, body) {
 }
 (async () => {
   const out = { at: new Date().toISOString(), import: null, status: [] };
+  // 17.12.2026: якщо у файлі _diag/prom-import-now.run є слово "photos" — імпортуємо й фото (images_urls), як автоімпорт кабінету.
+  let withPhotos = false; try { withPhotos = /photos/.test(fs.readFileSync("_diag/prom-import-now.run", "utf8")); } catch (e) {}
+  if (withPhotos) FIELDS.push("images_urls");
   const body = { url: FEED_URL, force_update: false, only_available: false, only_update: false, mark_missing_product_as: "not_available", updated_fields: FIELDS };
   const r = await api("POST", "/products/import_url", body);
   out.import = { http: r.status, body: r.j || r.t };
