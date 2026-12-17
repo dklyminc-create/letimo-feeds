@@ -1,5 +1,5 @@
 {
- "at": "17.12.2026, 02:58:54",
+ "at": "17.12.2026, 09:24:28",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -63,26 +63,16 @@
   },
   "exact": 22
  },
- "plan_sample": [
-  {
-   "op": "cancel",
-   "order": 385,
-   "expense": 453,
-   "amount": 105.6,
-   "desc": "Комісія Kasta · авто"
-  }
- ],
- "plan_by": {
-  "cancel:?": 1
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 1,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
   "added": 0,
-  "canceled": 1,
+  "canceled": 0,
   "ok": 153
  }
 }
