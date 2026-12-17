@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-17 14:10">
+<yml_catalog date="2026-12-17 14:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -925,7 +925,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="569" available="true">
+   <offer id="569" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -934,7 +934,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий чоловічок  Bear    практичний утеплювальний шар.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Тримає тепло.</li><li>Зручно вдягати під комбінезон.</li><li>Легко переться.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера.</p><p><strong>Порада LETIMO:</strong> під фліс вдягайте бавовняне боді.</p>]]></description_ua>
 <price>1068</price>
 <price_old>1068</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/46672384212256_%2Bb2ff6f9244.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/flisovyi-cholovichok-bear-korychnevyi-74-6-9-mis-65576008878339_%2B416cf1668b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/flisovyi-cholovichok-bear-korychnevyi-74-6-9-mis-59194021420245_%2B3a398286dd.jpg</picture>
@@ -155758,6 +155758,57 @@ SYSTEM "shops.dtd">
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="9917" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1136</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3263451-148lq</article>
+<name_ua><![CDATA[Тоненька пов'язка з перлинками «Вікторія»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Тоненька пов'язка з перлинками  Вікторія </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тоненька пов'язочка з м'якої пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза 52%, еластан 26%, нейлон 22%</li><li>Розміри (обхват голови): 48 50 см, 52 54 см</li><li>Кольори: Сірий, Бежевий, Зелений, Світло-сірий, (013) Білий, Лаванда, Темно-синій, Малиновий, М'ята, Світлий жовтий, Чорний, (037) Молочний, Рожевий, Персикова пудра, Темна пудра, Світлий беж, Світла пудра, Світло-рожевий, (006) Чорний</li></ul>]]></description_ua>
+<price>186</price>
+<price_old>186</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/18/76440571895463_%2B5ec81f5761.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/40914973481638_%2Ba7b6514d82.jpg</picture>
+<param name="Колір">рожевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="9918" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1136</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3263451-1gtrz</article>
+<name_ua><![CDATA[Тоненька пов'язка з перлинками «Вікторія»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Тоненька пов'язка з перлинками  Вікторія </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тоненька пов'язочка з м'якої пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза 52%, еластан 26%, нейлон 22%</li><li>Розміри (обхват голови): 48 50 см, 52 54 см</li><li>Кольори: Сірий, Бежевий, Зелений, Світло-сірий, (013) Білий, Лаванда, Темно-синій, Малиновий, М'ята, Світлий жовтий, Чорний, (037) Молочний, Рожевий, Персикова пудра, Темна пудра, Світлий беж, Світла пудра, Світло-рожевий, (006) Чорний</li></ul>]]></description_ua>
+<price>186</price>
+<price_old>186</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/19/39425836290626_%2B29d9ee95c7.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/94475713006461_%2B6fba0e976e.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">48см</param>
+<param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="9919" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1136</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3263451-1988j</article>
+<name_ua><![CDATA[Тоненька пов'язка з перлинками «Вікторія»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Тоненька пов'язка з перлинками  Вікторія </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тоненька пов'язочка з м'якої пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза 52%, еластан 26%, нейлон 22%</li><li>Розміри (обхват голови): 48 50 см, 52 54 см</li><li>Кольори: Сірий, Бежевий, Зелений, Світло-сірий, (013) Білий, Лаванда, Темно-синій, Малиновий, М'ята, Світлий жовтий, Чорний, (037) Молочний, Рожевий, Персикова пудра, Темна пудра, Світлий беж, Світла пудра, Світло-рожевий, (006) Чорний</li></ul>]]></description_ua>
+<price>186</price>
+<price_old>186</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/20/45648512389136_%2B71ee13b936.jpg</picture>
+<picture>https://letimo.com.ua/content/images/20/84852061675061_%2B0ad688728a.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="9922" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1136</categoryId>
@@ -165162,6 +165213,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="10863" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3297451</article>
+<name_ua><![CDATA[Демісезонна шапка для немовлят «Тікі»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Демісезонна шапка для немовлят  Тікі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>В'язана шапочка для найменших крихіток</li><li>Всередині бавовняний підклад</li><li>Зверніть увагу - вушка закріплені, так як на фото (пришиті)</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 38 40 см</li><li>Кольори: Сірий, Пудра, Персикова пудра, Коричневий, Кава, Світлий беж, Бежевий, Темно-синій, Світло-сірий, Молочний</li></ul>]]></description_ua>
+<price>500</price>
+<price_old>500</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/14/84681770156018_%2Bab9bb0627c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/1440x1800l80mc0/71468233908220.jpg</picture>
+<param name="Колір">сірий</param>
+<param name="Розмір">38см</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="10869" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -171501,6 +171569,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/29495146292257_%2Bc84377ccb7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/24516654901369_%2Bd61558acd7.jpg</picture>
 <param name="Колір">бежевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="11488" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3332451-ms2nx</article>
+<name_ua><![CDATA[Одношарова в'язана шапка «Лаворі»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Одношарова в'язана шапка  Лаворі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Одношарова в'язана шапочка з відворотом</li><li>Декорована стильним пришивним шевроном</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li><li>*у кольорі (219) світла пудра нашивка може відрізнятися від заявленої на фото</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 56 см</li><li>Кольори: Світло-сірий, (289) Сірий меланж, Пудра, Світло-рожевий, (098) Темна пудра, Світлий беж, Світла пудра, (013) Білий, (037) Молочний</li></ul>]]></description_ua>
+<price>317</price>
+<price_old>317</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/39/44823323382703_%2B26d448e8ae.jpg</picture>
+<picture>https://letimo.com.ua/content/images/39/17126319765375_%2B511071e41b.jpg</picture>
+<param name="Колір">комбінований</param>
 <param name="Розмір">48см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТ</param>
 <param name="страна-производитель">Україна</param>
@@ -196931,6 +197016,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/26/61212645777337_%2Bad1a1f2f1f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/76210815288062_%2B4bae47ce98.jpg</picture>
 <param name="Колір">комбінований</param>
+<param name="Розмір">UNI</param>
+<param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="14328" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3518451</article>
+<name_ua><![CDATA[Зимова шапка «Рубчик+фліс»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Зимова шапка  Рубчик+фліс </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова в'язана шапочка з відворотом</li><li>Нічого зайвого, підійде під будь-який одяг</li><li>Відворот не закріплений, можна регулювати до межі початку флісової підкладки</li><li>Шапка утеплена флісом по лінії вух</li><li>Підійде діткам від 2-х рочків (від 48см окружності голівки), а також підліткам та дорослим (з окружністю голови до 56 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): Універсальний</li><li>Кольори: Джинсовий меланж, Темна пудра, Світло-рожевий, Малина, Хакі, Світло-сірий, Чорний, Бежевий, Світлий хакі, Зелений, Блакитний, Рожевий, Темно-синій, Темно-сірий меланж, Помаранчевий, Світло-коричневий, Світлий джинс, Світло-сірий меланж, Світло-бежевий меланж, Персик, Молочний, Білий, Кавовий, Пудра, Гірчиця, Лаванда, Коричневий, Теракот, (MLN) Бордовий меланж, Червоний, Індиго, М'ята, Жовтий</li></ul>]]></description_ua>
+<price>390</price>
+<price_old>390</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/29/46269909279861_%2B64d12324e9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/22800744234077_%2Bfcae9c5107.jpg</picture>
+<param name="Колір">кавовий</param>
 <param name="Розмір">UNI</param>
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
@@ -223328,7 +223430,7 @@ SYSTEM "shops.dtd">
 <price>3350</price>
 <price_old>3350</price_old>
 <stock_quantity>1</stock_quantity>
-<picture>https://letimo.com.ua/content/images/49/1440x1800l80mc0/21196625284325.jpg</picture>
+<picture>https://letimo.com.ua/content/images/49/21196625284325_%2B198167ed45.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/77091693827123_%2Bc7a637306b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/12032998807367_%2Baedc286970.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/61047552291413_%2Ba1991ead2a.jpg</picture>
