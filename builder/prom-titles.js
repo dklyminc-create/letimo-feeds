@@ -123,13 +123,20 @@ function cleanTail(x) {
   return x.slice(0, i + 1) + (keep.length ? ', ' + keep.join(', ') : '');
 }
 
+// «Жіноча шапка для хлопчика» — суперечність у даних постачальника (розмір 54–58 = доросла жіноча): прибираємо «для хлопчика/дівчинки»
+function fixAdult(x, lang) {
+  if (lang === 'ua' && /жіноч/i.test(x)) return x.replace(/\s+для\s+(?:хлопчика|дівчинки)(?=[\s,]|$)/i, '');
+  if (lang === 'ru' && /женск/i.test(x)) return x.replace(/\s+для\s+(?:мальчика|девочки)(?=[\s,]|$)/i, '');
+  return x;
+}
+
 function apply(rules, s, lang) {
   let x = s; for (const [r, to] of rules) x = x.replace(r, to);
   x = x.replace(JUNK, '');
   // дубль типу товару в кінці («…, Комбінезон»)
   const w = (x.match(/^[^\s,]+/) || [''])[0].toLowerCase();
   if (w) { const t = x.match(/,\s*([^,]+)$/); if (t && t[1].trim().toLowerCase() === w) x = x.slice(0, t.index); }
-  x = cleanTail(fixAges(x, lang));
+  x = fixAdult(cleanTail(fixAges(x, lang)), lang);
   x = x.replace(/\s{2,}/g, ' ').trim();
   return kidify(x, lang);
 }
