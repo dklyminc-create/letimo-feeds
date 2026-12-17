@@ -1,39 +1,42 @@
 {
- "at": "17.12.2026, 16:37:58",
+ "at": "17.12.2026, 18:38:05",
  "dry": false,
- "talvi": 8017,
+ "talvi": 8023,
  "site_offers": 16321,
- "presence_changes": 4,
+ "presence_changes": 1,
  "plan": {
-  "cards_new": 0,
-  "cards_existing": 3,
-  "skus": 7,
+  "cards_new": 1,
+  "cards_existing": 1,
+  "skus": 6,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 7,
+  "sent": 6,
   "errors": [],
-  "warnings": 7,
-  "sample_log": "[{\"article\":\"TALVI-04743-100269\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7761_100269_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7761_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7761_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04743-100"
+  "warnings": 6,
+  "sample_log": "[{\"article\":\"TALVI-03498-90111\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6526_90111_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-03498-90109\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6526_90109_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":"
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 11,
+ "chars_todo": 11,
+ "chars_sample": [
+  "TALVI-04775-106491: Антрацит, l030 рожевий, таш, l135 темний беж, l003 молочний, l012 світлий беж, рожевий, персик, молочний",
+  "TALVI-04774-106488: Антрацит, l030 рожевий, таш, l135 темний беж, l003 молочний, l012 світлий беж, рожевий, персик, молочний"
+ ],
  "verify": {
-  "ok": 7,
+  "ok": 6,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 1,
+  "kolr_mismatch": 0,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
  "cards": [
-  "В’язана шапка з вушками «Лола» [+в наявну] — 5",
-  "Тоненька пов'язка з перлинками «Вікторія» [+в наявну] — 1",
-  "Пов'язка в рубчик «Тая» [+в наявну] — 1"
+  "Шапка для дівчаток «Веселі Вушка» [нова] — 5",
+  "Шапка для дівчаток «КітіКіт» [+в наявну] — 1"
  ]
 }
