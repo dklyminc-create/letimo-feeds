@@ -1,8 +1,8 @@
 {
- "at": "18.12.2026, 03:08:18",
+ "at": "18.12.2026, 10:38:00",
  "dry": false,
  "talvi": 8029,
- "site_offers": 16321,
+ "site_offers": 16350,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
@@ -18,8 +18,12 @@
   "errors": [],
   "warnings": 0
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 11,
+ "chars_todo": 11,
+ "chars_sample": [
+  "TALVI-02357-83349: Фіолетовий, помаранчевий, бордовий, червоний, м'ята",
+  "TALVI-02357-85263: Фіолетовий, помаранчевий, бордовий, червоний, м'ята"
+ ],
  "verify": {
   "ok": 0,
   "missing": 0,
