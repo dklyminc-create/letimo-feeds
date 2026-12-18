@@ -1,41 +1,41 @@
 {
- "at": "18.12.2026, 16:38:01",
+ "at": "18.12.2026, 18:37:58",
  "dry": false,
- "talvi": 8037,
+ "talvi": 8087,
  "site_offers": 16350,
  "presence_changes": 0,
  "plan": {
-  "cards_new": 0,
-  "cards_existing": 1,
-  "skus": 1,
+  "cards_new": 2,
+  "cards_existing": 0,
+  "skus": 50,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 1,
+  "sent": 50,
   "errors": [],
-  "warnings": 1,
-  "sample_log": "[{\"article\":\"TALVI-02257-106741\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5294_106741_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5294_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5294_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]}]"
+  "warnings": 50,
+  "sample_log": "[{\"article\":\"TALVI-05078-103183\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_8087_103183_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_8087_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_8087_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-05078-103"
  },
- "chars_fixed": 7,
- "chars_todo": 7,
+ "chars_fixed": 1,
+ "chars_todo": 1,
  "chars_sample": [
-  "TALVI-03520-91940: Крем, кава, темна гірчиця, попелястий, бежевий, чорний, таш",
-  "TALVI-03520-91941: Крем, кава, темна гірчиця, попелястий, бежевий, чорний, таш"
+  "TALVI-02257-106741: L168 Чорний, l035 малина, l002 білий, m2046 корал, l003 молочний, темна пудра, темно-рожевий, орхідея, -3620 лаванда, світло-сірий меланж, l163 темно-синій, темна м'ята, l030 рожевий, l036 світло-рожевий, l114 ментол, m2106 темна пудра, персикова пудра, світло-рожевий"
  ],
  "verify": {
-  "ok": 1,
+  "ok": 50,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 1,
+  "kolr_mismatch": 0,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
  "cards": [
-  "Пов'язка з перлинками «Ася» [+в наявну] — 1"
+  "Вельветовий сарафан «Емілія» [нова] — 20",
+  "Теплий сарафан «Алессія» [нова] — 30"
  ]
 }
