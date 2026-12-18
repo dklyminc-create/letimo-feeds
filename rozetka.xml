@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-18 08:45">
+<yml_catalog date="2026-12-18 09:14">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -34007,7 +34007,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="2419" available="true">
+   <offer id="2419" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -34018,7 +34018,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек «Kappi» из ткани «капитони» – теплый и удобный.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок; два слоя трикотажа, простеганные вместе.</li><li> Застежка в обе ножки.</li><li> Теплый и натуральный.</li><li> Для сна и прогулок.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> двухслойный трикотаж заменяет кофту в холодную погоду.</p>]]></description>
 <price>873</price>
 <price_old>873</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/39429734180037_%2B3e5e1f4d10.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-kappi-vanilnyi-68-3-6-mis.-95246721233782_%2B1e72ca12d6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-kappi-vanilnyi-68-3-6-mis.-19214649467259_%2B00f5cde68f.jpg</picture>
