@@ -1,40 +1,41 @@
 {
- "at": "18.12.2026, 14:38:04",
+ "at": "18.12.2026, 16:38:01",
  "dry": false,
- "talvi": 7881,
+ "talvi": 8037,
  "site_offers": 16350,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
   "cards_existing": 1,
-  "skus": 7,
+  "skus": 1,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 7,
+  "sent": 1,
   "errors": [],
-  "warnings": 7,
-  "sample_log": "[{\"article\":\"TALVI-03520-91940\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6548_91940_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6548_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6548_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-03520-91941"
+  "warnings": 1,
+  "sample_log": "[{\"article\":\"TALVI-02257-106741\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5294_106741_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5294_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5294_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]}]"
  },
- "chars_fixed": 1,
- "chars_todo": 1,
+ "chars_fixed": 7,
+ "chars_todo": 7,
  "chars_sample": [
-  "TALVI-03695-106475: Крем, кава, темна гірчиця, попелястий, бежевий, чорний, таш"
+  "TALVI-03520-91940: Крем, кава, темна гірчиця, попелястий, бежевий, чорний, таш",
+  "TALVI-03520-91941: Крем, кава, темна гірчиця, попелястий, бежевий, чорний, таш"
  ],
  "verify": {
-  "ok": 7,
+  "ok": 1,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 0,
+  "kolr_mismatch": 1,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
  "cards": [
-  "Шапка бавовняна «Солодкий ведмедик» [+в наявну] — 7"
+  "Пов'язка з перлинками «Ася» [+в наявну] — 1"
  ]
 }
