@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 18:11">
+<yml_catalog date="2026-12-18 18:40">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -128741,7 +128741,7 @@
 <param name="Стиль" paramcode="1625" valuecode="2ef9a003a15c0036703042a0ad74d5b2">повсякденний</param>
 <param name="Зріст" paramcode="11972" valuecode="4921">98</param>
 </offer>
-<offer id="3025778638" available="true">
+<offer id="3025778638" available="false">
 <price>400</price>
 <category code="2429">Шорти дитячі</category>
 <attribute_set code="2429">Шорти дитячі</attribute_set>
@@ -172686,6 +172686,38 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+</offer>
+<offer id="TALVI-03693-91977" available="true">
+<price>640</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Комплект базовий «Урбан», бежевий, 48–52 см</name>
+<name lang="ru">Комплект базовый "Урбан", бежевый, 48-52 см.</name>
+<picture>https://letimo.com.ua/content/images/18/65472993412823_+4d236f728b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/78273166765344_+86fcefb5ce.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Комплект базовий  Урбан &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'якенький в'язаний комплект для діток&lt;/li&gt;&lt;li&gt;Декорований фірмовою нашивкою talvi&lt;/li&gt;&lt;li&gt;Шапка:&lt;/li&gt;&lt;li&gt;Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)&lt;/li&gt;&lt;li&gt;Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;li&gt;Хомут двошаровий&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри (обхват голови): 48 52 см&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Комплект базовый Урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкий вязаный комплект для детей</li><li> Декорированный фирменной нашивкой talvi</li><li> Шапка:</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li><li> Хомут двухслойный</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см</li><li> Цвета: Пудра, Светло-серый, Серый, Светлая пудра, Темный беж, (1044) Коричневый, Черный, Серый меланж, Молочный, Розовый, Белый, (251) Светлый джинс, Коричневый, Бежевый, (225) Светлый ха</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Урбан]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,59474de511b68">віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">48–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="6f9dca4d7c901c7201775bd6da4f25b0,e3cb223ced9811f5a8c801ad63152433,3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">48,49,50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 </offer>
 <offer id="TALVI-04554-98675" available="true">
 <price>760</price>
@@ -234607,6 +234639,38 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
+<offer id="TALVI-03725-92329" available="true">
+<price>400</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Шапка базова «Урбан», бежевий, 48–52 см</name>
+<name lang="ru">Шапка базовая «Урбан», бежевый, 48-52 см</name>
+<picture>https://letimo.com.ua/content/images/4/66949158555916_+19465ecf52.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/94909423822883_+629bdcd7bf.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка базова  Урбан &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'якенька в'язана шапка для діток&lt;/li&gt;&lt;li&gt;Декорована фірмовим шевроном talvi&lt;/li&gt;&lt;li&gt;Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)&lt;/li&gt;&lt;li&gt;Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка базовая урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягенькая вязаная шапка для детей</li><li> Декорированный фирменным шевроном talvi</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Темный беж, (225) Светлый хаки, (098) Темная пудра, Светло-серый, Серый, Светлая пудра, Кофейный, Черный, Пудра, Серый меланж, (1044) Коричневый, Розовый, Белый, (251) Светлый джинс</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Урбан]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,59474de511b68">віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">48–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="6f9dca4d7c901c7201775bd6da4f25b0,e3cb223ced9811f5a8c801ad63152433,3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">48,49,50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="e3fyw7jf">бежевий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 </offer>
 <offer id="TALVI-03724-92304" available="true">
 <price>460</price>
