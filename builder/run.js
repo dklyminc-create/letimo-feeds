@@ -245,7 +245,9 @@ function loadCode() {
   // Публікація: замість GitHub API пишемо файли в робочу папку, коміт робить workflow (git, з повтором).
   const OUT = path.join(ROOT, process.env.FEEDS_LIVE === '1' ? '' : '_test/'); // поки FEEDS_LIVE≠1 — тестова папка _test/
   const write = (name, data) => { const f = path.join(OUT, name); WRITTEN.push(f); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); console.log('  → ' + path.relative(ROOT, f) + ' (' + (data.length / 1048576).toFixed(1) + ' МБ)'); };
-  const oos = (t) => (typeof ctx.oosPatch_ === 'function' ? ctx.oosPatch_(t) : t);
+  // 18.12.2026: + builder/desc-fix.js — «1–1,5 см» (Horoshop у експорті губить тире) і прибрати хибний рядок «154 мм» (Apawwa ABD5521R)
+  const descFix = (t) => { try { return require('./desc-fix').fix(t); } catch (e) { console.log('desc-fix: ' + e.message); return t; } };
+  const oos = (t) => descFix(typeof ctx.oosPatch_ === 'function' ? ctx.oosPatch_(t) : t);
   // Кеш перекладів ru-cache.json лежить у цьому ж репозиторії — читаємо з диска (без токена GitHub API).
   const ruF = path.join(ROOT, 'ru-cache.json');
   ctx.prRuLoad_ = function () {
