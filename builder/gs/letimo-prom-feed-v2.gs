@@ -1451,7 +1451,8 @@ function tvBarcode_(xml) {
   });
 }
 // 28.11.2026: ручні фото HA828-3 Pink прибрано — Дмитро замінив фото на сайті, Prom бере їх із сайту
-const PROM_OVERRIDES = {};
+// 19.12.2026 (Дмитро): шапка-вушанка Talvi на Prom — 270 грн (було 238; 41% переходів з показу, ціна нижча за ринок). Лише Prom, усі кольори.
+const PROM_OVERRIDES = { 'TALVI-02403': { price: 270 } };
 
 function convertOffer_(attrs, body) {
   const cat = (body.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
