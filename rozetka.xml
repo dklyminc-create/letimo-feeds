@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-19 11:10">
+<yml_catalog date="2026-12-19 12:38">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -94653,7 +94653,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416456">1 місяць</param>
 </offer>
-   <offer id="4191" available="true">
+   <offer id="4191" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94664,7 +94664,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/21234917603618_%2Bdcb8e6f4c1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/shapka-sholom-yumi-molochna-38-42-3-6-mis.-26388207893100_%2B8149422bda.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/shapka-sholom-yumi-molochna-38-42-3-6-mis.-11540292169390_%2B26b4446617.jpg</picture>
