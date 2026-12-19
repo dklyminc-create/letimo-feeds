@@ -1112,12 +1112,23 @@ function kastaDedupe_(xml) {
 
 // 15.12.2026: шоломи (11802) і захисні комплекти (11803) Micro — Kasta вимагає розмір (SIZE_NOT_FOUND «-»).
 // Беремо літерний розмір з назви: «(S)», «(M)», «(М)» кирилицею, «(L)», «(XS)». Без розміру в назві — не вигадуємо.
+// 19.12.2026: шоломи Micro (11802) — Kasta приймає лише обхват «52см-56см» (як у карток інших продавців), літери S/M — SIZE_NOT_FOUND.
+// Беремо обхват із назви («48–53 cm», «52-56 см»), інакше — за сіткою Micro: XS 46–50, S 48–53, M 52–56, L 55–58.
+const MICRO_HELMET_ = { XS: '46см-50см', S: '48см-53см', M: '52см-56см', L: '55см-58см' };
 function kastaSportSize_(xml) {
   return xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, function (o) {
-    if (!/<categoryId>1180[23]<\/categoryId>/.test(o) || !/<param name="Розмір"[^>]*>-<\/param>/.test(o)) return o;
+    const cat = (o.match(/<categoryId>(\d+)<\/categoryId>/) || [])[1];
+    if (cat !== '11802' && cat !== '11803') return o;
     const n = (o.match(/<name_ua>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/name_ua>/) || [])[1] || '';
-    const m = n.match(/\((XXS|XS|S|M|М|L|XL)\)/i); let sz = m ? m[1].toUpperCase().replace('М', 'M') : '';
-    return sz ? o.replace(/(<param name="Розмір"[^>]*>)-(<\/param>)/, '$1' + sz + '$2') : o;
+    const cur = ((o.match(/<param name="Розмір"[^>]*>([^<]*)<\/param>/) || [])[1] || '').trim();
+    const m = n.match(/\(\s*(XXS|XS|S|M|М|L|XL)\.?\s*[),]/i) || n.match(/,\s*(XXS|XS|S|M|М|L|XL)\s*[),]/i); const let_ = m ? m[1].toUpperCase().replace('М', 'M') : (/^(XS|S|M|L)$/i.test(cur) ? cur.toUpperCase() : '');
+    let sz = '';
+    if (cat === '11802') {
+      const cm = n.match(/(\d{2})\s*[–—-]\s*(\d{2})\s*(?:cm|см)/i);
+      sz = cm ? cm[1] + 'см-' + cm[2] + 'см' : (MICRO_HELMET_[let_] || '');
+    } else if (cur === '-' || !cur) sz = let_;
+    if (!sz) return o;
+    return /<param name="Розмір"/.test(o) ? o.replace(/(<param name="Розмір"[^>]*>)[^<]*(<\/param>)/, '$1' + sz + '$2') : o;
   });
 }
 
