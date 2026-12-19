@@ -1,0 +1,28 @@
+name: Prom — дно ціни за формулою (звіт)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['_diag/prom-floor.run']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Дно ціни
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/prom-floor.js
+      - name: Зберегти
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _data/prom-floor.json _diag/prom-floor-report.json
+          git commit -m "data: prom floor" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
