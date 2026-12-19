@@ -1486,7 +1486,8 @@ function convertOffer_(attrs, body) {
     add += '<param name="Країна виробник">Україна</param>\n';
   }
   const ovArt = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '').replace(/-\d+$/, '');
-  const ov = PROM_OVERRIDES[ovArt];
+  const ovFull = ((body.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1] || '');
+  const ov = PROM_OVERRIDES[ovFull] || PROM_OVERRIDES[ovArt]; // 19.12.2026: спершу повний артикул (DR-2083 без розміру), потім без розміру
   if (ov) {
     if (ov.price) body = body.replace(/<price>[^<]*<\/price>/, '<price>' + ov.price + '</price>').replace(/<oldprice>[^<]*<\/oldprice>\s*/, '');
     if (ov.pics) { body = body.replace(/<picture>[^<]*<\/picture>\s*/g, ''); add += ov.pics.map(function (u) { return '<picture>' + u + '</picture>\n'; }).join(''); }
