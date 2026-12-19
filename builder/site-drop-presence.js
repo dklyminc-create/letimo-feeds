@@ -66,9 +66,14 @@ function presText(p) {
   // Що стоїть на сайті
   const arts = [...want.keys()], cur = new Map();
   for (let i = 0; i < arts.length; i += 100) {
-    const j = await call("catalog/export", { token: await token(), expr: { article: arts.slice(i, i + 100) }, limit: 500 });
+    let j;
+    for (let a = 0; a < 5; a++) { // 19.12.2026: Horoshop інколи відповідає HTTP_ERROR — повторюємо з паузою
+      j = await call("catalog/export", { token: await token(), expr: { article: arts.slice(i, i + 100) }, limit: 500 });
+      if (j.status !== "HTTP_ERROR") break;
+      console.log("Дроп-наявність: export HTTP_ERROR на партії " + i + ", повтор " + (a + 1)); await sleep(10000 * (a + 1));
+    }
     if (j.status === "OK") (j.response.products || []).forEach((p) => { if (p.article) cur.set(String(p.article).trim(), presText(p)); });
-    else if (j.status !== "EMPTY") throw new Error("Horoshop export: " + j.status);
+    else if (j.status !== "EMPTY") throw new Error("Horoshop export: " + j.status + " " + JSON.stringify(j.response || {}).slice(0, 200));
   }
 
   const upd = [], stat = {};
