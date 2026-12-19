@@ -16,7 +16,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const rd = (p, d) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8")); } catch (e) { return d; } };
 const cdata = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").trim();
 const tag = (b, t) => { const m = b.match(new RegExp("<" + t + ">([\\s\\S]*?)</" + t + ">")); return m ? cdata(m[1]) : ""; };
-const floorOf = (p) => Math.ceil(Math.max(2 * p, (p + NET) / (1 - COMM)));
+// 19.12.2026 (Дмитро): MagBaby і Kiddisvit — без ×2 (там продає сам виробник, конкурувати важко): лише мінімум 100 грн чистими після комісії.
+const NO_X2 = new Set(["MagBaby", "Kiddisvit"]);
+const floorOf = (p, src) => Math.ceil(NO_X2.has(src) ? (p + NET) / (1 - COMM) : Math.max(2 * p, (p + NET) / (1 - COMM)));
 
 (async () => {
   const rep = { at: new Date().toISOString(), comm: COMM, net: NET, total: 0, bySrc: {}, raise: 0, sumUp: 0, noCost: 0, skipped: {}, examples: [], noCostEx: [] };
@@ -61,7 +63,7 @@ const floorOf = (p) => Math.ceil(Math.max(2 * p, (p + NET) / (1 - COMM)));
     if (/^Timi/i.test(vend) || /^4820000\d{6}$/.test(a)) { rep.skipped.timi = (rep.skipped.timi || 0) + 1; continue; }
     const c = cost(a);
     if (!c) { rep.noCost++; if (rep.noCostEx.length < 15) rep.noCostEx.push(a + " " + vend); continue; }
-    const f = floorOf(c[0]);
+    const f = floorOf(c[0], c[1]);
     all[a] = [f, c[1]];
     const s = rep.bySrc[c[1]] = rep.bySrc[c[1]] || { n: 0, up: 0 };
     s.n++;
