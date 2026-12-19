@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-19 14:40">
+<yml_catalog date="2026-12-19 15:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -7754,7 +7754,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="1542" available="true">
+   <offer id="1542" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -7765,7 +7765,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Tony из трикотажа лакоста крепок и приятен на ощупь, выдерживает очень много стирок и сохраняет вид.</p><h3> Что важно</h3><ul><li> 100% хлопок, не парит.</li><li> Впереди пуговицы, между ножками кнопки подгузника меняется быстро.</li><li> Кожаная нашивка спереди.</li><li> К человечку подходит шапочка-колпачок Tony.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лакоста плотнее кулера, поэтому этот человечек подходит и для прохладных дней дома.</p>]]></description>
 <price>678</price>
 <price_old>678</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/48807720956409_%2B65f5874e21.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-tony-molochnyi-74-6-9-mis-90821190075040_%2Ba54cd63d10.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-tony-molochnyi-74-6-9-mis-35674017854223_%2B47df953f0d.jpg</picture>
@@ -9093,7 +9093,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 </offer>
-   <offer id="1636" available="true">
+   <offer id="1636" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -9102,9 +9102,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Трусики-блумери на підгузник MagBaby сіро-голубий 62/68 (1636)]]></name_ua>
 <description_ua><![CDATA[<p>Муслінові трусики-блумери на підгузник &mdash; бавовняні трусики, які вдягають поверх підгузка або без нього.</p>    <h3>Що важливо</h3>    <ul>   <li>Натуральна бавовна, швидко сохнуть.</li>   <li>Прикривають підгузок під сукнею чи на пляжі.</li>   <li>Захищають від піску й комах на природі.</li>   <li>У парі з банданою &mdash; готовий пляжний образ.</li>  </ul>    <h3>Догляд</h3>    <p>Прати при 30&ndash;40 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> влітку можна носити без верху &mdash; з футболкою або майкою за погодою.</p>  ]]></description_ua>
 <description><![CDATA[<p>Муслиновые трусики-блумеры на подгузник — хлопчатобумажные трусики, надевающие поверх подгузника или без него.</p><h3> Что важно</h3><ul><li> Натуральный хлопок быстро сохнут.</li><li> Прикрывают подгузник под платьем или на пляже.</li><li> Защищают от песка и насекомых на природе.</li><li> В паре с банданой – готовый пляжный образ.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> летом можно носить без верха – с футболкой или майкой по погоде.</p>]]></description>
-<price>413</price>
-<price_old>413</price_old>
-<stock_quantity>2</stock_quantity>
+<price>294</price>
+<price_old>294</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/94422323070352_%2B55b69dda22.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/trusyky-blumery-na-pidhuznyk-syzi-62-68-0-6-mis-blakytnyi-47455137271235_%2Ba14a03ae4a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/trusyky-blumery-na-pidhuznyk-syzi-62-68-0-6-mis-blakytnyi-66477497599999_%2Baa1d2dc27f.jpg</picture>
@@ -9113,7 +9113,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Муслін - 100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1637" available="true">
+   <offer id="1637" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -9122,9 +9122,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Трусики-блумери на підгузник MagBaby сіро-голубий 74/80 (1637)]]></name_ua>
 <description_ua><![CDATA[<p>Муслінові трусики-блумери на підгузник &mdash; бавовняні трусики, які вдягають поверх підгузка або без нього.</p>    <h3>Що важливо</h3>    <ul>   <li>Натуральна бавовна, швидко сохнуть.</li>   <li>Прикривають підгузок під сукнею чи на пляжі.</li>   <li>Захищають від піску й комах на природі.</li>   <li>У парі з банданою &mdash; готовий пляжний образ.</li>  </ul>    <h3>Догляд</h3>    <p>Прати при 30&ndash;40 &deg;C, сушити природним способом.</p>    <p><strong>Порада:</strong> влітку можна носити без верху &mdash; з футболкою або майкою за погодою.</p>  ]]></description_ua>
 <description><![CDATA[<p>Муслиновые трусики-блумеры на подгузник — хлопчатобумажные трусики, надевающие поверх подгузника или без него.</p><h3> Что важно</h3><ul><li> Натуральный хлопок быстро сохнут.</li><li> Прикрывают подгузник под платьем или на пляже.</li><li> Защищают от песка и насекомых на природе.</li><li> В паре с банданой – готовый пляжный образ.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> летом можно носить без верха – с футболкой или майкой по погоде.</p>]]></description>
-<price>413</price>
-<price_old>413</price_old>
-<stock_quantity>2</stock_quantity>
+<price>294</price>
+<price_old>294</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/84800884344610_%2B69dbe77ab1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/trusyky-blumery-na-pidhuznyk-syzi-74-80-6-12-mis.-blakytnyi-81167836881835_%2B3d40df9188.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/trusyky-blumery-na-pidhuznyk-syzi-74-80-6-12-mis.-blakytnyi-66396787643303_%2B9b15236fca.jpg</picture>
@@ -10451,7 +10451,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Матеріал" paramid="131573" valueid="4561014">Вафельне полотно</param>
 </offer>
-   <offer id="2661" available="true">
+   <offer id="2661" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1155</categoryId>
 <vendor>MagBaby</vendor>
@@ -10462,7 +10462,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вафельный халат «Mary» – мягкий халат для малыша после купания и для домашнего уюта.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Вафельная ткань хорошо впитывает влагу и быстро сохнет.</li><li> Удобно надевать сразу после ванны вместо полотенца.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> с каждой стиркой вафельный хлопок становится более мягким.</p>]]></description>
 <price>2394</price>
 <price_old>2394</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/87025650672564_%2Bcf2d82f9a0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/vafelnyi-khalat-mary-synii-l-xl-67081061517056_%2B03d9253f25.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/vafelnyi-khalat-mary-synii-l-xl-44152065660320_%2Bc6eae88f49.jpg</picture>
@@ -21216,7 +21216,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
 </offer>
-   <offer id="2378" available="true">
+   <offer id="2378" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -21227,7 +21227,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Комбинезон Loony на флисе теплый и практичный вариант для дома, прохладных прогулок и как утеплительный слой под верхнюю одежду.</p><h3> Что важно</h3><ul><li> Тринитка с начесом теплая и мягкая.</li><li> Удлиненные манжеты на рукавах и штанинах: их отворачивают, когда малыш подрастает.</li><li> К комбинезону можно подобрать пинетки.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам комбинезон носится дольше, поэтому можно брать размер без запаса.</p>]]></description>
 <price>1788</price>
 <price_old>1788</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/52234637484493_%2B85b433c62e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/kombinezon-na-flisi-loony-slonova-kistka-62-0-3-mis.-33304113285588_%2B29560ab3c2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/kombinezon-na-flisi-loony-slonova-kistka-62-0-3-mis.-61254998595071_%2B1c857691eb.jpg</picture>
@@ -21243,7 +21243,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132087">62</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="2379" available="true">
+   <offer id="2379" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -21254,7 +21254,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Комбинезон Loony на флисе теплый и практичный вариант для дома, прохладных прогулок и как утеплительный слой под верхнюю одежду.</p><h3> Что важно</h3><ul><li> Тринитка с начесом теплая и мягкая.</li><li> Удлиненные манжеты на рукавах и штанинах: их отворачивают, когда малыш подрастает.</li><li> К комбинезону можно подобрать пинетки.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> благодаря удлиненным манжетам комбинезон носится дольше, поэтому можно брать размер без запаса.</p>]]></description>
 <price>1788</price>
 <price_old>1788</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/43777603015748_%2B6c62e3e5f4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/kombinezon-na-flisi-loony-slonova-kistka-68-3-6-mis.-14642204245824_%2Bc7e40d4987.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/kombinezon-na-flisi-loony-slonova-kistka-68-3-6-mis.-94818009885777_%2B5a5a93d7b5.jpg</picture>
@@ -21724,7 +21724,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3859053">Фліс</param>
 </offer>
-   <offer id="2430" available="true">
+   <offer id="2430" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -21733,9 +21733,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Флісовий чоловічок "James" MagBaby комбінований 80 см (2430)]]></name_ua>
 <description_ua><![CDATA[<p>Флісовий чоловічок  James    практичний утеплювальний шар під комбінезон.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Зручна посадка.</li><li>Розміри 80 і 86   з відкритою ніжкою.</li><li>Підходить для прохолодного дому й прогулянок.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера, сушити природним способом.</p><p><strong>Порада:</strong> під флісовий чоловічок вдягайте бавовняне боді.</p>]]></description_ua>
 <description><![CDATA[<p>Флисовый человечек James практичный утеплительный слой под комбинезон.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер, мягкий флис.</li><li> Удобная посадка.</li><li> Размеры 80 и 86 с открытой ножкой.</li><li> Подходит для прохладного дома и прогулок.</li></ul><h3> Уход</h3><p> Стирать при 30 °C без кондиционера, сушить естественным способом.</p><p> <strong>Совет:</strong> во флисовый человечек надевайте хлопковое боди.</p>]]></description>
-<price>1025</price>
-<price_old>1025</price_old>
-<stock_quantity>2</stock_quantity>
+<price>1014</price>
+<price_old>1014</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/91612620733992_%2B14a05369f4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/flisovyi-cholovichok-james-sakura-80-9-12-mis.-13606427514694_%2B959b2a238e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/flisovyi-cholovichok-james-sakura-80-9-12-mis.-35805790406660_%2B5d81307705.jpg</picture>
@@ -21752,7 +21752,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 <param name="Вид тканини" paramid="243458" valueid="3859053">Фліс</param>
 </offer>
-   <offer id="2431" available="true">
+   <offer id="2431" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -21761,9 +21761,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Флісовий чоловічок "James" MagBaby комбінований 86 см (2431)]]></name_ua>
 <description_ua><![CDATA[<p>Флісовий чоловічок  James    практичний утеплювальний шар під комбінезон.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Зручна посадка.</li><li>Розміри 80 і 86   з відкритою ніжкою.</li><li>Підходить для прохолодного дому й прогулянок.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера, сушити природним способом.</p><p><strong>Порада:</strong> під флісовий чоловічок вдягайте бавовняне боді.</p>]]></description_ua>
 <description><![CDATA[<p>Флисовый человечек James практичный утеплительный слой под комбинезон.</p><h3> Что важно</h3><ul><li> Состав: 100% полиэстер, мягкий флис.</li><li> Удобная посадка.</li><li> Размеры 80 и 86 с открытой ножкой.</li><li> Подходит для прохладного дома и прогулок.</li></ul><h3> Уход</h3><p> Стирать при 30 °C без кондиционера, сушить естественным способом.</p><p> <strong>Совет:</strong> во флисовый человечек надевайте хлопковое боди.</p>]]></description>
-<price>1025</price>
-<price_old>1025</price_old>
-<stock_quantity>2</stock_quantity>
+<price>1014</price>
+<price_old>1014</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/32/84061213268700_%2B2dcab17ebc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-james-sakura-86-12-18-mis.-35105791047315_%2Bdd1fb72cbf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/flisovyi-cholovichok-james-sakura-86-12-18-mis.-17513994768472_%2B646f63e226.jpg</picture>
@@ -28127,7 +28127,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1477" available="true">
+   <offer id="1477" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -28138,7 +28138,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/55166289467423_%2B43bbc56405.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/zymova-kurtka-puffer-brick-molochna-104-3-4-roky-57196703468763_%2Bf40323a0e1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/zymova-kurtka-puffer-brick-molochna-104-3-4-roky-22947173267995_%2B3d06d8c456.jpg</picture>
@@ -28153,7 +28153,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1478" available="true">
+   <offer id="1478" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -28164,7 +28164,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/26129267735246_%2Bc86fcd32c3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/zymova-kurtka-puffer-brick-molochna-110-4-5-rokiv-43607566549774_%2Bf0a5da2e01.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/zymova-kurtka-puffer-brick-molochna-110-4-5-rokiv-14942126375937_%2B4d9f38067b.jpg</picture>
@@ -28179,7 +28179,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Плащівка - 100% поліестер Утеплювач: штучний пух</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1479" available="true">
+   <offer id="1479" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -28190,7 +28190,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимняя куртка-пуфер «Brick» – теплая куртка с наноутеплителем.</p><h3> Что важно</h3><ul><li> Плащевка: 100% полиэстер; утеплитель – искусственный пух.</li><li> Съемный стягивающийся капюшон.</li><li> Два кармана.</li><li> Стягивается снизу, чтобы держать тепло.</li></ul><h3> Уход</h3><p> Стирать при 30 °C в щекотливом режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> к куртке подходит полукомбинезон «Polin».</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/35800854627828_%2B982efa8255.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/zymova-kurtka-puffer-brick-molochna-116-5-6-rokiv-57846047618943_%2Be638b5a152.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/zymova-kurtka-puffer-brick-molochna-116-5-6-rokiv-70881564084136_%2B83016f8cfe.jpg</picture>
@@ -29399,7 +29399,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3859028">Інтерлок</param>
 </offer>
-   <offer id="1549" available="true">
+   <offer id="1549" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -29410,7 +29410,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка Strip базовая хлопковая футболка на каждый день.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Простой крой.</li><li> Сочетается с шортами и брюками.</li><li> Подходит для лета и дома.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> базовых футболок лучше иметь несколько.</p>]]></description>
 <price>468</price>
 <price_old>468</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/22051825977766_%2B3e04a2b913.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/futbolka-strip-moko-98-2-3-roky-70755934513054_%2Bcb3c14455d.jpg</picture>
 <param name="Колір">кавовий</param>
@@ -32876,6 +32876,8 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/31/80917498783635_%2B4649544ff3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-35800105347250_%2B67825be655.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-45507347756697_%2B5d2ad276b9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-21443961454819_%2B4b32fa0279.jpg</picture>
+<picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-48898478306705_%2Bffdcd4f283.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-90021868947614_%2B9b99658a71.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-42983325829395_%2Beaa5e4fbf5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/kurtka-hriazepruf-korin-karamelna-92-18-24-roky-25618432315450_%2B4ff5a66ac0.jpg</picture>
@@ -33188,6 +33190,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/40/28761109630788_%2Bab4d272b9b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/kurtka-hriazepruf-korin-chorna-104-3-4-roky-61397017427936_%2B948b263d7a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/kurtka-hriazepruf-korin-chorna-104-3-4-roky-22883977734238_%2Bb5e4fb7835.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/kurtka-hriazepruf-korin-chorna-104-3-4-roky-69307497701695_%2B2e08a95062.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/kurtka-hriazepruf-korin-chorna-104-3-4-roky-32250606328093_%2Bc39c33caee.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/kurtka-hriazepruf-korin-chorna-104-3-4-roky-13682568069579_%2B966df143b6.jpg</picture>
@@ -33868,6 +33871,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-69119738179546_%2Becbe0171db.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-17205297943900_%2Bb881a1fcd1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-61636642779687_%2Bf58298ea7e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-88558542550445_%2B3bbdea3e63.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/kostium-marti-syzyi-62-0-3-mis-35474030820484_%2B05ec4383c5.jpg</picture>
 <param name="Колір">сіро-голубий</param>
 <param name="Розмір">62см</param>
@@ -34385,7 +34389,7 @@ SYSTEM "shops.dtd">
 <price_old>438</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/13681554673977_%2Ba7d8fcc90c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/1440x1800l80mc0/24517534000394.jpg</picture>
+<picture>https://letimo.com.ua/content/images/27/24517534000394_%2B9a033a3c6b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/65218519711671_%2B4ac07321e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-be-brave-sapfirova-86-12-18-mis.-77954859980143_%2B412e7b3808.jpg</picture>
 <param name="Колір">синій</param>
@@ -34747,6 +34751,7 @@ SYSTEM "shops.dtd">
 <price_old>413</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/22516902064077_%2B0446eecd34.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/kolhotky-base-pylna-troianda-5-6-roky-59118607759078_%2B94ca599339.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/kolhotky-base-pylna-troianda-5-6-roky-62523008924407_%2B9db935ed69.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/kolhotky-base-pylna-troianda-5-6-roky-57797314962816_%2Bf8378354b8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/kolhotky-base-pylna-troianda-5-6-roky-97439032902942_%2Bc90155b928.jpg</picture>
@@ -35194,6 +35199,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/nabir-bodi-z-losynamy-natural-rozhevyi-68-3-6-mis.-47166614899122_%2B505124947d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/nabir-bodi-z-losynamy-natural-rozhevyi-68-3-6-mis.-77548468157970_%2Bb11628a9a3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/nabir-bodi-z-losynamy-natural-rozhevyi-68-3-6-mis.-62445453026386_%2B46834e9d8f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/38/nabir-bodi-z-losynamy-natural-rozhevyi-68-3-6-mis.-89420965290091_%2Bd697ed8a4f.jpg</picture>
 <param name="Колір">рожевий</param>
 <param name="Розмір">68см</param>
 <param name="Склад">100% бавовна</param>
@@ -35666,6 +35672,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/70718057993207_%2B092be8cebe.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/cholovichok-merely-blakytnyi-74-6-9-mis-22766216174076_%2B11bb38daa0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/cholovichok-merely-blakytnyi-74-6-9-mis-99072633362172_%2B652019d16c.jpg</picture>
 <param name="Колір">блакитний</param>
 <param name="Розмір">74см</param>
 <param name="Склад">100% бавовна</param>
@@ -36641,6 +36648,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/43/cholovichok-zoo-bezhevyi-74-6-9-mis-30145628933135_%2B88fadcaa19.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-zoo-bezhevyi-74-6-9-mis-79267156954881_%2B0cf817ca08.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-zoo-bezhevyi-74-6-9-mis-84766068813268_%2B795ba52145.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/cholovichok-zoo-bezhevyi-74-6-9-mis-27097791820818_%2B33ebd3d294.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/cholovichok-zoo-bezhevyi-74-6-9-mis-88087294117929_%2B1aa38351f9.jpg</picture>
 <param name="Колір">бежевий</param>
 <param name="Розмір">74см</param>
@@ -37896,7 +37904,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858948">Льон</param>
 </offer>
-   <offer id="1892" available="true">
+   <offer id="1892" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -37907,7 +37915,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор Lilo юбка и топ из жатого льна для лета.</p><h3> Что важно</h3><ul><li> Жат лен, легкий и приятный к телу.</li><li> Юбка ниже колена с резинкой на спинке.</li><li> Топ застегивается на пуговицы спереди.</li><li> Вещи можно носить раздельно.</li></ul><h3> Уход</h3><p> Стирать при 30 C, гладить не обязательно.</p><p> <strong>Совет:</strong> Топ легко сочетать с шортами, а юбку с футболкой.</p>]]></description>
 <price>810</price>
 <price_old>810</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/53019837406609_%2Bbe6d04a5b1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/komplekt-spidnytsia-ta-top-lilo-rozhevyi-110-4-5-rokiv-75415943457950_%2B0a83f5f934.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/komplekt-spidnytsia-ta-top-lilo-rozhevyi-110-4-5-rokiv-52065380518906_%2B521402504e.jpg</picture>
@@ -37926,7 +37934,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858948">Льон</param>
 </offer>
-   <offer id="1893" available="true">
+   <offer id="1893" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -37937,7 +37945,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор Lilo юбка и топ из жатого льна для лета.</p><h3> Что важно</h3><ul><li> Жат лен, легкий и приятный к телу.</li><li> Юбка ниже колена с резинкой на спинке.</li><li> Топ застегивается на пуговицы спереди.</li><li> Вещи можно носить раздельно.</li></ul><h3> Уход</h3><p> Стирать при 30 C, гладить не обязательно.</p><p> <strong>Совет:</strong> Топ легко сочетать с шортами, а юбку с футболкой.</p>]]></description>
 <price>810</price>
 <price_old>810</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/49742444340647_%2B4f430934c5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/komplekt-spidnytsia-ta-top-lilo-rozhevyi-116-5-6-rokiv-54829705488383_%2Bd53d5057d0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/komplekt-spidnytsia-ta-top-lilo-rozhevyi-116-5-6-rokiv-93033502218509_%2B96e76f2dcb.jpg</picture>
@@ -38818,6 +38826,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/30/pizhama-sylvie-molochna-98-2-3-roky-95081929243369_%2B209e2beb62.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/pizhama-sylvie-molochna-98-2-3-roky-45961165415827_%2Bd1e8ba1b33.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/pizhama-sylvie-molochna-98-2-3-roky-45647772062834_%2Bd2d8a4b9ce.jpg</picture>
+<picture>https://letimo.com.ua/content/images/30/pizhama-sylvie-molochna-98-2-3-roky-56584714416650_%2Bbf291d886d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/pizhama-sylvie-molochna-98-2-3-roky-82514132367047_%2B15dba58fb7.jpg</picture>
 <param name="Колір">молочний</param>
 <param name="Розмір">98см</param>
@@ -39838,6 +39847,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/24/74435537137002_%2B71778d620f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/futbolka-jade-korychneva-86-12-18-mis.-46574712651502_%2B636da106e9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/24/futbolka-jade-korychneva-86-12-18-mis.-98339200486079_%2B6cce5805df.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/futbolka-jade-korychneva-86-12-18-mis.-74085926983588_%2B2d049ed0e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/futbolka-jade-korychneva-86-12-18-mis.-52330696809182_%2B9fbeac6e00.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/futbolka-jade-korychneva-86-12-18-mis.-14497393464692_%2Bd1d26f3f8f.jpg</picture>
@@ -47608,7 +47618,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Шорти</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3682" available="true">
+   <offer id="3682" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -47619,7 +47629,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка Jade из трикотажа лакоста яркая и удобная, с удлиненной спинкой, закрывающей поясницу, когда ребенок приседает.</p><h3> Что важно</h3><ul><li> 100% дышащий хлопок.</li><li> Спущенный рукав оверсайз.</li><li> Удлиненная спинка.</li><li> Аккуратная отделка горловины и нашивка сбоку.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> вместе с шортами Jade выходит готовый летний комплект.</p>]]></description>
 <price>438</price>
 <price_old>438</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/44689986004394_%2Bb5b508f49e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/futbolka-jade-sira-80-9-12-mis.-14967588768479_%2B08a2a7a209.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/futbolka-jade-sira-80-9-12-mis.-79424227118458_%2B48a29fd738.jpg</picture>
@@ -47637,7 +47647,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="3683" available="true">
+   <offer id="3683" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -47648,7 +47658,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка Jade из трикотажа лакоста яркая и удобная, с удлиненной спинкой, закрывающей поясницу, когда ребенок приседает.</p><h3> Что важно</h3><ul><li> 100% дышащий хлопок.</li><li> Спущенный рукав оверсайз.</li><li> Удлиненная спинка.</li><li> Аккуратная отделка горловины и нашивка сбоку.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> вместе с шортами Jade выходит готовый летний комплект.</p>]]></description>
 <price>438</price>
 <price_old>438</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/39223745792178_%2B3283378c4d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/futbolka-jade-sira-86-12-18-mis.-83739502246126_%2B2035c0168f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/futbolka-jade-sira-86-12-18-mis.-56402184810321_%2B8e5db93a09.jpg</picture>
@@ -47666,7 +47676,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="3684" available="true">
+   <offer id="3684" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -47677,7 +47687,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка Jade из трикотажа лакоста яркая и удобная, с удлиненной спинкой, закрывающей поясницу, когда ребенок приседает.</p><h3> Что важно</h3><ul><li> 100% дышащий хлопок.</li><li> Спущенный рукав оверсайз.</li><li> Удлиненная спинка.</li><li> Аккуратная отделка горловины и нашивка сбоку.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> вместе с шортами Jade выходит готовый летний комплект.</p>]]></description>
 <price>438</price>
 <price_old>438</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/21604087196057_%2Bd0891abb89.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/futbolka-jade-sira-92-18-24-mis.-45443517988336_%2Bce66db1afd.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/futbolka-jade-sira-92-18-24-mis.-28073633399099_%2Bbf452b7241.jpg</picture>
@@ -53699,7 +53709,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Матеріал" paramid="188900" valueid="1888724">Бавовна</param>
 </offer>
-   <offer id="2618" available="true">
+   <offer id="2618" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -53708,9 +53718,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Утеплений чоловічок "Beris" MagBaby комбінований 56 см (2618)]]></name_ua>
 <description_ua><![CDATA[<p>Утеплений чоловічок  Beris  з барвистою вишивкою   для демісезону й зими.</p><h3>Що важливо</h3><ul><li>Двонитка зі 100% бавовни з начосом.</li><li>Теплий і дуже м'який.</li><li>Не створює парникового ефекту.</li><li>Вишивка.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> підходить і для дому, і під комбінезон.</p>]]></description_ua>
 <description><![CDATA[<p>Утепленный человечек Beris с красочной вышивкой для демисезона и зимы.</p><h3> Что важно</h3><ul><li> Двунитка из 100% хлопка с начесом.</li><li> Теплый и очень мягкий.</li><li> Не создает парниковый эффект.</li><li> Вышивка.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> подходит и для дома и под комбинезон.</p>]]></description>
-<price>873</price>
-<price_old>873</price_old>
-<stock_quantity>2</stock_quantity>
+<price>834</price>
+<price_old>834</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/11736219511128_%2B438fbbdfb5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/uteplenyi-cholovichok-beris-selezen-56-0-1-mis.-72407356425415_%2B6bfb2e66de.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/uteplenyi-cholovichok-beris-selezen-56-0-1-mis.-60772066146395_%2B39c31da5d1.jpg</picture>
@@ -56993,7 +57003,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 </offer>
-   <offer id="2744" available="true">
+   <offer id="2744" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -57002,9 +57012,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[В'язана шапка "Piptic" MagBaby пудровий 34-38 (0-3 міс.) (2744)]]></name_ua>
 <description_ua><![CDATA[<p>В'язана шапка  Piptic    в'язана шапочка на бавовняній підкладці.</p><h3>Що важливо</h3><ul><li>Підкладка зі 100% бавовни   шкіра дихає, голова не перегрівається.</li><li>Повністю закриває вушка і прикриває лобик.</li><li>Легкий текстурний візерунок, не об'ємна.</li><li>Без помпона   зручно під капюшон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеною.</p><p><strong>Порада:</strong> обирайте шапку за обхватом голови.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаная шапка Piptic вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Легкий текстурный узор, не объемный.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
-<price>750</price>
-<price_old>750</price_old>
-<stock_quantity>2</stock_quantity>
+<price>690</price>
+<price_old>690</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/26345014921935_%2B4e4032190b.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">34-38 (0-3 міс.)</param>
@@ -57017,7 +57027,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416456">1 місяць</param>
 </offer>
-   <offer id="2745" available="true">
+   <offer id="2745" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -57026,9 +57036,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[В'язана шапка "Piptic" MagBaby пудровий 38-42 (3-6 міс.) (2745)]]></name_ua>
 <description_ua><![CDATA[<p>В'язана шапка  Piptic    в'язана шапочка на бавовняній підкладці.</p><h3>Що важливо</h3><ul><li>Підкладка зі 100% бавовни   шкіра дихає, голова не перегрівається.</li><li>Повністю закриває вушка і прикриває лобик.</li><li>Легкий текстурний візерунок, не об'ємна.</li><li>Без помпона   зручно під капюшон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеною.</p><p><strong>Порада:</strong> обирайте шапку за обхватом голови.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаная шапка Piptic вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Легкий текстурный узор, не объемный.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
-<price>750</price>
-<price_old>750</price_old>
-<stock_quantity>2</stock_quantity>
+<price>690</price>
+<price_old>690</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/33317695770141_%2B94cc1fd387.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">38-42 (3-6 міс.)</param>
@@ -57041,7 +57051,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="2746" available="true">
+   <offer id="2746" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -57050,9 +57060,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[В'язана шапка "Piptic" MagBaby пудровий 42-46 (6-12 міс.) (2746)]]></name_ua>
 <description_ua><![CDATA[<p>В'язана шапка  Piptic    в'язана шапочка на бавовняній підкладці.</p><h3>Що важливо</h3><ul><li>Підкладка зі 100% бавовни   шкіра дихає, голова не перегрівається.</li><li>Повністю закриває вушка і прикриває лобик.</li><li>Легкий текстурний візерунок, не об'ємна.</li><li>Без помпона   зручно під капюшон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеною.</p><p><strong>Порада:</strong> обирайте шапку за обхватом голови.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаная шапка Piptic вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Легкий текстурный узор, не объемный.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
-<price>750</price>
-<price_old>750</price_old>
-<stock_quantity>2</stock_quantity>
+<price>690</price>
+<price_old>690</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/67292528193753_%2Ba87af1c1ef.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">42-46 (6-12 міс.)</param>
@@ -57065,7 +57075,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 </offer>
-   <offer id="2747" available="true">
+   <offer id="2747" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -57074,9 +57084,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[В'язана шапка "Piptic" MagBaby пудровий 46-50 (2747)]]></name_ua>
 <description_ua><![CDATA[<p>В'язана шапка  Piptic    в'язана шапочка на бавовняній підкладці.</p><h3>Що важливо</h3><ul><li>Підкладка зі 100% бавовни   шкіра дихає, голова не перегрівається.</li><li>Повністю закриває вушка і прикриває лобик.</li><li>Легкий текстурний візерунок, не об'ємна.</li><li>Без помпона   зручно під капюшон.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі, сушити розкладеною.</p><p><strong>Порада:</strong> обирайте шапку за обхватом голови.</p>]]></description_ua>
 <description><![CDATA[<p>Вязаная шапка Piptic вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Подкладка из 100% хлопка кожа дышит, голова не перегревается.</li><li> Полностью закрывает ушки и прикрывает лобик.</li><li> Легкий текстурный узор, не объемный.</li><li> Без помпона удобно под капюшон.</li></ul><h3> Уход</h3><p> Стирать при 30 C в деликатном режиме, сушить разложенной.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
-<price>750</price>
-<price_old>750</price_old>
-<stock_quantity>2</stock_quantity>
+<price>690</price>
+<price_old>690</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/48/44277502881651_%2B56b327ff17.jpg</picture>
 <param name="Колір">пудровий</param>
 <param name="Розмір">46-50</param>
@@ -65323,7 +65333,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна, еластан</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3049" available="true">
+   <offer id="3049" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -65332,9 +65342,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Потрійний сет трусиків "Marco" MagBaby темно-бежевий 92 (18-24 міс.) (3049)]]></name_ua>
 <description_ua><![CDATA[<p>Потрійний сет трусиків  Marco  для хлопчиків   три пари трусиків-боксерів з м'якого стрейч-куліру.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: 95% бавовна, 5% еластан.</li><li>Шкіра дихає, без подразнень і перегріву.</li><li>Еластичні й зносостійкі.</li><li>Яскраві кольори.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> трусиків краще мати кілька пар на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Тройной сет трусиков Marco для мальчиков три пары трусиков-боксеров из мягкого стрейч-кулира.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: 95% хлопок, 5% эластан.</li><li> Кожа дышит, без раздражений и перегрева.</li><li> Эластичные и износостойкие.</li><li> Яркие цвета.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> трусиков лучше иметь несколько пар в смену.</p>]]></description>
-<price>858</price>
-<price_old>858</price_old>
-<stock_quantity>2</stock_quantity>
+<price>816</price>
+<price_old>816</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/47569050190495_%2Baabf907a8c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/potriinyi-set-trusykiv-marco-temnyi-tash-92-18-24-mis.-69450893318883_%2Bca1b884162.jpg</picture>
 <param name="Колір">темно-бежевий</param>
@@ -65351,8 +65361,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Потрійний сет трусиків "Marco" MagBaby темно-бежевий 98 (2-3 роки) (3050)]]></name_ua>
 <description_ua><![CDATA[<p>Потрійний сет трусиків  Marco  для хлопчиків   три пари трусиків-боксерів з м'якого стрейч-куліру.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: 95% бавовна, 5% еластан.</li><li>Шкіра дихає, без подразнень і перегріву.</li><li>Еластичні й зносостійкі.</li><li>Яскраві кольори.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> трусиків краще мати кілька пар на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Тройной сет трусиков Marco для мальчиков три пары трусиков-боксеров из мягкого стрейч-кулира.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: 95% хлопок, 5% эластан.</li><li> Кожа дышит, без раздражений и перегрева.</li><li> Эластичные и износостойкие.</li><li> Яркие цвета.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> трусиков лучше иметь несколько пар в смену.</p>]]></description>
-<price>858</price>
-<price_old>858</price_old>
+<price>816</price>
+<price_old>816</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/1/40992965509394_%2B0839c943cb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/potriinyi-set-trusykiv-marco-temnyi-tash-98-2-3-roky-50732440069589_%2B0fbf2e7737.jpg</picture>
@@ -65370,8 +65380,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Потрійний сет трусиків "Marco" MagBaby темно-бежевий 104 (3-4 роки) (3051)]]></name_ua>
 <description_ua><![CDATA[<p>Потрійний сет трусиків  Marco  для хлопчиків   три пари трусиків-боксерів з м'якого стрейч-куліру.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: 95% бавовна, 5% еластан.</li><li>Шкіра дихає, без подразнень і перегріву.</li><li>Еластичні й зносостійкі.</li><li>Яскраві кольори.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> трусиків краще мати кілька пар на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Тройной сет трусиков Marco для мальчиков три пары трусиков-боксеров из мягкого стрейч-кулира.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: 95% хлопок, 5% эластан.</li><li> Кожа дышит, без раздражений и перегрева.</li><li> Эластичные и износостойкие.</li><li> Яркие цвета.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> трусиков лучше иметь несколько пар в смену.</p>]]></description>
-<price>858</price>
-<price_old>858</price_old>
+<price>816</price>
+<price_old>816</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/89085347873797_%2Be7f24664e2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/potriinyi-set-trusykiv-marco-temnyi-tash-104-3-4-roky-64317705979735_%2B8babef8f40.jpg</picture>
@@ -65380,7 +65390,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна, еластан</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3052" available="true">
+   <offer id="3052" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -65389,9 +65399,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Потрійний сет трусиків "Marco" MagBaby темно-бежевий 110 (4-5 роки) (3052)]]></name_ua>
 <description_ua><![CDATA[<p>Потрійний сет трусиків  Marco  для хлопчиків   три пари трусиків-боксерів з м'якого стрейч-куліру.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: 95% бавовна, 5% еластан.</li><li>Шкіра дихає, без подразнень і перегріву.</li><li>Еластичні й зносостійкі.</li><li>Яскраві кольори.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> трусиків краще мати кілька пар на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Тройной сет трусиков Marco для мальчиков три пары трусиков-боксеров из мягкого стрейч-кулира.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: 95% хлопок, 5% эластан.</li><li> Кожа дышит, без раздражений и перегрева.</li><li> Эластичные и износостойкие.</li><li> Яркие цвета.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> трусиков лучше иметь несколько пар в смену.</p>]]></description>
-<price>858</price>
-<price_old>858</price_old>
-<stock_quantity>2</stock_quantity>
+<price>816</price>
+<price_old>816</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/41462268679138_%2B5a680756ed.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/potriinyi-set-trusykiv-marco-temnyi-tash-110-4-5-roky-27364816957156_%2Bfe94d4ab22.jpg</picture>
 <param name="Колір">темно-бежевий</param>
@@ -76631,7 +76641,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="3501" available="true">
+   <offer id="3501" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -76640,9 +76650,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Пісочник "Bris" MagBaby темно-бежевий 80 см (3501)]]></name_ua>
 <description_ua><![CDATA[<p>Пісочник  Bris  з короткими рукавами   легка річ для теплих днів і перших спроб повзати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кулір.</li><li>Ґудзики спереду   не тисне на голівку при вдяганні.</li><li>Кнопки між ніжками, без нікелю.</li><li>Кишенька й манжети.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> пісочник   повноцінний образ для прогулянки без додаткових речей.</p>]]></description_ua>
 <description><![CDATA[<p>Песочник Bris с короткими рукавами – легкая вещь для теплых дней и первых попыток ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, кулир.</li><li> Пуговицы спереди не давит на головку при одевании.</li><li> Кнопки между ножками без никеля.</li><li> Карманчики и манжеты.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> песочник – полноценный образ для прогулки без дополнительных вещей.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<price>774</price>
+<price_old>774</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/70897828545064_%2Be776f89021.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/70434171425237_%2Bf096ddfbeb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/30466164207023_%2B60f2e42857.jpg</picture>
@@ -76670,8 +76680,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Пісочник "Bris" MagBaby темно-бежевий 86 см (3502)]]></name_ua>
 <description_ua><![CDATA[<p>Пісочник  Bris  з короткими рукавами   легка річ для теплих днів і перших спроб повзати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кулір.</li><li>Ґудзики спереду   не тисне на голівку при вдяганні.</li><li>Кнопки між ніжками, без нікелю.</li><li>Кишенька й манжети.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> пісочник   повноцінний образ для прогулянки без додаткових речей.</p>]]></description_ua>
 <description><![CDATA[<p>Песочник Bris с короткими рукавами – легкая вещь для теплых дней и первых попыток ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, кулир.</li><li> Пуговицы спереди не давит на головку при одевании.</li><li> Кнопки между ножками без никеля.</li><li> Карманчики и манжеты.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> песочник – полноценный образ для прогулки без дополнительных вещей.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
+<price>774</price>
+<price_old>774</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/53859191799646_%2Ba93ed96452.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/39096592519064_%2B851b31121f.jpg</picture>
@@ -76700,8 +76710,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Пісочник "Bris" MagBaby темно-бежевий 92 см (3503)]]></name_ua>
 <description_ua><![CDATA[<p>Пісочник  Bris  з короткими рукавами   легка річ для теплих днів і перших спроб повзати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кулір.</li><li>Ґудзики спереду   не тисне на голівку при вдяганні.</li><li>Кнопки між ніжками, без нікелю.</li><li>Кишенька й манжети.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> пісочник   повноцінний образ для прогулянки без додаткових речей.</p>]]></description_ua>
 <description><![CDATA[<p>Песочник Bris с короткими рукавами – легкая вещь для теплых дней и первых попыток ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, кулир.</li><li> Пуговицы спереди не давит на головку при одевании.</li><li> Кнопки между ножками без никеля.</li><li> Карманчики и манжеты.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> песочник – полноценный образ для прогулки без дополнительных вещей.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
+<price>774</price>
+<price_old>774</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/54371487692507_%2Baaa9bfc8d8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/15747482583679_%2B6d90cad02d.jpg</picture>
@@ -76932,7 +76942,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Стать дитини" paramid="25851" valueid="21242">Дівчинка</param>
 </offer>
-   <offer id="3514" available="true">
+   <offer id="3514" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1094</categoryId>
 <vendor>MagBaby</vendor>
@@ -76941,9 +76951,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Слюнявчик з хрестиком для хлопчика MagBaby (3514)]]></name_ua>
 <description_ua><![CDATA[<p>Мусліновий слинявчик із хрестиком для хлопчика   для хрестильного образу.</p><h3>Що важливо</h3><ul><li>Легкий м'який муслін.</li><li>Хрестик.</li><li>Зав'язки   легко зав'язати.</li><li>Пасує до хрестильних наборів.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі.</p><p><strong>Порада:</strong> за 2 3 тижні до свята підготуйте весь хрестильний комплект.</p>]]></description_ua>
 <description><![CDATA[<p>Муслиновый слюнявчик с крестиком для мальчика для крестильного образа.</p><h3> Что важно</h3><ul><li> Легкий мягкий муслин.</li><li> Крестик.</li><li> Завязку легко завязать.</li><li> Подходит к крестильным наборам.</li></ul><h3> Уход</h3><p> Стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника подготовьте весь крестильный комплект.</p>]]></description>
-<price>362</price>
-<price_old>362</price_old>
-<stock_quantity>2</stock_quantity>
+<price>234</price>
+<price_old>234</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/93753444979810_%2Ba22a5aed3c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/91529439964110_%2B84f9973412.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/sliuniavchyk-z-khrestykom-dlia-khlopchyka-23399297749233_%2B8fa2e751d7.jpg</picture>
@@ -85242,7 +85252,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132095">68</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 </offer>
-   <offer id="3868" available="true">
+   <offer id="3868" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -85253,7 +85263,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Brice с шапочкой праздничный образ с фраком в клетку и бабочкой.</p><h3> Что важно</h3><ul><li> Фрак в светлой клетке.</li><li> Бабочка и стильная жилетка.</li><li> Шапочка в комплекте.</li><li> Для крестин, выписки и праздников.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника успеете при необходимости обменять размер.</p>]]></description>
 <price>1908</price>
 <price_old>1908</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/19/81575181742960_%2B4eeba68980.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/cholovichok-z-shapochkoiu-brice-zelena-klitynka-74-6-9-mis.-95382151460498_%2Bba8cef4331.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/cholovichok-z-shapochkoiu-brice-zelena-klitynka-74-6-9-mis.-40288780690614_%2B2cbd22d10c.jpg</picture>
@@ -85272,7 +85282,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013055">74</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 </offer>
-   <offer id="3869" available="true">
+   <offer id="3869" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -85283,7 +85293,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Brice с шапочкой праздничный образ с фраком в клетку и бабочкой.</p><h3> Что важно</h3><ul><li> Фрак в светлой клетке.</li><li> Бабочка и стильная жилетка.</li><li> Шапочка в комплекте.</li><li> Для крестин, выписки и праздников.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника успеете при необходимости обменять размер.</p>]]></description>
 <price>1908</price>
 <price_old>1908</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/40638676913749_%2Be03f3a356d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-z-shapochkoiu-brice-zelena-klitynka-80-9-12-mis.-32172669037170_%2B87db4926e8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/cholovichok-z-shapochkoiu-brice-zelena-klitynka-80-9-12-mis.-93544221929495_%2Bdb5141ad0a.jpg</picture>
@@ -85302,7 +85312,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1014021">80</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 </offer>
-   <offer id="3870" available="true">
+   <offer id="3870" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -85313,7 +85323,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Человечек Brice с шапочкой праздничный образ с фраком в клетку и бабочкой.</p><h3> Что важно</h3><ul><li> Фрак в светлой клетке.</li><li> Бабочка и стильная жилетка.</li><li> Шапочка в комплекте.</li><li> Для крестин, выписки и праздников.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> за 2-3 недели до праздника успеете при необходимости обменять размер.</p>]]></description>
 <price>1908</price>
 <price_old>1908</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/24970141648763_%2Bd2d6b713e0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/cholovichok-z-shapochkoiu-brice-zelena-klitynka-86-12-18-mis.-56704856588490_%2B3cb3baed15.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/cholovichok-z-shapochkoiu-brice-zelena-klitynka-86-12-18-mis.-33321792801670_%2B8aa20e9124.jpg</picture>
@@ -91709,7 +91719,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="4074" available="true">
+   <offer id="4074" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -91718,9 +91728,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Штани "Verner" MagBaby чорний 80 см (4074)]]></name_ua>
 <description_ua><![CDATA[<p>Штани  Verner    штани для прогулянок, садочка й дому.</p><h3>Що важливо</h3><ul><li>Футер (тринитка з петлею), 100% бавовна.</li><li>Без начосу   комфортно в приміщенні.</li><li>Еластичний пояс не тисне й не сповзає.</li><li>Пасують до костюма  Verner .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани зручно вдягати під верхній одяг у прохолодну пору.</p>]]></description_ua>
 <description><![CDATA[<p>Брюки Verner брюки для прогулок, садика и дома.</p><h3> Что важно</h3><ul><li> Футер (тринитка с петлей), 100% хлопок.</li><li> Без начеса удобно в помещении.</li><li> Эластичный пояс не давит и не сползает.</li><li> Подходят к костюму Verner.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> брюки удобно одевать под верхнюю одежду в прохладное время.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<price>774</price>
+<price_old>774</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/25/69576871435022_%2B761b326f99.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/shtany-verner-chorni-80-9-12-mis.-50925481018133_%2Be99d38aeb2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/shtany-verner-chorni-80-9-12-mis.-89406926467729_%2Bebb96f5548.jpg</picture>
@@ -91738,7 +91748,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="4075" available="true">
+   <offer id="4075" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -91747,9 +91757,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Штани "Verner" MagBaby чорний 86 см (4075)]]></name_ua>
 <description_ua><![CDATA[<p>Штани  Verner    штани для прогулянок, садочка й дому.</p><h3>Що важливо</h3><ul><li>Футер (тринитка з петлею), 100% бавовна.</li><li>Без начосу   комфортно в приміщенні.</li><li>Еластичний пояс не тисне й не сповзає.</li><li>Пасують до костюма  Verner .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани зручно вдягати під верхній одяг у прохолодну пору.</p>]]></description_ua>
 <description><![CDATA[<p>Брюки Verner брюки для прогулок, садика и дома.</p><h3> Что важно</h3><ul><li> Футер (тринитка с петлей), 100% хлопок.</li><li> Без начеса удобно в помещении.</li><li> Эластичный пояс не давит и не сползает.</li><li> Подходят к костюму Verner.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> брюки удобно одевать под верхнюю одежду в прохладное время.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<price>774</price>
+<price_old>774</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/35741293241989_%2B21db0de39e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/shtany-verner-chorni-86-12-18-mis.-27077216729268_%2Bcaf5620a1b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/shtany-verner-chorni-86-12-18-mis.-87599111300209_%2B86b9206462.jpg</picture>
@@ -91767,7 +91777,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="4076" available="true">
+   <offer id="4076" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -91776,9 +91786,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Штани "Verner" MagBaby чорний 92 см (4076)]]></name_ua>
 <description_ua><![CDATA[<p>Штани  Verner    штани для прогулянок, садочка й дому.</p><h3>Що важливо</h3><ul><li>Футер (тринитка з петлею), 100% бавовна.</li><li>Без начосу   комфортно в приміщенні.</li><li>Еластичний пояс не тисне й не сповзає.</li><li>Пасують до костюма  Verner .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани зручно вдягати під верхній одяг у прохолодну пору.</p>]]></description_ua>
 <description><![CDATA[<p>Брюки Verner брюки для прогулок, садика и дома.</p><h3> Что важно</h3><ul><li> Футер (тринитка с петлей), 100% хлопок.</li><li> Без начеса удобно в помещении.</li><li> Эластичный пояс не давит и не сползает.</li><li> Подходят к костюму Verner.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> брюки удобно одевать под верхнюю одежду в прохладное время.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<price>774</price>
+<price_old>774</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/99415648824791_%2B09dafd9c12.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/shtany-verner-chorni-92-18-24-mis.-25020651965222_%2B1f8c99c9a2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/shtany-verner-chorni-92-18-24-mis.-46466135627986_%2B7d89116bf8.jpg</picture>
@@ -91795,7 +91805,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013664">92</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="4077" available="true">
+   <offer id="4077" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -91804,9 +91814,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Штани "Verner" MagBaby чорний 98 см (4077)]]></name_ua>
 <description_ua><![CDATA[<p>Штани  Verner    штани для прогулянок, садочка й дому.</p><h3>Що важливо</h3><ul><li>Футер (тринитка з петлею), 100% бавовна.</li><li>Без начосу   комфортно в приміщенні.</li><li>Еластичний пояс не тисне й не сповзає.</li><li>Пасують до костюма  Verner .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада:</strong> штани зручно вдягати під верхній одяг у прохолодну пору.</p>]]></description_ua>
 <description><![CDATA[<p>Брюки Verner брюки для прогулок, садика и дома.</p><h3> Что важно</h3><ul><li> Футер (тринитка с петлей), 100% хлопок.</li><li> Без начеса удобно в помещении.</li><li> Эластичный пояс не давит и не сползает.</li><li> Подходят к костюму Verner.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> брюки удобно одевать под верхнюю одежду в прохладное время.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<price>774</price>
+<price_old>774</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/68732719691720_%2B0058cd109d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/shtany-verner-chorni-98-2-3-roky-90887578660248_%2B8ad1dd45e5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/shtany-verner-chorni-98-2-3-roky-97624016833854_%2B7c631242f1.jpg</picture>
@@ -94872,7 +94882,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416456">1 місяць</param>
 </offer>
-   <offer id="4201" available="true">
+   <offer id="4201" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94881,9 +94891,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Шапка-шолом "Yumi" MagBaby сірий 38-42 (3-6 міс.) (4201)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
-<price>960</price>
-<price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<price>936</price>
+<price_old>936</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/84642183355820_%2Becd73a422d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/shapka-sholom-yumi-sira-38-42-3-6-mis.-84966699130653_%2Ba0fe05f188.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/shapka-sholom-yumi-sira-38-42-3-6-mis.-36703338483211_%2B079cd10359.jpg</picture>
@@ -94897,7 +94907,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="4202" available="true">
+   <offer id="4202" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94906,9 +94916,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Шапка-шолом "Yumi" MagBaby сірий 42-46 (6-12 міс.) (4202)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
-<price>960</price>
-<price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<price>936</price>
+<price_old>936</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/11790761962677_%2B9d6c2ea5a7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/shapka-sholom-yumi-sira-42-46-6-12-mis.-82758029117419_%2Bd3c5c5e4e7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/shapka-sholom-yumi-sira-42-46-6-12-mis.-44098331550792_%2B52645b3e0e.jpg</picture>
@@ -94922,7 +94932,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 </offer>
-   <offer id="4203" available="true">
+   <offer id="4203" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94931,9 +94941,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Шапка-шолом "Yumi" MagBaby сірий 46-50 (4203)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
-<price>960</price>
-<price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<price>936</price>
+<price_old>936</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/17474158539873_%2B74a61bd287.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/shapka-sholom-yumi-sira-46-50-1-2-roky-11785661899185_%2B6cdbda44b3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/shapka-sholom-yumi-sira-46-50-1-2-roky-75193724941917_%2Be195b7c044.jpg</picture>
@@ -94972,7 +94982,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416568">3 роки</param>
 </offer>
-   <offer id="4205" available="true">
+   <offer id="4205" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -94981,9 +94991,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Шапка-шолом "Yumi" MagBaby коричневий 34-38 (0-3 міс.) (4205)]]></name_ua>
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <description><![CDATA[<p>Шапка-шлем Yumi шапка и шарф в одном для прохладной весны и осени.</p><h3> Что важно</h3><ul><li> Нежный флис на хлопковой подкладке.</li><li> Плотно прилегает и закрывает шею от ветра.</li><li> Не давит на шею, не надо поправлять шарф.</li><li> Декоративные ушки.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить разложенной.</p><p> <strong>Совет:</strong> шлем удобен, когда малыш не любит шарфы.</p>]]></description>
-<price>960</price>
-<price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<price>936</price>
+<price_old>936</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/80016288148800_%2B545b8feded.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/shapka-sholom-yumi-korychneva-34-38-0-3-mis.-68882533798489_%2B630d6a8f32.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/shapka-sholom-yumi-korychneva-34-38-0-3-mis.-68279882744961_%2B819ebea486.jpg</picture>
@@ -98320,7 +98330,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4377" available="true">
+   <offer id="4377" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -98331,7 +98341,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Перчатки Mitten зимние варежки, которые не промокают и не продувают.</p><h3> Что важно</h3><ul><li> Плащевая ткань на мембране снаружи.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Подходят для снежных игр.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> возьмите запасную пару на длительные зимние прогулки.</p>]]></description>
 <price>862</price>
 <price_old>862</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/76368886788709_%2Beb15e51422.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/rukavytsi-mitten-mokko-1-2-roky-57182120764015_%2B35c32613e4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/rukavytsi-mitten-mokko-1-2-roky-61185387890613_%2B0d2503dfd7.jpg</picture>
@@ -109327,7 +109337,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013685">104</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416576">4 роки</param>
 </offer>
-   <offer id="4809" available="true">
+   <offer id="4809" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1141</categoryId>
 <vendor>MagBaby</vendor>
@@ -109336,9 +109346,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Джинсовий сарафан "Isla" MagBaby темно-бежевий 110 см (4809)]]></name_ua>
 <description_ua><![CDATA[<p>Джинсовий сарафан  Isla    на щодень і для гарних фото.</p><h3>Що важливо</h3><ul><li>Щільний, але м'який денім на бавовняній підкладці.</li><li>Кнопки на лямках і з боків   легко вдягати.</li><li>Фурнітура без нікелю.</li><li>Не заважає сідати й гратися.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C окремо від світлих речей.</p><p><strong>Порада:</strong> під сарафан вдягайте футболку, лонгслів чи гольф за погодою.</p>]]></description_ua>
 <description><![CDATA[<p>Джинсовый сарафан Isla на каждый день и для красивых фото.</p><h3> Что важно</h3><ul><li> Плотный, но мягкий деним на хлопковой подкладке.</li><li> Кнопки на лямках и по бокам легко одевать.</li><li> Фурнитура без никеля.</li><li> Не мешает садиться и играть.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C отдельно от светлых вещей.</p><p> <strong>Совет:</strong> под сарафан надевайте футболку, лонгслив или гольф по погоде.</p>]]></description>
-<price>1077</price>
-<price_old>1077</price_old>
-<stock_quantity>2</stock_quantity>
+<price>1074</price>
+<price_old>1074</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/10/87800407926324_%2B744849b816.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/dzhynsovyi-sarafan-isla-temnyi-tash-110-4-5-roky-69793877751494_%2B66c5410443.jpg</picture>
 <picture>https://letimo.com.ua/content/images/10/dzhynsovyi-sarafan-isla-temnyi-tash-110-4-5-roky-62503744410560_%2B8f32637d2b.jpg</picture>
@@ -109355,7 +109365,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013363">110</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416584">5 років</param>
 </offer>
-   <offer id="4810" available="true">
+   <offer id="4810" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1141</categoryId>
 <vendor>MagBaby</vendor>
@@ -109364,9 +109374,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Джинсовий сарафан "Isla" MagBaby темно-бежевий 116 см (4810)]]></name_ua>
 <description_ua><![CDATA[<p>Джинсовий сарафан  Isla    на щодень і для гарних фото.</p><h3>Що важливо</h3><ul><li>Щільний, але м'який денім на бавовняній підкладці.</li><li>Кнопки на лямках і з боків   легко вдягати.</li><li>Фурнітура без нікелю.</li><li>Не заважає сідати й гратися.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C окремо від світлих речей.</p><p><strong>Порада:</strong> під сарафан вдягайте футболку, лонгслів чи гольф за погодою.</p>]]></description_ua>
 <description><![CDATA[<p>Джинсовый сарафан Isla на каждый день и для красивых фото.</p><h3> Что важно</h3><ul><li> Плотный, но мягкий деним на хлопковой подкладке.</li><li> Кнопки на лямках и по бокам легко одевать.</li><li> Фурнитура без никеля.</li><li> Не мешает садиться и играть.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C отдельно от светлых вещей.</p><p> <strong>Совет:</strong> под сарафан надевайте футболку, лонгслив или гольф по погоде.</p>]]></description>
-<price>1077</price>
-<price_old>1077</price_old>
-<stock_quantity>2</stock_quantity>
+<price>1074</price>
+<price_old>1074</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/31526655344724_%2Bad0c666ab2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/dzhynsovyi-sarafan-isla-temnyi-tash-116-5-6-roky-19320164240972_%2Bbb7c36bf15.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/dzhynsovyi-sarafan-isla-temnyi-tash-116-5-6-roky-77282139606513_%2B62a7d87d09.jpg</picture>
@@ -109383,7 +109393,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013636">116</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416592">6 років</param>
 </offer>
-   <offer id="4811" available="true">
+   <offer id="4811" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1141</categoryId>
 <vendor>MagBaby</vendor>
@@ -109392,9 +109402,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Джинсовий сарафан "Isla" MagBaby чорний 80 см (4811)]]></name_ua>
 <description_ua><![CDATA[<p>Джинсовий сарафан  Isla    на щодень і для гарних фото.</p><h3>Що важливо</h3><ul><li>Щільний, але м'який денім на бавовняній підкладці.</li><li>Кнопки на лямках і з боків   легко вдягати.</li><li>Фурнітура без нікелю.</li><li>Не заважає сідати й гратися.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C окремо від світлих речей.</p><p><strong>Порада:</strong> під сарафан вдягайте футболку, лонгслів чи гольф за погодою.</p>]]></description_ua>
 <description><![CDATA[<p>Джинсовый сарафан Isla на каждый день и для красивых фото.</p><h3> Что важно</h3><ul><li> Плотный, но мягкий деним на хлопковой подкладке.</li><li> Кнопки на лямках и по бокам легко одевать.</li><li> Фурнитура без никеля.</li><li> Не мешает садиться и играть.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C отдельно от светлых вещей.</p><p> <strong>Совет:</strong> под сарафан надевайте футболку, лонгслив или гольф по погоде.</p>]]></description>
-<price>1077</price>
-<price_old>1077</price_old>
-<stock_quantity>2</stock_quantity>
+<price>1074</price>
+<price_old>1074</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/79557824172601_%2Bc686dd076f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/dzhynsovyi-sarafan-isla-chornyi-80-9-12-mis.-12411061817573_%2B91d1dc0844.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/dzhynsovyi-sarafan-isla-chornyi-80-9-12-mis.-42881042824315_%2B12e41ebff1.jpg</picture>
@@ -115993,7 +116003,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал верху">Бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5114" available="true">
+   <offer id="5114" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1144</categoryId>
 <vendor>MagBaby</vendor>
@@ -116002,9 +116012,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Силіконовий прорізувач-рукавичка "Bird" MagBaby бежевий (5114)]]></name_ua>
 <description_ua><![CDATA[<p>Силіконовий прорізувач-рукавичка  Bird    прорізувач у формі пташеня, який вдягається на ручку.</p><h3>Що важливо</h3><ul><li>Зручно тримати маленькими руками.</li><li>Масажує ясна.</li><li>Різні текстури для дослідження.</li><li>Легкий.</li></ul><h3>Догляд</h3><p>Перед першим використанням і після кожного промивайте теплою водою з м'яким засобом, сушіть на повітрі.</p><p><strong>Порада:</strong> використовуйте лише під наглядом дорослих.</p>]]></description_ua>
 <description><![CDATA[<p>Силиконовый прорезыватель-перчатка Bird прорезыватель в форме птенца, который одевается на ручку.</p><h3> Что важно</h3><ul><li> Удобно держать маленькими руками.</li><li> Массирует десну.</li><li> Различные текстуры для исследования.</li><li> Легкий.</li></ul><h3> Уход</h3><p> Перед первым использованием и после каждого промывайте теплой водой с мягким средством, сушите на воздухе.</p><p> <strong>Совет:</strong> используйте только под наблюдением взрослых.</p>]]></description>
-<price>413</price>
-<price_old>413</price_old>
-<stock_quantity>2</stock_quantity>
+<price>294</price>
+<price_old>294</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/94009089925240_%2B967c699f4c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/59604194144292_%2Be3069a1e33.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/33702288910375_%2B190bf52366.jpg</picture>
@@ -116935,7 +116945,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416456">1 місяць</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="5160" available="true">
+   <offer id="5160" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -116944,9 +116954,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Чоловічок "Honey" MagBaby кавовий 62 см (5160)]]></name_ua>
 <description_ua><![CDATA[<p>Чоловічок  Honey    легкий чоловічок із перфорованого трикотажу для теплої погоди.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, перфорований трикотаж   дихає і не парить.</li><li>Ніжний трикотаж, приємний до шкіри.</li><li>Візерунок перфорації може відрізнятися.</li><li>Підходить для сну й прогулянок улітку.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> для спекотних днів це найлегший варіант чоловічка.</p>]]></description_ua>
 <description><![CDATA[<p>Человечек Honey легкий человечек из перфорированного трикотажа для теплой погоды.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, перфорированный трикотаж дышит и не парит.</li><li> Нежный трикотаж, приятный коже.</li><li> Узор перфорации может отличаться.</li><li> Подходит для сна и прогулок летом.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> для жарких дней это самый легкий вариант человечка.</p>]]></description>
-<price>943</price>
-<price_old>943</price_old>
-<stock_quantity>2</stock_quantity>
+<price>918</price>
+<price_old>918</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/44329019602459_%2Bd634189090.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/cholovichok-honey-mokko-62-0-3-mis.-32499435287762_%2Be40950bede.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/cholovichok-honey-mokko-62-0-3-mis.-26088290751756_%2B97673008a4.jpg</picture>
@@ -116963,7 +116973,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="5161" available="true">
+   <offer id="5161" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -116972,9 +116982,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Чоловічок "Honey" MagBaby кавовий 68 см (5161)]]></name_ua>
 <description_ua><![CDATA[<p>Чоловічок  Honey    легкий чоловічок із перфорованого трикотажу для теплої погоди.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, перфорований трикотаж   дихає і не парить.</li><li>Ніжний трикотаж, приємний до шкіри.</li><li>Візерунок перфорації може відрізнятися.</li><li>Підходить для сну й прогулянок улітку.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> для спекотних днів це найлегший варіант чоловічка.</p>]]></description_ua>
 <description><![CDATA[<p>Человечек Honey легкий человечек из перфорированного трикотажа для теплой погоды.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, перфорированный трикотаж дышит и не парит.</li><li> Нежный трикотаж, приятный коже.</li><li> Узор перфорации может отличаться.</li><li> Подходит для сна и прогулок летом.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> для жарких дней это самый легкий вариант человечка.</p>]]></description>
-<price>943</price>
-<price_old>943</price_old>
-<stock_quantity>2</stock_quantity>
+<price>918</price>
+<price_old>918</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/41141985851442_%2B62bf43ac8a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/cholovichok-honey-mokko-68-3-6-mis.-98503050316981_%2Bf13f7253f9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/cholovichok-honey-mokko-68-3-6-mis.-42710959670516_%2B3170c97d49.jpg</picture>
@@ -116991,7 +117001,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3858868">Трикотаж</param>
 </offer>
-   <offer id="5162" available="true">
+   <offer id="5162" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -117000,9 +117010,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Чоловічок "Honey" MagBaby кавовий 74 см (5162)]]></name_ua>
 <description_ua><![CDATA[<p>Чоловічок  Honey    легкий чоловічок із перфорованого трикотажу для теплої погоди.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, перфорований трикотаж   дихає і не парить.</li><li>Ніжний трикотаж, приємний до шкіри.</li><li>Візерунок перфорації може відрізнятися.</li><li>Підходить для сну й прогулянок улітку.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> для спекотних днів це найлегший варіант чоловічка.</p>]]></description_ua>
 <description><![CDATA[<p>Человечек Honey легкий человечек из перфорированного трикотажа для теплой погоды.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, перфорированный трикотаж дышит и не парит.</li><li> Нежный трикотаж, приятный коже.</li><li> Узор перфорации может отличаться.</li><li> Подходит для сна и прогулок летом.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> для жарких дней это самый легкий вариант человечка.</p>]]></description>
-<price>943</price>
-<price_old>943</price_old>
-<stock_quantity>2</stock_quantity>
+<price>918</price>
+<price_old>918</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/13/23911981147342_%2B0ca55fb929.jpg</picture>
 <picture>https://letimo.com.ua/content/images/13/cholovichok-honey-mokko-74-6-9-mis.-22811871438098_%2Ba945ef1a9b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/13/cholovichok-honey-mokko-74-6-9-mis.-28451091372750_%2Ba1a7482887.jpg</picture>
@@ -117263,7 +117273,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5176" available="true">
+   <offer id="5176" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -117272,9 +117282,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Боді "Honey" MagBaby сіро-голубий 68 см (5176)]]></name_ua>
 <description_ua><![CDATA[<p>Боді  Honey  з рюшами з ажурної тканини  трансферлі    для спекотних днів і свят.</p><h3>Що важливо</h3><ul><li>Легка ажурна бавовняна тканина.</li><li>Анатомічні лекала, не створює складок.</li><li>Кнопки без нікелю.</li><li>Підходить для чутливої шкіри.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> святкове боді гарно виглядає на літніх фото.</p>]]></description_ua>
 <description><![CDATA[<p>Боди Honey с рюшами из ажурной ткани трансферли для жарких дней и праздников.</p><h3> Что важно</h3><ul><li> Легкая ажурная хлопчатобумажная ткань.</li><li> Анатомические лекала, не создающие складок.</li><li> Кнопки без никеля.</li><li> Подходит для чувствительной кожи.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> праздничное боди красиво смотрится на летних фото.</p>]]></description>
-<price>669</price>
-<price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<price>594</price>
+<price_old>594</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/28844880960166_%2Bc4ec5033f7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/bodi-honey-syzyi-68-3-6-mis.-48661198612396_%2B9d03820733.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/bodi-honey-syzyi-68-3-6-mis.-21695544168921_%2B459056e259.jpg</picture>
@@ -117293,7 +117303,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5177" available="true">
+   <offer id="5177" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -117302,9 +117312,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Боді "Honey" MagBaby сіро-голубий 74 см (5177)]]></name_ua>
 <description_ua><![CDATA[<p>Боді  Honey  з рюшами з ажурної тканини  трансферлі    для спекотних днів і свят.</p><h3>Що важливо</h3><ul><li>Легка ажурна бавовняна тканина.</li><li>Анатомічні лекала, не створює складок.</li><li>Кнопки без нікелю.</li><li>Підходить для чутливої шкіри.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> святкове боді гарно виглядає на літніх фото.</p>]]></description_ua>
 <description><![CDATA[<p>Боди Honey с рюшами из ажурной ткани трансферли для жарких дней и праздников.</p><h3> Что важно</h3><ul><li> Легкая ажурная хлопчатобумажная ткань.</li><li> Анатомические лекала, не создающие складок.</li><li> Кнопки без никеля.</li><li> Подходит для чувствительной кожи.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> праздничное боди красиво смотрится на летних фото.</p>]]></description>
-<price>669</price>
-<price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<price>594</price>
+<price_old>594</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/82222999327911_%2B53ac5357a8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/bodi-honey-syzyi-74-6-9-mis.-13464345777019_%2Bb461474bed.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/bodi-honey-syzyi-74-6-9-mis.-21232035631214_%2B85fdb9bbf3.jpg</picture>
@@ -117323,7 +117333,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5178" available="true">
+   <offer id="5178" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1130</categoryId>
 <vendor>MagBaby</vendor>
@@ -117332,9 +117342,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Боді "Honey" MagBaby сіро-голубий 80 см (5178)]]></name_ua>
 <description_ua><![CDATA[<p>Боді  Honey  з рюшами з ажурної тканини  трансферлі    для спекотних днів і свят.</p><h3>Що важливо</h3><ul><li>Легка ажурна бавовняна тканина.</li><li>Анатомічні лекала, не створює складок.</li><li>Кнопки без нікелю.</li><li>Підходить для чутливої шкіри.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> святкове боді гарно виглядає на літніх фото.</p>]]></description_ua>
 <description><![CDATA[<p>Боди Honey с рюшами из ажурной ткани трансферли для жарких дней и праздников.</p><h3> Что важно</h3><ul><li> Легкая ажурная хлопчатобумажная ткань.</li><li> Анатомические лекала, не создающие складок.</li><li> Кнопки без никеля.</li><li> Подходит для чувствительной кожи.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> праздничное боди красиво смотрится на летних фото.</p>]]></description>
-<price>669</price>
-<price_old>669</price_old>
-<stock_quantity>2</stock_quantity>
+<price>594</price>
+<price_old>594</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/56168811838433_%2B93b37d355b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/bodi-honey-syzyi-80-9-12-mis.-75720657753208_%2B33e3fa4546.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/bodi-honey-syzyi-80-9-12-mis.-12257741958101_%2B50daa94d2f.jpg</picture>
@@ -121538,7 +121548,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5332" available="true">
+   <offer id="5332" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1116</categoryId>
 <vendor>MagBaby</vendor>
@@ -121547,9 +121557,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Велосипедки "Maya" MagBaby чорний 110 см (5332)]]></name_ua>
 <description_ua><![CDATA[<p>Велосипедки  Maya  для дівчаток   еластичні й щільні, для майданчика, прогулянок і танців.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір у рубчик, приємний до тіла.</li><li>Не просвічуються і добре тримають форму.</li><li>М'яка гумка не тисне й не сповзає.</li><li>Пасують до футболок, світшотів і топів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> велосипедки сидять по фігурі, тому обирайте свій розмір без запасу.</p>]]></description_ua>
 <description><![CDATA[<p>Велосипедки Maya для девочек эластичны и плотны, для площадки, прогулок и танцев.</p><h3> Что важно</h3><ul><li> Стрейч-кулир в рубчике, приятный к телу.</li><li> Не просвечиваются и хорошо держат форму.</li><li> Мягкая резинка не давит и не сползает.</li><li> Подходят к футболкам, свитшотам и топам.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> велосипеды сидят по фигуре, поэтому выбирайте свой размер без запаса.</p>]]></description>
-<price>515</price>
-<price_old>515</price_old>
-<stock_quantity>2</stock_quantity>
+<price>414</price>
+<price_old>414</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/74119543039797_%2B7f162894f9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/velosypedky-maya-chorni-110-4-5-roky-53055484636769_%2B7b71c9b68b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/velosypedky-maya-chorni-110-4-5-roky-53579927533712_%2B1fdeb5c654.jpg</picture>
@@ -121559,7 +121569,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5333" available="true">
+   <offer id="5333" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1116</categoryId>
 <vendor>MagBaby</vendor>
@@ -121568,9 +121578,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Велосипедки "Maya" MagBaby чорний 116 см (5333)]]></name_ua>
 <description_ua><![CDATA[<p>Велосипедки  Maya  для дівчаток   еластичні й щільні, для майданчика, прогулянок і танців.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір у рубчик, приємний до тіла.</li><li>Не просвічуються і добре тримають форму.</li><li>М'яка гумка не тисне й не сповзає.</li><li>Пасують до футболок, світшотів і топів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> велосипедки сидять по фігурі, тому обирайте свій розмір без запасу.</p>]]></description_ua>
 <description><![CDATA[<p>Велосипедки Maya для девочек эластичны и плотны, для площадки, прогулок и танцев.</p><h3> Что важно</h3><ul><li> Стрейч-кулир в рубчике, приятный к телу.</li><li> Не просвечиваются и хорошо держат форму.</li><li> Мягкая резинка не давит и не сползает.</li><li> Подходят к футболкам, свитшотам и топам.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> велосипеды сидят по фигуре, поэтому выбирайте свой размер без запаса.</p>]]></description>
-<price>515</price>
-<price_old>515</price_old>
-<stock_quantity>2</stock_quantity>
+<price>414</price>
+<price_old>414</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/34/45914686383868_%2B5abd8f6f1a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/velosypedky-maya-chorni-116-5-6-roky-15231946373263_%2B7232e6ca84.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/velosypedky-maya-chorni-116-5-6-roky-71363798684935_%2B92e37d35a5.jpg</picture>
@@ -121580,7 +121590,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5334" available="true">
+   <offer id="5334" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1116</categoryId>
 <vendor>MagBaby</vendor>
@@ -121589,9 +121599,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Велосипедки "Maya" MagBaby персиковий 80 см (5334)]]></name_ua>
 <description_ua><![CDATA[<p>Велосипедки  Maya  для дівчаток   еластичні й щільні, для майданчика, прогулянок і танців.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір у рубчик, приємний до тіла.</li><li>Не просвічуються і добре тримають форму.</li><li>М'яка гумка не тисне й не сповзає.</li><li>Пасують до футболок, світшотів і топів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> велосипедки сидять по фігурі, тому обирайте свій розмір без запасу.</p>]]></description_ua>
 <description><![CDATA[<p>Велосипедки Maya для девочек эластичны и плотны, для площадки, прогулок и танцев.</p><h3> Что важно</h3><ul><li> Стрейч-кулир в рубчике, приятный к телу.</li><li> Не просвечиваются и хорошо держат форму.</li><li> Мягкая резинка не давит и не сползает.</li><li> Подходят к футболкам, свитшотам и топам.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> велосипеды сидят по фигуре, поэтому выбирайте свой размер без запаса.</p>]]></description>
-<price>515</price>
-<price_old>515</price_old>
-<stock_quantity>2</stock_quantity>
+<price>414</price>
+<price_old>414</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/78189990527536_%2B43449a8c8a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/velosypedky-maya-persykovi-80-9-12-mis.-93844111063532_%2Bebc68265ae.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/velosypedky-maya-persykovi-80-9-12-mis.-14204980223943_%2B314330fa41.jpg</picture>
@@ -124455,7 +124465,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5473" available="true">
+   <offer id="5473" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -124464,9 +124474,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Basic" MagBaby чорний 104 см (5473)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Basic    базова літня футболка на кожен день.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Легка, тримає форму, не парить.</li><li>Шов горловини не натирає і розтягується.</li><li>Базові кольори легко поєднуються.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> футболок улітку краще мати кілька на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Basic базовая летняя футболка на каждый день.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Легкая, держащая форму, не парит.</li><li> Шов горловины не натирает и растягивается.</li><li> Базовые цвета легко совмещаются.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> футболок летом лучше иметь несколько в смену.</p>]]></description>
-<price>494</price>
-<price_old>494</price_old>
-<stock_quantity>2</stock_quantity>
+<price>390</price>
+<price_old>390</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/24/68672804458297_%2Bfafbb1d254.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/futbolka-basic-chorna-104-3-4-roky-69070526368166_%2Bbdf6019e01.jpg</picture>
 <param name="Колір">чорний</param>
@@ -124488,8 +124498,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Basic" MagBaby чорний 110 см (5474)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Basic    базова літня футболка на кожен день.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Легка, тримає форму, не парить.</li><li>Шов горловини не натирає і розтягується.</li><li>Базові кольори легко поєднуються.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> футболок улітку краще мати кілька на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Basic базовая летняя футболка на каждый день.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Легкая, держащая форму, не парит.</li><li> Шов горловины не натирает и растягивается.</li><li> Базовые цвета легко совмещаются.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> футболок летом лучше иметь несколько в смену.</p>]]></description>
-<price>494</price>
-<price_old>494</price_old>
+<price>390</price>
+<price_old>390</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/25/74741797172103_%2Be376308f01.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/futbolka-basic-chorna-110-4-5-roky-68975576326026_%2B44be62b5c6.jpg</picture>
@@ -124512,8 +124522,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Basic" MagBaby чорний 116 см (5475)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Basic    базова літня футболка на кожен день.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Легка, тримає форму, не парить.</li><li>Шов горловини не натирає і розтягується.</li><li>Базові кольори легко поєднуються.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> футболок улітку краще мати кілька на зміну.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Basic базовая летняя футболка на каждый день.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Легкая, держащая форму, не парит.</li><li> Шов горловины не натирает и растягивается.</li><li> Базовые цвета легко совмещаются.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> футболок летом лучше иметь несколько в смену.</p>]]></description>
-<price>494</price>
-<price_old>494</price_old>
+<price>390</price>
+<price_old>390</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/65838245019864_%2Bdcaaf057c3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/futbolka-basic-chorna-116-5-6-roky-50724675871949_%2B7cc9c7b177.jpg</picture>
@@ -125024,7 +125034,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013664">92</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5526" available="true">
+   <offer id="5526" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -125033,9 +125043,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Joe" MagBaby чорний 98 см (5526)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Joe    лаконічна база на кожен день із декоративними швами та делікатною вишивкою. Підходить і для садочка, і для поїздок, і для прогулянок.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, тримає форму після прання.</li><li>Оверсайз крій для активних ігор.</li><li>М'яка кругла горловина.</li><li>Легко поєднується з шортами та велосипедками.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом, за потреби прасувати при середній температурі.</p><p><strong>Порада:</strong> футболка повномірна, тож беріть свій розмір за зростом. Сумніваєтеся   напишіть нам, підкажемо.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Joe - лаконичная база на каждый день с декоративными швами и деликатной вышивкой. Подходит и для садика, и для поездок, и для прогулок.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, держит форму после стирки.</li><li> Оверсайз покрой для активных игр.</li><li> Мягкая круглая горловина.</li><li> Легко сочетается с шортами и велосипедами.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом, при необходимости гладить при средней температуре.</p><p> <strong>Совет:</strong> футболка полномерная, поэтому берите свой размер по росту. Сомневаетесь напишите нам, подскажем.</p>]]></description>
-<price>617</price>
-<price_old>617</price_old>
-<stock_quantity>2</stock_quantity>
+<price>534</price>
+<price_old>534</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/57663317892677_%2Bd68d538689.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-joe-chorna-98-2-3-roky-59152660430329_%2Bc8e0df0220.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-joe-chorna-98-2-3-roky-55627091590546_%2Bc486ba5c45.jpg</picture>
@@ -125051,7 +125061,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5527" available="true">
+   <offer id="5527" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -125060,9 +125070,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Joe" MagBaby чорний 104 см (5527)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Joe    лаконічна база на кожен день із декоративними швами та делікатною вишивкою. Підходить і для садочка, і для поїздок, і для прогулянок.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, тримає форму після прання.</li><li>Оверсайз крій для активних ігор.</li><li>М'яка кругла горловина.</li><li>Легко поєднується з шортами та велосипедками.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом, за потреби прасувати при середній температурі.</p><p><strong>Порада:</strong> футболка повномірна, тож беріть свій розмір за зростом. Сумніваєтеся   напишіть нам, підкажемо.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Joe - лаконичная база на каждый день с декоративными швами и деликатной вышивкой. Подходит и для садика, и для поездок, и для прогулок.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, держит форму после стирки.</li><li> Оверсайз покрой для активных игр.</li><li> Мягкая круглая горловина.</li><li> Легко сочетается с шортами и велосипедами.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом, при необходимости гладить при средней температуре.</p><p> <strong>Совет:</strong> футболка полномерная, поэтому берите свой размер по росту. Сомневаетесь напишите нам, подскажем.</p>]]></description>
-<price>617</price>
-<price_old>617</price_old>
-<stock_quantity>2</stock_quantity>
+<price>534</price>
+<price_old>534</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/41325505858870_%2Bae75f110b2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/futbolka-joe-chorna-104-3-4-roky-41809282361204_%2B502c26913d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/futbolka-joe-chorna-104-3-4-roky-33654559224264_%2B12522f31a4.jpg</picture>
@@ -125078,7 +125088,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5528" available="true">
+   <offer id="5528" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -125087,9 +125097,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Joe" MagBaby чорний 110 см (5528)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Joe    лаконічна база на кожен день із декоративними швами та делікатною вишивкою. Підходить і для садочка, і для поїздок, і для прогулянок.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, тримає форму після прання.</li><li>Оверсайз крій для активних ігор.</li><li>М'яка кругла горловина.</li><li>Легко поєднується з шортами та велосипедками.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом, за потреби прасувати при середній температурі.</p><p><strong>Порада:</strong> футболка повномірна, тож беріть свій розмір за зростом. Сумніваєтеся   напишіть нам, підкажемо.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Joe - лаконичная база на каждый день с декоративными швами и деликатной вышивкой. Подходит и для садика, и для поездок, и для прогулок.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, держит форму после стирки.</li><li> Оверсайз покрой для активных игр.</li><li> Мягкая круглая горловина.</li><li> Легко сочетается с шортами и велосипедами.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом, при необходимости гладить при средней температуре.</p><p> <strong>Совет:</strong> футболка полномерная, поэтому берите свой размер по росту. Сомневаетесь напишите нам, подскажем.</p>]]></description>
-<price>617</price>
-<price_old>617</price_old>
-<stock_quantity>2</stock_quantity>
+<price>534</price>
+<price_old>534</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/60062410975910_%2B319fb41450.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/futbolka-joe-chorna-110-4-5-roky-75738600489132_%2B27a9af7ff2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/futbolka-joe-chorna-110-4-5-roky-44107110542490_%2B033f241938.jpg</picture>
@@ -141873,7 +141883,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6540" available="true">
+   <offer id="6540" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>L.O.L. Surprise!</vendor>
@@ -141884,7 +141894,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Знакомьтесь с игровым набором с куклой LOL SURPRISE! Лола Вэйв. Выбирайте свою необычную русалку со стильным хвостом для океана моды!</p><ul><li> В серии 3 разные куколки.</li><li> Хвост может изменять цвет в холодной воде! Для этого окуните хвост куколки в воду температурой 0 градусов Цельсия и наблюдайте за магией!</li><li> Русалочка может стоять на хвосте!</li></ul><p> В набор входит:</p><ul><li> 1 кукла Tweens,</li><li> топ,</li><li> 3 аксессуара,</li><li> инструкция.</li></ul><p> Соберите всю коллекцию LOL SURPRISE!</p><p> Рекомендовано для детей от 4 лет.</p>]]></description>
 <price>1674</price>
 <price_old>1674</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/41/39736387159614_%2Bf16fcaa100.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/38300829068077_%2Bbfe94a55e1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/67312863001712_%2Bdfdcd5bbb6.jpg</picture>
@@ -143994,7 +144004,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/43/96100337384058_%2Bb64ceaed6a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/66130548010859_%2B1cf5867df5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/53276908077192_%2B3f9bf371c9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/43/42359031559793_%2Bae98bc3b43.jpg</picture>
+<picture>https://letimo.com.ua/content/images/43/1440x1800l80mc0/42359031559793.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/88387982782364_%2B8428ad28e2.jpg</picture>
 <param name="Вік дитини">від 5 років</param>
 <param name="Стать дитини">Унісекс</param>
@@ -148729,7 +148739,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6870" available="true">
+   <offer id="6870" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -148740,7 +148750,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Виниловая игровая фигурка FUNKO POP! серии JoJo&#39;s Bizarre Adventure - ДЖОЗЕФ И ИГГИ станет отличным подарком как для коллекционеров, так и для поклонников манги JoJo&#39;s Bizarre Adventure! Джозеф Джостар – харизматичный и изобретательный герой, один из главных персонажей серии. Он известен своим юмором, хитростью и боевыми навыками. Игги маленький, но упрямый пес с сверхспособностями, сопровождающий героев в части Stardust Crusaders.</p><ul><li> Дизайн фигурки выполнен в японском аниме-стиле тебе персонажи с маленьким туловищем и большой головой.</li><li> Высокая детализация обеспечивает максимальное сходство с героем и позволяет сделать игровой процесс увлекательнее!</li><li> Коллекционная фигурка понравится как детям, так и взрослым.</li></ul><p> Игровая фигурка Funko POP! способствует развитию воображения, умению решетки и эмоциональному развитию.</p><p> Размер фигурок около 9 и 4 см (в зависимости от аксессуаров).</p><p> Создайте собственную коллекцию FUNKO POP!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1173</price>
 <price_old>1173</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/56543633437789_%2B0ac90d3c6d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/53746596961622_%2B7301b06c67.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/56310324606826_%2Be090e73d4b.jpg</picture>
@@ -149736,7 +149746,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/21/82846593613836_%2B644fa1747c.jpg</picture>
 <param name="Стать дитини">Унісекс</param>
 </offer>
-   <offer id="6921" available="true">
+   <offer id="6921" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1172</categoryId>
 <vendor>L.O.L. Surprise!</vendor>
@@ -149747,7 +149757,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Знакомьтесь с игровым набором с куклой LOL SURPRISE! КЛЕО КОУВ. Выбирайте свою необычную русалку со стильным хвостом для океана моды!</p><ul><li> В серии 3 разные куколки.</li><li> Хвост может изменять цвет в холодной воде! Для этого окуните хвост куколки в воду температурой 0 градусов Цельсия и наблюдайте за магией!</li><li> Русалочка может стоять на хвосте!</li></ul><p> В набор входит:</p><ul><li> 1 кукла Tweens,</li><li> топ,</li><li> 3 аксессуара,</li><li> инструкция.</li></ul><p> Соберите всю коллекцию LOL SURPRISE!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>1674</price>
 <price_old>1674</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/22/93460657642756_%2Bb3056f7ad3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/29541055687303_%2B0aa6b0ac37.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/60150778645640_%2B047e1eda50.jpg</picture>
@@ -152587,7 +152597,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/9/79978819155724_%2B758510164a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/9/44028216753847_%2B305f49cf6a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/9/67726615839028_%2B138fcb6115.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/84101748626109_%2B9f0a7d30a3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/1440x1800l80mc0/84101748626109.jpg</picture>
 <picture>https://letimo.com.ua/content/images/9/54597446224872_%2B00403d9415.jpg</picture>
 <param name="Вік дитини">від 6 років</param>
 <param name="Стать дитини">Унісекс</param>
@@ -154902,13 +154912,13 @@ SYSTEM "shops.dtd">
 <price_old>693</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/22/88984498502636_%2B263d135660.jpg</picture>
-<picture>https://letimo.com.ua/content/images/22/34917857000693_%2B46c5bbdd50.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/34917857000693.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/59258229415926_%2B883503fd0f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/42845349377886_%2B776b1b6786.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/43234036531334_%2B9da62ddea4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/57438537336115_%2B67cdc94ed8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/21844567291446_%2Bf11637cdb8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/22/74537079945423_%2Bd95790e99d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/74537079945423.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/66041316469378_%2Bf05d2c7d51.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/39882567984090_%2B750bb84c19.jpg</picture>
 <param name="Вік дитини">від 8 років</param>
@@ -156427,7 +156437,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/45/60099290144394_%2Bec1da764c7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/55901379889663_%2Bc29e0782be.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/39325726231804_%2Ba321a843a6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/74354656739713_%2B9c05e4020f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/45/1440x1800l80mc0/74354656739713.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/22445886761929_%2B79de2d4737.jpg</picture>
 <param name="Розмір">-</param>
 
@@ -156560,7 +156570,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/2/55429476222268_%2B2a6dfeb41b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/94496706534572_%2B8a20fd7253.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/84167844721445_%2Bebfe18d22d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/52962598425217_%2B9ce663cfbb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/1440x1800l80mc0/52962598425217.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/21522668683128_%2Bc82f70274f.jpg</picture>
 <param name="Розмір">-</param>
 
@@ -157668,13 +157678,13 @@ SYSTEM "shops.dtd">
 <price_old>1148</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/85753045528177_%2B64c9d580ca.jpg</picture>
-<picture>https://letimo.com.ua/content/images/4/88928917370194_%2B3e7e511dac.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/1440x1800l80mc0/88928917370194.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/75730659021495_%2Bbb846ef3c3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/57023852423663_%2B3679790d44.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/95423607080677_%2B77200ef8b8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/25172704209169_%2Beab7480ace.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/88949730765549_%2B5aa03a9d89.jpg</picture>
-<picture>https://letimo.com.ua/content/images/4/16176048916927_%2B1d72116d94.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/1440x1800l80mc0/16176048916927.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/73946345360618_%2B842ad20d46.jpg</picture>
 <param name="Розмір">-</param>
 
@@ -157926,7 +157936,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/16/36430446034903_%2B1b01cfe350.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/66941107109275_%2Bad145c894b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/90707995127311_%2B9560693e1a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/61137043806085_%2B7a49d046ef.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/61137043806085.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/28306270009923_%2Bb363056510.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/82839326266219_%2B79e75d39d6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/13157116611559_%2B3863040bfa.jpg</picture>
@@ -158166,7 +158176,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/12710901413393_%2B99f31c2eaa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/25892798698826_%2B30e0c28ba6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/25452226966417_%2B25df1a8e61.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/1440x1800l80mc0/25452226966417.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/69553416698120_%2B4266eb817b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/19664075410784_%2B582dd918ec.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/49777335112719_%2B32f9423331.jpg</picture>
@@ -158339,7 +158349,7 @@ SYSTEM "shops.dtd">
 <price_old>1334</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/31152152560473_%2Bb2c6e2274e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/37/97340405479294_%2B146e38dc51.jpg</picture>
+<picture>https://letimo.com.ua/content/images/37/1440x1800l80mc0/97340405479294.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/17511114405206_%2B3074a51b91.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/39734455929103_%2B15df1184b3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/22635498611861_%2B06dd13bf38.jpg</picture>
@@ -159959,7 +159969,7 @@ SYSTEM "shops.dtd">
 <price>5495</price>
 <price_old>5495</price_old>
 <stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/19/18428630739809_%2B3222648fca.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/1440x1800l80mc0/18428630739809.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/59394999876825_%2B4bbd764576.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/90715354243897_%2Befec32b0ac.jpg</picture>
 <picture>https://letimo.com.ua/content/images/19/50991538436367_%2Be500af4ae2.jpg</picture>
@@ -160136,7 +160146,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/27/57350941209681_%2B81ddb3274c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/78597686017668_%2Bbcd608c1fe.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/63572562422455_%2B3cc89abfbe.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/62348251881859_%2Bd9e973e587.jpg</picture>
+<picture>https://letimo.com.ua/content/images/27/1440x1800l80mc0/62348251881859.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/88882867598421_%2Bef9daa9d3f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/94291810255997_%2Bb59dee74c4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/93058978466687_%2B241481c436.jpg</picture>
@@ -160309,7 +160319,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/37/57241379926627_%2Bf1ce8fe7f0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/69278216299756_%2B4c66d5e3b6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/88268596573733_%2Bb2f959f3d4.jpg</picture>
-<picture>https://letimo.com.ua/content/images/37/68271985251021_%2B5333a8c61e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/37/1440x1800l80mc0/68271985251021.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/48807682336362_%2B0de00c12bf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/38901373817330_%2Bafbdee9c68.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/61722042750059_%2B0790832e61.jpg</picture>
@@ -160373,7 +160383,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/40/25364760176807_%2B65fb29c54b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/77897363165930_%2Be7f3f96426.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/80189788398599_%2B5af5543b09.jpg</picture>
-<picture>https://letimo.com.ua/content/images/40/96083414937817_%2Bacf44dbea9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/1440x1800l80mc0/96083414937817.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/98423355719875_%2Bb74daf9db5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/13204440505481_%2B4fc23e061a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/48558953370639_%2Bbad303d3c3.jpg</picture>
@@ -160791,7 +160801,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/11/61444902152448_%2B0699e01781.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/30464556969975_%2Bc151fcd872.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/39260274925609_%2B8fe55a0604.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/61301650103720_%2Bd6cd04acc9.jpg</picture>
+<picture>https://letimo.com.ua/content/images/11/1440x1800l80mc0/61301650103720.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/52253807069431_%2Ba6a216ed5e.jpg</picture>
 <param name="Розмір">-</param>
 
@@ -160890,7 +160900,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/12988727726130_%2B97cc53eec6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/12799061936888_%2B20027e5f44.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/96866104562710_%2B34d3262d47.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/96866104562710.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/95573304380432_%2B8ed0a83a7c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/19690944131950_%2B5105261983.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/16735786880683_%2B9e33e0792c.jpg</picture>
@@ -162274,7 +162284,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/32/47278012450185_%2Bceacdad583.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/51558576467711_%2Bbedb1d63c5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/68655845277144_%2Bde5aa56329.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/98828976981958_%2B95bfa734a0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/32/1440x1800l80mc0/98828976981958.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/73274550447650_%2Bf6c630919d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/66932019081132_%2Bdb4259d25a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/32/61661351833727_%2Bb2794aa124.jpg</picture>
@@ -163512,7 +163522,7 @@ SYSTEM "shops.dtd">
 <price_old>1889</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/41/44858454638018_%2B20a545e79a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/41/99197129511998_%2B4f5e978474.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/1440x1800l80mc0/99197129511998.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/86749680602045_%2Ba5966815fc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/58141499635011_%2Bcabd398fa2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/73800164600716_%2B11b0103430.jpg</picture>
@@ -169975,7 +169985,7 @@ SYSTEM "shops.dtd">
 <price>780</price>
 <price_old>780</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/49/54564286954768_%2B01c7bce8d4.jpg</picture>
+<picture>https://letimo.com.ua/content/images/49/1440x1800l80mc0/54564286954768.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
 <param name="Розмір">48–50 см</param>
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
@@ -173944,7 +173954,7 @@ SYSTEM "shops.dtd">
 <price>640</price>
 <price_old>640</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/17/97333308462008_%2Bb3ce14c52d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/1440x1800l80mc0/97333308462008.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008176">Білий</param>
 <param name="Розмір">52–56 см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
@@ -174156,7 +174166,7 @@ SYSTEM "shops.dtd">
 <price>740</price>
 <price_old>740</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/40/58307266186299_%2Bbfa5d4633e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/1440x1800l80mc0/58307266186299.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008435">Коричневий</param>
 <param name="Розмір">50–52 см</param>
 <param name="Склад">основа - 50% віскоза, 22% нейлон, 28% ПБТ; підклад - 100% бавовна</param>
@@ -179052,7 +179062,7 @@ SYSTEM "shops.dtd">
 <price>436</price>
 <price_old>436</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/22/14769120223911_%2Bd7d664bcff.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/14769120223911.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008176">Білий</param>
 <param name="Розмір">38–40 см</param>
 <param name="Склад">100% бавовна</param>
@@ -179262,7 +179272,7 @@ SYSTEM "shops.dtd">
 <price>473</price>
 <price_old>473</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/47/81034229396877_%2Be6b867dbec.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/1440x1800l80mc0/81034229396877.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1094473">Пудровий</param>
 <param name="Розмір">36–38 см</param>
 <param name="Склад">100% бавовна</param>
@@ -187540,7 +187550,7 @@ SYSTEM "shops.dtd">
 <price>225</price>
 <price_old>225</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/29/65314649921790_%2B27ecdf93c8.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/1440x1800l80mc0/65314649921790.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
 <param name="Розмір">48–50 см</param>
 <param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
@@ -196010,7 +196020,7 @@ SYSTEM "shops.dtd">
 <price>640</price>
 <price_old>640</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/19/78325217983717_%2B74c6630425.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/1440x1800l80mc0/78325217983717.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008176">Білий</param>
 <param name="Розмір">42–44 см</param>
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад - 95% бавовна, 5% еластан</param>
@@ -226175,7 +226185,7 @@ SYSTEM "shops.dtd">
 <price>473</price>
 <price_old>473</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/82490732241161_%2B77fe9d93fb.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/1440x1800l80mc0/82490732241161.jpg</picture>
 <param name="Колір">блакитний</param>
 <param name="Розмір">40–42 см</param>
 <param name="Склад">основа – 50% бавовна, 50% акрил. Підкалад - 100% бавовна</param>
@@ -236048,7 +236058,7 @@ SYSTEM "shops.dtd">
 <price>880</price>
 <price_old>880</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/10/49401257632683_%2B6451d7aa8e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/10/1440x1800l80mc0/49401257632683.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008701">Гірчичний</param>
 <param name="Розмір">110–116</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
@@ -246398,7 +246408,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Сатин - 100% бавовна</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2617" available="true">
+   <offer id="2617" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
@@ -246407,9 +246417,9 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2617)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
-<price>821</price>
-<price_old>821</price_old>
-<stock_quantity>2</stock_quantity>
+<price>774</price>
+<price_old>774</price_old>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/80349401872625_%2B5168db4d63.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/27553010814211_%2Baaac867609.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/57716360062904_%2Bb4dfe48102.jpg</picture>
