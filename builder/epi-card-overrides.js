@@ -39,3 +39,12 @@ for (const f of ["epicentr.xml", "_test/epicentr.xml"]) {
   fs.writeFileSync(p, x);
   console.log(`Епіцентр: ціну ДоРечі власного складу виставлено для ${n} товарів у ${f}`);
 }
+
+// 19.12.2026 (Дмитро): «Дитячий/Дитяча…» у назвах на Епіцентрі (пошукова видача); вушанка — без, вона доросла.
+for (const f of ["epicentr.xml", "_test/epicentr.xml"]) {
+  const p = path.join(ROOT, f);
+  if (!fs.existsSync(p)) continue;
+  const st = { n: 0, ex: [] };
+  fs.writeFileSync(p, require("./prom-titles").fixEpi(fs.readFileSync(p, "utf8"), st));
+  console.log(`Епіцентр: назви уточнено (Дитячий/…) — ${st.n} у ${f}`);
+}
