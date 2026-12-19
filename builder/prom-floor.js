@@ -4,7 +4,7 @@
 // Формула — це ДНО: ціни, що вже вищі, не чіпаємо (лише піднімаємо те, що нижче).
 // Не чіпаємо: ручні ціни Prom (PROM_OVERRIDES у letimo-prom-feed-v2.gs — Аполло, Діскавері, вушанка), Timi Tex (ринкові ціни — окреме рішення).
 // Закупка: каталог KeyCRM (власний склад) → кабінет MagBaby → Kiddisvit дроп → Talvi/ДоРечі = ціна сайту ÷ 2.
-// Результат: _data/prom-floor.json { art: дно } лише для товарів, де ціна Prom нижча за дно; звіт — _diag/prom-floor-report.json.
+// Результат: _data/prom-floor.json { all: {art: [дно, джерело]}, floor: лише де ціна Prom нижча }; звіт — _diag/prom-floor-report.json.
 const fs = require("fs"), zlib = require("zlib"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const KEY = String(process.env.KEYCRM_API_KEY || "").trim();
@@ -51,7 +51,7 @@ const floorOf = (p) => Math.ceil(Math.max(2 * p, (p + NET) / (1 - COMM)));
     return null;
   }
   const prom = zlib.gunzipSync(fs.readFileSync(path.join(ROOT, "prom.xml.gz"))).toString("utf8");
-  const floor = {};
+  const floor = {}, all = {};
   const re = /<offer\b([^>]*)>([\s\S]*?)<\/offer>/g; let m;
   while ((m = re.exec(prom))) {
     const b = m[2], a = tag(b, "vendorCode"), price = Number(tag(b, "price")), vend = tag(b, "vendor");
@@ -62,6 +62,7 @@ const floorOf = (p) => Math.ceil(Math.max(2 * p, (p + NET) / (1 - COMM)));
     const c = cost(a);
     if (!c) { rep.noCost++; if (rep.noCostEx.length < 15) rep.noCostEx.push(a + " " + vend); continue; }
     const f = floorOf(c[0]);
+    all[a] = [f, c[1]];
     const s = rep.bySrc[c[1]] = rep.bySrc[c[1]] || { n: 0, up: 0 };
     s.n++;
     if (price < f) {
@@ -69,7 +70,7 @@ const floorOf = (p) => Math.ceil(Math.max(2 * p, (p + NET) / (1 - COMM)));
       if (rep.examples.length < 40) rep.examples.push([a, vend, c[1], Math.round(c[0]), price, f, tag(b, "name_ua").slice(0, 50)]);
     }
   }
-  fs.writeFileSync(path.join(ROOT, "_data/prom-floor.json"), JSON.stringify({ at: rep.at, floor }));
+  fs.writeFileSync(path.join(ROOT, "_data/prom-floor.json"), JSON.stringify({ at: rep.at, all, floor }));
   fs.mkdirSync(path.join(ROOT, "_diag"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "_diag/prom-floor-report.json"), JSON.stringify(rep, null, 1));
   console.log("Prom дно: товарів " + rep.total + ", підняти " + rep.raise + " (сумарно +" + Math.round(rep.sumUp) + " грн), без закупки " + rep.noCost + " " + JSON.stringify(rep.bySrc) + " пропущено " + JSON.stringify(rep.skipped));

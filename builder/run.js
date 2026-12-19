@@ -321,7 +321,7 @@ function loadCode() {
   });
   const rzStop = (name, t) => (/rozetka/i.test(name) ? rzNames(RZ_STOP.reduce((a, [re, to]) => a.replace(re, to), t)) : t);
   // 17.12.2026: зрозумілі назви для покупця — лише фіди Prom (builder/prom-titles.js)
-  const promT = (name, t) => { if (!/^prom/i.test(name)) return t; try { t = require('./prom-titles').fix(t); } catch (e) { console.log('prom-titles: ' + e.message); } try { return require('./prom-keywords').fix(t); } catch (e) { console.log('prom-keywords: ' + e.message); return t; } };
+  const promT = (name, t) => { if (!/^prom/i.test(name)) return t; try { t = require('./prom-titles').fix(t); } catch (e) { console.log('prom-titles: ' + e.message); } try { t = require('./prom-floor-apply').fix(t); } catch (e) { console.log('prom-floor-apply: ' + e.message); } try { return require('./prom-keywords').fix(t); } catch (e) { console.log('prom-keywords: ' + e.message); return t; } };
   ctx.ghPublish_ = function (files) { Object.keys(files).forEach(k => { let v = files[k]; if (/\.xml$/.test(k)) v = promT(k, oos(rzStop(k, v))); write(k, Buffer.from(v, 'utf8')); }); };
   ctx.ghPublishBig_ = function (name, text) { write(name + '.gz', zlib.gzipSync(Buffer.from(promT(name, oos(rzStop(name, text))), 'utf8'), { level: 9 })); };
   ctx.ghPublishLean_ = function (name, produce) {
