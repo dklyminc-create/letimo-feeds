@@ -157,6 +157,14 @@ function fix(text, stats) {
         return '<' + tag + '><![CDATA[' + nv.replace(/\]\]>/g, '') + ']]></' + tag + '>';
       });
     }
+    // 19.12.2026 (Дмитро): комбінезони MagBaby і ДоРечі — бренд у назві, щоб нас знаходили за брендом (ціни не чіпаємо)
+    const br = /^MagBaby$/i.test(vend.trim()) ? 'MagBaby' : /^ДоРечі$/i.test(vend.trim()) ? 'ДоРечі' : '';
+    if (br) out = out.replace(/<(name_ua|name)>(<!\[CDATA\[)?([\s\S]*?)(\]\]>)?<\/\1>/g, (m, tag, a, v) => {
+      if (!/комбинезон|комбінезон/i.test(v) || v.toLowerCase().includes(br.toLowerCase())) return m;
+      const nv = / "/.test(v) ? v.replace(/ "/, ' ' + br + ' "') : v.replace(/(комбинезон|комбінезон)((?: (?:зимовий|зимний|демісезонний|демисезонный|велюровий|велюровый))?)/i, '$1$2 ' + br);
+      if (stats) { stats.n++; stats.ex.push(v + '  →  ' + nv); }
+      return '<' + tag + '><![CDATA[' + nv.replace(/\]\]>/g, '') + ']]></' + tag + '>';
+    });
     return out;
   });
 }
