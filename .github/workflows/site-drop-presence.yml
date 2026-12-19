@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths: ['_diag/site-drop-presence.run', '_data/site-drop-presence-live.txt']
+  schedule:
+    - cron: '12,42 * * * *'   # кожні 30 хв, після збірки фідів
   workflow_dispatch: {}
 
 concurrency:
