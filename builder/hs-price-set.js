@@ -15,8 +15,12 @@ async function call(fn, body) {
 (async () => {
   const want = JSON.parse(fs.readFileSync("_diag/hs-price-set.json", "utf8"));
   const arts = Object.keys(want);
-  const auth = await call("auth", { login: LOGIN, password: PASS });
-  if (auth.status !== "OK") throw new Error("auth " + auth.status);
+  let auth = null;
+  for (let a = 0; a < 6; a++) { // Horoshop після ліміту запитів якийсь час відповідає 403 — чекаємо
+    try { auth = await call("auth", { login: LOGIN, password: PASS }); if (auth.status === "OK") break; } catch (e) { console.log("auth: " + e.message + ", повтор " + (a + 1)); }
+    await sleep(60000);
+  }
+  if (!auth || auth.status !== "OK") throw new Error("auth " + (auth && auth.status));
   const token = auth.response.token;
   const read = async () => {
     const j = await call("catalog/export", { token, expr: { article: arts }, limit: 500 });
