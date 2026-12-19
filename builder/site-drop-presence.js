@@ -13,7 +13,7 @@ const API = "https://letimo.com.ua/api/";
 const LOGIN = String(process.env.HS_LOGIN || "").trim(), PASS = String(process.env.HS_PASSWORD || "");
 const LIVE_F = path.join(ROOT, "_data", "site-drop-presence-live.txt");
 const LIVE_V = fs.existsSync(LIVE_F) ? fs.readFileSync(LIVE_F, "utf8").trim() : "";
-const LIVE = LIVE_V === "1" || LIVE_V === "off"; // "off" — лише знімати (19.12.2026: повернення 858 MagBaby чекає рішення Дмитра)
+const LIVE = LIVE_V === "1" || LIVE_V === "off"; // "1" — в обидва боки (Дмитро 19.12.2026 погодив), "off" — лише знімати
 const REPORT = path.join(ROOT, "_data", "site-drop-presence-report.json");
 const LOG = path.join(ROOT, "_data", "site-drop-presence-log.json");
 const IN = "В наявності", OUT = "Немає в наявності";
