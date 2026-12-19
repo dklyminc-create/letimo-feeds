@@ -12,7 +12,8 @@ const ROOT = path.join(__dirname, "..");
 const API = "https://letimo.com.ua/api/";
 const LOGIN = String(process.env.HS_LOGIN || "").trim(), PASS = String(process.env.HS_PASSWORD || "");
 const LIVE_F = path.join(ROOT, "_data", "site-drop-presence-live.txt");
-const LIVE = fs.existsSync(LIVE_F) && fs.readFileSync(LIVE_F, "utf8").trim() === "1";
+const LIVE_V = fs.existsSync(LIVE_F) ? fs.readFileSync(LIVE_F, "utf8").trim() : "";
+const LIVE = LIVE_V === "1" || LIVE_V === "off"; // "off" — лише знімати (19.12.2026: повернення 858 MagBaby чекає рішення Дмитра)
 const REPORT = path.join(ROOT, "_data", "site-drop-presence-report.json");
 const LOG = path.join(ROOT, "_data", "site-drop-presence-log.json");
 const IN = "В наявності", OUT = "Немає в наявності";
@@ -87,16 +88,18 @@ function presText(p) {
     console.log("ЗАПОБІЖНИК: змін " + upd.length + " з " + cur.size + " — нічого не пишу"); process.exitCode = 1; return;
   }
   if (!LIVE) { console.log("Пробний режим — на сайт нічого не записано"); return; }
-  if (!upd.length) return;
+  const todo = LIVE_V === "off" ? upd.filter((u) => u.presence === OUT) : upd;
+  console.log("Дроп-наявність: режим " + LIVE_V + ", до запису " + todo.length);
+  if (!todo.length) return;
   let sent = 0; const errors = [];
-  for (let i = 0; i < upd.length; i += 100) {
-    const part = upd.slice(i, i + 100);
+  for (let i = 0; i < todo.length; i += 100) {
+    const part = todo.slice(i, i + 100);
     const j = await call("catalog/import", { token: await token(), products: part.map((u) => ({ article: u.article, presence: u.presence })) });
     if (j.status !== "OK" && j.status !== "WARNING") { errors.push(j.status + " " + JSON.stringify(j.response || {}).slice(0, 200)); continue; }
     sent += part.length;
   }
   let log = []; try { log = JSON.parse(fs.readFileSync(LOG, "utf8")); } catch (e) {}
-  log.push({ at: new Date().toISOString(), changes: upd.map((u) => [u.article, u.was, u.presence]) });
+  log.push({ at: new Date().toISOString(), changes: todo.map((u) => [u.article, u.was, u.presence]) });
   fs.writeFileSync(LOG, JSON.stringify(log.slice(-200)));
   console.log("Дроп-наявність: записано " + sent + (errors.length ? "; помилки: " + errors.slice(0, 5).join(" | ") : ""));
   if (errors.length) process.exitCode = 1;
