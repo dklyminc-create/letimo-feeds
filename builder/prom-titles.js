@@ -147,8 +147,9 @@ const VENDORS = /^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Apawwa|Findik|Clibee)$
 
 function fix(text, stats) {
   return text.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, (o) => {
-    const vend = (o.match(/<vendor>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/vendor>/) || [])[1] || '';
-    if (!VENDORS.test(vend.trim())) return o;   // іграшки (Funko, Battat тощо) не чіпаємо
+    // У фіді Епіцентру немає <vendor> — відбираємо за категорією: одяг і речі для малюків так, іграшки ні.
+    const cat = (o.match(/<category\b[^>]*>([^<]*)<\/category>/) || [])[1] || '';
+    if (!cat || EPI_TOYS.test(cat)) return o;   // іграшки (Funko, Battat тощо) не чіпаємо
     let out = o;
     for (const [tag, rules, lang] of [['name_ua', UA, 'ua'], ['name', RU, 'ru']]) {
       out = out.replace(new RegExp('<' + tag + '>(<!\\[CDATA\\[)?([\\s\\S]*?)(\\]\\]>)?</' + tag + '>'), (m, a, v) => {
@@ -169,4 +170,20 @@ function fix(text, stats) {
     return out;
   });
 }
-module.exports = { fix };
+// 19.12.2026 (Дмитро): Епіцентр — ті самі зрозумілі назви з «Дитячий/Дитяча…» (видача в пошуку), крім вушанки (SKIP_UA/SKIP_RU).
+// Формат Епіцентру: <name lang="ua">…</name> / <name lang="ru">…</name>, без CDATA.
+const EPI_TOYS = /ігров|ігри|іграш|ляльк|масштабн|радіокер|головолом|конструкт|ліплення|малювання|скарбнич|каталки|зброя|пазл|музичн|меблі/i;
+function fixEpi(text, stats) {
+  return text.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, (o) => {
+    // У фіді Епіцентру немає <vendor> — відбираємо за категорією: одяг і речі для малюків так, іграшки ні.
+    const cat = (o.match(/<category\b[^>]*>([^<]*)<\/category>/) || [])[1] || '';
+    if (!cat || EPI_TOYS.test(cat)) return o;
+    return o.replace(/<name lang="(ua|ru)">([^<]*)<\/name>/g, (m, lang, v) => {
+      const nv = apply(lang === 'ua' ? UA : RU, v, lang);
+      if (nv === v) return m;
+      if (stats) { stats.n++; if (stats.ex.length < 30) stats.ex.push(v + '  →  ' + nv); }
+      return '<name lang="' + lang + '">' + nv + '</name>';
+    });
+  });
+}
+module.exports = { fix, fixEpi };
