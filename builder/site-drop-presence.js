@@ -76,7 +76,9 @@ function presText(p) {
     upd.push({ article: a, presence: w, was: now, vendor: vend.get(a), name: name.get(a) });
     const k = vend.get(a) + (w === OUT ? " → зняти" : " → повернути"); stat[k] = (stat[k] || 0) + 1;
   });
-  const rep = { at: new Date().toISOString(), live: LIVE, inFeed: want.size, onSite: cur.size, changes: upd.length, byType: stat,
+  const wasStat = {}; upd.forEach((u) => { const k = u.vendor + " | було «" + u.was + "» → «" + u.presence + "»"; wasStat[k] = (wasStat[k] || 0) + 1; });
+  console.log("Дроп-наявність: розклад " + JSON.stringify(wasStat));
+  const rep = { wasStat, at: new Date().toISOString(), live: LIVE, inFeed: want.size, onSite: cur.size, changes: upd.length, byType: stat,
     sampleOff: upd.filter((u) => u.presence === OUT).slice(0, 25), sampleOn: upd.filter((u) => u.presence === IN).slice(0, 25) };
   fs.writeFileSync(REPORT, JSON.stringify(rep, null, 1));
   console.log("Дроп-наявність: у фіді " + want.size + ", на сайті знайдено " + cur.size + ", змінити " + upd.length + " " + JSON.stringify(stat));
