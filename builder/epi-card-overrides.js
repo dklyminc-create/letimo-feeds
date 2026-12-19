@@ -24,3 +24,18 @@ for (const f of ["epicentr.xml", "_test/epicentr.xml"]) {
   fs.writeFileSync(p, x);
   console.log(`Епіцентр: набір картки підставлено для ${n} товарів у ${f}`);
 }
+
+// 19.12.2026 (Дмитро): ціни Епіцентру на комбінезони ДоРечі власного складу — як на Prom (Аполло за РРЦ, Діскавері 2600)
+const EPI_PRICE = { "DR-2076-74": 2295, "DR-2076-80": 2295, "DR-2076-86": 2295, "DR-2076-92": 2295, "DR-2119-80": 2750, "DR-2118-80": 2750, "DR-2118-86": 2750, "DR-2083": 2600, "DR-2084": 2600, "DR-2085": 2600, "DR-2086": 2600 };
+for (const f of ["epicentr.xml", "_test/epicentr.xml"]) {
+  const p = path.join(ROOT, f);
+  if (!fs.existsSync(p)) continue;
+  let n = 0;
+  const x = fs.readFileSync(p, "utf8").replace(/<offer id="([^"]+)"([^>]*)>([\s\S]*?)<\/offer>/g, (all, id, attrs, body) => {
+    const pr = EPI_PRICE[id]; if (!pr) return all;
+    n++;
+    return `<offer id="${id}"${attrs}>` + body.replace(/<price>[^<]*<\/price>/, `<price>${pr}</price>`).replace(/<price_old>[^<]*<\/price_old>\s*/, "") + "</offer>";
+  });
+  fs.writeFileSync(p, x);
+  console.log(`Епіцентр: ціну ДоРечі власного складу виставлено для ${n} товарів у ${f}`);
+}
