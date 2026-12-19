@@ -1132,7 +1132,12 @@ function kastaSportSize_(xml) {
   });
 }
 
+// 19.12.2026: товари без розміру на сайті, яким Kasta відмовляє (CHARACTERISTICS_NOT_ENOUGH: розмір). Ключ — id офера Kasta.
+const KASTA_SIZE_ID_ = { '16012': '92см' }; // боді KidOpt «з горлом», 6–24 міс → верхня межа за сіткою Kasta
 function kastaSizeFix_(xml) {
+  xml = xml.replace(/<offer id="(\d+)"([^>]*)>([\s\S]*?)<\/offer>/g, function (o, id) {
+    const v = KASTA_SIZE_ID_[id]; return v ? o.replace(/(<param name="Розмір"[^>]*>)-(<\/param>)/, '$1' + v + '$2') : o;
+  });
   xml = kastaSportSize_(xml);
   const map = { '0-3 міс': '62см', '3-6 міс': '68см' };
   xml = xml.replace(/(<param name="Розмір"[^>]*>)(0-3 міс|3-6 міс)(<\/param>)/g, function (a, b, s, c) { return b + map[s] + c; });
