@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-20 11:20">
+<yml_catalog date="2026-12-20 11:50">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -12818,7 +12818,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1060" available="true">
+   <offer id="1060" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -12827,7 +12827,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Тренувальні трусики   помічник під час привчання до горщика, не заміна підгузка.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари: махра, поглинальний шар, махра на мембрані, трикотаж.</li><li>Мембрана затримує вологу.</li><li>Без кнопок   дитина вчиться знімати їх сама.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть.</p>]]></description_ua>
 <price>359</price>
 <price_old>359</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/83055238407568_%2B03ad5e2d8a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/trenuvalni-trusy-zhovta-zirochka-na-blakytnomu-3-12-17-kh.-15109294701034_%2Bbe3b2441e4.jpg</picture>
 <param name="Колір">комбінований</param>
@@ -44968,7 +44968,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Тринитка з начосом: 70% бавовна, 30% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2775" available="true">
+   <offer id="2775" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -44977,7 +44977,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Костюм  Sharlen    м'який і теплий комплект для щоденних пригод у прохолодну пору.</p><h3>Що важливо</h3><ul><li>Кофта з футера   тринитки з начосом.</li><li>Подовжена спинка закриває поперек.</li><li>М'який виріз і манжети.</li><li>Штани можна докупити окремо й поєднувати з іншою кофтою.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> до костюма пасують лосини  Sharlen    для легшого варіанта вдома.</p>]]></description_ua>
 <price>2028</price>
 <price_old>2028</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/67479086522565_%2B0e0caba848.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/kostium-sharlen-bordovyi-110-4-5-roky-91488938568833_%2B2fa87dd209.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/kostium-sharlen-bordovyi-110-4-5-roky-12592737958830_%2B133f27fa05.jpg</picture>
