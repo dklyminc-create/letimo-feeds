@@ -4,7 +4,7 @@ on:
     inputs:
       pub: { description: "Публічний ключ (base64)", required: true }
 permissions:
-  contents: read
+  contents: write
 jobs:
   pic:
     runs-on: ubuntu-latest
@@ -19,5 +19,8 @@ jobs:
           KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
           PUB_B64: ${{ github.event.inputs.pub }}
         run: PIC_PUBKEY="$(echo "$PUB_B64" | base64 -d)" node builder/keycrm-picture.js
-      - uses: actions/upload-artifact@v4
-        with: { name: pic, path: out/pic.bin, retention-days: 1 }
+      - name: Шифротекст у гілку _pic
+        run: |
+          cp out/pic.bin /tmp/pic.bin
+          git config user.name "letimo-bot"; git config user.email "bot@letimo.local"
+          git checkout --orphan _pic && git rm -rfq . && cp /tmp/pic.bin pic.bin && git add pic.bin && git commit -qm "pic (encrypted)" && git push -qf origin _pic
