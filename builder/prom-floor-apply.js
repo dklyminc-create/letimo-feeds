@@ -25,9 +25,15 @@ function fix(xml) {
     if (target === p) return o;
     let r = o.replace(/<price>[\d.]+<\/price>/, "<price>" + target + "</price>");
     const op = Number((r.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1]); if (op && op <= target) r = r.replace(/<oldprice>[^<]*<\/oldprice>\s*/, "");
+    // 20.12.2026 (Дмитро): знижка ринкової ціни — чесна, тому показуємо перекреслену: стара ціна = ціна, що реально стояла до знижки.
+    if (sk && target < p) {
+      const cur = Number((r.match(/<oldprice>([\d.]+)<\/oldprice>/) || [])[1]);
+      if (!cur || cur < p) { r = /<oldprice>/.test(r) ? r.replace(/<oldprice>[^<]*<\/oldprice>/, "<oldprice>" + p + "</oldprice>") : r.replace(/(<price>[\d.]+<\/price>)/, "$1<oldprice>" + p + "</oldprice>"); }
+      stat.old = (stat.old || 0) + 1;
+    }
     return r;
   });
-  console.log("prom-floor-apply: піднято до дна " + stat.up + ", ручних цін " + (stat.set || 0) + " (обсяг: " + [...SCOPE].join(", ") + ")");
+  console.log("prom-floor-apply: піднято до дна " + stat.up + ", ручних цін " + (stat.set || 0) + ", перекреслених " + (stat.old || 0) + " (обсяг: " + [...SCOPE].join(", ") + ")");
   return out;
 }
 module.exports = { fix };
