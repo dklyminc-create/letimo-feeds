@@ -1,0 +1,23 @@
+name: "KeyCRM — картина бізнесу (лише читання, зашифровано)"
+on:
+  workflow_dispatch:
+    inputs:
+      pub: { description: "Публічний ключ (base64)", required: true }
+permissions:
+  contents: read
+jobs:
+  pic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Зібрати й зашифрувати
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+          PUB_B64: ${{ github.event.inputs.pub }}
+        run: PIC_PUBKEY="$(echo "$PUB_B64" | base64 -d)" node builder/keycrm-picture.js
+      - uses: actions/upload-artifact@v4
+        with: { name: pic, path: out/pic.bin, retention-days: 1 }
