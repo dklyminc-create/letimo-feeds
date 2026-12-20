@@ -20,7 +20,7 @@ function fix(xml) {
     const sk = SET[art] != null ? art : Object.keys(SET).find((k) => art.startsWith(k + "-"));
     const p = Number((o.match(/<price>([\d.]+)<\/price>/) || [])[1]); if (!p) return o;
     let target = p;
-    if (sk) { target = Math.max(SET[sk], fl); stat.set = (stat.set || 0) + 1; }
+    if (sk) { target = Math.max(Math.min(SET[sk], p), fl); stat.set = (stat.set || 0) + 1; } // 20.12.2026: ринкова ціна лише знижує, ніколи не піднімає
     else if (fl && p < fl) { target = fl; stat.up++; }
     if (target === p) return o;
     let r = o.replace(/<price>[\d.]+<\/price>/, "<price>" + target + "</price>");
