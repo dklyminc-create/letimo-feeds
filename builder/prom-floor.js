@@ -18,7 +18,11 @@ const cdata = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").trim();
 const tag = (b, t) => { const m = b.match(new RegExp("<" + t + ">([\\s\\S]*?)</" + t + ">")); return m ? cdata(m[1]) : ""; };
 // 19.12.2026 (Дмитро): MagBaby і Kiddisvit — без ×2 (там продає сам виробник, конкурувати важко): лише мінімум 100 грн чистими після комісії.
 const NO_X2 = new Set(["MagBaby", "Kiddisvit"]);
-const floorOf = (p, src) => Math.ceil(NO_X2.has(src) ? (p + NET) / (1 - COMM) : Math.max(2 * p, (p + NET) / (1 - COMM)));
+// 20.12.2026 (Дмитро, ранковий брифінг): власний склад (KeyCRM) — ціна в ринок, ×2 більше не дно; дно = закупка + 100 грн чистими після комісії.
+// Для LETIMO у кампанії «Більше продажів» (_data/prom-boost.json) комісія ≈23,26%, тому дно рахуємо з нею.
+let BOOST = {}; try { const b = JSON.parse(fs.readFileSync(path.join(ROOT, "_data/prom-boost.json"), "utf8")); if (b.active) BOOST = b.skus || {}; } catch (e) {}
+const commOf = (a) => (BOOST[a] != null ? 0.2326 : COMM);
+const floorOf = (p, src, a) => Math.ceil(NO_X2.has(src) || src === "KeyCRM" ? (p + NET) / (1 - commOf(a)) : Math.max(2 * p, (p + NET) / (1 - COMM)));
 
 (async () => {
   const rep = { at: new Date().toISOString(), comm: COMM, net: NET, total: 0, bySrc: {}, raise: 0, sumUp: 0, noCost: 0, skipped: {}, examples: [], noCostEx: [] };
@@ -63,7 +67,7 @@ const floorOf = (p, src) => Math.ceil(NO_X2.has(src) ? (p + NET) / (1 - COMM) : 
     if (/^Timi/i.test(vend) || /^4820000\d{6}$/.test(a)) { rep.skipped.timi = (rep.skipped.timi || 0) + 1; continue; }
     const c = cost(a);
     if (!c) { rep.noCost++; if (rep.noCostEx.length < 15) rep.noCostEx.push(a + " " + vend); continue; }
-    const f = floorOf(c[0], c[1]);
+    const f = floorOf(c[0], c[1], a);
     all[a] = [f, c[1]];
     const s = rep.bySrc[c[1]] = rep.bySrc[c[1]] || { n: 0, up: 0 };
     s.n++;
