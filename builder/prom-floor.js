@@ -22,7 +22,8 @@ const NO_X2 = new Set(["MagBaby", "Kiddisvit"]);
 // Для LETIMO у кампанії «Більше продажів» (_data/prom-boost.json) комісія ≈23,26%, тому дно рахуємо з нею.
 let BOOST = {}; try { const b = JSON.parse(fs.readFileSync(path.join(ROOT, "_data/prom-boost.json"), "utf8")); if (b.active) BOOST = b.skus || {}; } catch (e) {}
 const commOf = (a) => (BOOST[a] != null ? 0.2326 : COMM);
-const floorOf = (p, src, a) => Math.ceil(NO_X2.has(src) || src === "KeyCRM" ? (p + NET) / (1 - commOf(a)) : Math.max(2 * p, (p + NET) / (1 - COMM)));
+// 20.12.2026: «весь асортимент по ринку» — дно для всіх джерел = закупка + 100 грн чистими (без ×2); ×2 лишається базовою ціною фіду, дно лише страхує від мінусу.
+const floorOf = (p, src, a) => Math.ceil((p + NET) / (1 - commOf(a)));
 
 (async () => {
   const rep = { at: new Date().toISOString(), comm: COMM, net: NET, total: 0, bySrc: {}, raise: 0, sumUp: 0, noCost: 0, skipped: {}, examples: [], noCostEx: [] };

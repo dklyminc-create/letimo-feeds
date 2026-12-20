@@ -27,7 +27,7 @@ function fix(name, xml) {
     const id = (attrs.match(/\bid="([^"]+)"/) || [])[1]; if (!id) return o;
     const art = mp === "epicentr" ? id : IDM[id];
     if (!art) { st.noMap++; return o; }
-    const sk = SET[art] != null ? art : null; if (!sk) return o;
+    const sk = SET[art] != null ? art : Object.keys(SET).find((k) => art.startsWith(k + "-")); if (!sk) return o;
     const f = F[art]; const cost = f && f[2]; if (!(cost > 0)) return o;
     const cur = Number((body.match(/<price>([\d.]+)<\/price>/) || [])[1]); if (!cur) return o;
     const target = Math.ceil(Math.max(SET[sk], FLOOR[mp](cost)));
