@@ -1,13 +1,26 @@
 {
- "at": "2026-12-20T08:52:00.487Z",
+ "at": "2026-12-20T10:20:18.966Z",
  "import": {
-  "http": 400,
+  "http": 200,
   "body": {
-   "error": {
-    "status": 400,
-    "message": "В данный момент действует ограничение на запуск одновременных импортов. Запуск возможен после завершения или отмены предыдущего импорта."
-   }
+   "status": "success",
+   "id": "6b27abe3fb177a79a6bb4eed"
   }
  },
- "status": []
+ "status": [
+  {
+   "status": "SUCCESS",
+   "total": 15674,
+   "imported": 0,
+   "created": 0,
+   "updated": 0,
+   "not_changed": 0,
+   "actualized": 0,
+   "not_in_file": 0,
+   "created_active": 0,
+   "created_hidden": 0,
+   "errors": [],
+   "with_errors_count": 0
+  }
+ ]
 }
