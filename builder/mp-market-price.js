@@ -12,6 +12,7 @@ function load() {
   SET = rd("_data/prom-price-set.json", {}); delete SET._note;
   F = rd("_data/prom-floor.json", {}).all || {};
   IDM = rd("_data/site-idmap.json", {});
+  Object.assign(IDM, (rd("_data/mp-idmap-extra.json", {}).map) || {}); // 20.12.2026: дроп ДоРечі (Еклер/Зефір 1695)
 }
 const FLOOR = {
   rozetka: (c) => (c + 100 + 20) / (1 - 0.245 - 0.02),
