@@ -32,7 +32,7 @@ function clean(list, add) {
 function fix(text, stats) {
   return text.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, (o) => {
     const vend = (o.match(/<vendor>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/vendor>/) || [])[1] || '';
-    if (!/^(Timi Tex|MagBaby)$/i.test(vend.trim())) return o;
+    if (!/^(Timi Tex|MagBaby)$/i.test(vend.trim()) && !/мужчин|рыбан|леле[яй]/i.test(o)) return o;   // + товари без vendor (Midirik)
     const name = (o.match(/<name>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/name>/) || [])[1] || '';
     const ex = EXTRA.find(([r]) => r.test(name));
     // російський опис: ті самі помилки перекладу
