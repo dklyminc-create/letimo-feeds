@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-20 12:09">
+<yml_catalog date="2026-12-20 12:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -15509,7 +15509,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Текстурний трикотаж - 100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1347" available="true">
+   <offer id="1347" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -15518,7 +15518,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Євро пелюшка-кокон  Strip  на блискавці з шапочкою   сповивання одним рухом.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, трикотаж.</li><li>Застібка на блискавку.</li><li>Шапочка в комплекті.</li><li>Зручна в пологовому й перші тижні.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> кокон зручний, якщо ви не впевнені в навичках сповивання.</p>]]></description_ua>
 <price>678</price>
 <price_old>678</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/48/68184590553385_%2Bac8539e222.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/yevro-peliushka-na-blyskavtsi-z-shapochkoiu-strip-sira-3-6-mis-61821781574046_%2Ba44d2a5b09.jpg</picture>
 <param name="Колір">сірий</param>
