@@ -47,7 +47,7 @@ const floorOf = (p, src, a) => Math.ceil(NO_X2.has(src) || src === "KeyCRM" ? (p
   const mb = rd("_data/mb-stock.json", {}).items || {};
   const kd = rd("_data/kd-prices.json", {}).p || {};
   const site = new Map();
-  try { const t = await (await fetch(SITE, { signal: AbortSignal.timeout(180000) })).text(); const re = /<offer\b[^>]*>([\s\S]*?)<\/offer>/g; let m; while ((m = re.exec(t))) { const v = tag(m[1], "vendorCode"), p = Number(tag(m[1], "price")); if (v && p) site.set(v, p); } } catch (e) { rep.siteErr = e.message; }
+  try { const t = await (await fetch(SITE, { signal: AbortSignal.timeout(180000) })).text(); const re = /<offer\b([^>]*)>([\s\S]*?)<\/offer>/g; let m; const idm = {}; while ((m = re.exec(t))) { const v = tag(m[2], "vendorCode"), p = Number(tag(m[2], "price")); if (v && p) site.set(v, p); const id = (m[1].match(/\bid="([^"]+)"/) || [])[1]; if (id && v) idm[id] = v; } if (Object.keys(idm).length > 1000) fs.writeFileSync(path.join(ROOT, "_data/site-idmap.json"), JSON.stringify(idm)); } catch (e) { rep.siteErr = e.message; }
   rep.site = site.size;
   function cost(a) {
     if (cat.has(a)) return [cat.get(a), "KeyCRM"];
@@ -68,7 +68,7 @@ const floorOf = (p, src, a) => Math.ceil(NO_X2.has(src) || src === "KeyCRM" ? (p
     const c = cost(a);
     if (!c) { rep.noCost++; if (rep.noCostEx.length < 15) rep.noCostEx.push(a + " " + vend); continue; }
     const f = floorOf(c[0], c[1], a);
-    all[a] = [f, c[1]];
+    all[a] = [f, c[1], Math.round(c[0] * 100) / 100];
     const s = rep.bySrc[c[1]] = rep.bySrc[c[1]] || { n: 0, up: 0 };
     s.n++;
     if (price < f) {

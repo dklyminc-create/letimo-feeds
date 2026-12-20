@@ -25,6 +25,6 @@ jobs:
         run: |
           git config user.name "letimo-feeds-bot"
           git config user.email "feeds-bot@users.noreply.github.com"
-          git add _data/prom-floor.json _diag/prom-floor-report.json
+          git add _data/prom-floor.json _diag/prom-floor-report.json; [ -f _data/site-idmap.json ] && git add _data/site-idmap.json
           git commit -m "data: prom floor" || exit 0
           for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase --autostash -X theirs || true; sleep $((i*5)); done
