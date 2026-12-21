@@ -1,5 +1,30 @@
 [
  {
+  "t": "22.12.2026, 00:37:54",
+  "plan": {
+   "cards_new": 0,
+   "cards_existing": 0,
+   "skus": 0,
+   "waiting_no_stock": 0,
+   "no_photo": 0
+  },
+  "import": {
+   "sent": 0,
+   "errors": 0
+  },
+  "verify": {
+   "ok": 0,
+   "missing": 0,
+   "bad": 0,
+   "no_sklad": 0,
+   "kolr_mismatch": 0,
+   "unverified": 0,
+   "missing_ex": [],
+   "bad_ex": []
+  },
+  "presence": 0
+ },
+ {
   "t": "21.12.2026, 22:37:50",
   "plan": {
    "cards_new": 0,
