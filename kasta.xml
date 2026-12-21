@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-21 04:40">
+<yml_catalog date="2026-12-21 05:11">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -55565,7 +55565,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3303" available="true">
+   <offer id="3303" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -55574,7 +55574,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Футболка  Always fun    базова літня футболка з акуратно обробленою горловиною.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Легка, не парить і тримає форму.</li><li>Шов горловини не натирає і розтягується.</li><li>Базові кольори легко поєднуються.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> базових футболок улітку краще мати 4 5.</p>]]></description_ua>
 <price>438</price>
 <price_old>438</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/76750776355385_%2B8d3b34681b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/28579448077892_%2B76368af24c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/60536638646251_%2B78173c3867.jpg</picture>

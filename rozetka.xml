@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-21 04:41">
+<yml_catalog date="2026-12-21 05:11">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -71255,7 +71255,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="3303" available="true">
+   <offer id="3303" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1124</categoryId>
 <vendor>MagBaby</vendor>
@@ -71266,7 +71266,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Футболка Always fun базовая летняя футболка с аккуратно обработанной горловиной.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Легкая, не парящая и держит форму.</li><li> Шов горловины не натирает и растягивается.</li><li> Базовые цвета легко совмещаются.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> базовых футболок летом лучше иметь 4-5.</p>]]></description>
 <price>438</price>
 <price_old>438</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/76750776355385_%2B8d3b34681b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/28579448077892_%2B76368af24c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/60536638646251_%2B78173c3867.jpg</picture>
