@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 01:10">
+<yml_catalog date="2026-12-22 01:24">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -17392,7 +17392,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3396" available="true">
+   <offer id="3396" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -17401,7 +17401,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків допомагає під час привчання до горщика. Це не заміна підгузка: малюк відчуває, що мокро, і швидше вчиться проситися.</p><h3>Що важливо</h3><ul><li>Чотири шари: бавовняна махра до тіла, поглинальний шар, махра на мембрані й бавовняний трикотаж зовні.</li><li>Мембрана затримує вологу   підлога й меблі лишаються сухими.</li><li>Без кнопок і липучок: дитина вчиться знімати трусики сама.</li><li>Розмір за вагою: 1   6 11 кг, 2   9 15 кг, 3   12 17 кг.</li></ul><h3>Догляд</h3><p>Прати в пральній машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть. Якщо потрібна повна сухість, краще обрати багаторазові підгузки.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/84411210730008_%2B1dd03552bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/60910338393019_%2B16b03cb663.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/92676634670944_%2B763efff39b.jpg</picture>
@@ -132138,7 +132138,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/25/98376645308599_%2Bc03cea4302.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/18014806792433_%2B184e9e6b10.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/14485581707086_%2Be8a1da8edd.jpg</picture>
-<param name="Розмір">-</param>
+<param name="Розмір">52см-56см</param>
 
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -135672,7 +135672,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/14/89848614883501_%2Ba934881db7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/19061482501555_%2B0c2e6fd430.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">основа - 20% віскоза, 80% поліестер; підклад - 100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -135808,7 +135808,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/6/52790913633980_%2B7f59301c57.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/86683737203809_%2B667d434923.jpg</picture>
 <param name="Колір">темно-синій</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -135825,7 +135825,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/7/28121961431027_%2B6d0d08545e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/20098415859191_%2B98ab29cdc9.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -135842,7 +135842,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/8/50764254726267_%2B783b0d955c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/11138901823786_%2B73a2606169.jpg</picture>
 <param name="Колір">синій</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136386,7 +136386,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/35/74299357320501_%2Bb6f22590fb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/27260686483574_%2B28b352fb1b.jpg</picture>
 <param name="Колір">бежевий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136403,7 +136403,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/37/78125870408161_%2Bfaeb6f2cc4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/96437497941845_%2Ba87bd64ad3.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136420,7 +136420,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/40/82252098797455_%2B6378fd5d52.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/59306505331009_%2B3b473059b5.jpg</picture>
 <param name="Колір">хакі</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136437,7 +136437,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/41/95881794626536_%2B5002e14fca.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/96640843446478_%2B1f6305e641.jpg</picture>
 <param name="Колір">фіолетовий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136454,7 +136454,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/42/15308089946110_%2B78bfd5f0af.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/78578732819834_%2B46a6627466.jpg</picture>
 <param name="Колір">білий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136471,7 +136471,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/43/85034161921154_%2B7cca3e5b68.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/15648087502270_%2B641da1be2c.jpg</picture>
 <param name="Колір">блакитний</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136488,7 +136488,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/44/11429167674054_%2B7189764f83.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/97801954955584_%2B298c8d1f34.jpg</picture>
 <param name="Колір">молочний</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% вовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136794,7 +136794,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/35/79991183512685_%2Bad7c3eb31c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/14294509440961_%2B574787bc6a.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">50%-бавовна, 50%-ПАН.</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136913,7 +136913,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/48/89376587026287_%2Be3d391612a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/42862977519495_%2B6e5ecf53ae.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">50%-бавовна, 50%-ПАН.</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -136998,7 +136998,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/8/50688552804646_%2Bbfdd8c5a37.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/67758725936006_%2Bb6c252e6af.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">6–12міс см</param>
+<param name="Розмір">80см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -138668,7 +138668,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/21/36533705803377_%2B4592085f16.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/12861531779924_%2Bd3ad5a4dcd.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">1–3 роки</param>
+<param name="Розмір">98см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -138757,7 +138757,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/35/43690852989884_%2B791d3b6430.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/23751867394395_%2Ba423bccb3b.jpg</picture>
 <param name="Колір">фіолетовий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">50%-бавовна, 50%-ПАН.</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -199863,7 +199863,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/30/21062146761877_%2Bc3a739ca84.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/79691621127611_%2Ba403a5e1b3.jpg</picture>
 <param name="Колір">червоний</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50%-вовна, 50%-ПАН</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -199880,7 +199880,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/31/60136903205639_%2B9a0dcc4564.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/38584263565859_%2B8e9460b2df.jpg</picture>
 <param name="Колір">бордовий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50%-вовна, 50%-ПАН</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -199914,7 +199914,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/34/86641737806633_%2Bdb1c9a8f42.jpg</picture>
 <picture>https://letimo.com.ua/content/images/34/29969498544674_%2B3f4f3a8d3a.jpg</picture>
 <param name="Колір">білий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -199965,7 +199965,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/37/38376156556224_%2Bed917e42c1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/46204144312900_%2B05e0303132.jpg</picture>
 <param name="Колір">зелений</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -199982,6 +199982,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/16353018840786_%2B8402362167.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/40359798582078_%2B3fb48751af.jpg</picture>
 <param name="Колір">помаранчевий</param>
+<param name="Розмір">98см</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="14538" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1122</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3529451</article>
+<name_ua><![CDATA[М'який в'язаний хомут «Рубчик Віскоза»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'який в'язаний хомут  Рубчик Віскоза </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонний баф із преміальної пряжі в універсальному розмірі</li><li>Підійде як дітям, так і дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%</li><li>Розміри: Універсальний</li><li>Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/39/89719407290200_%2B73bf3445fa.jpg</picture>
+<picture>https://letimo.com.ua/content/images/39/94736741185962_%2B221bc0e911.jpg</picture>
+<param name="Колір">зелений</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
@@ -200016,7 +200033,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/42/88247974041345_%2B4ffd292bd7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/31667277101869_%2B14516b6d35.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200067,7 +200084,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/46/38554634515074_%2Bf46533a802.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/27613595679241_%2B890e3befc2.jpg</picture>
 <param name="Колір">бежевий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200083,6 +200100,23 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/49/39953940270751_%2B474348e0a9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/26877086135443_%2Bd332c20903.jpg</picture>
+<param name="Колір">хакі</param>
+<param name="Розмір">98см</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="14549" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1122</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3529451</article>
+<name_ua><![CDATA[М'який в'язаний хомут «Рубчик Віскоза»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'який в'язаний хомут  Рубчик Віскоза </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонний баф із преміальної пряжі в універсальному розмірі</li><li>Підійде як дітям, так і дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%</li><li>Розміри: Універсальний</li><li>Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/50/54741321942567_%2B2e2737d63b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/87808569018109_%2Baf995099a6.jpg</picture>
 <param name="Колір">хакі</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
@@ -200101,7 +200135,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/1/98272051167257_%2Bf4cd5be525.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/44428788995506_%2B828dc3ff35.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200135,7 +200169,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/3/94694730984599_%2Bdeeb945699.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/40862343784292_%2B9f88e05e25.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200798,7 +200832,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/21/86575234407584_%2B18ff87b735.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/26672203034773_%2B1b562d51c5.jpg</picture>
 <param name="Колір">рожевий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">80см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200815,7 +200849,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/22/41100923501199_%2B91510e9bf9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/23503729853085_%2B0ae22e02bb.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">80см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200832,7 +200866,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/24/12770198206457_%2Bb010f368b6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/24/45654618998317_%2B15dbe83a7e.jpg</picture>
 <param name="Колір">хакі</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">80см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200849,7 +200883,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/26/75697574807015_%2Bfcfcccf259.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/33184759058065_%2Bb6c93b6ff9.jpg</picture>
 <param name="Колір">червоний</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">80см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200866,7 +200900,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/27/14952845046963_%2B0dd52486de.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/25330482788701_%2B7b048d64be.jpg</picture>
 <param name="Колір">світло-жовтий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">80см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -200883,7 +200917,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/28/25177506297513_%2B12157858d4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/67474599760674_%2Bc4ce6b4d53.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">80см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -201225,6 +201259,24 @@ SYSTEM "shops.dtd">
 <param name="Колір">білий</param>
 <param name="Розмір">44см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16653" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1122</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3529451</article>
+<name_ua><![CDATA[М'який в'язаний хомут «Рубчик Віскоза»]]></name_ua>
+<description_ua><![CDATA[<p><strong>М'який в'язаний хомут  Рубчик Віскоза </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонний баф із преміальної пряжі в універсальному розмірі</li><li>Підійде як дітям, так і дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: віскоза-52%, еластан-26%, нейлон-22%</li><li>Розміри: Універсальний</li><li>Кольори: Білий, Молочний, Світлий беж, Зелений, Помаранчевий, Кава, Персикова пудра, Капучіно, Гірчичний, Джинс, Світлий жовтий, Бежевий, Лаванда, Бордовий, Хакі, Темна пудра, Пудра, М'ята, Світло-сірий, Коричневий, Світлий хакі, Сірий, Малиновий, Сірий меланж, Світло-рожевий, Світла пудра, Рожевий, (289) Сірий меланж, Темно-синій, Блакитний, Чорний, Темно-сірий, Індиго</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/4/49856735454571_%2Ba4d5bb8cee.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/73249799415584_%2Be3deb3fd8b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/94890596977178_%2B6878654a3a.jpg</picture>
+<param name="Колір">білий</param>
+<param name="Розмір">Універсальний</param>
+<param name="Склад">віскоза-52%, еластан-26%, нейлон-22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="14899" available="true">
@@ -202209,7 +202261,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/44/50373664739915_%2B39f32fa252.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/41751801542134_%2Bb03df0c766.jpg</picture>
 <param name="Колір">фіолетовий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% акрил, 28% ПБТ, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -202226,7 +202278,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/45/75429392736899_%2B0136857a84.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/65588026276690_%2Bafd36bf3b3.jpg</picture>
 <param name="Колір">молочний</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% акрил, 28% ПБТ, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -202243,7 +202295,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/46/55222737369396_%2B9527f3249b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/18354585057837_%2B55755d11fe.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% акрил, 28% ПБТ, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -202260,7 +202312,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/47/33601441358485_%2Bbeec2e941d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/20534087269707_%2Bc263dae332.jpg</picture>
 <param name="Колір">бежевий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% акрил, 28% ПБТ, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -202277,7 +202329,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/48/55205806138108_%2Bf91d1cb830.jpg</picture>
 <picture>https://letimo.com.ua/content/images/48/92478385094287_%2B67c1cc186b.jpg</picture>
 <param name="Колір">білий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">98см</param>
 <param name="Склад">50% акрил, 28% ПБТ, 22% нейлон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220224,7 +220276,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/37/50748252098671_%2Be07dcee954.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/24211338591276_%2Bfa60f12bdc.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220242,7 +220294,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/15438687277624_%2B54882e7a87.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/81930891582254_%2B85bac22e41.jpg</picture>
 <param name="Колір">білий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220259,7 +220311,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/39/30898311505161_%2B8995076228.jpg</picture>
 <picture>https://letimo.com.ua/content/images/39/81502494718169_%2Ba666183eed.jpg</picture>
 <param name="Колір">сірий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220276,7 +220328,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/40/29782720964747_%2B4d58b45a0a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/84415777789431_%2Bedc8e9dd10.jpg</picture>
 <param name="Колір">бордовий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220294,7 +220346,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/41/53328707752456_%2B4b9da98407.jpg</picture>
 <picture>https://letimo.com.ua/content/images/41/13679667523507_%2Bb9dd0b30e5.jpg</picture>
 <param name="Колір">бежевий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220312,7 +220364,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/42/91686924729974_%2Bea1cf86090.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/75356326748938_%2B849de0be76.jpg</picture>
 <param name="Колір">світло-сірий</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
@@ -220330,7 +220382,7 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/43/57846992790992_%2Ba64e8f63be.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/84051732477509_%2B40050646f9.jpg</picture>
 <param name="Колір">молочний</param>
-<param name="Розмір">Універсальний</param>
+<param name="Розмір">92см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
