@@ -1,28 +1,30 @@
 {
- "at": "21.12.2026, 18:38:07",
+ "at": "21.12.2026, 20:38:07",
  "dry": false,
  "talvi": 8057,
  "site_offers": 16408,
  "presence_changes": 0,
  "plan": {
-  "cards_new": 1,
-  "cards_existing": 1,
-  "skus": 2,
+  "cards_new": 0,
+  "cards_existing": 0,
+  "skus": 0,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 2,
+  "sent": 0,
   "errors": [],
-  "warnings": 2,
-  "sample_log": "[{\"article\":\"TALVI-03185-106930\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6197_106930_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6197_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6197_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-03581-909"
+  "warnings": 0
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 1,
+ "chars_todo": 1,
+ "chars_sample": [
+  "TALVI-03185-106930: Світло-рожевий, світла пудра, світлий хакі, сірий, чорний, світло-сірий, блакитний, білий"
+ ],
  "verify": {
-  "ok": 2,
+  "ok": 0,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -31,8 +33,5 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": [
-  "Демісезонна шапка «Пет» unisex [+в наявну] — 1",
-  "Шолом «Твіо» (бавовняний підклад) [нова] — 1"
- ]
+ "cards": []
 }
