@@ -30,7 +30,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const got = p.presence === "not_available" ? "0" : String(p.quantity_in_stock ?? "a");
     const match = exp == null ? "" : (exp === "0" ? p.presence === "not_available" : p.presence === "available" && (exp === "a" || String(p.quantity_in_stock) === exp));
     if (r.status !== 200) nf++; else if (match) ok++; else bad++;
-    console.log("PROBE " + id + " " + (vc[id] || "") + " HTTP " + r.status + " prom_id=" + (p.id || "-") + " presence=" + (p.presence || "-") + " qty=" + (p.quantity_in_stock ?? "-") + " status=" + (p.status || "-") + (exp != null ? " очікувано=" + exp + (match ? " OK" : " НЕ ЗБІГАЄТЬСЯ") : "") + (r.status !== 200 ? " " + t.slice(0, 150) : ""));
+    console.log("PROBE " + id + " " + (vc[id] || "") + " HTTP " + r.status + " prom_id=" + (p.id || "-") + " presence=" + (p.presence || "-") + " qty=" + (p.quantity_in_stock ?? "-") + " status=" + (p.status || "-") + " pay_note=" + (/Пакунок малюка/.test(String(p.description || "")) ? "так" : "ні") + " url=" + (p.url || "-") + (exp != null ? " очікувано=" + exp + (match ? " OK" : " НЕ ЗБІГАЄТЬСЯ") : "") + (r.status !== 200 ? " " + t.slice(0, 150) : ""));
     await sleep(400);
   }
   console.log("PROBE підсумок: збігається " + ok + ", не збігається " + bad + ", не знайдено/помилка " + nf + " з " + ids.length);
