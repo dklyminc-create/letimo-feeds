@@ -192,6 +192,29 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     console.log("MPLOG pics биті_приклади " + JSON.stringify(deadEx));
     return;
   }
+  if (MODE === "rzphotos") {
+    // 21.12.2026: скільки фото Rozetka реально має на картках LETIMO проти фіду (чи не загубилось перше фото спереду)
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
+    const x = fs.readFileSync(path.join(__dirname, "..", "rozetka.xml"), "utf8"); const pics = {};
+    for (const m of x.matchAll(/<offer\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/offer>/g)) pics[m[1]] = [...m[2].matchAll(/<picture>([^<]+)/g)].map((q) => q[1].trim());
+    let pages = 1, shown = 0, n = 0; const miss = [];
+    for (let pg = 1; pg <= pages && pg <= 300; pg++) {
+      const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg, RH);
+      const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+      for (const p of a) {
+        if (!/^LETIMO/i.test(String(p.article || "")) && !/LETIMO/.test(String(p.name_ua || ""))) continue;
+        n++;
+        if (shown < 1) { shown++; console.log("MPLOG rzphotos keys " + Object.keys(p).join(",")); console.log("MPLOG rzphotos sample " + cut(Object.fromEntries(Object.entries(p).filter(([k]) => /photo|image|pic|url|offer|article/i.test(k))), 2500)); }
+        const ph = p.photo || p.photos || p.images || p.pictures || [];
+        const cnt = Array.isArray(ph) ? ph.length : -1; const feed = (pics[p.price_offer_id] || []).length;
+        if (cnt >= 0 && feed && cnt < feed) miss.push([p.article, p.price_offer_id, p.rz_item_id || p.id, cnt, feed]);
+      }
+      await sleep(120);
+    }
+    console.log("MPLOG rzphotos LETIMO карток " + n + ", менше фото ніж у фіді: " + miss.length);
+    for (const m of miss) console.log("MPLOG rzphotos miss " + JSON.stringify(m));
+    return;
+  }
   if (MODE === "rzlist") {
     const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
     let pages = 1; const rows = [];
