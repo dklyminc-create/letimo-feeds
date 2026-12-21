@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-21 08:41">
+<yml_catalog date="2026-12-21 09:14">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -20131,7 +20131,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">поліестер 100%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1367" available="false">
+   <offer id="1367" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -20140,7 +20140,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимовий комбінезон &laquo;Pooh&raquo; для новонароджених &mdash; теплий і легкий.</p>    <h3>Що важливо</h3>    <ul>   <li>Склад: 100% поліестер; утеплювач &mdash; штучний пух, підкладка на флісі.</li>   <li>Відстібні рукавички в тон.</li>   <li>Знімне хутро на капюшоні.</li>   <li>Діагональна блискавка &mdash; легко вдягати.</li>  </ul>    <h3>Догляд</h3>    <p>Плащівку протирайте вологою губкою; прати при 30 &deg;C у делікатному режимі, сушити природним способом.</p>    <p><strong>Порада LETIMO:</strong> під комбінезон вдягайте бавовняний чоловічок.</p>  ]]></description_ua>
 <price>3942</price>
 <price_old>3942</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/18/35824296531729_%2B66ee5d40b8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-pooh-moloko-80-9-12-mis-59719392948862_%2B520b790843.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/kombinezon-pooh-moloko-80-9-12-mis-43028117419711_%2Bf5b6210017.jpg</picture>
@@ -73408,7 +73408,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Фліс</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4207" available="true">
+   <offer id="4207" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -73417,7 +73417,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Шапка-шолом  Yumi    шапка й шарф в одному для прохолодної весни й осені.</p><h3>Що важливо</h3><ul><li>Ніжний фліс на бавовняній підкладці.</li><li>Щільно прилягає і закриває шию від вітру.</li><li>Не тисне на шию, не треба поправляти шарф.</li><li>Декоративні вушка.</li></ul><h3>Догляд</h3><p>Прати при 30  C, сушити розкладеною.</p><p><strong>Порада LETIMO:</strong> шолом зручний, коли малюк не любить шарфи.</p>]]></description_ua>
 <price>936</price>
 <price_old>936</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/99326019969318_%2B102ca6aa8c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/shapka-sholom-yumi-korychneva-42-46-6-12-mis.-43814534247491_%2Bc973fba3f6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/shapka-sholom-yumi-korychneva-42-46-6-12-mis.-92017550173374_%2Ba4512f14f9.jpg</picture>
