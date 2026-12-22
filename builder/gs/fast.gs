@@ -642,7 +642,31 @@ function rzRuFix_(xml) {
 }
 
 function noLetimo_(xml) {
-  return rzKolgFix_(rzRuFix2_(rzRuFix_(rzNameFix_(xml.replace(/Порада LETIMO:/g, 'Порада:').replace(/Совет LETIMO:/g, 'Совет:')))));
+  return rzShopInfo_(rzKolgFix_(rzRuFix2_(rzRuFix_(rzNameFix_(xml.replace(/Порада LETIMO:/g, 'Порада:').replace(/Совет LETIMO:/g, 'Совет:'))))));
+}
+
+// 22.12.2026: Rozetka блокує картки (костюм LETIMO LT3719451 тощо) з коментарем менеджера
+// «Видаліть з опису інформацію про бутик, доставку та обмін». Тільки для фіду Rozetka: з описів прибираємо
+// абзаци/пункти про бутик, самовивіз, доставку, обмін і повернення. Сайт і інші майданчики не змінюються.
+const RZ_SHOP_INFO_RX = /бутик|самовив|самовыв|нов(?:ою|ой|а|ая) пошт|нов(?:ой|ая) почт|доставк|достав(?:им|ляєм|ляем)|відправляєм|отправляем|обмін|обміня|обмен|поверн|вернем|возврат|повернен/i;
+// Обсяг: у товарах бренду LETIMO — усі такі абзаци; в інших брендах — лише абзаци зі згадкою бутика
+// (щоб не відправити ~4500 карток Talvi на повторне підтвердження через стандартне «обміняємо за 14 днів»).
+const RZ_BOUTIQUE_RX = /бутик/i;
+function rzShopInfo_(xml) {
+  let n = 0;
+  const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, function (offer) {
+    const own = /<vendor>\s*(?:<!\[CDATA\[)?\s*LETIMO\s*(?:\]\]>)?\s*<\/vendor>/i.test(offer);
+    const rx = own ? RZ_SHOP_INFO_RX : RZ_BOUTIQUE_RX;
+    return offer.replace(/(<description(?:_ua)?>)([\s\S]*?)(<\/description(?:_ua)?>)/g, function (all, a, body, z) {
+      const b2 = body.replace(/<(p|li)\b[^>]*>[\s\S]*?<\/\1>/gi, function (blk) {
+        if (!rx.test(blk.replace(/<[^>]+>/g, ' '))) return blk;
+        n++; return '';
+      }).replace(/<h3>\s*(?:Часті запитання|Часто задаваемые вопросы)\s*<\/h3>\s*(?=\]\]>|$)/i, '');
+      return a + b2 + z;
+    });
+  });
+  Logger.log('rzShopInfo_: прибрано абзаців про бутик/доставку/обмін: ' + n);
+  return out;
 }
 
 function testRzRu() {
