@@ -68,6 +68,24 @@ const fbUrls = (u) => { const m = FB_RX.exec(u); return m ? FB_SIZES.map((z) => 
 
 const PIC_RX = /[ \t]*<picture>([^<]*)<\/picture>[ \t]*\r?\n?/g;
 
+// 22.12.2026: Rozetka сама завантажує фото і мовчки пропускає ті, що в момент завантаження віддали 404.
+// Оригінали ШІ-фото на Хорошопі періодично «блимають» 404 — через це після оновлення 21.12 на картках LETIMO
+// пропало ШІ-фото спереду (а то й обидва ШІ-фото), і головним стало фото ззаду або старе з вішалки.
+// Тому в rozetka.xml для товарів бренду LETIMO перші 2 фото (ШІ спереду, ШІ ззаду) ЗАВЖДИ даємо стабільною
+// копією 1440x1800 (якщо вона жива), навіть коли оригінал зараз відповідає.
+const STABLE_FIRST = 2;
+function stableWanted(file, text) {
+  const want = new Set();
+  if (!/rozetka[^/]*\.xml$/i.test(file)) return want;
+  const re = /<offer\b[^>]*>([\s\S]*?)<\/offer>/g; let m;
+  while ((m = re.exec(text))) {
+    if (!/<vendor>\s*(?:<!\[CDATA\[)?\s*LETIMO\s*(?:\]\]>)?\s*<\/vendor>/i.test(m[1])) continue;
+    let k = 0, p; const pr = /<picture>([^<]*)<\/picture>/g;
+    while ((p = pr.exec(m[1])) && k < STABLE_FIRST) { k++; const u = unesc(p[1]); if (FB_RX.test(u)) want.add(u); }
+  }
+  return want;
+}
+
 async function checkFeeds(files) {
   files = Array.from(new Set(files)).filter((f) => /\.xml(\.gz)?$/.test(f) && fs.existsSync(f));
   if (!files.length) return;
@@ -78,7 +96,8 @@ async function checkFeeds(files) {
   const now = Date.now();
   const all = new Set();
   const texts = {};
-  files.forEach((f) => { const t = texts[f] = readFeed(f); let m; PIC_RX.lastIndex = 0; while ((m = PIC_RX.exec(t))) all.add(unesc(m[1])); });
+  const stable = new Set();
+  files.forEach((f) => { const t = texts[f] = readFeed(f); let m; PIC_RX.lastIndex = 0; while ((m = PIC_RX.exec(t))) all.add(unesc(m[1])); stableWanted(f, t).forEach((u) => stable.add(u)); });
   const todo = [];
   all.forEach((u) => { const c = cache.u[u]; if (!c || now - c[1] > (c[0] ? OK_TTL : BAD_TTL)) todo.push(u); });
   // спершу ті, що ще ні разу не перевірялись, потім прострочені
@@ -98,7 +117,7 @@ async function checkFeeds(files) {
   await Promise.all(Array.from({ length: CONC }, worker));
   // биті оригінали Хорошопу — перевіряємо живу копію (кеш 'fb:'+url = [1|0, мітка, адреса копії])
   const fbTodo = [];
-  all.forEach((u) => { const c = cache.u[u]; if (!c || c[0] !== 0) return; const cands = fbUrls(u); if (!cands.length) return;
+  all.forEach((u) => { const c = cache.u[u]; if (!stable.has(u) && (!c || c[0] !== 0)) return; const cands = fbUrls(u); if (!cands.length) return;
     const f = cache.u['fb:' + u]; if (!f || now - f[1] > (f[0] ? OK_TTL : BAD_TTL) || (!f[0] && f[3] !== FB_SIZES.length)) fbTodo.push([u, cands]); });
   let j = 0, nFb = 0;
   await Promise.all(Array.from({ length: CONC }, async () => {
@@ -119,11 +138,13 @@ async function checkFeeds(files) {
 
   const isBad = (raw) => { const c = cache.u[unesc(raw)]; return !!c && c[0] === 0; };
   files.forEach((f) => {
-    let removed = 0, offersHit = 0, offersNoPic = 0, swapped = 0;
+    let removed = 0, offersHit = 0, offersNoPic = 0, swapped = 0, stabled = 0;
     const samples = [];
+    const fWant = stableWanted(f, texts[f]);
     const out = texts[f].replace(/<(offer|item)\b[^>]*>[\s\S]*?<\/\1>/g, (o) => {
       let n = 0;
       const o2 = o.replace(PIC_RX, (p, u) => {
+        if (fWant.has(unesc(u))) { const fs1 = cache.u['fb:' + unesc(u)]; if (fs1 && fs1[0] === 1 && fs1[2]) { stabled++; return p.replace(u, fs1[2]); } }
         if (!isBad(u)) return p;
         // 13.12.2026: та сама картинка буває в двох написаннях (+ і %2B) — беремо живу копію з будь-якого
         const uu = unesc(u), alt = uu.indexOf('%2B') >= 0 ? uu.replace(/%2B/g, '+') : uu.replace(/_\+/g, '_%2B');
@@ -138,7 +159,8 @@ async function checkFeeds(files) {
       return o2;
     });
     if (swapped) console.log('pic-check: ' + path.basename(f) + ' — замінено битих оригіналів на живі копії: ' + swapped);
-    if (removed || swapped) {
+    if (fWant.size) console.log('pic-check: ' + path.basename(f) + ' — LETIMO перші ШІ-фото на стабільній копії 1440x1800: ' + stabled + ' з ' + fWant.size);
+    if (removed || swapped || stabled) {
       writeFeed(f, out);
       console.log('pic-check: ' + path.basename(f) + ' — прибрано битих фото ' + removed + ' у ' + offersHit + ' товарах (товари лишились у фіді' + (offersNoPic ? '; без жодного живого фото: ' + offersNoPic : '') + ')');
       samples.forEach((s) => console.log('  бите: ' + s));
