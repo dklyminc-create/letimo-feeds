@@ -3,7 +3,7 @@
 // Чинний артикул стає розміром 68; 74 і 86 — нові артикули. Спершу KeyCRM (залишок по 1), потім letimo.com.ua (модифікації однієї картки).
 const API = "https://letimo.com.ua/api/", KC = "https://openapi.keycrm.app/v1", WH = 1;
 const KEY = String(process.env.KEYCRM_API_KEY || "").trim(), LOGIN = String(process.env.HS_LOGIN || "").trim(), PASS = String(process.env.HS_PASSWORD || "");
-const DRY = process.env.MODE !== "go";
+const DRY = !["go", "h1"].includes(process.env.MODE);
 const BASE = "KO-2100000509843";
 const S = [["68", BASE], ["74", BASE + "-74"], ["86", BASE + "-86"]];
 const T = "Боді з довгим рукавом і горлом однотонне, гірчичне";
@@ -28,6 +28,7 @@ async function hs(fn, body) { const r = await fetch(API + fn + "/", { method: "P
   if (DRY) return;
   if (Number(main.in_reserve) > 0) throw new Error("є резерв — зупиняюсь");
   // KeyCRM
+  if (process.env.MODE !== "h1") {
   console.log("BHS назва 68: " + (await kc("PUT", "/products/" + main.product_id, { name: T + ", 68 см" })).status);
   for (const [sz, sku] of S.slice(1)) if (!(await offer(sku))) {
     const r = await kc("POST", "/products", { name: T + ", " + sz + " см", sku, barcode: sku.replace(/[^A-Za-z0-9]/g, ""), price: main.price, purchased_price: main.purchased_price, currency_code: "UAH", ...(main.product && main.product.category_id ? { category_id: main.product.category_id } : {}) });
@@ -35,12 +36,14 @@ async function hs(fn, body) { const r = await fetch(API + fn + "/", { method: "P
   }
   await sleep(4000);
   console.log("BHS залишки: " + (await kc("PUT", "/offers/stocks", { warehouse_id: WH, stocks: arts.map((sku) => ({ sku, quantity: 1 })) })).status);
+  }
   // сайт
   const img = (cur.images || []).map((i) => (typeof i === "string" ? i : i.link || i.url)).filter(Boolean).map((u) => u.replace(/\+/g, "%2B")); // «+» в адресі інакше читається як пробіл
   const one = (v) => (v && typeof v === "object" ? v.ua || v.uk || Object.values(v)[0] : v);
   const prods = S.map(([sz, art]) => {
-    const p = { article: art, parent_article: BASE, mod_title: { ua: T + ", " + sz + " см" }, h1_title: { ua: T + ", " + sz + " см" }, rozmir: sz + " см", color: "Гірчичний",
+    const p = { article: art, parent_article: BASE, mod_title: { ua: T + ", " + sz + " см" }, h1_title: { ua: T }, rozmir: sz + " см", color: "Гірчичний",
       seo_title: { ua: "Боді з горлом гірчичне, " + sz + " см — купити | LETIMO" }, seo_description: { ua: "Гірчичне однотонне боді з горлом і довгим рукавом, зріст " + sz + " см. Кнопки на плечі й знизу. Доставка по Україні." } };
+    if (process.env.MODE === "h1") return { article: art, parent_article: BASE, h1_title: { ua: T } };
     if (art !== BASE) Object.assign(p, { title: { ua: T }, parent: { id: 1130 }, price: cur.price, currency: "UAH", presence: "В наявності", display_in_showcase: 1, condition: "Новий", export_to_marketplace: "Facebook Feed;Google Feed for Merchant Center", description: { ua: one(cur.description) }, images: { links: img, override: true } });
     return p;
   });
