@@ -2984,7 +2984,7 @@ function buildEpicentr_(mode, from) {
       if (prm) parts.push(prm); else if (a.r) miss.push(a.n);
     });
     EPI_TB_ += Date.now() - tB_;
-    if (miss.length && /^TV-/.test(art)) Logger.log('TV skip ' + art + ': ' + miss.join(', '));
+    if (miss.length && /^(TV|KO|DR)-/.test(art)) Logger.log('TV skip ' + art + ': ' + miss.join(', ') + ' | колір=' + color + ' | розмір=' + size + ' | ' + nameUa.slice(0, 50)); // 22.12.2026: + KO/DR для діагностики
     if (miss.length) { skip('немає даних: ' + miss.join(', ')); rep.samples = rep.samples || {}; miss.forEach(function (f) { const k = rule[3] + ' / ' + f; rep.samples[k] = rep.samples[k] || []; if (rep.samples[k].length < 4) rep.samples[k].push(nameUa.slice(0, 60) + ' | ' + color + ' | ' + size); }); return all; }
     const pk = EPI_PACK[rule[4]] || EPI_PACK.mid;
     const pics = (body.match(/<picture>[\s\S]*?<\/picture>/g) || []).slice(0, 15).join('\n');
