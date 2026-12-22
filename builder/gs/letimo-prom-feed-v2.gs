@@ -1723,7 +1723,7 @@ function promFix_(xml) {
     groupOf[id] = g;
   }
   // 2) план: спільні характеристики групи + дублі
-  const common = {}, drop = {}, shade = {}, swapped = [];
+  const common = {}, drop = {}, shade = {}, swapped = [], off = {};
   Object.keys(groups).forEach(function (g) {
     const items = groups[g], main = items[0].body;
     const ps = pfParams_(main).filter(function (p) { return PF_VARIANT_PARAMS.indexOf(p.name) < 0; });
@@ -1748,13 +1748,18 @@ function promFix_(xml) {
       if (seen[sig] === nm) { // повний дубль
         // 22.12.2026 (Дмитро: «так»): Talvi дає один колір+розмір під двома артикулами. Раніше лишали першу позицію,
         // навіть якщо її немає, а друга в наявності. Тепер лишаємо ту, що в наявності; за рівності — першу.
-        const k0 = keep[sig];
-        if (!it.av || k0.av) { drop[it.id] = true; return; }
-        if (k0.id === items[0].id) { // головний товар групи прибирати не можна — Prom відхилить усю групу; розводимо відтінком
-          const h0 = pfParams_(k0.body).filter(function (p) { return p.name === 'Відтінок' || p.name === 'Колір'; });
-          shade[k0.id] = (h0.length ? pfVal_(h0[0].raw) + ', ' : '') + 'варіант ' + k0.id;
-        } else drop[k0.id] = true;
-        keep[sig] = it; swapped.push(it.id);
+        // 22.12.2026 (вечір): Prom НЕ створює різновид, якщо в групі вже є картка з тими самими відтінком і розміром — навіть
+        // «немає в наявності» і навіть якщо її вже немає у файлі (created=0, помилок у звіті 0). Тому стару картку, яка є на Prom,
+        // лишаємо у файлі «немає» з відтінком «…, варіант №» — вона звільняє характеристики для наявної.
+        const k0 = keep[sig], win = it.av && !k0.av ? it : k0, lose = win === it ? k0 : it;
+        const ids = typeof PROM_IDS_ === 'undefined' ? {} : PROM_IDS_, sw = typeof PROM_SWAP_ === 'undefined' ? {} : PROM_SWAP_;
+        const isMain = lose.id === items[0].id; // головний товар групи прибирати не можна — Prom відхилить усю групу
+        if (isMain || (ids[lose.id] && ((win.av && !ids[win.id]) || sw[win.id] || sw[lose.id]))) {
+          const h0 = pfParams_(lose.body).filter(function (p) { return p.name === 'Відтінок' || p.name === 'Колір'; }).sort(function (a) { return a.name === 'Відтінок' ? -1 : 1; });
+          shade[lose.id] = (h0.length ? pfVal_(h0[0].raw) + ', ' : '') + 'варіант ' + lose.id;
+          off[lose.id] = true; sw[win.id] = 1; sw[lose.id] = 1;
+        } else drop[lose.id] = true;
+        if (win === it) { keep[sig] = it; swapped.push(it.id); }
         return;
       }
       const a = seen[sig];
@@ -1793,10 +1798,12 @@ function promFix_(xml) {
         st.descUa++;
       }
     }
+    if (off[id]) { attrs = attrs.replace(/available="true"/, 'available="false"'); body = body.replace(/<quantity_in_stock>\d+</, '<quantity_in_stock>0<'); }
     return '<offer' + attrs + '>' + body + '</offer>\n';
   });
   Logger.log('promFix: ' + JSON.stringify(st));
   Logger.log('promFix: дублі — узято позицію в наявності замість відсутньої: ' + swapped.length + ' ' + swapped.join(','));
+  Logger.log('promFix: старі картки-двійники з відтінком «варіант» — ' + Object.keys(off).length + ' ' + Object.keys(off).join(','));
   return tvBarcode_(tvKw_(out));
 }
 // ===== /PROM: УЗГОДЖЕННЯ РІЗНОВИДІВ =====
