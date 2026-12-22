@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 13:14">
+<yml_catalog date="2026-12-22 13:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -98485,7 +98485,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4382" available="false">
+   <offer id="4382" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -98496,7 +98496,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Перчатки Mitten зимние варежки, которые не промокают и не продувают.</p><h3> Что важно</h3><ul><li> Плащевая ткань на мембране снаружи.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Подходят для снежных игр.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> возьмите запасную пару на длительные зимние прогулки.</p>]]></description>
 <price>862</price>
 <price_old>862</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/38912734712991_%2B415befb01f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/rukavytsi-mitten-malynovi-3-4-roky-17032974030167_%2B8209d998eb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/rukavytsi-mitten-malynovi-3-4-roky-34743883138692_%2Becb51bf03d.jpg</picture>
@@ -163777,7 +163777,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7602" available="true">
+   <offer id="7602" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1180</categoryId>
 <vendor>Laser X</vendor>
@@ -163788,7 +163788,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Laser X – это возможность устроить настоящую лазерную битву прямо у Вас дома. Берите бластеры и начинайте веселье. Теперь игра стала еще интереснее!</p><p> Получайте удовольствие от игры с этим набором от Laser X ULTRA ДЛЯ ДВУХ ИГРОКОВ. Заряжайте бластер, выбирайте команду игра началась!</p><p> Особенности:</p><ul><li> бластеры не используют настоящий лазер, потому они абсолютно безопасны. Инфракрасный луч невидим для глаза, так что ребенку будет проще подойти к противнику и не выдать себя;</li><li> возможность выбрать цвет или цветовые комбинации бластера в начале каждой игры;</li><li> слайдер быстрой перезарядки придаст острые ощущения и позволит игрокам почувствовать себя как в кино;</li><li> максимальное расстояние попадания бластера в приемник 91 метров! Освойте снайперскую точность!</li><li> 8 попаданий и игрок выбывает. Выбирайте тактику! При попадании индикатор жизни изменяет цвет с зеленого на красный;</li><li> индикатор попадания показывает цвет попавшего у вас игрока;</li><li> за каждую минуту без попадания у игрока восстанавливается одна жизнь;</li><li> когда вы выбыли из игры, выключите бластер и заново выберите команду для начала новой игры;</li><li> в помещении лазер может рикошетить от стен и зеркал. Используйте эту фишку себе на пользу и сделайте Ваш лазерный бой поистине фантастическим!</li><li> можно стрелять через окна.</li></ul><p> Играйте честно:</p><ul><li> не перезагружайте бластер в течение игры;</li><li> не закрывайте приемник бластера и не скрывайте его.</li></ul><p> В набор входят:</p><ul><li> 2 лазерных бластера.</li></ul><p> Питание:</p><ul><li> 6 батареек типа ААА (батарейки в набор не входят).</li></ul><p> Игрушка будет полезна для физического развития ребенка, эмоционального развития и умения играть.</p><p> Рекомендовано для детей от 6 лет.</p>]]></description>
 <price>2874</price>
 <price_old>2874</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/56193179755423_%2B65e263dc3e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/99428386077742_%2B096703a4ca.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/79928921504377_%2B25aaf793c2.jpg</picture>
@@ -249049,7 +249049,7 @@ SYSTEM "shops.dtd">
 <param name="страна-производитель">Китай</param>
 <param name="Сезон" paramid="39560" valueid="63325">Зимовий</param>
 </offer>
-   <offer id="15890" available="true">
+   <offer id="15890" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11682</categoryId>
 <vendor>Apawwa</vendor>
@@ -249060,7 +249060,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Детские зимние дутики Apawwa I3603R-A Black</strong></p><p> Черные дутики с мягким верхом и нижней защитной частью. Внутри — густой светлый мех, голенища затягивается шнурком с фиксатором, сбоку молния. Сзади две петли со светоотражающей лентой и обувать удобно, и ребенка видно в темноте. Эффектная подошва с точечной вставкой и рельефным протектором.</p><p> <strong>Характеристики:</strong></p><ul><li> Бренд: Apawwa</li><li> Артикул: I3603R-A</li><li> Цвет: черный</li><li> Сезон: зима</li><li> Застежка: молния + шнурок с фиксатором</li><li> Страна производства: Китай</li><li> Состояние: новые</li></ul><p> <strong>Длина стельки:</strong></p><ul><li> 23 размер 15,3 см</li><li> 24 размер 16 см</li><li> 25 размер 16,7 см</li><li> 26 размер 17,3 см</li><li> 27 размер 18 см</li><li> 28 размер 18,7 см</li></ul><p> Перед заказом рекомендуем измерить стопу и сверить с таблицей размеров.</p><h3> Как выбрать размер</h3><p> Обведите стопу ребенка на листе бумаги и измерьте расстояние от пяти до самого длинного пальца. Для зимней обуви добавьте 1–1,5 см на теплый носок и запас для движения. Если сомневаетесь между двумя размерами, напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как понять, что обувь по размеру?</strong><br /> Поставьте ребенка в обуви: между длинным пальцем и носком должен оставаться около пальца взрослого — это запас для носка и движения.</p><p> <strong>Что делать, если размер не подошел?</strong><br /> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками и упаковкой.</p>]]></description>
 <price>1590</price>
 <price_old>1850</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/dytiachi-zymovi-dutyky-apawwa-i3603r-a-black-rozmir-23-99315264346513_%2Be3907319bf.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/dytiachi-zymovi-dutyky-apawwa-i3603r-a-black-rozmir-23-41262498488367_%2B81c04fb78a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/dytiachi-zymovi-dutyky-apawwa-i3603r-a-black-rozmir-23-49758150152535_%2Bd92d3caf59.jpg</picture>
