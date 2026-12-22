@@ -30,9 +30,11 @@ async function req(method, url, headers, body) {
       const r = await req("GET", base + p, {});
       const links = [...String(r.t).matchAll(/(?:src|href|url)\s*[=:]\s*["']([^"']+\.(?:json|ya?ml|js))["']/gi)].map((m) => m[1]);
       console.log("RZC docs page " + p + " HTTP " + r.s + " links " + cut(links, 600));
+      if (!p) console.log("RZC docs html " + cut(String(r.t).replace(/\s+/g, " "), 3000));
+      [...String(r.t).matchAll(/href=["']([^"'#]+)["']/gi)].forEach((m) => found.add(new URL(m[1], base + p).href));
       links.forEach((l) => found.add(new URL(l, base + p).href));
     }
-    for (const g of ["api.json", "swagger.json", "openapi.json", "data.json", "ai.json", "api-docs.json", "json"]) found.add(base + g);
+    for (const g of ["api_data.js", "api_data.json", "api_project.js", "main.js", "api_data.min.js"]) found.add(base + g);
     for (const u of found) {
       const r = await req("GET", u, {});
       const t = String(r.t || "");
