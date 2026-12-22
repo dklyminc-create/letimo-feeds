@@ -3,6 +3,7 @@
 // Шаблони: «[дитячий] тип», «тип для дівчинки/хлопчика/новонароджених», «зимовий тип», «тип 98», «тип на флісі», «білий тип дитячий».
 // Додає фрази до наявних <keywords>/<keywords_ua> (не замінює), прибирає сміття на кшталт «тоненька рокко».
 // Нічого не вигадує: усе береться з назви й характеристик (Стать, Сезон, Тип тканини, Розмір, Колір).
+const TA = require('./talvi-audience'); // 22.12.2026: моделі Talvi для дорослих/для всіх — і ключові слова відповідні
 const VENDORS = /^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Timi Tex|Apawwa|Findik|Clibee)$/;
 const MAX_LEN = 1000;
 
@@ -192,6 +193,7 @@ function fix(xml, stats) {
   return xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, function (o) {
     const vendor = tag(o, 'vendor');
     if (!VENDORS.test(vendor)) return o;
+    const aud = (TA.offerAudience(o) || {}).a;
     try {
       const names = { ru: tag(o, 'name') || tag(o, 'name_ua'), ua: tag(o, 'name_ua') };
       ['ru', 'ua'].forEach(function (lang) {
@@ -200,7 +202,16 @@ function fix(xml, stats) {
         if (!m) return;
         const ex = m[1].replace(/&amp;/g, '&').split(/\s*,\s*/).filter(Boolean);
         const q = names[lang].match(/[«"]([^»"]{2,30})[»"]/);
-        const next = merge(ex, build(o, lang), vendor, q ? q[1] : '');
+        let ex2 = ex, bl = build(o, lang);
+        if (aud === 'both' || aud === 'adult') {
+          const N = nounOf(names[lang]);
+          const grown = N ? (lang === 'ru' ? [N + ' для взрослых', N + ' унисекс', N + ' talvi'] : [N + ' для дорослих', N + ' унісекс', N + ' talvi']) : [];
+          const kidRe = /дитяч|дитин|дітей|малюк|немовл|новонар|дівчин|хлопчик|детск|ребен|детей|малыш|новорож|девоч|мальч/i;
+          if (aud === 'adult') { ex2 = ex.filter((k) => !kidRe.test(k)); bl = bl.filter((k) => !kidRe.test(k)); }
+          if (/жіноч|женск|чоловіч|мужск/i.test(names[lang])) grown.splice(1, 1);
+          ex2 = grown.concat(ex2);
+        }
+        const next = merge(ex2, bl, vendor, q ? q[1] : '');
         const added = next.length - ex.length;
         stats[lang] = (stats[lang] || 0) + (next.join(', ') !== ex.join(', ') ? 1 : 0);
         stats['added_' + lang] = (stats['added_' + lang] || 0) + added;

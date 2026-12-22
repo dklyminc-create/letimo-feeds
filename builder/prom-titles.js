@@ -2,6 +2,7 @@
 // 17.12.2026 Дмитро: «всі незрозумілі назви зроби так, щоб розуміли — уяви, що ти покупець».
 // Лише фід Prom (name / name_ua). Ідентифікатори й характеристики не чіпаємо; працює поверх готового XML.
 // Увага: у JS \b не працює з кирилицею, тому межу слова задаємо через W.
+const TA = require('./talvi-audience'); // 22.12.2026: дитяча, доросла чи для всіх — за описом Talvi
 const W = "(?![А-Яа-яІіЇїЄєҐґ'ʼ’])";
 const re = (s, f) => new RegExp(s.replace(/@@/g, W), f || '');
 
@@ -139,7 +140,7 @@ function fixAdult(x, lang) {
   return x;
 }
 
-function apply(rules, s, lang) {
+function apply(rules, s, lang, noKid) {
   let x = s; for (const [r, to] of rules) x = x.replace(r, to);
   x = x.replace(JUNK, '');
   // дубль типу товару в кінці («…, Комбінезон»)
@@ -147,7 +148,7 @@ function apply(rules, s, lang) {
   if (w) { const t = x.match(/,\s*([^,]+)$/); if (t && t[1].trim().toLowerCase() === w) x = x.slice(0, t.index); }
   x = fixAdult(cleanTail(fixAges(x, lang)), lang);
   x = x.replace(/\s{2,}/g, ' ').trim();
-  return kidify(x, lang);
+  return noKid ? x : kidify(x, lang);
 }
 
 const VENDORS = /^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Timi Tex|Apawwa|Findik|Clibee)$/i;
@@ -157,10 +158,11 @@ function fix(text, stats) {
     // 20.12.2026: повернуто відбір за <vendor> (19.12 сюди помилково потрапила перевірка категорії Епіцентру — на Prom назви не правились).
     const vend = (o.match(/<vendor>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/vendor>/) || [])[1] || '';
     if (!VENDORS.test(vend.trim())) return o;   // іграшки (Funko, Battat тощо) не чіпаємо
-    let out = o;
+    const aud = TA.offerAudience(o), noKid = !!aud && (aud.a === 'both' || aud.a === 'adult');
+    let out = noKid ? TA.fixOffer(o) : o;
     for (const [tag, rules, lang] of [['name_ua', UA, 'ua'], ['name', RU, 'ru']]) {
       out = out.replace(new RegExp('<' + tag + '>(<!\\[CDATA\\[)?([\\s\\S]*?)(\\]\\]>)?</' + tag + '>'), (m, a, v) => {
-        const nv = apply(rules, v, lang);
+        const nv = apply(rules, v, lang, noKid);
         if (nv === v) return m;
         if (stats) { stats.n++; stats.ex.push(v + '  →  ' + nv); }
         return '<' + tag + '><![CDATA[' + nv.replace(/\]\]>/g, '') + ']]></' + tag + '>';
@@ -185,8 +187,9 @@ function fixEpi(text, stats) {
     // У фіді Епіцентру немає <vendor> — відбираємо за категорією: одяг і речі для малюків так, іграшки ні.
     const cat = (o.match(/<category\b[^>]*>([^<]*)<\/category>/) || [])[1] || '';
     if (!cat || EPI_TOYS.test(cat)) return o;
-    return o.replace(/<name lang="(ua|ru)">([^<]*)<\/name>/g, (m, lang, v) => {
-      const nv = apply(lang === 'ua' ? UA : RU, v, lang);
+    const aud = TA.offerAudience(o), noKid = !!aud && (aud.a === 'both' || aud.a === 'adult');
+    return (noKid ? TA.fixOffer(o) : o).replace(/<name lang="(ua|ru)">([^<]*)<\/name>/g, (m, lang, v) => {
+      const nv = apply(lang === 'ua' ? UA : RU, v, lang, noKid);
       if (nv === v) return m;
       if (stats) { stats.n++; if (stats.ex.length < 30) stats.ex.push(v + '  →  ' + nv); }
       return '<name lang="' + lang + '">' + nv + '</name>';
