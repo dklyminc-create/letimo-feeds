@@ -1,19 +1,19 @@
 {
- "at": "2026-12-11T09:50:30.236Z",
+ "at": "2026-12-22T21:40:09.789Z",
  "items": [
   {
-   "sku": "MB-BAG-POLOG",
+   "sku": "DR-1812-F",
    "create": {
     "status": 201,
-    "id": 534
+    "id": 601
    },
    "after": {
-    "id": 586,
-    "sku": "MB-BAG-POLOG",
-    "barcode": "MBBAGPOLOG",
-    "price": 175,
-    "purchased_price": 0,
-    "qty": 0,
+    "id": 653,
+    "sku": "DR-1812-F",
+    "barcode": "DR1812F",
+    "price": 3600,
+    "purchased_price": 1800,
+    "qty": 1,
     "reserve": 0
    }
   }
@@ -26,7 +26,7 @@
  },
  "stocksSent": [
   {
-   "sku": "MB-BAG-POLOG",
+   "sku": "DR-1812-F",
    "quantity": 1
   }
  ]
