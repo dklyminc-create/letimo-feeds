@@ -2419,6 +2419,7 @@ const EPI_PACK = {
 const EPI_RULES = [
   ['1130', /^пісочник|мусліновий пісочник/, '6524', 'Пісочники дитячі', 'light'],
   ['1130', /^(боді|мусліновий боді)/, '787', 'Боді дитячі', 'light'],
+  ['1130', /^новорічн\S* боді/, '787', 'Боді дитячі', 'light'], // 22.12.2026: «Новорічне боді …» не мало правила
   ['1127', /^набір боді/, '787', 'Боді дитячі', 'light'],
   ['1127', /набір|комплект/, '788', 'Набори для новонароджених', 'mid'],
   ['1110', /./, '788', 'Набори для новонароджених', 'mid'],
@@ -2702,6 +2703,15 @@ function epiFallback_(a, ctx, opts, setTitle) {
     if (/труси/.test(st)) return pick([/боксер/.test(nl) ? 'боксери' : /плавк/.test(nl) ? 'плавки' : /тренувальн/.test(nl) ? 'тренувальні' : /бікіні/.test(nl) ? 'бікіні' : /набір|сет\b/.test(nl) ? 'набір' : 'труси']);
   }
   if (/пелюшки/.test(st) && /^тип/.test(n)) return pick([/кокон/.test(nl) ? 'кокон' : 'тканинні', 'багаторазові']);
+  // 22.12.2026: боді — застібка й рукав (було: 20 боді без «Тип застібки», 27 без «Довжина рукава» не потрапляли на Епіцентр)
+  if (/боді/.test(st) && /застібк/.test(n)) return pick([/блискавк/.test(t) ? 'блискавка' : 'кнопки', 'кнопка', 'на кнопках']);
+  if (/боді/.test(st) && /рукав/.test(n)) {
+    const sl = ctx.sleeve || (/коротк\S* рукав/.test(t) ? 'короткі' : /без рукав|майк/.test(t) ? 'без рукавів' : /довг\S* рукав|лонгслів|гольф|горл/.test(t) ? 'довгі' : '');
+    if (sl === 'короткі') return pick(['короткий', 'короткі', 'з коротким рукавом', 'короткий рукав']);
+    if (sl === 'без рукавів') return pick(['без рукавів', 'без рукава']);
+    if (sl === 'довгі') return pick(['довгий', 'довгі', 'з довгим рукавом', 'довгий рукав']);
+    return [];
+  }
   return [];
 }
 // Значення поля Епіцентру з однойменної характеристики MagBaby — лише точний збіг з довідником
@@ -2963,6 +2973,7 @@ function buildEpicentr_(mode, from) {
       if (ctx.dr && a.c === '78') opts = Object.assign({}, opts, DR_EPI_COLOR78); // ДоРечі: базові кольори довідника
     { const hv = epiHatVals_(a, S, ctx, opts, size || P['Розмір'] || ''); if (hv && hv.length) { const tp = epiParam_(a.n, a.c, opts, hv); if (tp) { parts.push(tp); return; } } if ((S === '3795' || S === '7345') && a.c === '404') return; } // 30.11.2026: Шапки/Панамки («Країна реєстрації бренду» — лише Україна, без пошуку в назві: «панама» ≠ Панама)
     if (/^TALVI-/.test(art)) { const dv = tvDropEpiVals_(a, S, opts, P, nameUa); if (dv && dv.length) { const tp = epiParam_(a.n, a.c, opts, dv); if (tp) { parts.push(tp); return; } } }
+    if (/^TV-/.test(art) && S === '2419' && a.c === '2293') { const mv = tvMitSize_(size || P['Розмір'] || '', opts); const tp = mv.length && epiParam_(a.n, a.c, opts, mv); if (tp) { parts.push(tp); return; } } // 22.12.2026: рукавиці Talvi власного складу («Плюшик») — розмір як у дропу
     if (/^TV-/.test(art)) { const tvv = tvEpiVals_(a, nameUa, opts); if (tvv) { const tp = epiParam_(a.n, a.c, opts, tvv); if (tp) { parts.push(tp); return; } } }
     let vals = (ctx.dr && drEpiVals_(a, ctx, opts)) || epiDerive_(a, ctx, opts);
       if (!vals || !vals.length) vals = epiMbVals_(a, mbP, opts);
