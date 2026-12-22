@@ -39,6 +39,7 @@ function fix(xml) {
       const v = tag(x, t); if (!v) continue; const a = v.split(/\s*,\s*/).filter(Boolean), b = keys(a, tag(x, nm), l);
       if (b.length && b.join(', ') !== a.join(', ')) { st.keys++; x = x.replace(new RegExp('<' + t + '>[\\s\\S]*?</' + t + '>'), () => '<' + t + '>' + b.join(', ').replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</' + t + '>'); }
     }
+    x = x.replace(/<description>[\s\S]*?<\/description>/, (d) => d.replace(/([Мм])онишк/g, '$1анишк'));
     return x;
   });
   console.log('prom-final-clean: ' + JSON.stringify(st)); return out;
