@@ -1,34 +1,40 @@
 {
- "at": "22.12.2026, 02:37:53",
+ "at": "22.12.2026, 04:38:08",
  "dry": false,
- "talvi": 8057,
- "site_offers": 16408,
+ "talvi": 8061,
+ "site_offers": 16410,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
+  "cards_existing": 1,
+  "skus": 4,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 0,
+  "sent": 4,
   "errors": [],
-  "warnings": 0
+  "warnings": 4,
+  "sample_log": "[{\"article\":\"TALVI-02579-106940\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5606_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5606_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-02579-106943\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_560"
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 1,
+ "chars_todo": 1,
+ "chars_sample": [
+  "TALVI-03581-90988: Марсала"
+ ],
  "verify": {
-  "ok": 0,
+  "ok": 4,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 0,
+  "kolr_mismatch": 4,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": []
+ "cards": [
+  "Шапка з флісом «Освін» [+в наявну] — 4"
+ ]
 }
