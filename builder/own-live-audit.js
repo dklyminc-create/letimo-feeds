@@ -60,13 +60,20 @@ async function rzToken() {
       for (const p of a) { if (seen.has(p.unique_sku_id)) continue; seen.add(p.unique_sku_id); fresh++; n++; L.K[strip(p.unique_sku_id)] = { st: p.status, q: p.total_stock, sq: p.supplier_stock, url: p.site_url }; }
       if (!fresh || !r.j.cursor || r.j.cursor === cur) break; cur = r.j.cursor; await sleep(200); }
     console.log("OWNAUDIT kasta карток " + n); }
-  // Rozetka
+  // Rozetka: goods/all — товари, що вже є на rozetka.com.ua (з url); items/search — завантаження (статус/помилка модерації)
   { const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" }; let pages = 1, n = 0;
-    for (let pg = 1; pg <= pages && pg <= 800; pg++) { const r = await get("https://api-seller.rozetka.com.ua/items/search?page=" + pg + "&pageSize=100&per-page=100", RH);
-      if (r.s !== 200) { err.R = "HTTP " + r.s + " стор. " + pg; break; } const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
-      for (const p of a) { n++; const k = strip(p.price_offer_id || p.uploader_offer_id || ""); if (k) L.R[k] = { av: p.available, q: p.stock_quantity, rz: p.rz_status, sell: p.rz_sell_status, up: p.upload_status_title, err: p.error_reason ? String(p.error_reason).slice(0, 80) : "", url: p.url, id: p.item_id || p.id }; }
+    for (let pg = 1; pg <= pages && pg <= 800; pg++) { const r = await get("https://api-seller.rozetka.com.ua/goods/all?page=" + pg + "&pageSize=100&per-page=100", RH);
+      if (r.s !== 200) { err.R = "goods HTTP " + r.s + " стор. " + pg; break; } const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+      for (const p of a) { n++; const v = { live: !!p.url, q: p.stock_quantity, mod: p.moderation_status, url: p.url || "", id: p.id };
+        [p.price_offer_id, p.uploader_offer_id].forEach((k) => { k = strip(k || ""); if (k && (!L.R[k] || (!L.R[k].live && v.live))) L.R[k] = v; }); }
       await sleep(150); }
-    console.log("OWNAUDIT rozetka карток " + n + " (стор. " + pages + ")"); }
+    console.log("OWNAUDIT rozetka goods/all " + n + " (стор. " + pages + ")");
+    pages = 1; let m = 0; L.RU = {};
+    for (let pg = 1; pg <= pages && pg <= 800; pg++) { const r = await get("https://api-seller.rozetka.com.ua/items/search?page=" + pg + "&pageSize=100&per-page=100", RH);
+      if (r.s !== 200) { err.RU = "items HTTP " + r.s + " стор. " + pg; break; } const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
+      for (const p of a) { m++; const k = strip(p.price_offer_id || ""); if (k) L.RU[k] = { up: p.upload_status_title, av: p.available, err: p.error_reason ? String(p.error_reason).slice(0, 90) : "", bl: (p.blocked_reason || []).map((b) => (typeof b === "string" ? b : JSON.stringify(b)).slice(0, 60)).join("; ") }; }
+      await sleep(150); }
+    console.log("OWNAUDIT rozetka items/search " + m); }
   if (Object.keys(err).length) console.log("OWNAUDIT ПОМИЛКИ " + JSON.stringify(err));
 
   const aliasTargets = new Set(Object.values(ALIAS));
@@ -84,21 +91,23 @@ async function rzToken() {
     r.P = !p ? "нема картки" : p.st !== "on_display" ? "прихована (" + p.st + ")" : p.pr !== "available" ? "немає в наявності" : (p.q != null && Number(p.q) !== q) ? "к-сть " + p.q : "ок";
     if (p) r.Pid = p.pid;
     // Rozetka
-    const [ri, rz] = pick(L.R, ids(F.R, vc));
-    r.R = !rz ? "нема картки" : !rz.av ? "немає в наявності" : !(rz.rz === 1 || rz.sell === "available" || rz.sell === 1) ? "не продається (" + (rz.up || "") + (rz.err ? "; " + rz.err : "") + ")" : (rz.q != null && Number(rz.q) !== q) ? "к-сть " + rz.q : "ок";
+    const rlist = ids(F.R, vc); const [ri, rz] = pick(L.R, rlist); const [ui, ru] = pick(L.RU, rlist);
+    const why = ru ? " (" + [ru.up, ru.err, ru.bl].filter(Boolean).join("; ") + ")" : "";
+    r.R = !rz ? (ru ? "не на сайті" + why : "нема картки") : !rz.live ? "не на сайті" + why : (rz.q != null && Number(rz.q) === 0) ? "немає в наявності" : (rz.q != null && Number(rz.q) > q) ? "к-сть більша " + rz.q : (rz.q != null && Number(rz.q) < q) ? "к-сть менша " + rz.q : "ок";
     if (rz) r.Rurl = rz.url || "";
     // Kasta
     const [ki, ka] = pick(L.K, ids(F.K, vc));
-    r.K = !ka ? "нема картки" : !/SitePublished/.test(String(ka.st)) || !/OnSale/.test(String(ka.st)) ? "не опублікована (" + ka.st + ")" : (Number(ka.sq != null ? ka.sq : ka.q) !== q) ? "к-сть " + (ka.sq != null ? ka.sq : ka.q) : "ок";
+    const kq = Number(ka ? (ka.sq != null ? ka.sq : ka.q) : 0);
+    r.K = !ka ? "нема картки" : !/SitePublished/.test(String(ka.st)) || !/OnSale/.test(String(ka.st)) ? "не опублікована (" + ka.st + ")" : kq > q ? "к-сть більша " + kq : kq < q ? "к-сть менша " + kq : "ок";
     if (ka) r.Kurl = ka.url || "";
     // Епіцентр — тільки фід
     const [ei, e] = pick(F.E.byId, ids(F.E, vc));
     r.E = !e ? "нема у фіді" : e.av !== "true" ? "у фіді не в наявності" : "у фіді ок";
-    if (q > 0) { ["P", "R", "K", "E"].forEach((x) => tally(sum[x], r[x].replace(/ \(.*$/, "").replace(/^к-сть .*/, "к-сть не збігається"))); if (["P", "R", "K"].some((x) => r[x] !== "ок") || r.E !== "у фіді ок") rows.push(r); }
+    if (q > 0) { ["P", "R", "K", "E"].forEach((x) => tally(sum[x], r[x].replace(/ \(.*$/, "").replace(/ \d+$/, ""))); if (["P", "R", "K"].some((x) => r[x] !== "ок") || r.E !== "у фіді ок") rows.push(r); }
     else {
       const o = [];
       if (p && p.st === "on_display" && p.pr === "available") o.push("Prom к-сть " + p.q);
-      if (rz && rz.av && (rz.rz === 1 || rz.sell === "available" || rz.sell === 1)) o.push("Rozetka к-сть " + rz.q);
+      if (rz && rz.live && Number(rz.q) > 0) o.push("Rozetka к-сть " + rz.q);
       if (ka && /OnSale/.test(String(ka.st)) && Number(ka.sq != null ? ka.sq : ka.q) > 0) o.push("Kasta к-сть " + (ka.sq != null ? ka.sq : ka.q));
       if (o.length) over.push({ sku: k, nm, where: o, Pid: p && p.pid });
     }
