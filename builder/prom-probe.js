@@ -23,6 +23,11 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const H = { Authorization: "Bearer " + TOKEN, Accept: "application/json" };
   let ok = 0, bad = 0, nf = 0;
   for (const id of ids) {
+    if (/^import:/.test(id)) { // статус імпорту + чи новий файл уже віддається за адресою фіду
+      const r = await fetch(API + "/products/import/status/" + id.slice(7), { headers: H }); console.log("PROBE import HTTP " + r.status + " " + (await r.text()).slice(0, 500));
+      const f = await fetch("https://dklyminc-create.github.io/letimo-feeds/prom.xml.gz"); const u = zlib.gunzipSync(Buffer.from(await f.arrayBuffer())).toString("utf8");
+      console.log("PROBE файл фіду: " + f.headers.get("last-modified") + ", карток з устілкою в назві " + (u.match(/\(устілка /g) || []).length); continue;
+    }
     const r = await fetch(API + "/products/by_external_id/" + encodeURIComponent(id), { headers: H });
     const t = await r.text(); let j = {}; try { j = JSON.parse(t); } catch (e) {}
     const p = j.product || {};
