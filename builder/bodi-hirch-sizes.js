@@ -36,7 +36,7 @@ async function hs(fn, body) { const r = await fetch(API + fn + "/", { method: "P
   await sleep(4000);
   console.log("BHS залишки: " + (await kc("PUT", "/offers/stocks", { warehouse_id: WH, stocks: arts.map((sku) => ({ sku, quantity: 1 })) })).status);
   // сайт
-  const img = (cur.images || []).map((i) => (typeof i === "string" ? i : i.link || i.url)).filter(Boolean);
+  const img = (cur.images || []).map((i) => (typeof i === "string" ? i : i.link || i.url)).filter(Boolean).map((u) => u.replace(/\+/g, "%2B")); // «+» в адресі інакше читається як пробіл
   const one = (v) => (v && typeof v === "object" ? v.ua || v.uk || Object.values(v)[0] : v);
   const prods = S.map(([sz, art]) => {
     const p = { article: art, parent_article: BASE, mod_title: { ua: T + ", " + sz + " см" }, h1_title: { ua: T + ", " + sz + " см" }, rozmir: sz + " см", color: "Гірчичний",
