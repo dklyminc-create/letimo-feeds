@@ -1,0 +1,32 @@
+name: "Rozetka: товари на підтвердження"
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "docs | list | approve", required: false, default: "docs" }
+      list_path: { description: "шлях списку (для list/approve)", required: false, default: "" }
+      approve_path: { description: "шлях підтвердження (для approve)", required: false, default: "" }
+      approve_method: { description: "метод підтвердження", required: false, default: "POST" }
+      approve_body: { description: "тіло, __IDS__ = масив id", required: false, default: "" }
+      filter: { description: "regex артикулу/назви", required: false, default: "^LT|LETIMO" }
+permissions:
+  contents: read
+jobs:
+  rz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - env:
+          MODE: ${{ github.event.inputs.mode }}
+          LIST_PATH: ${{ github.event.inputs.list_path }}
+          APPROVE_PATH: ${{ github.event.inputs.approve_path }}
+          APPROVE_METHOD: ${{ github.event.inputs.approve_method }}
+          APPROVE_BODY: ${{ github.event.inputs.approve_body }}
+          FILTER: ${{ github.event.inputs.filter }}
+          ROZETKA_API_TOKEN: ${{ secrets.ROZETKA_API_TOKEN }}
+          ROZETKA_LOGIN: ${{ secrets.ROZETKA_LOGIN }}
+          ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
+        run: node builder/rz-confirm.js
