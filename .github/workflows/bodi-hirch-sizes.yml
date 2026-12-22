@@ -1,0 +1,22 @@
+name: "Гірчичне боді — розміри 68/74/86 (KeyCRM + сайт)"
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "dry | go", required: false, default: "dry" }
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: node builder/bodi-hirch-sizes.js
+        env:
+          MODE: ${{ inputs.mode }}
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
