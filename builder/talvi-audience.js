@@ -4,6 +4,7 @@
 //   kid   — лише діти                 → «Дитяча …» лишається;
 //   both  — діти й дорослі / підлітки → назва без «Дитяча», «для дівчинки/хлопчика»;
 //   adult — підлітки й дорослі        → так само без дитячих слів.
+// Головне джерело — поля «Вік» і «Стать» та опис на talvi-ukraine.com (_data/talvi-age.json, builder/talvi-age.js). Моделі ще немає в базі → опис нашої картки.
 // Опис мовчить → за розміром: від 54 см — доросла голова (слова Дмитра), «48–58», «універсальний» — і дітям, і дорослим.
 const strip = (s) => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&(?:#0?39|apos);/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
 // Наші службові тексти (мірка, оплата програмами) і характеристики — не слова Talvi про аудиторію
@@ -39,6 +40,43 @@ function audience(desc, name, size) {
   return { a: null, why: 'Talvi не вказує' };
 }
 
+// ---- сайт Talvi ----
+const fs = require('fs'), path = require('path');
+let DB = null, IDM = null;
+const norm = (x) => strip(x).toLowerCase().replace(/[’ʼ`]/g, "'");
+const quoted = (x) => ((norm(x).match(/[«"]([^»"]+)[»"]/) || [])[1] || '').trim();
+const kindOf = (x) => { const n = norm(x); return /комплект|набір/.test(n) ? 'к' : /пов'язк|чалм/.test(n) ? 'п' : /маніш/.test(n) ? 'м' : /хомут|снуд/.test(n) ? 'х' : /шарф|бактус/.test(n) ? 'ш' : /шолом/.test(n) ? 'о' : /рукавич|мітенк/.test(n) ? 'р' : /панам/.test(n) ? 'а' : /кепк/.test(n) ? 'е' : /косинк|бандан/.test(n) ? 'с' : 'ш-ка'; };
+function siteOf(m) {
+  const val = (t, f) => ((t.match(new RegExp('^\\|\\s*' + f + '\\s*:?\\s*\\|\\s*([^|]*)')) || [])[1] || '').trim();
+  const age = val(m.age || '', 'Вік'), sex = val(m.sex || '', 'Стать'), fit = (m.fit || []).filter((x) => !NOISE.test(x)).join(' // ');
+  let max = 0, kid = false, teen = false;
+  age.split(/\s*,\s*/).forEach((a) => { const r = a.match(/(\d+)(?:\s*[-–]\s*(\d+))?(\+)?\s*(міс|рок|рік)/); if (!r) return; const y = /міс/.test(r[4]) ? 0 : r[3] ? 99 : +(r[2] || r[1]); if (y > max) max = y; if (y <= 12) kid = true; if (y > 12) teen = true; });
+  const grown = max === 99 || /жінок|чоловік/i.test(sex) || ADULT.test(fit); if (TEEN.test(fit)) teen = true;
+  if (KID.test(fit.replace(/фото з дитиною/gi, ''))) kid = true;
+  return { a: grown || teen ? (kid ? 'both' : 'adult') : max || kid ? 'kid' : null, max, age, sex };
+}
+function load() {
+  if (DB) return; DB = { k: {}, n: {} };
+  try { const j = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '_data', 'talvi-age.json'), 'utf8')).models;
+    Object.values(j).forEach((m) => { if (!m.ok) return; const r = siteOf(m); (m.k || []).forEach((c) => { DB.k[c] = r; }); const q = quoted(m.n); if (q) DB.n[q + '|' + kindOf(m.n)] = r; }); } catch (e) { console.log('talvi-audience: немає даних сайту Talvi — ' + e.message); }
+  try { IDM = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '_data', 'site-idmap.json'), 'utf8')); } catch (e) { IDM = {}; }
+}
+function site(o, name) {
+  load();
+  const id = (o.match(/<offer id="([^"]+)"/) || [])[1] || '';
+  const art = [id, (o.match(/<vendorCode>(?:<!\[CDATA\[)?\s*([^<\]\s]+)/) || [])[1], IDM[id], IDM[id.replace(/^98/, '')]].find((x) => /^TALVI-\d+-/.test(x || ''));
+  return (art && DB.k[art.replace(/-\d+$/, '')]) || DB.n[quoted(name) + '|' + kindOf(name)] || null;
+}
+function decide(o, desc, name, size) {
+  const base = audience(desc, name, size), s = site(o, name);
+  if (!s || !s.a || base.why === 'вушанка' || base.why === 'назва' || base.why === 'розмір/назва') return base;
+  const r = sizeRange(size);
+  if (s.a !== 'kid') return r && r[0] !== r[1] && r[1] <= 50 ? { a: 'kid', why: 'малий розмір' } : { a: s.a, why: 'сайт Talvi' }; // одне число («48см») — Kasta обрізає діапазон 48–56, це не малий розмір
+  // Talvi пише лише дитячий вік. 54–58 — уже доросла голова (Дмитро 22.12): від 6 років, а також унісекс саме 54–58 — без «Дитяча»; решта — як на сайті, дитячі.
+  if (r && r[0] >= 54 && (s.max >= 6 || (r[1] >= 58 && /хлопц/i.test(s.sex)))) return { a: 'both', why: 'доросла голова 54+' };
+  return { a: 'kid', why: 'сайт Talvi' };
+}
+
 // Назва без дитячих слів. «для дівчат» із назви самого Talvi лишаємо; «для дівчинки/хлопчика» дописувалось за кольором.
 function clean(x, lang) {
   let y = x;
@@ -59,7 +97,7 @@ function offerAudience(o) {
   // Kasta віддає перше число діапазону («46см») — розмір надійніше взяти з назви, якщо він там є
   const p = (o.match(/<param\b[^>]*name="(?:Розмір виробника|Розмір дитячих шапок|Розмір)"[^>]*>(?:<!\[CDATA\[)?([^<\]]*)/) || [])[1] || '';
   const inName = (strip(name).match(/(\d{2}\s*[-–]\s*\d{2}|універсальний)(?:\s*(?:см|розмір))?/i) || [])[1];
-  return audience(desc, name, inName || p);
+  return decide(o, desc, name, inName || p);
 }
 const HINTS = [[/(обхват голови) дитини/g, '$1'], [/((?:обхват|охват) головы) ребенка/g, '$1']];
 // Один товар: чистимо назви UA/RU і підказку з міркою. Дитячі позиції повертаємо без змін.
@@ -88,4 +126,4 @@ function fixFeed(name, xml) {
   console.log('talvi-audience ' + name + ': назви без «дитяч…/для дівчинки» — ' + stat.n + (stat.dup ? ', лишено через дубль назви ' + stat.dup : ''));
   return out;
 }
-module.exports = { audience, facts, sizeRange, offerAudience, fixOffer, fixFeed };
+module.exports = { audience, siteOf, decide, facts, sizeRange, offerAudience, fixOffer, fixFeed };
