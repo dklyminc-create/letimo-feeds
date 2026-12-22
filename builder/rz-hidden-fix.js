@@ -98,6 +98,7 @@ function main() {
     const c = (cfg.color[id]) || (cfg.colorByName[oldC] && cfg.colorByNameIds.includes(id) ? cfg.colorByName[oldC] : null);
     if (c) { ua = setColor(ua, c[0], "ua"); ru = setColor(ru, c[1], "ru"); b = setParam(b, "Колір", c[2], c[2][0]); bump("колір за фото"); }
     else { const pc = (b.match(/<param name="Колір">([^<]*)<\/param>/) || [])[1]; if (pc) b = setParam(b, "Колір", [pc.replace(/&#39;/g, "'")], null); } // прив'язка до довідника
+    if (cfg.size && cfg.size[id]) { b = b.replace(/<param name="Розмір"[^>]*>[^<]*<\/param>/, () => '<param name="Розмір">' + esc(cfg.size[id]) + "</param>"); bump("розмір від Дмитра"); }
     // --- зріст
     const h = cfg.height[id];
     if (h) {
@@ -141,6 +142,9 @@ function main() {
       if (cr) { dr = setLi(dr, "Рисунок\\s*/\\s*цвет|Цвет", "<strong>Цвет:</strong> " + cr); dr = setP(dr, "Цвет", cr); }
       if (size) { du = setLi(du, "Розмір|Розміри", "<strong>Розмір:</strong> " + size); dr = setLi(dr, "Размер|Размеры", "<strong>Размер:</strong> " + sizeRu); }
       if (size) { du = du.replace(/(<strong>Розміри?:<\/strong>)[^<]*?(Колір)/, (a, p, q) => p + " " + size + ". " + q); dr = dr.replace(/(<strong>Размеры?:<\/strong>)[^<]*?(Цвет)/, (a, p, q) => p + " " + sizeRu + ". " + q); }
+    }
+    if (cfg.size && cfg.size[id] && !/<strong>Розмір:/.test(du)) { // пункт про розмір в обох мовах
+      du = du.replace(/<\/ul>(?![\s\S]*<\/ul>)/, () => "<li><strong>Розмір:</strong> " + cfg.size[id] + "</li></ul>"); dr = dr.replace(/<\/ul>(?![\s\S]*<\/ul>)/, () => "<li><strong>Размер:</strong> " + cfg.size[id] + "</li></ul>");
     }
     b = put(b, "name_ua", ua); b = put(b, "name", ru); b = put(b, "description_ua", du); if (dr) b = put(b, "description", dr);
     if (b !== body) bump("карток змінено");
