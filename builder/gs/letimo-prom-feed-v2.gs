@@ -2727,6 +2727,8 @@ function epiBootie_(s) {
   const t = String(s || '').toLowerCase().replace(/\s+/g, '');
   if (/(^|[^0-9])0-6м/.test(t)) return { cm: 12, eu: '20', txt: '0-6 міс' };
   if (/(^|[^0-9])6-12м/.test(t)) return { cm: 14, eu: '23', txt: '6-12 міс' };
+  if (/^14\(?0-18м/.test(t)) return { cm: 14, eu: '23', txt: '0-18 міс' }; // 22.12.2026: ДоРечі «14 (0-18м)» — устілка 14 см, як 6-12 міс
+  if (/^15(см)?$/.test(t)) return { cm: 15, eu: '24', txt: '15 см' }; // 22.12.2026: ДоРечі «15 см»
   return null;
 }
 function epiNum_(s) { return (String(s || '').match(/\d+/g) || []).map(Number); }
