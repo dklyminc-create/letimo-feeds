@@ -164,8 +164,10 @@ function fix(text, stats) {
     for (const [tag, rules, lang] of [['name_ua', UA, 'ua'], ['name', RU, 'ru']]) {
       out = out.replace(new RegExp('<' + tag + '>(<!\\[CDATA\\[)?([\\s\\S]*?)(\\]\\]>)?</' + tag + '>'), (m, a, v) => {
         const t = lang === 'ru' && /^Talvi$/i.test(vend.trim()) ? TRU.translate(v, noKid) : null;
-        if (t === undefined) console.log('talvi-ru-names: немає перекладу — ' + v);
-        const nv = apply(rules, t || v, lang, noKid);
+        let nv = apply(rules, t || v, lang, noKid);
+        // другий прохід: у «Монно»/«Орео» сирий запис інший («Светрик … unisex»), правила вище зводять його до словникового
+        const t2 = lang === 'ru' && /^Talvi$/i.test(vend.trim()) ? TRU.translate(nv, noKid) : null;
+        if (t2) nv = t2; else if (t2 === undefined) console.log('talvi-ru-names: немає перекладу — ' + nv);
         if (nv === v) return m;
         if (stats) { stats.n++; stats.ex.push(v + '  →  ' + nv); }
         return '<' + tag + '><![CDATA[' + nv.replace(/\]\]>/g, '') + ']]></' + tag + '>';
