@@ -1,5 +1,5 @@
 {
- "at": "22.12.2026, 18:57:57",
+ "at": "23.12.2026, 00:11:07",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 244,
+ "orders": 246,
  "groups": {
   "1": 1,
   "2": 2,
@@ -65,35 +65,16 @@
   },
   "exact": 25
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 417,
-   "src": 7,
-   "amount": 222.6,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 1590
-  },
-  {
-   "op": "cancel",
-   "order": 415,
-   "expense": 676,
-   "amount": 143.8,
-   "desc": "Комісія Kasta 174.8 − бонус Kasta 31 (Kasta його компенсує) · авто"
-  }
- ],
- "plan_by": {
-  "add:epi": 1,
-  "cancel:?": 1
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 2,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 1,
-  "canceled": 1,
-  "ok": 154
+  "added": 0,
+  "canceled": 0,
+  "ok": 155
  }
 }
