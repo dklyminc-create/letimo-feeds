@@ -1719,11 +1719,11 @@ function promFix_(xml) {
     const id = (m[1].match(/\bid="([^"]+)"/) || [])[1];
     if (!id) continue;
     const g = (m[1].match(/group_id="([^"]+)"/) || [])[1] || ('solo-' + id);
-    (groups[g] = groups[g] || []).push({ id: id, body: m[2] });
+    (groups[g] = groups[g] || []).push({ id: id, body: m[2], av: /\bavailable="true"/.test(m[1]) });
     groupOf[id] = g;
   }
   // 2) план: спільні характеристики групи + дублі
-  const common = {}, drop = {}, shade = {};
+  const common = {}, drop = {}, shade = {}, swapped = [];
   Object.keys(groups).forEach(function (g) {
     const items = groups[g], main = items[0].body;
     const ps = pfParams_(main).filter(function (p) { return PF_VARIANT_PARAMS.indexOf(p.name) < 0; });
@@ -1739,13 +1739,24 @@ function promFix_(xml) {
     }
     common[g] = ps.map(function (p) { return p.raw; }).join('\n');
     if (items.length < 2) return;
-    const seen = {};
+    const seen = {}, keep = {}; // keep: sig → позиція, яку лишили
     items.forEach(function (it) {
       const vp = pfParams_(it.body);
       const sig = PF_VARIANT_PARAMS.map(function (n) { const x = vp.filter(function (p) { return p.name === n; }); return x.length ? pfVal_(x[0].raw) : ''; }).join('|');
       const nm = pfTag_(it.body, 'name_ua') || pfTag_(it.body, 'name');
-      if (!seen[sig]) { seen[sig] = nm; return; }
-      if (seen[sig] === nm) { drop[it.id] = true; return; } // повний дубль
+      if (!seen[sig]) { seen[sig] = nm; keep[sig] = it; return; }
+      if (seen[sig] === nm) { // повний дубль
+        // 22.12.2026 (Дмитро: «так»): Talvi дає один колір+розмір під двома артикулами. Раніше лишали першу позицію,
+        // навіть якщо її немає, а друга в наявності. Тепер лишаємо ту, що в наявності; за рівності — першу.
+        const k0 = keep[sig];
+        if (!it.av || k0.av) { drop[it.id] = true; return; }
+        if (k0.id === items[0].id) { // головний товар групи прибирати не можна — Prom відхилить усю групу; розводимо відтінком
+          const h0 = pfParams_(k0.body).filter(function (p) { return p.name === 'Відтінок' || p.name === 'Колір'; });
+          shade[k0.id] = (h0.length ? pfVal_(h0[0].raw) + ', ' : '') + 'варіант ' + k0.id;
+        } else drop[k0.id] = true;
+        keep[sig] = it; swapped.push(it.id);
+        return;
+      }
       const a = seen[sig];
       let i = 0;
       while (i < a.length && i < nm.length && a[i] === nm[i]) i++;
@@ -1785,6 +1796,7 @@ function promFix_(xml) {
     return '<offer' + attrs + '>' + body + '</offer>\n';
   });
   Logger.log('promFix: ' + JSON.stringify(st));
+  Logger.log('promFix: дублі — узято позицію в наявності замість відсутньої: ' + swapped.length + ' ' + swapped.join(','));
   return tvBarcode_(tvKw_(out));
 }
 // ===== /PROM: УЗГОДЖЕННЯ РІЗНОВИДІВ =====
