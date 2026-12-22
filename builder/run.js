@@ -232,11 +232,7 @@ function loadCode() {
   let MB_STOCK_ = null;
   try { MB_STOCK_ = JSON.parse(fs.readFileSync(path.join(DATA, 'mb-stock.json'), 'utf8')); console.log('MagBaby: mb-stock.json від ' + MB_STOCK_.t + ', товарів ' + Object.keys(MB_STOCK_.items || {}).length); }
   catch (e) { console.log('MagBaby: немає _data/mb-stock.json (' + e.message + ')'); }
-  // 22.12.2026: які картки вже є на Prom і які пари-двійники Talvi мінялись місцями (promFix_): Prom не створює різновид з тими самими характеристиками
-  const PROM_IDS_ = {}; let PROM_SWAP_ = {}; const swapF = path.join(ROOT, '_test', 'prom-swap.json');
-  try { JSON.parse(fs.readFileSync(path.join(DATA, 'prom-cats.json'), 'utf8')).rows.forEach((r) => { PROM_IDS_[r[1]] = 1; }); } catch (e) { console.log('prom-cats: ' + e.message); }
-  try { PROM_SWAP_ = JSON.parse(fs.readFileSync(swapF, 'utf8')); } catch (e) {}
-  const ctx = vm.createContext({ PROM_IDS_, PROM_SWAP_,
+  const ctx = vm.createContext({
     UrlFetchApp, Utilities, Logger, PropertiesService, CacheService, SpreadsheetApp, ScriptApp, ContentService, DriveApp, LanguageApp, console, MB_STOCK_,
   });
   const dir = path.join(__dirname, 'gs');
@@ -328,7 +324,7 @@ function loadCode() {
   const insole = (name, t) => { try { return require('./shoe-insole').fix(name, t); } catch (e) { console.log('shoe-insole: ' + e.message); return t; } }; // 22.12.2026: довжина устілки на кожен розмір
   const promT = (name, t) => { if (!/^prom/i.test(name)) { if (/rozetka|kasta/i.test(name)) { try { t = require('./talvi-audience').fixFeed(name, t); } catch (e) { console.log('talvi-audience: ' + e.message); } } try { return require('./mp-market-price').fix(name, t); } catch (e) { console.log('mp-market-price: ' + e.message); return t; } } try { t = require('./prom-titles').fix(t); } catch (e) { console.log('prom-titles: ' + e.message); } try { t = require('./prom-floor-apply').fix(t); } catch (e) { console.log('prom-floor-apply: ' + e.message); } try { t = require('./prom-keywords').fix(t); } catch (e) { console.log('prom-keywords: ' + e.message); } try { t = require('./prom-kw-clean').fix(t); } catch (e) { console.log('prom-kw-clean: ' + e.message); } try { return require('./prom-pay-note').fix(t); } catch (e) { console.log('prom-pay-note: ' + e.message); return t; } };
   ctx.ghPublish_ = function (files) { Object.keys(files).forEach(k => { let v = files[k]; if (/\.xml$/.test(k)) v = insole(k, promT(k, oos(rzStop(k, v)))); write(k, Buffer.from(v, 'utf8')); }); };
-  ctx.ghPublishBig_ = function (name, text) { if (name === 'prom.xml') { try { fs.mkdirSync(path.dirname(swapF), { recursive: true }); fs.writeFileSync(swapF, JSON.stringify(PROM_SWAP_)); } catch (e) { console.log('prom-swap: ' + e.message); } } write(name + '.gz', zlib.gzipSync(Buffer.from(insole(name, promT(name, oos(rzStop(name, text)))), 'utf8'), { level: 9 })); };
+  ctx.ghPublishBig_ = function (name, text) { write(name + '.gz', zlib.gzipSync(Buffer.from(insole(name, promT(name, oos(rzStop(name, text)))), 'utf8'), { level: 9 })); };
   ctx.ghPublishLean_ = function (name, produce) {
     const t = produce(); const n = (t.match(/<offer /g) || []).length;
     if (n < 1000) throw new Error(name + ': у фіді лише ' + n + ' товарів — не публікую');
