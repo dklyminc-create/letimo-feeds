@@ -19,6 +19,8 @@ const zlib = require("zlib");
 const ROOT = path.join(__dirname, "..");
 const GZ = path.join(ROOT, "prom.xml.gz");
 const DICT = path.join(ROOT, "_data", "prom-dict.json");
+// 22.12.2026: групи, які в кабінеті стоять у дорослих категоріях; тут лише portal_category_id, параметри різновидів не чіпаємо
+let ADULT_CATS = {}; try { ADULT_CATS = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-adult-cats.json"), "utf8")).groups || {}; } catch (e) {}
 const DRY = process.env.DRY_RUN === "1";
 
 const unx = (s) => String(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim();
@@ -411,7 +413,7 @@ function main() {
       if (/available="false"/.test(at) && /<oldprice>/.test(nb)) { nb = nb.replace(/\s*<oldprice>[\s\S]*?<\/oldprice>/g, ""); bump("прибрано oldprice у відсутніх"); }
       // 14.12.2026: «Для N товарів автоматично визначена категорія» (звіт імпорту, Prom рахує як «невірні дані») — у товару
       // немає <portal_category_id> або він не той, що в кабінеті. Ставимо категорію групи з кабінету (_data/prom-dict.json → map).
-      { const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; const vcM = unx((nb.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]); const cc = ccat[g] || (map[vcM] ? String(map[vcM]) : null); // 17.12.2026: після «ДоРечі: окрема позиція» група змінилась — категорію беремо і за артикулом
+      { const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; const vcM = unx((nb.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]); const cc = (ADULT_CATS[g] && String(ADULT_CATS[g])) || ccat[g] || (map[vcM] ? String(map[vcM]) : null); // 17.12.2026: після «ДоРечі: окрема позиція» група змінилась — категорію беремо і за артикулом
         if (cc) { const cur = (nb.match(/<portal_category_id>(\d+)<\/portal_category_id>/) || [])[1];
           if (!cur) { nb = nb.replace(/\s*$/, "\n<portal_category_id>" + cc + "</portal_category_id>\n"); bump("додано portal_category_id з кабінету"); }
           else if (cur !== cc) { nb = nb.replace(/<portal_category_id>\d+<\/portal_category_id>/, "<portal_category_id>" + cc + "</portal_category_id>"); bump("portal_category_id як у кабінеті"); } } }
