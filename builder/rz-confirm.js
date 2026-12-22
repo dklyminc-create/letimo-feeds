@@ -22,6 +22,16 @@ async function req(method, url, headers, body) {
   return { s: 0, j: {}, t: "" };
 }
 (async () => {
+  if (MODE === "grep") {
+    const r = await req("GET", "https://api-seller.rozetka.com.ua/apidoc/api_data.json", {});
+    const arr = Array.isArray(r.j) ? r.j : [];
+    const rx = new RegExp(process.env.GREP || "підтвердж|оновлен|змін", "i");
+    arr.filter((e) => rx.test((e.title || "") + " " + (e.description || "") + " " + (e.url || ""))).forEach((e) =>
+      console.log("RZC api " + String(e.type).toUpperCase() + " " + e.url + " | " + e.title + " | " + cut(String(e.description || "").replace(/<[^>]+>/g, " "), 200) +
+        " | params " + cut(Object.values((e.parameter && e.parameter.fields) || {}).flat().map((p) => p.field + (p.optional ? "?" : "") + ":" + p.type), 400) +
+        " | ex " + cut(((e.parameter && e.parameter.examples) || []).map((x) => x.content), 400)));
+    return;
+  }
   if (MODE === "docs") {
     const base = "https://api-seller.rozetka.com.ua/apidoc/";
     const pages = ["", "v2.html", "classic.html"];

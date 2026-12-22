@@ -26,6 +26,7 @@ jobs:
           APPROVE_METHOD: ${{ github.event.inputs.approve_method }}
           APPROVE_BODY: ${{ github.event.inputs.approve_body }}
           FILTER: ${{ github.event.inputs.filter }}
+          GREP: ${{ github.event.inputs.approve_body }}
           ROZETKA_API_TOKEN: ${{ secrets.ROZETKA_API_TOKEN }}
           ROZETKA_LOGIN: ${{ secrets.ROZETKA_LOGIN }}
           ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
