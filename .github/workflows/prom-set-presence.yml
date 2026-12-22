@@ -1,0 +1,33 @@
+name: Prom — точкова зміна наявності за id Prom
+on:
+  workflow_dispatch:
+    inputs:
+      prom_ids:
+        description: 'Внутрішні id товарів на Prom через кому'
+        required: true
+      presence:
+        description: 'not_available або available'
+        required: false
+        default: 'not_available'
+      qty:
+        description: 'Кількість (лише для available)'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Змінити наявність
+        env:
+          PROM_API_TOKEN: ${{ secrets.PROM_API_TOKEN }}
+          PROM_IDS: ${{ github.event.inputs.prom_ids }}
+          PRESENCE: ${{ github.event.inputs.presence }}
+          QTY: ${{ github.event.inputs.qty }}
+        run: node builder/prom-set-presence.js
