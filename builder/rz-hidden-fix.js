@@ -77,7 +77,12 @@ function main() {
   };
 
   x = x.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (whole, attrs, body) => {
-    const id = (attrs.match(/\bid="([^"]+)"/) || [])[1]; if (!ids.has(id)) return whole;
+    const id = (attrs.match(/\bid="([^"]+)"/) || [])[1]; if (!ids.has(id)) {
+      // 22.12.2026: власний бренд LETIMO — RU-назва з подвоєним брендом («LETIMO, серый LETIMO 62 см») не збігається з UA -> модератор ховає. Правимо лише назву.
+      if (!/^LETIMO/.test(get(body, "vendor"))) return whole;
+      const r0 = get(body, "name"); const r1 = r0.replace(/LETIMO, ([^.]+?)\.? LETIMO/, "LETIMO $1").replace(/\.\s+LETIMO/, " LETIMO").replace("светлый беж", "бежевый").replace("«Мишка»", "«Медвежонок»").replace("«Зайка»", "«Зайчик»");
+      if (r1 === r0) return whole; bump("LETIMO: RU-назва"); return `<offer${attrs}>${put(body, "name", r1)}</offer>`;
+    }
     let b = body, ua = get(b, "name_ua"), ru = get(b, "name");
     const vendor = get(b, "vendor");
     // --- назва
