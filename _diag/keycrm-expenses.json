@@ -1,5 +1,5 @@
 {
- "at": "21.12.2026, 21:15:29",
+ "at": "22.12.2026, 03:37:36",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 239,
+ "orders": 242,
  "groups": {
   "1": 1,
   "2": 2,
@@ -34,11 +34,11 @@
   "21": 4
  },
  "kasta_sample": {
-  "order": 411,
-  "kasta": "S5ZT7E1",
-  "total": 487,
-  "comm": 100.28,
-  "bonus": 100
+  "order": 415,
+  "kasta": "S5ZTBF7",
+  "total": 994,
+  "comm": 174.8,
+  "bonus": 31
  },
  "epi_sample": {
   "order": 369,
@@ -59,41 +59,33 @@
   }
  },
  "kasta": {
-  "n": 2,
+  "n": 3,
   "api": {
-   "200": 3
+   "200": 5
   },
   "exact": 25
  },
  "plan_sample": [
   {
    "op": "add",
-   "order": 411,
+   "order": 415,
    "src": 6,
-   "amount": 0.28,
-   "desc": "Комісія Kasta 100.28 − бонус Kasta 100 (Kasta його компенсує) · авто",
-   "total": 487
-  },
-  {
-   "op": "cancel",
-   "order": 358,
-   "expense": 490,
-   "amount": 21.6,
-   "desc": "Комісія Prom · авто"
+   "amount": 143.8,
+   "desc": "Комісія Kasta 174.8 − бонус Kasta 31 (Kasta його компенсує) · авто",
+   "total": 994
   }
  ],
  "plan_by": {
-  "add:kasta": 1,
-  "cancel:?": 1
+  "add:kasta": 1
  },
  "verify": {
-  "ok": 2,
+  "ok": 1,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
   "added": 1,
-  "canceled": 1,
-  "ok": 153
+  "canceled": 0,
+  "ok": 154
  }
 }
