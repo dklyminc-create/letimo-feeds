@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 14:56">
+<yml_catalog date="2026-12-22 15:14">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -53654,7 +53654,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Муслін</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3187" available="true">
+   <offer id="3187" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -53663,7 +53663,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Мусліновий ромпер  Letty  з довгим рукавом   для літа й спеки.</p><h3>Що важливо</h3><ul><li>100% бавовна, муслін.</li><li>Довгий рукав захищає від сонця.</li><li>Запах і зав'язки-бантики.</li><li>Кнопки між ніжками.</li></ul><h3>Догляд</h3><p>Прати при 30  C, прасувати не обов'язково.</p><p><strong>Порада LETIMO:</strong> муслін швидко сохне і дихає.</p>]]></description_ua>
 <price>1038</price>
 <price_old>1038</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/45486887249514_%2B025c23b9fa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/muslinovyi-romper-letty-morskyi-62-0-3-mis.-28966918902319_%2B69236c3e82.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/muslinovyi-romper-letty-morskyi-62-0-3-mis.-73458290871216_%2B7bcbab0443.jpg</picture>
