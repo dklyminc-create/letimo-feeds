@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 10:40">
+<yml_catalog date="2026-12-22 10:57">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -254130,7 +254130,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013818">86</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 </offer>
-   <offer id="16113" available="true">
+   <offer id="16113" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>LETIMO</vendor>
@@ -254141,7 +254141,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Флисовый костюм LETIMO кофта на молнии с высоким воротником-стойкой и брюки со стрелками. Теплый, лёгкий комплект для прогулок, садика и активных игр. Спокойный серый цвет подходит и мальчикам, и девочкам.</p><ul><li> <strong>Ткань:</strong> мягкий велюровый полифлис тёплый, легкий, приятный к телу, быстро сохнет после стирки.</li><li> <strong>Кофта на молнии с воротником-стойкой</strong> закрывает шею от ветра, легко надеть и снять.</li><li> <strong>Два больших накладных кармана</strong> спереди.</li><li> <strong>Резинка снизу и на рукавах</strong> держит тепло.</li><li> <strong>Брюки на резинке со стрелками</strong> и манжетами внизу.</li></ul><p> <strong>Цвет:</strong> серый.</p><p> <strong>Уход:</strong> деликатная стирка при 30 C, без отбеливателей, сушить в расправленном виде.</p><h3> Таблица размеров</h3><table><thead><tr><th> Размер</th><th> Рост ребенка, см</th><th> Возраст</th></tr></thead><tbody><tr><td> 80</td><td> 75 80</td><td> 9 12 мес</td></tr><tr><td> 86</td><td> 81 86</td><td> 1 1,5 года</td></tr><tr><td> 92</td><td> 87 92</td><td> 1,5 2 года</td></tr><tr><td> 98</td><td> 93 98</td><td> 2 3 года</td></tr><tr><td> 104</td><td> 99 104</td><td> 3 4 года</td></tr><tr><td> 110</td><td> 105 110</td><td> 4 5 лет</td></tr></tbody></table><p> Размер детской одежды равняется росту ребенка в сантиметрах. Если малыш между размерами или быстро растет, берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов ношения и с бирками.</p><p> LETIMO собственный бренд детской одежды. Отправляем Новой почтой по всей Украине, самовывоз бутик LETIMO, г. Владимир, ул. Роксоланы, 3.</p>]]></description>
 <price>1090</price>
 <price_old>1090</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/1440x1800l80mc0/27774583031645.png</picture>
 <picture>https://letimo.com.ua/content/images/14/800x1000l80nn0/98647920506987.png</picture>
 <param name="Колір" paramid="131559" valueid="1008407">Сірий</param>

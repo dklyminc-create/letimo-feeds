@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 10:40">
+<yml_catalog date="2026-12-22 10:57">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -216937,7 +216937,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="16113" available="true">
+   <offer id="16113" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>LETIMO</vendor>
@@ -216946,7 +216946,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий костюм LETIMO   кофта на блискавці з високим коміром-стійкою і штани зі стрілками. Теплий, легкий комплект для прогулянок, садочка й активних ігор. Спокійний сірий колір пасує і хлопчикам, і дівчаткам.</p> <ul> <li><strong>Тканина:</strong> м'який велюровий поліфліс   теплий, легкий, приємний до тіла, швидко сохне після прання.</li> <li><strong>Кофта на блискавці з коміром-стійкою</strong>   закриває шию від вітру, легко вдягнути і зняти.</li> <li><strong>Дві великі накладні кишені</strong> спереду.</li> <li><strong>Резинка внизу і на рукавах</strong> тримає тепло.</li> <li><strong>Штани на резинці зі стрілками</strong> і манжетами внизу.</li> </ul> <p><strong>Колір:</strong> сірий.</p> <p><strong>Догляд:</strong> делікатне прання при 30  C, без відбілювачів, сушити в розправленому вигляді.</p> <h3>Таблиця розмірів</h3> <table><thead><tr><th>Розмір</th><th>Зріст дитини, см</th><th>Вік</th></tr></thead><tbody><tr><td>80</td><td>75 80</td><td>9 12 міс</td></tr><tr><td>86</td><td>81 86</td><td>1 1,5 року</td></tr><tr><td>92</td><td>87 92</td><td>1,5 2 роки</td></tr><tr><td>98</td><td>93 98</td><td>2 3 роки</td></tr><tr><td>104</td><td>99 104</td><td>3 4 роки</td></tr><tr><td>110</td><td>105 110</td><td>4 5 років</td></tr></tbody></table> <p>Розмір дитячого одягу дорівнює зросту дитини в сантиметрах. Якщо малюк між розмірами або швидко росте   беріть більший.</p> <h3>Часті запитання</h3> <p><strong>Як підібрати розмір?</strong><br>Орієнтуйтеся на зріст дитини: розмір на бирці   це зріст у сантиметрах.</p> <p><strong>Що робити, якщо розмір не підійшов?</strong><br>Обміняємо або повернемо гроші протягом 14 днів, якщо річ без слідів носіння і з бирками.</p> <p>LETIMO   власний бренд дитячого одягу. Відправляємо Новою Поштою по всій Україні, самовивіз   бутик LETIMO, м. Володимир, вул. Роксолани, 3.</p>]]></description_ua>
 <price>1090</price>
 <price_old>1090</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/1440x1800l80mc0/27774583031645.png</picture>
 <picture>https://letimo.com.ua/content/images/14/800x1000l80nn0/98647920506987.png</picture>
 <param name="Колір">сірий</param>
