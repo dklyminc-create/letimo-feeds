@@ -1,34 +1,40 @@
 {
- "at": "22.12.2026, 15:00:13",
+ "at": "22.12.2026, 16:37:54",
  "dry": false,
- "talvi": 8061,
+ "talvi": 8063,
  "site_offers": 16410,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
+  "cards_existing": 1,
+  "skus": 2,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 0,
+  "sent": 2,
   "errors": [],
-  "warnings": 0
+  "warnings": 2,
+  "sample_log": "[{\"article\":\"TALVI-02528-106946\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5555_106946_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5555_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5555_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-02528-106"
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 1,
+ "chars_todo": 1,
+ "chars_sample": [
+  "TALVI-02572-106546: Малиновий, світлий беж, бежевий, помаранчевий, лавандовий, світлий хакі, хакі, світла пудра, рожевий, темна пудра, гірчичний, м'ята, бордовий, блакитний, капучіно, червоний, світлий жовтий, індиго, світло-рожевий, кава, персикова пудра, коричневий, темно-синій, молочний, джинс, сірий, чорний, кавовий, білий"
+ ],
  "verify": {
-  "ok": 0,
+  "ok": 2,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
-  "kolr_mismatch": 0,
+  "kolr_mismatch": 2,
   "unverified": 0,
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": []
+ "cards": [
+  "Базова однотонна шапка «Фонзі» [+в наявну] — 2"
+ ]
 }
