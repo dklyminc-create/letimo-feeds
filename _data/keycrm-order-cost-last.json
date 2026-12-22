@@ -1,30 +1,49 @@
 {
  "mode": "live",
- "at": "2026-12-22T14:08:20.552Z",
+ "at": "2026-12-22T22:08:17.580Z",
  "resolved": [
   {
-   "order": 420,
-   "sku": "TALVI-02802-83679",
-   "name": "Дитячий теплий в'язаний шарф «Сатурн», червоний, 140*20 см",
-   "price": 354,
-   "cost": 150,
-   "art": "TALVI-02802-83679",
-   "why": "сайт 300 ÷ 2"
+   "order": 422,
+   "sku": "TALVI-04906-101602",
+   "name": "Дитяча утеплена шапка з помпоном «Саулен», помаранчевий, 52–",
+   "price": 680,
+   "cost": 340,
+   "art": "TALVI-04906-101602",
+   "why": "сайт 680 ÷ 2"
+  },
+  {
+   "order": 421,
+   "sku": "TALVI-04906-101602",
+   "name": "Дитяча утеплена шапка з помпоном «Саулен», помаранчевий, 52–",
+   "price": 680,
+   "cost": 340,
+   "art": "TALVI-04906-101602",
+   "why": "сайт 680 ÷ 2"
   }
  ],
  "unresolved": [],
  "write": [
   {
-   "order": 420,
+   "order": 422,
    "status": 202,
    "okItems": true,
    "okTotal": true,
    "okCost": true,
-   "before_total": 354,
-   "after_total": 354,
+   "before_total": 680,
+   "after_total": 680,
+   "err": ""
+  },
+  {
+   "order": 421,
+   "status": 202,
+   "okItems": true,
+   "okTotal": true,
+   "okCost": true,
+   "before_total": 680,
+   "after_total": 680,
    "err": ""
   }
  ],
  "site_export": 16410,
- "orders_to_update": 1
+ "orders_to_update": 2
 }
