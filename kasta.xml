@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 15:30">
+<yml_catalog date="2026-12-22 15:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -235,7 +235,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Сатин - 100% бавовна, наповнювач - холофайбер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="520" available="false">
+   <offer id="520" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1112</categoryId>
 <vendor>MagBaby</vendor>
@@ -244,7 +244,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Подушка для новонароджених  Класик    м'яка бавовняна подушечка з поглибленням для голівки.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Поглиблена середина.</li><li>Не парить.</li><li>Ніжне забарвлення.</li></ul><h3>Догляд</h3><p>Прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> використовуйте під наглядом дорослих; чи можна малюку спати на подушці, порадьтеся з педіатром.</p>]]></description_ua>
 <price>228</price>
 <price_old>228</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/12316695687961_%2Bb90056f0c3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/35784851723114_%2B5ad0647390.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/51412559599991_%2B94771af79f.jpg</picture>
@@ -76186,7 +76186,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4387" available="false">
+   <offer id="4387" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1103</categoryId>
 <vendor>MagBaby</vendor>
@@ -76195,7 +76195,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Пінетки-чобітки  Buff  з хутряним оздобленням   для перших зим.</p><h3>Що важливо</h3><ul><li>Плащова тканина зовні, штучне хутро.</li><li>Усередині полар-фліс.</li><li>Утеплювач   силіконізований синтепон.</li><li>Зав'язуються.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30  C у делікатному режимі.</p><p><strong>Порада LETIMO:</strong> зручні в колясці взимку.</p>  <p><strong>Кольори:</strong> молочний, коричневий, чорний.<br><strong>Матеріал:</strong> 100% поліестер.</p>]]></description_ua>
 <price>894</price>
 <price_old>894</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/30354730746017_%2B6fadc86969.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/pinetky-chobitky-buff-korychnevi-6-12-mis.-48617185150584_%2B99dc2dcc93.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/pinetky-chobitky-buff-korychnevi-6-12-mis.-48101830494077_%2B3804ca59f2.jpg</picture>
