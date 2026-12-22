@@ -1,0 +1,18 @@
+name: Сайт — пошук артикулів в експорті (лише читання)
+on:
+  workflow_dispatch:
+    inputs:
+      pattern: { description: "регулярний вираз (grep -E)", required: true }
+permissions:
+  contents: read
+jobs:
+  grep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          PAT: ${{ github.event.inputs.pattern }}
+        run: |
+          curl -s -o site.xml "https://letimo.com.ua/content/export/9aec9cbbb7b577072f1ee03a1e75285a.xml"
+          echo "SITEGREP розмір $(wc -c < site.xml), оновлено: $(grep -o 'yml_catalog date="[^"]*"' site.xml | head -1)"
+          grep -o -E "<vendorCode>[^<]*</vendorCode>" site.xml | grep -E "$PAT" | sed 's/^/SITEGREP /' || echo "SITEGREP нічого"
