@@ -19,4 +19,5 @@ jobs:
         env:
           HS_LOGIN: ${{ secrets.HS_LOGIN }}
           HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+          FORCE: '1'
         run: node builder/hs-add-chikiboom.js

@@ -52,7 +52,7 @@ async function call(fn, body) {
   const token = a.response.token, arts = P.map((p) => p.article);
   const ex = await call("catalog/export", { token, expr: { article: arts } });
   log.before = ex.response && ex.response.products ? ex.response.products.map((p) => p.article) : ex;
-  const todo = P.filter((p) => !(Array.isArray(log.before) && log.before.includes(p.article)));
+  const todo = process.env.FORCE === "1" ? P : P.filter((p) => !(Array.isArray(log.before) && log.before.includes(p.article))); // 22.12.2026: FORCE=1 — оновити й наявні (фото)
   if (todo.length) { log.import = await call("catalog/import", { token, products: todo }); await new Promise((r) => setTimeout(r, 30000)); }
   const after = await call("catalog/export", { token, expr: { article: arts } });
   log.after = after.response && after.response.products ? after.response.products.map((p) => ({ article: p.article, price: p.price, presence: p.presence && p.presence.value && p.presence.value.ua, parent: p.parent && p.parent.value, brand: p.brand && p.brand.value, images: (p.images || []).length, link: p.link })) : after;
