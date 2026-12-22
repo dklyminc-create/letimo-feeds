@@ -7,7 +7,7 @@ const H = { Authorization: "Bearer " + KEY, Accept: "application/json", "Content
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const WH = 1, CAT = undefined;
 const ITEMS = [
-  { sku: "MB-BAG-POLOG", name: "Сумка в пологовий MagBaby", price: 175, purchased_price: 0, qty: 1 },
+  { sku: "DR-1812-F", name: "Конверт зимовий ДоРечі Тренд на флісі, бежевий", price: 3600, purchased_price: 1800, qty: 1 }, // 22.12.2026 (Дмитро): 1 шт, ціна 3600; закупка = ціна ÷ 2 (накладної немає)
 ];
 async function call(method, url, body) {
   for (let a = 0; a < 3; a++) {
@@ -44,7 +44,7 @@ const pick = (o) => o && ({ id: o.id, sku: o.sku, barcode: o.barcode, price: o.p
     const ex = await offer(it.sku);
     const e = { sku: it.sku, before: pick(ex) };
     if (!ex) {
-      const r = await call("POST", "/products", { name: it.name, sku: it.sku, barcode: it.sku.replace(/[^A-Za-z0-9]/g, ""), price: it.price, purchased_price: it.purchased_price, currency_code: "UAH", category_id: CAT, description: "MagBaby, продаж у бутику 11.12.2026" });
+      const r = await call("POST", "/products", { name: it.name, sku: it.sku, barcode: it.sku.replace(/[^A-Za-z0-9]/g, ""), price: it.price, purchased_price: it.purchased_price, currency_code: "UAH", category_id: CAT, description: "ДоРечі, власний склад, 22.12.2026" });
       e.create = { status: r.status, id: r.body && r.body.id, err: r.status >= 300 ? r.body : undefined };
       stocks.push({ sku: it.sku, quantity: it.qty });
     } else {
