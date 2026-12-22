@@ -42,8 +42,8 @@ async function hs(fn, body) { const r = await fetch(API + fn + "/", { method: "P
   const one = (v) => (v && typeof v === "object" ? v.ua || v.uk || Object.values(v)[0] : v);
   const prods = S.map(([sz, art]) => {
     const p = { article: art, parent_article: BASE, mod_title: { ua: T + ", " + sz + " см" }, h1_title: { ua: T }, rozmir: sz + " см", color: "Гірчичний",
-      seo_title: { ua: "Боді з горлом гірчичне, " + sz + " см — купити | LETIMO" }, seo_description: { ua: "Гірчичне однотонне боді з горлом і довгим рукавом, зріст " + sz + " см. Кнопки на плечі й знизу. Доставка по Україні." } };
-    if (process.env.MODE === "h1") return { article: art, parent_article: BASE, h1_title: { ua: T } };
+      seo_title: { ua: "Боді з горлом гірчичне 68, 74, 86 см — купити | LETIMO" }, seo_description: { ua: "Гірчичне однотонне боді з горлом і довгим рукавом, розміри 68, 74 і 86 см. Кнопки на плечі й знизу. Доставка по Україні." } };
+    if (process.env.MODE === "h1") return { article: art, parent_article: BASE, h1_title: { ua: T }, seo_title: { ua: "Боді з горлом гірчичне 68, 74, 86 см — купити | LETIMO" }, seo_description: { ua: "Гірчичне однотонне боді з горлом і довгим рукавом, розміри 68, 74 і 86 см. Кнопки на плечі й знизу. Доставка по Україні." } };
     if (art !== BASE) Object.assign(p, { title: { ua: T }, parent: { id: 1130 }, price: cur.price, currency: "UAH", presence: "В наявності", display_in_showcase: 1, condition: "Новий", export_to_marketplace: "Facebook Feed;Google Feed for Merchant Center", description: { ua: one(cur.description) }, images: { links: img, override: true } });
     return p;
   });
