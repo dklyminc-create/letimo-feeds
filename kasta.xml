@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 10:15">
+<yml_catalog date="2026-12-22 10:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -88454,7 +88454,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон, нержавіюча сталь</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5029" available="true">
+   <offer id="5029" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1133</categoryId>
 <vendor>MagBaby</vendor>
@@ -88463,7 +88463,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Поїльник  Simply  з трубочкою   посуд із харчового силікону для перших самостійних прийомів їжі.</p><h3>Що важливо</h3><ul><li>Харчовий силікон.</li><li>Ручки для маленьких долоньок.</li><li>М'яка трубочка.</li><li>Для дому й дороги.</li></ul><h3>Догляд</h3><p>Перед першим використанням і після кожного промивайте теплою водою з м'яким засобом, сушіть на повітрі.</p><p><strong>Порада LETIMO:</strong> присоска тримає посуд на столі, тож їжі на підлозі менше.</p>]]></description_ua>
 <price>508</price>
 <price_old>508</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/24390551302307_%2Bd443705602.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/44927201602429_%2Bbd36d4b54a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/38505273556022_%2Bb436e8a113.jpg</picture>
@@ -88956,7 +88956,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5056" available="true">
+   <offer id="5056" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1133</categoryId>
 <vendor>MagBaby</vendor>
@@ -88965,7 +88965,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Секційна тарілка &laquo;Simply&raquo; на присосці &mdash; посуд із харчового силікону для перших самостійних прийомів їжі.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;який харчовий силікон.</li>   <li>Кілька секцій.</li>   <li>Присоска.</li>   <li>Для самостійного харчування.</li>  </ul>    <h3>Догляд</h3>    <p>Перед першим використанням і після кожного промивайте теплою водою з м&#39;яким засобом, сушіть на повітрі.</p>    <p><strong>Порада LETIMO:</strong> присоска тримає посуд на столі, тож їжі на підлозі менше.</p>  ]]></description_ua>
 <price>508</price>
 <price_old>508</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/7/82331496464796_%2Be30e942e07.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/86951537794162_%2B974061e6ee.jpg</picture>
 <picture>https://letimo.com.ua/content/images/7/19307285365744_%2B309ebbde3b.jpg</picture>
@@ -140308,6 +140308,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="8257" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3161451-rv8b1</article>
+<name_ua><![CDATA[Комплект базовий «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Комплект базовий  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенький в'язаний комплект для діток</li><li>Декорований фірмовою нашивкою talvi</li><li>Шапка:</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li><li>Хомут двошаровий</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см</li><li>Кольори: Пудра, Світло-сірий, Сірий, Світла пудра, Темний беж, (1044) Коричневий, Чорний, Сірий меланж, Молочний, Рожевий, Білий, (251) Світлий джинс, Коричневий, Бежевий, (225) Світлий хакі, (098) Темна пудра</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/8/58871041396382_%2B15e762365c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/8/52660383688177_%2B3e55d449ad.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="8261" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -140338,6 +140355,23 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/13/68690126302717_%2B623e9725fa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/13/31684557618803_%2B890ad321fd.jpg</picture>
 <param name="Колір">молочний</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="8266" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3161451</article>
+<name_ua><![CDATA[Комплект базовий «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Комплект базовий  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенький в'язаний комплект для діток</li><li>Декорований фірмовою нашивкою talvi</li><li>Шапка:</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li><li>Хомут двошаровий</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см</li><li>Кольори: Пудра, Світло-сірий, Сірий, Світла пудра, Темний беж, (1044) Коричневий, Чорний, Сірий меланж, Молочний, Рожевий, Білий, (251) Світлий джинс, Коричневий, Бежевий, (225) Світлий хакі, (098) Темна пудра</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/17/12906017323413_%2B392c3ab27e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/17/91090706040108_%2Bdf3918fd92.jpg</picture>
+<param name="Колір">коричневий</param>
 <param name="Розмір">48см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
 <param name="страна-производитель">Україна</param>
@@ -173648,6 +173682,40 @@ SYSTEM "shops.dtd">
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="11639" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3346451-ju165</article>
+<name_ua><![CDATA[Шапка бавовняна «Солодкий ведмедик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка бавовняна  Солодкий ведмедик </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з вушками для найменших діток</li><li>Виготовлена з двох видів бавовни: основа - бавовна в широкий рубчик; підклад - бавовна гладка</li><li>Шапочка двошарова</li><li>Декорована мінімалістичним шевроном</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см</li><li>Кольори: Крем, Кава, Темна гірчиця, Попелястий, Бежевий</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/40/80174614901117_%2B15cfa65d84.jpg</picture>
+<picture>https://letimo.com.ua/content/images/40/70903202622604_%2B0691e46192.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">34см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="11640" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3346451-jtp84</article>
+<name_ua><![CDATA[Шапка бавовняна «Солодкий ведмедик»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка бавовняна  Солодкий ведмедик </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Шапка з вушками для найменших діток</li><li>Виготовлена з двох видів бавовни: основа - бавовна в широкий рубчик; підклад - бавовна гладка</li><li>Шапочка двошарова</li><li>Декорована мінімалістичним шевроном</li><li>Підійде орієнтовно для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю, орієнтуйтесь по розміру голівки, вказаний вік є орієнтовним)</li><li>Зверніть увагу: фото з дитиною створено за допомогою штучного інтелекту з метою ілюстрації вигляду товару</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 95% бавовна, 5% еластан</li><li>Вік: 0-1 міс</li><li>Розміри (обхват голови): 34 36 см, 36 38 см</li><li>Кольори: Крем, Кава, Темна гірчиця, Попелястий, Бежевий</li></ul>]]></description_ua>
+<price>439</price>
+<price_old>439</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/41/29192388452937_%2B4c1ce42090.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/12485541972981_%2B643d17b07b.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">34см</param>
+<param name="Склад">95% бавовна, 5% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="11641" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -174105,6 +174173,23 @@ SYSTEM "shops.dtd">
 <param name="Колір">індиго</param>
 <param name="Розмір">50-54</param>
 <param name="Склад">50% бавовна, 25% еластан, 25% нейлон</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="11688" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3349451-rv8b1</article>
+<name_ua><![CDATA[Шапка базова «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка базова  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенька в'язана шапка для діток</li><li>Декорована фірмовим шевроном talvi</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см, 52 56 см</li><li>Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий</li></ul>]]></description_ua>
+<price>400</price>
+<price_old>400</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/39/16773351327496_%2B96294ea15d.jpg</picture>
+<picture>https://letimo.com.ua/content/images/39/30357337092588_%2B20367c39f2.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="11689" available="true">
@@ -176361,6 +176446,22 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/76034273774834_%2B514481a0a1.jpg</picture>
 <param name="Колір">зелений</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16417" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3349451</article>
+<name_ua><![CDATA[Шапка базова «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка базова  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенька в'язана шапка для діток</li><li>Декорована фірмовим шевроном talvi</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см, 52 56 см</li><li>Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий</li></ul>]]></description_ua>
+<price>464</price>
+<price_old>464</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/18/36019507365721_%2Bbf7273f7b6.jpg</picture>
+<param name="Колір">коричневий</param>
 <param name="Розмір">48см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
 <param name="страна-производитель">Україна</param>
