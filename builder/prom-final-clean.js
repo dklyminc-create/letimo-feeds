@@ -30,10 +30,17 @@ function keys(list, name, lang) {
   }
   return out;
 }
+// ляпи автоперекладу в російських текстах одягу: «человек» (= человечек), «капитан» (= капитон), «для ребят/парней», «Мужская шапка Надя»
+const cap = (to) => (m, p) => keep(to)(m, p);
+const RU_FIX = [[w('человек'), cap('человечек')], [w('капитана'), cap('капитона')], [w('капитан(?=\\s+трехслой)'), cap('капитон')], [w('для ребят'), cap('для мальчиков')], [w('для парней'), cap('для мальчиков')], [/Мужская шапка(\s*(?:<[^>]+>\s*)*(?:«|&laquo;|")?Надя)/g, 'Женская шапка$1']];
+const CLOTH = /^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Timi Tex|Apawwa|American Club|Clibee|ЛІО|Findik|Midirik|Selfy)$/i;
+let AC = {}; try { AC = require('../_data/prom-adult-cats.json').groups || {}; } catch (e) {}
 function fix(xml) {
   const st = { names: 0, keys: 0 };
   const out = xml.replace(/<offer\b[^>]*>[\s\S]*?<\/offer>/g, (o) => {
     let x = o; const toy = !/^(MagBaby|Talvi|ДоРечі|LETIMO|Timi|Timi Tex|Apawwa|American Club|Clibee|ЛІО|Findik|Midirik|Без бренду)$/i.test(tag(o, 'vendor'));
+    if (CLOTH.test(tag(o, 'vendor'))) for (const t of ['name', 'keywords', 'description']) x = x.replace(new RegExp('<' + t + '>[\\s\\S]*?</' + t + '>'), (d) => sub(d, RU_FIX));
+    const gid = (o.match(/group_id="(\d+)"/) || [])[1]; if (AC[gid]) x = x.replace(/<portal_category_id>\s*\d+\s*<\/portal_category_id>/, '<portal_category_id>' + AC[gid] + '</portal_category_id>');
     for (const [t, l] of [['name', 'ru'], ['name_ua', 'ua']]) { const v = tag(x, t); if (!v) continue; const n = l === 'ru' ? MIS(sub(v, TO_RU)) : toy ? v : sub(v, TO_UA); if (n !== v) { st.names++; x = x.replace(new RegExp('<' + t + '>[\\s\\S]*?</' + t + '>'), () => '<' + t + '><![CDATA[' + n + ']]></' + t + '>'); } }
     for (const [t, l, nm] of [['keywords', 'ru', 'name'], ['keywords_ua', 'ua', 'name_ua']]) {
       const v = tag(x, t); if (!v) continue; const a = v.split(/\s*,\s*/).filter(Boolean), b = keys(a, tag(x, nm), l);
