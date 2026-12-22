@@ -1,32 +1,31 @@
 {
- "at": "22.12.2026, 18:37:50",
+ "at": "22.12.2026, 20:38:01",
  "dry": false,
  "talvi": 8065,
  "site_offers": 16410,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 3,
-  "skus": 3,
+  "cards_existing": 0,
+  "skus": 0,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 3,
+  "sent": 0,
   "errors": [],
-  "warnings": 3,
-  "sample_log": "[{\"article\":\"TALVI-04862-106949\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7876_106949_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7876_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7876_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-02340-106"
+  "warnings": 0
  },
- "chars_fixed": 26,
- "chars_todo": 26,
+ "chars_fixed": 3,
+ "chars_todo": 3,
  "chars_sample": [
-  "TALVI-04971-102932: Коричневий, сірий меланж, рожевий, молочний, бежевий, чорний, темно-сірий, капучино",
-  "TALVI-04971-102232: Коричневий, сірий меланж, рожевий, молочний, бежевий, чорний, темно-сірий, капучино"
+  "TALVI-04862-106949: Коричневий, сірий меланж, рожевий, молочний, бежевий, чорний, темно-сірий, капучино",
+  "TALVI-02340-106948: Світло-рожевий, світло-сірий, білий, блакитний, джинс, світла пудра, сірий, світлий беж"
  ],
  "verify": {
-  "ok": 3,
+  "ok": 0,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -35,9 +34,5 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": [
-  "Шапка з термотканини «Бубу» [+в наявну] — 1",
-  "Шапка демісезонна «Олівер» [+в наявну] — 1",
-  "Шапка в'язана жіноча «Віола» [+в наявну] — 1"
- ]
+ "cards": []
 }
