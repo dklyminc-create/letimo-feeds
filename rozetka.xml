@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 15:11">
+<yml_catalog date="2026-12-23 15:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -5349,7 +5349,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Хлопок</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="766" available="true">
+   <offer id="766" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -5360,7 +5360,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Трусики-блумеры «Roomy» — хлопчатобумажные трусики, надевающие поверх подгузника или без него.</p><h3> Что важно</h3><ul><li> Натуральный хлопок быстро сохнут.</li><li> Прикрывают подгузник под платьем или на пляже.</li><li> Защищают от песка и насекомых на природе.</li><li> Подходят для бассейна и ежедневного ношения.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> летом можно носить без верха – с футболкой или майкой по погоде.</p>]]></description>
 <price>331</price>
 <price_old>331</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/61261345801456_%2B5e078339b2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/trusyky-blumery-na-pidhuzok-roomy-biriuzovi-74-80-6-12-mis-97055766695595_%2B23e6b167a5.jpg</picture>
 <param name="Колір">бірюзовий</param>
@@ -10934,7 +10934,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="5478" available="false">
+   <offer id="5478" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -10945,7 +10945,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Велюровый человечек «Tim» — сдержанный монохромный человечек из мягкого хлопка.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, мягкий вельвет.</li><li> Теплый и гибкий.</li><li> Кнопки спереди.</li><li> Подходит к велюровому комбинезону «Tim».</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> такой человечек хорошо смотрится на фото из выписки.</p>]]></description>
 <price>964</price>
 <price_old>964</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/66613881402998_%2B3d5c03b30b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/veliurovyi-cholovichok-tim-pudrovyi-68-3-6-mis.-87540192066674_%2Bd7d53b0881.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/veliurovyi-cholovichok-tim-pudrovyi-68-3-6-mis.-26759283041810_%2B79d6b6ca01.jpg</picture>
@@ -74332,7 +74332,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Зріст">62</param>
 </offer>
-   <offer id="5492" available="false">
+   <offer id="5492" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -74343,7 +74343,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>669</price>
 <price_old>669</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/68229043976678_%2B70905187df.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">74-98 см</param>
@@ -116505,7 +116505,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5141" available="false">
+   <offer id="5141" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1144</categoryId>
 <vendor>MagBaby</vendor>
@@ -116516,7 +116516,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Держатель для пустышки и грызуна Simply пустышка всегда под рукой.</p><h3> Что важно</h3><ul><li> Клипса крепится к одежде.</li><li> Пустышка не падает на пол.</li><li> Подходит и для грызунца.</li><li> Удобно дома и в пути.</li></ul><h3> Уход</h3><p> Промывайте теплой водой с мягким средством.</p><p> <strong>Совет:</strong> регулярно проверяйте крепеж и используйте только под наблюдением взрослых.</p>]]></description>
 <price>392</price>
 <price_old>392</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/21528097526506_%2B56f0a7ddaa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/96831881379488_%2B842e874ca9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/34848944413084_%2Bd0f557d534.jpg</picture>
@@ -126445,8 +126445,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Alex" MagBaby білий 104 см (5576)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Alex    стильна база для щоденних образів, яку зручно мати в кількох кольорах.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, не парить.</li><li>Тканина легка, але не просвічується.</li><li>Тримає форму після багатьох прань.</li><li>Оверсайз крій для свободи рухів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> футболка повномірна   обирайте свій розмір за зростом.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Alex – стильная база для ежедневных образов, которую удобно иметь в нескольких цветах.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, не парящий.</li><li> Ткань легкая, но не просвечивается.</li><li> Держит форму после многих стирок.</li><li> Оверсайз крой для свободы движений.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> футболка полномерная выбирайте свой размер по росту.</p>]]></description>
-<price>674</price>
-<price_old>674</price_old>
+<price>769</price>
+<price_old>769</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/68658525306501_%2Baeaeb8db82.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-alex-bila-104-3-4-roky-14577264457481_%2Ba8c2f74d2d.jpg</picture>
@@ -126471,8 +126471,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Alex" MagBaby білий 110 см (5577)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Alex    стильна база для щоденних образів, яку зручно мати в кількох кольорах.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, не парить.</li><li>Тканина легка, але не просвічується.</li><li>Тримає форму після багатьох прань.</li><li>Оверсайз крій для свободи рухів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> футболка повномірна   обирайте свій розмір за зростом.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Alex – стильная база для ежедневных образов, которую удобно иметь в нескольких цветах.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, не парящий.</li><li> Ткань легкая, но не просвечивается.</li><li> Держит форму после многих стирок.</li><li> Оверсайз крой для свободы движений.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> футболка полномерная выбирайте свой размер по росту.</p>]]></description>
-<price>674</price>
-<price_old>674</price_old>
+<price>769</price>
+<price_old>769</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/25668163219944_%2Bb026436572.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/futbolka-alex-bila-110-4-5-roky-80332356777446_%2B64426ff8c0.jpg</picture>
@@ -126497,8 +126497,8 @@ SYSTEM "shops.dtd">
 <name_ua><![CDATA[Футболка "Alex" MagBaby білий 116 см (5578)]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Alex    стильна база для щоденних образів, яку зручно мати в кількох кольорах.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, не парить.</li><li>Тканина легка, але не просвічується.</li><li>Тримає форму після багатьох прань.</li><li>Оверсайз крій для свободи рухів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада:</strong> футболка повномірна   обирайте свій розмір за зростом.</p>]]></description_ua>
 <description><![CDATA[<p>Футболка Alex – стильная база для ежедневных образов, которую удобно иметь в нескольких цветах.</p><h3> Что важно</h3><ul><li> Стрейч-кулир: мягкий, эластичный, не парящий.</li><li> Ткань легкая, но не просвечивается.</li><li> Держит форму после многих стирок.</li><li> Оверсайз крой для свободы движений.</li></ul><h3> Уход</h3><p> Стирать наизнанку до 30 C без отбеливателей, сушить естественным способом.</p><p> <strong>Совет:</strong> футболка полномерная выбирайте свой размер по росту.</p>]]></description>
-<price>674</price>
-<price_old>674</price_old>
+<price>769</price>
+<price_old>769</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/31534161891945_%2Bdbd1fdd467.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/futbolka-alex-bila-116-5-6-roky-56691340006570_%2B487a43cc09.jpg</picture>
@@ -159596,7 +159596,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="7395" available="true">
+   <offer id="7395" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -159607,7 +159607,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Виниловая игровая фигурка на клипсе FUNKO POP! серии Кейпоп-охотницы на демонов - ДЕРПИ станет отличным подарком как для коллекционеров, так и для поклонников мультфильма Кейпоп-охотницы на демонов! Дерпи (Derpy) – это яркий персонаж в фильме Кейпоп-охотницы на демонов: большой голубой тигр с сосредоточенным, но одновременно странным выражением лица, выполняющего роль кур эра между мирами. Он не просто милое создание, его дизайн вдохновлен корейским народным искусством ходжакдо, что придает персонажу культурной глубины. Его способность открывать порталы и бесстрашный дух делают его великолепной изюминкой среди героев, от которой трудно оторваться.</p><ul><li> Высокая детализация обеспечивает максимальное сходство с героем и позволяет сделать игровой процесс увлекательнее!</li><li> С помощью клипсы фигурку можно прицепить на рюкзак, ключи и брать с собой куда угодно.</li><li> Игровая фигурка понравится как детям, так и взрослым.</li></ul><p> Размер фигурки примерно 3,8 см (в зависимости от аксессуаров).</p><p> Создайте собственную коллекцию FUNKO!</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
 <price>639</price>
 <price_old>639</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/69765798416588_%2B545b73bf28.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/47608469110550_%2B141c850a3e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/84430359654509_%2Bd1585b513e.jpg</picture>
@@ -174052,7 +174052,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3161451</article>
-<name><![CDATA[Комплект базовый "Урбан", светло-розовый Talvi]]></name>
+<name><![CDATA[Комплект базовый «Урбан» Talvi светло-розовый 48–52 см]]></name>
 <name_ua><![CDATA[Комплект базовий «Урбан» Talvi світло-рожевий 48–52 см]]></name_ua>
 <description_ua><![CDATA[<p><strong>Комплект базовий  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенький в'язаний комплект для діток</li><li>Декорований фірмовою нашивкою talvi</li><li>Шапка:</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li><li>Хомут двошаровий</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см</li><li>Кольори: Пудра, Світло-сірий, Сірий, Світла пудра, Темний беж, (1044) Коричневий, Чорний, Сірий меланж, Молочний, Рожевий, Білий, (251) Світлий джинс, Коричневий, Бежевий, (225) Світлий хакі, (098) Темна пудра</li></ul>]]></description_ua>
 <description><![CDATA[<p><strong>Комплект базовый Урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкий вязаный комплект для детей</li><li> Декорированный фирменной нашивкой talvi</li><li> Шапка:</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li><li> Хомут двухслойный</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см</li><li> Цвета: Пудра, Светло-серый, Серый, Светлая пудра, Темный беж, (1044) Коричневый, Черный, Серый меланж, Молочный, Розовый, Белый, (251) Светлый джинс, Коричневый, Бежевый, (225) Светлый ха</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на границе берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
@@ -206102,7 +206102,7 @@ SYSTEM "shops.dtd">
 <price>477</price>
 <price_old>477</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/16/36800578126161_%2B037569d698.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/36800578126161.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008470">Чорний</param>
 <param name="Розмір">52–56 см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
@@ -247989,7 +247989,7 @@ SYSTEM "shops.dtd">
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT3639451-1ynmi</article>
-<name><![CDATA[Накидка для кормления с чехлом сумочкой, Цветы на синем. MagBaby (2616)]]></name>
+<name><![CDATA[Накидка для кормления с сумочкой чехлом MagBaby комбинированный (2616)]]></name>
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2616)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
@@ -248009,7 +248009,7 @@ SYSTEM "shops.dtd">
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT3640451-ytf1j</article>
-<name><![CDATA[Накидка для кормления с чехлом сумочкой, Цветы на сером MagBaby (2617)]]></name>
+<name><![CDATA[Накидка для кормления с сумочкой чехлом MagBaby комбинированный (2617)]]></name>
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2617)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
@@ -251845,7 +251845,7 @@ SYSTEM "shops.dtd">
 <price>897</price>
 <price_old>897</price_old>
 <stock_quantity>1</stock_quantity>
-<picture>https://letimo.com.ua/content/images/25/1440x1800l80mc0/18675994362249.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/800x1000l80nn0/18675994362249.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/1440x1800l80mc0/96454230359982.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/34178735430590_%2B1e996430cd.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/86062571833281_%2B1bbe65a0f5.jpg</picture>

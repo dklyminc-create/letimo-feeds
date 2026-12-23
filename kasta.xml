@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 15:10">
+<yml_catalog date="2026-12-23 15:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -4087,7 +4087,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="766" available="true">
+   <offer id="766" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -4096,7 +4096,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Трусики-блумери &laquo;Roomy&raquo; &mdash; бавовняні трусики, які вдягають поверх підгузка або без нього.</p>    <h3>Що важливо</h3>    <ul>   <li>Натуральна бавовна, швидко сохнуть.</li>   <li>Прикривають підгузок під сукнею чи на пляжі.</li>   <li>Захищають від піску й комах на природі.</li>   <li>Підходять для басейну і щоденного носіння.</li>  </ul>    <h3>Догляд</h3>    <p>Прати при 30&ndash;40 &deg;C, сушити природним способом.</p>    <p><strong>Порада LETIMO:</strong> влітку можна носити без верху &mdash; з футболкою або майкою за погодою.</p>  ]]></description_ua>
 <price>286</price>
 <price_old>286</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/17/61261345801456_%2B5e078339b2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/17/trusyky-blumery-na-pidhuzok-roomy-biriuzovi-74-80-6-12-mis-97055766695595_%2B23e6b167a5.jpg</picture>
 <param name="Колір">бірюзовий</param>
@@ -8440,7 +8440,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5478" available="false">
+   <offer id="5478" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -8449,7 +8449,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Велюровий чоловічок &laquo;Tim&raquo; &mdash; стриманий монохромний чоловічок із м&#39;якої бавовни.</p>    <h3>Що важливо</h3>    <ul>   <li>Склад: 100% бавовна, м&#39;який вельвет.</li>   <li>Теплий і гнучкий.</li>   <li>Кнопки спереду.</li>   <li>Пасує до велюрового комбінезона &laquo;Tim&raquo;.</li>  </ul>    <h3>Догляд</h3>    <p>Прати навиворіт при 30 &deg;C, сушити природним способом.</p>    <p><strong>Порада LETIMO:</strong> такий чоловічок добре виглядає на фото з виписки.</p>  ]]></description_ua>
 <price>942</price>
 <price_old>942</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/66613881402998_%2B3d5c03b30b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/veliurovyi-cholovichok-tim-pudrovyi-68-3-6-mis.-87540192066674_%2Bd7d53b0881.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/veliurovyi-cholovichok-tim-pudrovyi-68-3-6-mis.-26759283041810_%2B79d6b6ca01.jpg</picture>
@@ -57896,7 +57896,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5492" available="false">
+   <offer id="5492" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57905,7 +57905,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок   легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/68229043976678_%2B70905187df.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">80см</param>
@@ -90548,7 +90548,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5141" available="false">
+   <offer id="5141" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1144</categoryId>
 <vendor>MagBaby</vendor>
@@ -90557,7 +90557,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Тримач для пустушки та гризуна  Simply    пустушка завжди під рукою.</p><h3>Що важливо</h3><ul><li>Кліпса кріпиться до одягу.</li><li>Пустушка не падає на підлогу.</li><li>Підходить і для гризунця.</li><li>Зручно вдома й у дорозі.</li></ul><h3>Догляд</h3><p>Промивайте теплою водою з м'яким засобом.</p><p><strong>Порада LETIMO:</strong> регулярно перевіряйте кріплення і використовуйте лише під наглядом дорослих.</p>]]></description_ua>
 <price>344</price>
 <price_old>344</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/21528097526506_%2B56f0a7ddaa.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/96831881379488_%2B842e874ca9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/34848944413084_%2Bd0f557d534.jpg</picture>
@@ -97979,8 +97979,8 @@ SYSTEM "shops.dtd">
 <article>LT1371451</article>
 <name_ua><![CDATA[Футболка "Alex"]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Alex    стильна база для щоденних образів, яку зручно мати в кількох кольорах.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, не парить.</li><li>Тканина легка, але не просвічується.</li><li>Тримає форму після багатьох прань.</li><li>Оверсайз крій для свободи рухів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> футболка повномірна   обирайте свій розмір за зростом.</p>]]></description_ua>
-<price>609</price>
-<price_old>609</price_old>
+<price>699</price>
+<price_old>699</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/27/68658525306501_%2Baeaeb8db82.jpg</picture>
 <picture>https://letimo.com.ua/content/images/27/futbolka-alex-bila-104-3-4-roky-14577264457481_%2Ba8c2f74d2d.jpg</picture>
@@ -97999,8 +97999,8 @@ SYSTEM "shops.dtd">
 <article>LT1371451</article>
 <name_ua><![CDATA[Футболка "Alex"]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Alex    стильна база для щоденних образів, яку зручно мати в кількох кольорах.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, не парить.</li><li>Тканина легка, але не просвічується.</li><li>Тримає форму після багатьох прань.</li><li>Оверсайз крій для свободи рухів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> футболка повномірна   обирайте свій розмір за зростом.</p>]]></description_ua>
-<price>609</price>
-<price_old>609</price_old>
+<price>699</price>
+<price_old>699</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/25668163219944_%2Bb026436572.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/futbolka-alex-bila-110-4-5-roky-80332356777446_%2B64426ff8c0.jpg</picture>
@@ -98019,8 +98019,8 @@ SYSTEM "shops.dtd">
 <article>LT1371451</article>
 <name_ua><![CDATA[Футболка "Alex"]]></name_ua>
 <description_ua><![CDATA[<p>Футболка  Alex    стильна база для щоденних образів, яку зручно мати в кількох кольорах.</p><h3>Що важливо</h3><ul><li>Стрейч-кулір: м'який, еластичний, не парить.</li><li>Тканина легка, але не просвічується.</li><li>Тримає форму після багатьох прань.</li><li>Оверсайз крій для свободи рухів.</li></ul><h3>Догляд</h3><p>Прати навиворіт до 30  C без відбілювачів, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> футболка повномірна   обирайте свій розмір за зростом.</p>]]></description_ua>
-<price>609</price>
-<price_old>609</price_old>
+<price>699</price>
+<price_old>699</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/31534161891945_%2Bdbd1fdd467.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/futbolka-alex-bila-116-5-6-roky-56691340006570_%2B487a43cc09.jpg</picture>
@@ -129442,7 +129442,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7395" available="true">
+   <offer id="7395" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -129451,7 +129451,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Вінілова ігрова фігурка на кліпсі FUNKO POP! серії  Кейпоп-мисливиці на демонів  - ДЕРПІ стане чудовим подарунком як для колекціонерів, так і для шанувальників мультфільму  Кейпоп-мисливиці на демонів ! Дерпі (Derpy)   це яскравий персонаж у фільмі  Кейпоп-мисливиці на демонів : великий блакитний тигр із зосередженим, але водночас  дивним  виразом обличчя, який виконує роль кур єра між світами. Він не просто миле створіння   його дизайн натхненний корейським народним мистецтвом  ходжакдо , що додає персонажу культурної глибини. Його здатність відкривати портали та безстрашний дух роблять його чудовою родзинкою серед героїв, від якої важко відірватися.</p><ul> <li>Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захопливим!</li> <li>За допомогою кліпси фігурку можна причепити на рюкзак, ключі та брати з собою куди завгодно.</li> <li>Ігрова фігурка сподобається як дітям, так і дорослим.</li></ul><p>Розмір фігурки приблизно 3,8 см (залежно від аксесуарів).</p><p>Створіть власну колекцію FUNKO!</p><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
 <price>577</price>
 <price_old>577</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/69765798416588_%2B545b73bf28.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/47608469110550_%2B141c850a3e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/46/84430359654509_%2Bd1585b513e.jpg</picture>
@@ -174629,7 +174629,7 @@ SYSTEM "shops.dtd">
 <price>460</price>
 <price_old>460</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/16/36800578126161_%2B037569d698.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/36800578126161.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/89931119561969_%2Bd17186be76.jpg</picture>
 <param name="Колір">чорний</param>
 <param name="Розмір">50-54</param>
