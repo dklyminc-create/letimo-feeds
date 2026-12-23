@@ -1,5 +1,5 @@
 {
- "at": "23.12.2026, 19:58:07",
+ "at": "24.12.2026, 01:15:05",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 247,
+ "orders": 249,
  "groups": {
   "1": 1,
   "2": 2,
@@ -65,27 +65,16 @@
   },
   "exact": 25
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 423,
-   "src": 6,
-   "amount": 110,
-   "desc": "Комісія Kasta · авто",
-   "total": 500
-  }
- ],
- "plan_by": {
-  "add:kasta": 1
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 1,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 1,
+  "added": 0,
   "canceled": 0,
-  "ok": 155
+  "ok": 156
  }
 }
