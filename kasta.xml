@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 12:10">
+<yml_catalog date="2026-12-23 12:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -140427,6 +140427,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="8269" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3161451-fhtee</article>
+<name_ua><![CDATA[Комплект базовий «Урбан»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Комплект базовий  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенький в'язаний комплект для діток</li><li>Декорований фірмовою нашивкою talvi</li><li>Шапка:</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li><li>Хомут двошаровий</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см</li><li>Кольори: Пудра, Світло-сірий, Сірий, Світла пудра, Темний беж, (1044) Коричневий, Чорний, Сірий меланж, Молочний, Рожевий, Білий, (251) Світлий джинс, Коричневий, Бежевий, (225) Світлий хакі, (098) Темна пудра</li></ul>]]></description_ua>
+<price>640</price>
+<price_old>640</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/20/29218880790106_%2B186158cf96.jpg</picture>
+<picture>https://letimo.com.ua/content/images/20/28549782113458_%2B494c821ddf.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">48см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="8270" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -171944,7 +171961,7 @@ SYSTEM "shops.dtd">
 <price_old>317</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/36593054330827_%2B33c843fdfd.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/36945898314235_%2B2150fc67fa.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/36945898314235.jpg</picture>
 <param name="Колір">чорний</param>
 <param name="Розмір">46см</param>
 <param name="Склад">97% бавовна, 3% еластан</param>
