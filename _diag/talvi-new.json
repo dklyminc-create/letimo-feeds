@@ -1,28 +1,30 @@
 {
- "at": "23.12.2026, 14:38:22",
+ "at": "23.12.2026, 14:45:05",
  "dry": false,
  "talvi": 8066,
  "site_offers": 16428,
- "presence_changes": 1,
+ "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 1,
-  "skus": 1,
+  "cards_existing": 0,
+  "skus": 0,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 1,
+  "sent": 0,
   "errors": [],
-  "warnings": 1,
-  "sample_log": "[{\"article\":\"TALVI-03224-106951\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6250_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6250_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]}]"
+  "warnings": 0
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 1,
+ "chars_todo": 1,
+ "chars_sample": [
+  "TALVI-03224-106951: Коричневий, білий, світлий беж, малиновий, джинс, світла пудра, світлий хакі, молочний, чорний, сірий, персикова пудра, бежевий, рожевий"
+ ],
  "verify": {
-  "ok": 1,
+  "ok": 0,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -31,7 +33,5 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": [
-  "Тепла манішка «Тедді» [+в наявну] — 1"
- ]
+ "cards": []
 }
