@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 16:15">
+<yml_catalog date="2026-12-23 17:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -4878,7 +4878,6 @@ SYSTEM "shops.dtd">
 <price_old>1068</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/17556549473917_%2B5be947c844.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/flisovyi-cholovichok-bear-molochnyi-74-6-9-mis-27287635333824_%2B064eb5edd9.jpg</picture>
 <param name="Колір">молочний</param>
 <param name="Розмір">74см</param>
 <param name="Склад">100% поліестер</param>
@@ -5608,7 +5607,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/80682503330932_%2B7a9bf9c448.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/cholovichok-tony-nizhno-rozhevyi-74-6-9-mis-45468093605698_%2B3d155016e8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/28/cholovichok-tony-nizhno-rozhevyi-74-6-9-mis-77565983121446_%2Bbc2fa5d970.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/cholovichok-tony-nizhno-rozhevyi-74-6-9-mis-54682707836330_%2Bb61ff28ce1.jpg</picture>
 <param name="Колір">світло-рожевий</param>
 <param name="Розмір">74см</param>
@@ -6131,7 +6129,6 @@ SYSTEM "shops.dtd">
 <price_old>161</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/72340191544525_%2B9a7bd52a79.jpg</picture>
-<picture>https://letimo.com.ua/content/images/8/shapochka-kovpachok-tony-siryi-melanzh-68-3-6-mis-20309800309880_%2B3843283b5a.jpg</picture>
 <param name="Колір">сірий</param>
 <param name="Розмір">42см</param>
 <param name="Склад">100% бавовна</param>
@@ -7756,7 +7753,7 @@ SYSTEM "shops.dtd">
 <price>1788</price>
 <price_old>1788</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/31692342740695_%2B78eb634462.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/1440x1800l80mc0/31692342740695.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/kombinezon-kolman-persykovyi-110-4-5-roky-20690130352283_%2B95aef5dec7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/kombinezon-kolman-persykovyi-110-4-5-roky-14301728931307_%2B7a9e0acef3.jpg</picture>
 <param name="Колір">персиковий</param>
@@ -10176,7 +10173,6 @@ SYSTEM "shops.dtd">
 <price_old>2862</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/89210952456835_%2Bcbba88b8b3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/3/stobanyi-kombinezon-frank-slonova-kistka-80-9-12-mis-15838178390896_%2Bd5ddf71f3a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/stobanyi-kombinezon-frank-slonova-kistka-80-9-12-mis-93720886493922_%2B18a146fe68.png</picture>
 <picture>https://letimo.com.ua/content/images/2/stobanyi-kombinezon-frank-slonova-kistka-62-0-3-mis-60593917206184_%2Bb0d97d46e7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/stobanyi-kombinezon-frank-slonova-kistka-62-0-3-mis-67066651665087_%2Bc372c7f272.jpg</picture>
@@ -10237,7 +10233,7 @@ SYSTEM "shops.dtd">
 <price>1422</price>
 <price_old>1422</price_old>
 <stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/18/46477474124650_%2B52a91664f6.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/1440x1800l80mc0/46477474124650.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/demisezonna-kurtka-gree-zelena-92-18-24-mis.-34270496432232_%2B21558cf96d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/demisezonna-kurtka-gree-zelena-92-18-24-mis.-15837758288445_%2B406998729e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/demisezonna-kurtka-gree-zelena-92-18-24-mis.-56547512617328_%2B80f2431f65.jpg</picture>
@@ -114113,7 +114109,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="6651" available="true">
+   <offer id="6651" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1171</categoryId>
 <vendor>Battat</vendor>
@@ -114122,7 +114118,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Дитячий боулінг   це чудова можливість для Вашої дитини чудово провести час у компанії друзів за веселою грою.</p><p>Правила досить прості: дитині необхідно за найменше число кидків збити всі кеглі за допомогою кулі. Коли ви зіб єте кеглі влучним ударом, різнокольорові кульки будуть підстрибувати всередині, додаючи шалених стрибковеселощів до класичної гри. А завдяки підставці боулінг зручно брати з собою куди завгодно.</p><p>Ігровий набір БАРВИСТИЙ БОУЛІНГ покращує рухливість дітей, розвиває влучність, координацію рухів і зміцнює м'язи.</p><p>До набору входить:</p><ul> <li>6 кеглів,</li> <li>Куля,</li> <li>Підставка,</li> <li>Інструкція.</li></ul><p>Розмір набору   24,6 х 24,6 х 23,5 см.</p><p>Рекомендовано для дітей віком від 2 років.</p>]]></description_ua>
 <price>2754</price>
 <price_old>2754</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/32619805286753_%2B6471034675.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/68701831802445_%2B5b2b5009ff.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/57555093846219_%2Bf44fed31ad.jpg</picture>
@@ -116182,7 +116178,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="6751" available="true">
+   <offer id="6751" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1176</categoryId>
 <vendor>REAL FX</vendor>
@@ -116191,7 +116187,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Пориньте у світ пригод разом з інтерактивною м якою іграшкою PUPPETRONIC BY REAL FX Palm   Стічем! Улюблений інопланетянин із всесвіту Disney  оживає  у вашій руці завдяки рухам, звукам і реакціям під час гри.</p><p>Керуйте Стічем однією рукою та оживляйте персонажа з кожним рухом! Іграшка поєднує технологію аніматроніки та принцип лялькового театру, створюючи відчуття мультяшної взаємодії   ніби Стіч щойно зійшов з екрана.</p><p>Під час гри Стіч реагує на дії рухами, звуками та емоціями, створюючи відчуття живої взаємодії. Торкніться його, змінюйте дії та відкривайте нові реакції   кожна гра буде іншою! А компактний формат Palm дозволяє зручно тримати Стіча в руці та брати його з собою   грайтеся будь-де!</p><p>Стіч також підтримує взаємодію з персонажем Янгол цієї ж серії. Об єднайте героїв разом і спостерігайте, як вони реагують один на одного звуками та мультяшними емоціями! Іграшка Янгол продається окремо.</p><p>Особливості:</p><ul><li>поєднуйте різні звуки та рухи, щоб створити понад 40 унікальних поведінкових реакцій персонажа;</li><li>кліпає очима та змінює вираз мордочки;</li><li>відкриває рот і  розмовляє ;</li><li>рухає головою, реагуючи на дії під час гри;</li><li>реагує на дотики до голови;</li><li>демонструє різні емоції та настрої;</li><li>взаємодіє з іграшкою Янгол цієї ж серії.</li></ul><p>Висота іграшки: 21 см.</p><p>Живлення: 3 батарейки типу AAA (не входять до комплекту).</p><p>До комплекту входить:</p><ul><li>1 інтерактивна іграшка;</li><li>інструкція.</li></ul><p>Рекомендовано для дітей віком від 6 років.</p>]]></description_ua>
 <price>2754</price>
 <price_old>2754</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/2/13052148203050_%2Bd31a009534.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/71489335402131_%2Bdae6bbc019.jpg</picture>
 <picture>https://letimo.com.ua/content/images/2/55895538830240_%2B53edba02ec.jpg</picture>
@@ -132966,7 +132962,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7564" available="true">
+   <offer id="7564" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>Funko</vendor>
@@ -132975,7 +132971,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Ігрова фігурка FUNKO POP! - ФРЕДДІ МЕРК'ЮРІ стане чудовим подарунком для любителів музики.</p><ul><li>Дизайн фігурки виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою. </li><li>Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим! </li><li>Ігрова фігурка сподобається як дітям, так і дорослим. </li></ul><p>Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.</p><p>Розмір фігурки близько 9,6 см (в залежності від аксесуарів).</p><p>Створіть власну колекцію FUNKO POP!</p><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
 <price>1134</price>
 <price_old>1134</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/87342073305983_%2Bb09873c159.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/16437349176339_%2B096222438e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/38925380231986_%2Be9deb92567.jpg</picture>
@@ -134190,7 +134186,7 @@ SYSTEM "shops.dtd">
 <price_old>379</price_old>
 <stock_quantity>1</stock_quantity>
 <picture>https://letimo.com.ua/content/images/25/31369510911376_%2B697b8c19a5.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/1440x1800l80mc0/41751129768020.png</picture>
+<picture>https://letimo.com.ua/content/images/25/800x1000l80nn0/41751129768020.png</picture>
 <param name="Колір">бежевий</param>
 <param name="Розмір">62см</param>
 <param name="Склад">100% бавовна</param>
@@ -137170,23 +137166,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">рожевий</param>
 <param name="Розмір">6–12міс см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="7980" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1122</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3148451</article>
-<name_ua><![CDATA[В'язана манішка «Юта» unisex]]></name_ua>
-<description_ua><![CDATA[<p><strong>В'язана манішка  Юта  unisex</strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Одношарова м'якенька манішка</li><li>Подовжена, закриває не лише шию, а й грудну клітину</li><li>Горловина еластична</li><li>UNISEX</li><li>За розміром підійде діткам від 3-х років, підліткам, та дорослим</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри: Універсальний</li><li>Кольори: Темний беж, Світлий хакі, Білий, Джинс, Чорний, (1044) Коричневий, Сірий меланж, Молочний, Світло-рожевий, Пудра, Коричневий, Світлий беж</li></ul>]]></description_ua>
-<price>440</price>
-<price_old>440</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/31/20693369695197_%2Bc14cf1d633.jpg</picture>
-<picture>https://letimo.com.ua/content/images/31/64811551814071_%2B7d1c1b1a52.jpg</picture>
-<param name="Колір">коричневий</param>
-<param name="Розмір">Універсальний</param>
-<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-зиму-весну</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="7981" available="true">
@@ -160572,6 +160551,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">97%-бавовна, 3%-еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="10367" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3283451-u83us</article>
+<name_ua><![CDATA[Базова шапка в рубчик «Йорі»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Йорі </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова однотонна шапка без декору</li><li>Виготовлена з бавовни в рубчик, двошарова</li><li>З відворотом, що регулюється</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97%-бавовна, 3%-еластан</li><li>Розміри (обхват голови): 48 50 см, 52 54 см, 56 58 см</li><li>Кольори: -0116 М'ята, Бордовий, Індиго, -3323 Орхідея, -1746 Корал, -1514 Темна пудра, Персик, -4308 Блакитний, -1763 Червоний, L066 Лаванда, -4250 Індиго, KZ050 Світлий беж, -4231 Джинс, -4120 Світлий джинс, -0742 Жовтий, -3620 Лаванда, L135 Темний беж, -4707 Темна м'ята, -2436 Малина, Ментол, Жовтий, L002 Білий, L132 Хакі, L036 Світло-рожевий, Гірчичний, L035 Малина, -1419 Персик, -0952 Гірчичний, Гірчиця, -4034 Темний джинс, L012 Світлий беж, L030 Рожевий</li></ul>]]></description_ua>
+<price>225</price>
+<price_old>225</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/18/95952315437413_%2Bc663be9a9c.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/81224096852056_%2Bba22713fd6.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">56см</param>
+<param name="Склад">97%-бавовна, 3%-еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="10370" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -181740,23 +181736,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">бежевий</param>
 <param name="Розмір">54см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="12476" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3406451-h5nwe</article>
-<name_ua><![CDATA[Шапка з двома помпонами «Сонько»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка з двома помпонами  Сонько </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла м'якенька шапочка з пухнастої пряжі для дівчаток</li><li>Всередені утеплена флісом по всій площині</li><li>Декорована двома трикотажними помпончиками та металевою нашивкою talvi</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 100% нейлон; підклад - 100% поліестер (фліс)</li><li>Вік: 6-9 міс</li><li>Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см</li><li>Кольори: Бежевий, Пудра, Коричневий, Чорний, Світла пудра, Світлий беж, Рожевий, Білий, Світло-рожевий, Молочний</li></ul>]]></description_ua>
-<price>460</price>
-<price_old>460</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/27/21699174271271_%2B359e446acf.jpg</picture>
-<picture>https://letimo.com.ua/content/images/27/62420700081891_%2B5ac76942af.jpg</picture>
-<param name="Колір">комбінований</param>
-<param name="Розмір">44см</param>
-<param name="Склад">основа - 100% нейлон; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="12479" available="true">
