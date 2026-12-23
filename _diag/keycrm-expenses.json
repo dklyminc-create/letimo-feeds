@@ -1,5 +1,5 @@
 {
- "at": "23.12.2026, 12:27:12",
+ "at": "23.12.2026, 19:58:07",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 246,
+ "orders": 247,
  "groups": {
   "1": 1,
   "2": 2,
@@ -33,18 +33,18 @@
   "20": 4,
   "21": 4
  },
+ "kasta_sample": {
+  "order": 423,
+  "kasta": "S5ZVKPV",
+  "total": 500,
+  "comm": 110,
+  "bonus": 0
+ },
  "epi_sample": {
   "order": 417,
   "uuid": "5f63ee85-e40a-404c-9577-7687ab84a043",
   "http": 200,
   "body": "{\"orderId\":\"5f63ee85-e40a-404c-9577-7687ab84a043\",\"orderNumber\":\"59701559\",\"orderTotal\":1590,\"orderCommissionTotal\":\"222.60\",\"accountType\":\"main\",\"orderItems\":[{\"productId\":\"39586590\",\"externalId\":\"I3603R-A-BLACK-27\",\"title\":\"Дутики дитячі зимові Apawwa I3603R-A р. 27 Black (I3603R-A-BLACK-27)\",\"price\":\"1590\",\"quantity\":\"1\",\"subtotal\":\"1590\",\"ratio\":1,\"commissionRate\":\"14\",\"commissionSubtotal\":\"222.60\",\"category\":\"Чоботи дитячі\"}]}"
- },
- "kasta_sample": {
-  "order": 412,
-  "kasta": "S5ZT94E",
-  "total": 390,
-  "comm": 80,
-  "bonus": 80
  },
  "prom": {
   "without": 2,
@@ -59,21 +59,32 @@
   }
  },
  "kasta": {
-  "n": 1,
+  "n": 2,
   "api": {
-   "200": 3
+   "200": 4
   },
   "exact": 25
  },
- "plan_sample": [],
- "plan_by": {},
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 423,
+   "src": 6,
+   "amount": 110,
+   "desc": "Комісія Kasta · авто",
+   "total": 500
+  }
+ ],
+ "plan_by": {
+  "add:kasta": 1
+ },
  "verify": {
-  "ok": 0,
+  "ok": 1,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 0,
+  "added": 1,
   "canceled": 0,
   "ok": 155
  }
