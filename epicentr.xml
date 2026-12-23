@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 18:10">
+<yml_catalog date="2026-12-23 18:40">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -145134,7 +145134,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">28</param>
 </offer>
-<offer id="249641" available="false">
+<offer id="249641" available="true">
 <price>954</price>
 <category code="773">Ляльки</category>
 <attribute_set code="773">Ляльки</attribute_set>
@@ -157238,7 +157238,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
 <param name="Вид" paramcode="11848" valuecode="0638459965e9d8caa4b0f755ee19828a">розвиваючі</param>
 </offer>
-<offer id="95688" available="true">
+<offer id="95688" available="false">
 <price>534</price>
 <category code="779">Дитячі ігрові фігурки</category>
 <attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
@@ -208745,7 +208745,7 @@
 <attribute_set code="3795">Шапки</attribute_set>
 <name lang="ua">Базова шапка в рубчик «Йорі», світлий беж, 56–58 см</name>
 <name lang="ru">Базовая шапка в рубчике «Йори», светлый беж, 56–58 см</name>
-<picture>https://letimo.com.ua/content/images/18/1440x1800l80mc0/95952315437413.jpg</picture>
+<picture>https://letimo.com.ua/content/images/18/95952315437413_+c663be9a9c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/18/81224096852056_+ba22713fd6.jpg</picture>
 <description lang="ua">&lt;p&gt;&lt;strong&gt;Базова шапка в рубчик  Йорі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Базова однотонна шапка без декору&lt;/li&gt;&lt;li&gt;Виготовлена з бавовни в рубчик, двошарова&lt;/li&gt;&lt;li&gt;З відворотом, що регулюється&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 97%-бавовна, 3%-еластан&lt;/li&gt;&lt;/ul&gt;</description>
 <description lang="ru"><![CDATA[<p><strong>Базовая шапка в рубчике Йори</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Базовая однотонная шапка без декора</li><li> Изготовлена ​​из хлопка в рубчик, двухслойная.</li><li> С регулируемым отворотом</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 97%-хлопок, 3%-эластан</li><li> Размеры (обхват головы): 48 50 см, 52 54 см, 56 58 см.</li><li> Цвета: -0116 Мята, Бордовый, Индиго, -3323 Орхидея, -1746 Коралл, -1514 Темная пудра, Персик, -4308 Голубой, -1763 Красный, L066 Лаванда, -4250 Индиго, KZ050 Светлый 4 Светлый джинс, -0742 Желтый, -3620 Лаванда, L135 Темный беж, -4707 Темная мята, -2436 Малина, Ментол, Желтый, L002 Белый, L132 Хаки, L036 Светло-розовый, Горчичный, L135 Горчичный, Горчица -4034 Темный джинс, L012 Светлый беж, L030 Розовый</li></ul>]]></description>
@@ -239184,6 +239184,38 @@
 <param lang="ua" paramcode="7286" name="Розмір виробника">48–52 см</param>
 <param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
 <param name="Обхват голови" paramcode="4771" valuecode="6f9dca4d7c901c7201775bd6da4f25b0,e3cb223ced9811f5a8c801ad63152433,3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">48,49,50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+</offer>
+<offer id="TALVI-03724-105734" available="true">
+<price>437</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Дитяча шапка базова «Урбан», коричневий, 52–56 см</name>
+<name lang="ru">Детская шапка базовая "Урбан", коричневый, 52-56 см.</name>
+<picture>https://letimo.com.ua/content/images/19/55585733608996_+e70f7953a7.jpg</picture>
+<picture>https://letimo.com.ua/content/images/19/78102264806183_+b708dc78b4.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка базова  Урбан &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'якенька в'язана шапка для діток&lt;/li&gt;&lt;li&gt;Декорована фірмовим шевроном talvi&lt;/li&gt;&lt;li&gt;Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)&lt;/li&gt;&lt;li&gt;Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Шапка базовая урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягенькая вязаная шапка для детей</li><li> Декорированный фирменным шевроном talvi</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Темный беж, (225) Светлый хаки, (098) Темная пудра, Светло-серый, Серый, Светлая пудра, Кофейный, Черный, Пудра, Серый меланж, (1044) Коричневый, Розовый, Белый, (251) Светлый джинс</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Урбан]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74,59474de511b68">віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">52–56 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b">52,53,54,55,56</param>
 <param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
 <param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
 <param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
