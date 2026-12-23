@@ -1,27 +1,28 @@
 {
- "at": "23.12.2026, 12:37:48",
+ "at": "23.12.2026, 14:38:22",
  "dry": false,
- "talvi": 8065,
+ "talvi": 8066,
  "site_offers": 16428,
- "presence_changes": 0,
+ "presence_changes": 1,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
+  "cards_existing": 1,
+  "skus": 1,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 0,
+  "sent": 1,
   "errors": [],
-  "warnings": 0
+  "warnings": 1,
+  "sample_log": "[{\"article\":\"TALVI-03224-106951\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6250_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6250_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]}]"
  },
  "chars_fixed": 0,
  "chars_todo": 0,
  "verify": {
-  "ok": 0,
+  "ok": 1,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -30,5 +31,7 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": []
+ "cards": [
+  "Тепла манішка «Тедді» [+в наявну] — 1"
+ ]
 }
