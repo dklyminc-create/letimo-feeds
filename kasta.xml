@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-23 21:44">
+<yml_catalog date="2026-12-23 22:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -3290,7 +3290,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="711" available="true">
+   <offer id="711" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -3299,7 +3299,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чоловічок  Strip    м'який чоловічок із блискавкою, яку зручно розстібати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Блискавка до ніжки   швидке переодягання.</li><li>Тепла м'яка тканина.</li><li>Кілька відтінків на вибір.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> для нічних переодягань чоловічок на блискавці   найзручніший варіант.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/39756225433366_%2Bfbe402755c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/cholovichok-strip-lavrovyi-74-6-9-mis-91997269532210_%2B57e80d166b.jpg</picture>
 <param name="Колір">оливковий</param>
@@ -4317,7 +4317,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="778" available="true">
+   <offer id="778" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -4326,7 +4326,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чоловічок  Tony  з трикотажу  лакоста    міцний і приємний на дотик, витримує дуже багато прань і зберігає вигляд.</p><h3>Що важливо</h3><ul><li>100% бавовна, не парить.</li><li>Спереду ґудзики, між ніжками кнопки   підгузок змінюється швидко.</li><li>Шкіряна нашивка спереду.</li><li>До чоловічка пасує шапочка-ковпачок  Tony .</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong>  лакоста  щільніша за кулір, тож цей чоловічок підходить і для прохолодних днів удома.</p>]]></description_ua>
 <price>678</price>
 <price_old>678</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/74797907337613_%2Bf2d25cb8ef.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/cholovichok-tony-bezhevyi-74-6-9-mis-62990246405152_%2Bab778aa4a9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/cholovichok-tony-bezhevyi-74-6-9-mis-75217340180247_%2B74d61fd710.jpg</picture>
@@ -5339,7 +5339,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1353" available="true">
+   <offer id="1353" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -5348,7 +5348,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Чоловічок  Strip    м'який чоловічок із блискавкою, яку зручно розстібати.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна.</li><li>Блискавка до ніжки   швидке переодягання.</li><li>Тепла м'яка тканина.</li><li>Кілька відтінків на вибір.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> для нічних переодягань чоловічок на блискавці   найзручніший варіант.</p>]]></description_ua>
 <price>822</price>
 <price_old>822</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/4/33963938277272_%2B2620d39cb3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/cholovichok-strip-siryi-80-9-12-mis-12416787512420_%2Bfd736445d8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/cholovichok-strip-siryi-80-9-12-mis-13021288723771_%2Bf895c68fab.jpg</picture>
@@ -123225,8 +123225,8 @@ SYSTEM "shops.dtd">
 <article>LT2580451</article>
 <name_ua><![CDATA[Ігрова фігурка Funko POP! серії Футбол: Франція - Майк Меньян]]></name_ua>
 <description_ua><![CDATA[<p>Вінілова ігрова фігурка FUNKO POP! серії  Футбол: Франція  - МАЙК МЕНЬЯН стане чудовим подарунком як для колекціонерів, так і для шанувальників футболу. Майк Меньян   це основний голкіпер італійського  Мілана  та збірної Франції, відомий своїми неймовірними рефлексами та впевненою грою ногами. Його називають  Магічним Майком  за здатність рятувати команду в безнадійних ситуаціях і майстерне відбиття пенальті. Окрім чемпіонських титулів у Франції та Італії, Меньян вирізняється лідерськими якостями, часто виступаючи фактично додатковим польовим гравцем завдяки точним дальнім пасам.</p><ul> <li>Дизайн фігурки виконаний в японському аніме-стилі  чібі    персонажі з маленьким тулубом, великою головою і надзвичайно милим виглядом.</li> <li>Фігурка надзвичайно деталізована, що робить ігровий процес більш захопливим!</li> <li>Колекційна фігурка сподобається як дітям, так і дорослим.</li></ul><p>Ігрова фігурка Funko POP! сприяє розвитку уяви, вмінню грати і емоційному розвитку.</p><p>Розмір фігурки приблизно 9,6 см (залежно від аксесуарів).</p><p>Створіть власну колекцію Funko POP!</p><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
-<price>1134</price>
-<price_old>1134</price_old>
+<price>945</price>
+<price_old>945</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/43/74648099803666_%2Bb61caec2d4.jpg</picture>
 <picture>https://letimo.com.ua/content/images/43/68617081231701_%2B27633e4fcd.jpg</picture>
@@ -123668,8 +123668,8 @@ SYSTEM "shops.dtd">
 <article>LT2602451</article>
 <name_ua><![CDATA[М’яка іграшка‑сюрприз на підвісі L.O.L. Surprise! – Пухнастий маскарад. Кролик Сінна]]></name_ua>
 <description_ua><![CDATA[<p>Пориньте у чарівну атмосферу пухнастого маскараду разом з L.O.L. SURPRISE! Тут кожен герой   це яскравий образ, настрій і маленька історія, яку хочеться вигадувати знову і знову. Від фантазійних створінь до стильних персонажів   кожен готовий здивувати своїм виглядом і деталями. Розпакування стає справжнім святом, де кожен сюрприз додає ще більше магії!</p><p>Особливості:</p><ul><li>7 сюрпризів усередині   відкривайте їх один за одним і знаходьте нові деталі образу;</li><li>пухнасті персонажі у яскравих маскарадних костюмах;</li><li>м яке тіло та виразне деталізоване обличчя;</li><li>рухомі елементи додають грі динаміки та дозволяють змінювати образ;</li><li>стильні аксесуари для створення власних модних луків;</li><li>зручний підвіс   беріть іграшку з собою та прикріплюйте до рюкзака чи сумки;</li><li>пакування з підказками   спробуйте вгадати, хто всередині;</li><li>у серії 6 унікальних персонажів   зберіть усіх і створіть власний пухнастий маскарад!</li></ul><p>До комплекту входить:</p><ul><li>1 іграшка;</li><li>аксесуари;</li><li>інструкція.</li></ul><p>Гра розвиває уяву, надихає на творчість і відкриває безліч сценаріїв для гри.</p><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
-<price>1554</price>
-<price_old>1554</price_old>
+<price>1295</price>
+<price_old>1295</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/57457258546372_%2B4fe463a2d2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/44002688021918_%2Bbe6086e35d.jpg</picture>
@@ -126894,8 +126894,8 @@ SYSTEM "shops.dtd">
 <article>LT2758451</article>
 <name_ua><![CDATA[Ігрова фігурка на кліпсі Funko POP! серії Кейпоп-мисливиці на демонів - Зої]]></name_ua>
 <description_ua><![CDATA[<p>Вінілова ігрова фігурка на кліпсі FUNKO POP! серії  Кейпоп-мисливиці на демонів  - ЗОЇ стане чудовим подарунком як для колекціонерів, так і для шанувальників мультфільму  Кейпоп-мисливиці на демонів ! Зої   реперка та наймолодша учасниця жіночого гурту  Hunter/X , що вдень підкорює серця фанатів потужними виступами, а вночі таємно бореться із темними силами. Зої життєрадісна, весела та енергійна, з нею легко ладнати і приємно спілкуватися. Вона дуже любить своїх подруг Румі та Міру і завджи демонструє свою любов до шанувальників. Поповніть свою колекцію цією милю фігуркою Зої!</p><ul> <li>Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захопливим!</li> <li>За допомогою кліпси фігурку можна причепити на рюкзак, ключі та брати з собою куди завгодно.</li> <li>Ігрова фігурка сподобається як дітям, так і дорослим.</li></ul><p>Розмір фігурки приблизно 3,8 см (залежно від аксесуарів).</p><p>Створіть власну колекцію FUNKO!</p><p>Рекомендовано для дітей від 3 років.</p>]]></description_ua>
-<price>577</price>
-<price_old>577</price_old>
+<price>450</price>
+<price_old>450</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/64481643575211_%2Bd212047fb9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/74922885140455_%2B8212620591.jpg</picture>
@@ -213386,7 +213386,7 @@ SYSTEM "shops.dtd">
 <price>832</price>
 <price_old>832</price_old>
 <stock_quantity>1</stock_quantity>
-<picture>https://letimo.com.ua/content/images/22/47518477519311_%2Ba7ed242143.png</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/47518477519311.png</picture>
 <picture>https://letimo.com.ua/content/images/22/17680098110485_%2Bd0cb3e8743.png</picture>
 <picture>https://letimo.com.ua/content/images/22/91003584431023_%2B528e190c53.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/54594397988521_%2Bcfd4f94683.jpg</picture>
