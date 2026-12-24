@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 14:41">
+<yml_catalog date="2026-12-24 15:14">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -58494,7 +58494,7 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="2800" available="true">
+   <offer id="2800" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -58505,7 +58505,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Лосины Sharlen клеш из нежного кашкорса в рубчик мягкие, с немощным поясом и деликатными швами.</p><h3> Что важно</h3><ul><li> Кашкорс в рубчик хорошо пропускает воздух и не колется.</li><li> Эластичный пояс не давит.</li><li> Фасон клеш.</li><li> Можно носить отдельно или с костюмом Sharlen.</li></ul><h3> Уход</h3><p> Стирать при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> лосины с носками удобная замена колготкам в садике.</p>]]></description>
 <price>594</price>
 <price_old>594</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/1/36776935728439_%2Bc0f1244612.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/losyny-sharlen-svitlo-lilovi-92-18-24-mis.-76280885147386_%2B2f96969c59.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/losyny-sharlen-svitlo-lilovi-92-18-24-mis.-91665450686737_%2Ba3c5dddcfa.jpg</picture>
@@ -140847,7 +140847,7 @@ SYSTEM "shops.dtd">
 <param name="Розмір">-</param>
 
 </offer>
-   <offer id="6485" available="true">
+   <offer id="6485" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1179</categoryId>
 <vendor>Rubik's</vendor>
@@ -140858,7 +140858,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Бросьте вызов своей логике! Устройте увлекательное состязание на скорость с головоломкой в дорогу ЦВЕТКИ от Rubik&#39;s.</p><p> Особенности игры:</p><ul><li> Принцип головоломки идентичен игре пятнашки – фишки нужно двигать по полю, но нельзя брать в руки и перекладывать.</li><li> Версия для дороги – проведи время в дороге весело и с пользой!</li><li> В &#39;Кольоринки&#39; можно играть как в одиночку, так и устроить соревнования между двумя игроками – для этого специально предусмотрено два игровых поля и рамка с окошком для быстрого определения победителя.</li><li> В начале игры нужно вытащить карту с заданием.</li><li> Цель игры первым собрать в центре своего игрового поля рисунок из 9 фишек, аналогичный рисунку, выпавшему на карточке с заданием.</li><li> Первый игрок, собравший рисунок верно и опустивший рамку, становится победителем.</li></ul><p> В комплект входит:</p><ul><li> игровое поле;</li><li> 48 разноцветных фишек;</li><li> 25 карт с заданиями;</li><li> инструкция.</li></ul>]]></description>
 <price>682</price>
 <price_old>682</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/90992306920997_%2Bae3e8747f0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/69067718374570_%2B13b66baa39.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/38946027694986_%2B4ae417051b.jpg</picture>
@@ -204563,7 +204563,7 @@ SYSTEM "shops.dtd">
 <price>341</price>
 <price_old>341</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/4/1440x1800l80mc0/62484382179408.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/62484382179408_%2B22a4e7f3b7.jpg</picture>
 <param name="Колір">червоний</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
@@ -245094,7 +245094,7 @@ SYSTEM "shops.dtd">
 <price>423</price>
 <price_old>423</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/50/1440x1800l80mc0/90012203018140.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/90012203018140_%2B6d15c7b118.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008176">Білий</param>
 <param name="Розмір">38–40 см</param>
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
