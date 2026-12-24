@@ -1,5 +1,5 @@
 {
- "at": "24.12.2026, 20:57:23",
+ "at": "25.12.2026, 01:36:36",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -65,35 +65,16 @@
   },
   "exact": 25
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 431,
-   "src": 6,
-   "amount": 35.74,
-   "desc": "Комісія Kasta 69.74 − бонус Kasta 34 (Kasta його компенсує) · авто",
-   "total": 283
-  },
-  {
-   "op": "add",
-   "order": 430,
-   "src": 6,
-   "amount": 176.44,
-   "desc": "Комісія Kasta · авто",
-   "total": 802
-  }
- ],
- "plan_by": {
-  "add:kasta": 2
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 2,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 2,
+  "added": 0,
   "canceled": 0,
-  "ok": 156
+  "ok": 158
  }
 }
