@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 10:14">
+<yml_catalog date="2026-12-24 10:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -961,7 +961,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="571" available="true">
+   <offer id="571" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -970,7 +970,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Флісовий чоловічок  Bear    практичний утеплювальний шар.</p><h3>Що важливо</h3><ul><li>Склад: 100% поліестер, м'який фліс.</li><li>Тримає тепло.</li><li>Зручно вдягати під комбінезон.</li><li>Легко переться.</li></ul><h3>Догляд</h3><p>Прати при 30  C без кондиціонера.</p><p><strong>Порада LETIMO:</strong> під фліс вдягайте бавовняне боді.</p>]]></description_ua>
 <price>1068</price>
 <price_old>1068</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/22/95455592163276_%2B3523607bff.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/flisovyi-cholovichok-bear-korychnevyi-86-12-18-mis-58934303865227_%2Bfafbf91813.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/flisovyi-cholovichok-bear-korychnevyi-86-12-18-mis-71744861591423_%2B8ee2e499ca.jpg</picture>
@@ -172137,6 +172137,40 @@ SYSTEM "shops.dtd">
 <param name="Склад">97% бавовна, 3% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="11424" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3330451-1t1j2</article>
+<name_ua><![CDATA[Одношарова шапка в рубчик «Тіфані»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Одношарова шапка в рубчик  Тіфані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тоненька, одношарова шапка з бавовни в рубчик</li><li>Декорована нашивкою talvi</li><li>Підійде на теплу весну-осінь, або прохолодне літо</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Вік: 1-3 міс</li><li>Розміри (обхват голови): 38 40 см, 42 44 см, 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: L168 Чорний, L073 Блакитний, L002 Білий, L036 Світло-рожевий, L135 Темний беж, Таш, Сірий меланж, Темно-синій, L030 Рожевий, Мокко, -0116 М'ята, -0110 Світлий хакі, KZ050 Сірий, L035 Малина, Чорний, Темна пудра, Фіолетово-лавандовий, -1419 Персик, Помаранчевий, -2 Цегляний, L165 Темно-синій, Джинс, L012 Світлий беж, Сірий, L110 Зелений, L003 Молочний, Пудра, KZ050 Джинс, Темна фріза</li></ul>]]></description_ua>
+<price>317</price>
+<price_old>317</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/25/49553823833428_%2Bd0a92c3821.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/33321036566194_%2B841b9b4b62.jpg</picture>
+<param name="Колір">рожевий</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="11425" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3330451-1g9lo</article>
+<name_ua><![CDATA[Одношарова шапка в рубчик «Тіфані»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Одношарова шапка в рубчик  Тіфані </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тоненька, одношарова шапка з бавовни в рубчик</li><li>Декорована нашивкою talvi</li><li>Підійде на теплу весну-осінь, або прохолодне літо</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Вік: 1-3 міс</li><li>Розміри (обхват голови): 38 40 см, 42 44 см, 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: L168 Чорний, L073 Блакитний, L002 Білий, L036 Світло-рожевий, L135 Темний беж, Таш, Сірий меланж, Темно-синій, L030 Рожевий, Мокко, -0116 М'ята, -0110 Світлий хакі, KZ050 Сірий, L035 Малина, Чорний, Темна пудра, Фіолетово-лавандовий, -1419 Персик, Помаранчевий, -2 Цегляний, L165 Темно-синій, Джинс, L012 Світлий беж, Сірий, L110 Зелений, L003 Молочний, Пудра, KZ050 Джинс, Темна фріза</li></ul>]]></description_ua>
+<price>317</price>
+<price_old>317</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/26/55930101461281_%2B67b5c2c078.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/90886667570307_%2B8b7709beac.jpg</picture>
+<param name="Колір">комбінований</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="11427" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -219360,24 +219394,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="16335" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3728451-ms2nx</article>
-<name_ua><![CDATA[Зимова шапка з хутряним помпоном «Тун Тун»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимова шапка з хутряним помпоном  Тун Тун </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимова шапочка для діток</li><li>Виготовлена з теплої, м'якої пряжі, на дотик як "кашемір"Відворот закріплний</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>На холодну осінь-зиму</li><li>За віком підійде орієнтовно на 1-3 роки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 50 см</li><li>Кольори: Пудра, Світла пудра, Молочний, Марсала, Чорний, Світло-сірий, Темно-синій, Коричневий, Сірий меланж, Білий, Бежевий</li></ul>]]></description_ua>
-<price>700</price>
-<price_old>700</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/96030486240027_%2Bc2f154bd94.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/24218829539863_%2Bcadc28b1f6.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/24158054742709_%2Bece85ee2aa.jpg</picture>
-<param name="Колір">комбінований</param>
-<param name="Розмір">46см</param>
-<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="16337" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -219392,24 +219408,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/38/93542596981513_%2B253e153825.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/98664954880765_%2Baf96e7f4ce.jpg</picture>
 <param name="Колір">бордовий</param>
-<param name="Розмір">46см</param>
-<param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="16341" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3728451</article>
-<name_ua><![CDATA[Зимова шапка з хутряним помпоном «Тун Тун»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Зимова шапка з хутряним помпоном  Тун Тун </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Зимова шапочка для діток</li><li>Виготовлена з теплої, м'якої пряжі, на дотик як "кашемір"Відворот закріплний</li><li>Помпон виготовлений з високоякісного штучного хутра</li><li>На холодну осінь-зиму</li><li>За віком підійде орієнтовно на 1-3 роки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 46 50 см</li><li>Кольори: Пудра, Світла пудра, Молочний, Марсала, Чорний, Світло-сірий, Темно-синій, Коричневий, Сірий меланж, Білий, Бежевий</li></ul>]]></description_ua>
-<price>700</price>
-<price_old>700</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/42/87439622559616_%2B05ad0814e3.jpg</picture>
-<picture>https://letimo.com.ua/content/images/42/89480613198681_%2B5904d455fa.jpg</picture>
-<picture>https://letimo.com.ua/content/images/42/19004009322538_%2B3914fc21e7.jpg</picture>
-<param name="Колір">коричневий</param>
 <param name="Розмір">46см</param>
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
