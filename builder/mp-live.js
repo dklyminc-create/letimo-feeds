@@ -250,13 +250,13 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     console.log("MPLOG hid приклади " + JSON.stringify(ex));
     return;
   }
-  if (MODE === "hidparams") { // 24.12.2026: які параметри кабінет Rozetka бачить у прихованих товарах (лише читання)
-    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" };
-    const r0 = await get("https://api-seller.rozetka.com.ua/goods/hidden?page=1&pageSize=3&expand=params,attributes,details,item_details,category_options,options", RH);
-    const a = (r0.j && r0.j.content && r0.j.content.items) || [];
-    if (a[0]) { console.log("HP keys " + Object.keys(a[0]).join(",")); for (const k of Object.keys(a[0])) if (/param|attr|detail|option|feature|char/i.test(k)) console.log("HP field " + k + " " + JSON.stringify(a[0][k]).slice(0, 2500)); }
-    for (const p of a.slice(0, 2)) for (const u of ["/items/" + p.item_id + "?expand=details,params,attributes", "/items/" + p.rz_item_id + "?expand=details,params", "/goods/" + p.item_id, "/goods/params?item_id=" + p.item_id, "/goods/item?item_id=" + p.item_id, "/items/item-details?item_id=" + p.item_id, "/items/details/" + p.item_id]) {
-      const r = await get("https://api-seller.rozetka.com.ua" + u, RH); const c = r.j && (r.j.content || r.j.errors || r.j); console.log("HP " + r.s + " " + u.replace(/\d{5,}/g, "N") + " " + JSON.stringify(c).slice(0, 1800)); await sleep(150); }
+  if (MODE === "hidparams") { // 24.12.2026: що кабінет Rozetka бачить у прихованих товарах (лише читання)
+    const t = await rzToken(); const RH = { Authorization: "Bearer " + t, "Content-Language": "uk", Accept: "application/json" }; const B = "https://api-seller.rozetka.com.ua";
+    const r0 = await get(B + "/goods/hidden?page=1&pageSize=3", RH); const a = (r0.j && r0.j.content && r0.j.content.items) || [];
+    console.log("HP n " + a.length + " HTTP " + r0.s); if (a[0]) console.log("HP keys " + Object.keys(a[0]).join(","));
+    for (const e of ["params", "attributes", "details", "options", "price_params", "item_details"]) { const r = await get(B + "/goods/hidden?page=1&pageSize=1&expand=" + e, RH); const q = r.j && r.j.content && r.j.content.items && r.j.content.items[0]; console.log("HP expand " + e + " HTTP " + r.s + " " + (q ? Object.keys(q).filter((k) => a[0] && !(k in a[0])).join(",") + " " + JSON.stringify(q[e] || null).slice(0, 1200) : JSON.stringify(r.j).slice(0, 200))); await sleep(150); }
+    for (const p of a.slice(0, 1)) for (const u of ["/items/" + p.item_id + "?expand=details,params,attributes", "/items/" + p.rz_item_id, "/goods/" + p.item_id, "/goods/view?item_id=" + p.item_id, "/goods/params?item_id=" + p.item_id, "/items/item-details?item_id=" + p.item_id]) {
+      const r = await get(B + u, RH); console.log("HP " + r.s + " " + u + " " + JSON.stringify(r.j).slice(0, 1800)); await sleep(150); }
     return;
   }
   if (MODE === "hiddump") {
