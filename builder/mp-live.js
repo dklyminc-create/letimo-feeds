@@ -265,7 +265,7 @@ const tally = (m, k) => (m[k] = (m[k] || 0) + 1);
     for (let pg = 1; pg <= pages && pg <= 200; pg++) {
       const r = await get("https://api-seller.rozetka.com.ua/goods/hidden?page=" + pg + "&pageSize=100", RH);
       const c = (r.j && r.j.content) || {}; const a = c.items || []; if (c._meta) pages = c._meta.pageCount; if (!a.length) break;
-      for (const p of a) console.log("HD " + JSON.stringify({ o: p.price_offer_id, a: p.article, st: p.stock_quantity, b: p.price_producer_name,
+      for (const p of a) console.log("HD " + JSON.stringify({ rz: p.rz_item_id, o: p.price_offer_id, a: p.article, st: p.stock_quantity, b: p.price_producer_name,
         r: (p.blocked_reason || []).map((x) => [x.reason_id, x.title && x.title.slice(0, 60), x.affected_fields, x.comment || x.manager_comment || null]),
         ru: p.name_ru, ua: p.name_ua, ph: (p.photo || []).length, ch: p.change_status, chs: p.changes && p.changes.status, cr: p.changes && p.changes.reasons, cat: p.rz_category && p.rz_category.title_ua }));
       await sleep(150);
