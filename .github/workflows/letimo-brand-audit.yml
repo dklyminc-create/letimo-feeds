@@ -1,0 +1,34 @@
+name: Бренд LETIMO — перевірка на маркетплейсах (лише читання)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Залишки з KeyCRM
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/keycrm-stock.js
+      - name: Звірка з кабінетами
+        env:
+          PROM_API_TOKEN: ${{ secrets.PROM_API_TOKEN }}
+          EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
+          KASTA_API_TOKEN: ${{ secrets.KASTA_API_TOKEN }}
+          ROZETKA_API_TOKEN: ${{ secrets.ROZETKA_API_TOKEN }}
+          ROZETKA_LOGIN: ${{ secrets.ROZETKA_LOGIN }}
+          ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
+        run: node builder/letimo-brand-audit.js
+      - name: Зберегти звіт
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/letimo-brand-audit.json
+          git commit -m "diag: letimo brand audit" || exit 0
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs || true; sleep $((i*5)); done
