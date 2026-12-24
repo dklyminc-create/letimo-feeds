@@ -1,32 +1,32 @@
 {
- "at": "24.12.2026, 18:37:55",
+ "at": "24.12.2026, 20:38:01",
  "dry": false,
- "talvi": 8138,
+ "talvi": 8140,
  "site_offers": 16465,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
   "cards_existing": 1,
-  "skus": 9,
+  "skus": 2,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 9,
+  "sent": 2,
   "errors": [],
-  "warnings": 9,
-  "sample_log": "[{\"article\":\"TALVI-04138-107034\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7161_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7161_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04138-107036\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_716"
+  "warnings": 2,
+  "sample_log": "[{\"article\":\"TALVI-02232-107062\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5269_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_5269_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-02232-107063\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_526"
  },
- "chars_fixed": 7,
- "chars_todo": 7,
+ "chars_fixed": 9,
+ "chars_todo": 9,
  "chars_sample": [
-  "TALVI-04138-106735: Пудра, темно-сірий, молочний, світло-сірий, темний беж, білий, світлий хакі, капучино, світло-рожевий, світло-бежевий, блакитний, бежевий",
-  "TALVI-04138-106736: Пудра, темно-сірий, молочний, світло-сірий, темний беж, білий, світлий хакі, капучино, світло-рожевий, світло-бежевий, блакитний, бежевий"
+  "TALVI-04138-107034: Пудра, темно-сірий, молочний, світло-сірий, темний беж, білий, світлий хакі, капучино, світло-рожевий, світло-бежевий, блакитний, бежевий",
+  "TALVI-04138-107036: Пудра, темно-сірий, молочний, світло-сірий, темний беж, білий, світлий хакі, капучино, світло-рожевий, світло-бежевий, блакитний, бежевий"
  ],
  "verify": {
-  "ok": 9,
+  "ok": 2,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -36,6 +36,6 @@
   "bad_ex": []
  },
  "cards": [
-  "Муслінова панама «Джуніор» [+в наявну] — 9"
+  "Косинка «Муслін» на резиночці [+в наявну] — 2"
  ]
 }
