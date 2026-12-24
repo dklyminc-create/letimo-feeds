@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 16:15">
+<yml_catalog date="2026-12-24 16:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -114615,7 +114615,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5057" available="true">
+   <offer id="5057" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1133</categoryId>
 <vendor>MagBaby</vendor>
@@ -114626,7 +114626,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Секционная тарелка «Simply» на присоске – посуда из пищевого силикона для первых самостоятельных приемов пищи.</p><h3> Что важно</h3><ul><li> Мягкий пищевой силикон.</li><li> Несколько секций.</li><li> Присоска.</li><li> Для самостоятельного питания.</li></ul><h3> Уход</h3><p> Перед первым использованием и после каждого промывайте теплой водой с мягким средством, сушите на воздухе.</p><p> <strong>Совет:</strong> присоска держит посуду на столе, поэтому еды на полу меньше.</p>]]></description>
 <price>566</price>
 <price_old>566</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/48244247680340_%2Babdc3275ea.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/98649704995321_%2B3dbecd61f5.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/32610309000150_%2B06fd8db8d3.jpg</picture>
@@ -206105,6 +206105,25 @@ SYSTEM "shops.dtd">
 <param name="Окружність голови" paramid="232291" valueid="3518671">52</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416584">5 років</param>
 </offer>
+   <offer id="11711" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3349451</article>
+<name><![CDATA[Шапка базовая «Урбан» Talvi серый 52–56 см (11711)]]></name>
+<name_ua><![CDATA[Шапка базова «Урбан» Talvi сірий 52–56 см (11711)]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка базова  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенька в'язана шапка для діток</li><li>Декорована фірмовим шевроном talvi</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см, 52 56 см</li><li>Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Шапка базовая урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягенькая вязаная шапка для детей</li><li> Декорированный фирменным шевроном talvi</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Темный беж, (225) Светлый хаки, (098) Темная пудра, Светло-серый, Серый, Светлая пудра, Кофейный, Черный, Пудра, Серый меланж, (1044) Коричневый, Розовый, Белый, (251) Светлый джинс-</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>477</price>
+<price_old>477</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/12/17912753663693_%2B9a710a02e3.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
+<param name="Розмір">52–56 см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="Окружність голови" paramid="232291" valueid="3518671">52</param>
+<param name="Дитячий вік" paramid="151000" valueid="1416584">5 років</param>
+</offer>
    <offer id="11712" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -206119,6 +206138,25 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/13/25349944815374_%2Bd4c90f536d.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1094473">Пудровий</param>
+<param name="Розмір">52–56 см</param>
+<param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
+<param name="Окружність голови" paramid="232291" valueid="3518671">52</param>
+<param name="Дитячий вік" paramid="151000" valueid="1416584">5 років</param>
+</offer>
+   <offer id="11713" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3349451-1ilsm</article>
+<name><![CDATA[Шапка базовая «Урбан» Talvi серый 52–56 см (11713)]]></name>
+<name_ua><![CDATA[Шапка базова «Урбан» Talvi сірий 52–56 см (11713)]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка базова  Урбан </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'якенька в'язана шапка для діток</li><li>Декорована фірмовим шевроном talvi</li><li>Двошарова + відворот (відповідно у зоні вушок 4 шари, що забезпечує додаткове утеплення)</li><li>Відворот не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% віскоза, 22% нейлон, 28% ПБТ</li><li>Розміри (обхват голови): 48 52 см, 52 56 см</li><li>Кольори: Темний беж, (225) Світлий хакі, (098) Темна пудра, Світло-сірий, Сірий, Світла пудра, Кавовий, Чорний, Пудра, Сірий меланж, (1044) Коричневий, Рожевий, Білий, (251) Світлий джинс, Молочний, Бежевий, Світло-рожевий</li></ul>]]></description_ua>
+<description><![CDATA[<p><strong>Шапка базовая урбан</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягенькая вязаная шапка для детей</li><li> Декорированный фирменным шевроном talvi</li><li> Двухслойная + отворот (соответственно в зоне проушин 4 слоя, что обеспечивает дополнительное утепление)</li><li> Отворот не пришит, благодаря чему высоту (глубину) шапки можно регулировать по удобству</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры (обхват головы): 48 52 см, 52 56 см</li><li> Цвета: Темный беж, (225) Светлый хаки, (098) Темная пудра, Светло-серый, Серый, Светлая пудра, Кофейный, Черный, Пудра, Серый меланж, (1044) Коричневый, Розовый, Белый, (251) Светлый джинс-</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
+<price>477</price>
+<price_old>477</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/14/49447272426233_%2Be658bc916d.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
 <param name="Розмір">52–56 см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
 <param name="Окружність голови" paramid="232291" valueid="3518671">52</param>
@@ -250320,7 +250358,7 @@ SYSTEM "shops.dtd">
 <price_old>641</price_old>
 <stock_quantity>5</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/1440x1800l80mc0/35355296659967.jpg</picture>
-<picture>https://letimo.com.ua/content/images/31/800x1000l80nn0/37103721149632.jpg</picture>
+<picture>https://letimo.com.ua/content/images/31/1440x1800l80mc0/37103721149632.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/42880992919639_%2Bef2e1afba7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/64826863469071_%2B80f1c5dbac.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/89817972955816_%2B887160159c.jpg</picture>
@@ -250724,7 +250762,7 @@ SYSTEM "shops.dtd">
 <price_old>769</price_old>
 <stock_quantity>5</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/1440x1800l80mc0/49220674519642.jpg</picture>
-<picture>https://letimo.com.ua/content/images/45/800x1000l80nn0/72205597679327.jpg</picture>
+<picture>https://letimo.com.ua/content/images/45/1440x1800l80mc0/72205597679327.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/41516859841165_%2B759defe23c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/67058820320533_%2B11656a239e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/23425956252712_%2B0d99098073.jpg</picture>
@@ -250868,7 +250906,7 @@ SYSTEM "shops.dtd">
 <price_old>811</price_old>
 <stock_quantity>4</stock_quantity>
 <picture>https://letimo.com.ua/content/images/50/1440x1800l80mc0/72442462386488.jpg</picture>
-<picture>https://letimo.com.ua/content/images/50/1440x1800l80mc0/50088790945733.png</picture>
+<picture>https://letimo.com.ua/content/images/50/800x1000l80nn0/50088790945733.png</picture>
 <picture>https://letimo.com.ua/content/images/50/78966058777794_%2B5f4e189506.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/75259746427375_%2B0e10ad1ea3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/50/75729733860858_%2Bec9a832ef1.jpg</picture>
@@ -250982,7 +251020,7 @@ SYSTEM "shops.dtd">
 <price>693</price>
 <price_old>693</price_old>
 <stock_quantity>5</stock_quantity>
-<picture>https://letimo.com.ua/content/images/4/1440x1800l80mc0/36962081609156.jpg</picture>
+<picture>https://letimo.com.ua/content/images/4/800x1000l80nn0/36962081609156.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/1440x1800l80mc0/53617084935137.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/24219676833530_%2Bd91fc0bddd.jpg</picture>
 <picture>https://letimo.com.ua/content/images/4/12133933090713_%2Bbe0bbc32d3.jpg</picture>
@@ -251040,7 +251078,7 @@ SYSTEM "shops.dtd">
 <price_old>844</price_old>
 <stock_quantity>5</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/63886624261214.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/94883614506828.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/800x1000l80nn0/94883614506828.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/65161291919841_%2B705b3be243.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/43189684041771_%2Bf6d6bc7b57.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/76590266594990_%2Bfe3360237a.jpg</picture>
@@ -251425,7 +251463,7 @@ SYSTEM "shops.dtd">
 <price>725</price>
 <price_old>725</price_old>
 <stock_quantity>5</stock_quantity>
-<picture>https://letimo.com.ua/content/images/20/800x1000l80nn0/99933914962968.png</picture>
+<picture>https://letimo.com.ua/content/images/20/1440x1800l80mc0/99933914962968.png</picture>
 <picture>https://letimo.com.ua/content/images/20/1440x1800l80mc0/34330766904333.png</picture>
 <picture>https://letimo.com.ua/content/images/20/16341475584065_%2B6169550909.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/82635749045746_%2B1ca27f274f.jpg</picture>
@@ -251487,7 +251525,7 @@ SYSTEM "shops.dtd">
 <price_old>832</price_old>
 <stock_quantity>5</stock_quantity>
 <picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/51769423547624.jpg</picture>
-<picture>https://letimo.com.ua/content/images/22/800x1000l80nn0/74954667969805.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/74954667969805.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/32009392402459_%2Bf036f24dfe.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/36268489189167_%2Bb438c4ecac.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/78278666624587_%2Be9057269da.jpg</picture>
@@ -251515,7 +251553,7 @@ SYSTEM "shops.dtd">
 <price_old>851</price_old>
 <stock_quantity>5</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/1440x1800l80mc0/45764874023768.jpg</picture>
-<picture>https://letimo.com.ua/content/images/23/800x1000l80nn0/47029176393569.jpg</picture>
+<picture>https://letimo.com.ua/content/images/23/1440x1800l80mc0/47029176393569.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/23584666455234_%2Be6d8f8e248.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/26664351359767_%2B311e35929f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/64593370074693_%2Bdbf3bd54b1.jpg</picture>
