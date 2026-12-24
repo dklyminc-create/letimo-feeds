@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-24 14:10">
+<yml_catalog date="2026-12-24 14:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -19815,7 +19815,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1337" available="false">
+   <offer id="1337" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -19824,7 +19824,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Євро пелюшка  Капітон  молочна на липучці   тепла пелюшка-кокон із капітону для прохолодної пори.</p><h3>Що важливо</h3><ul><li>Капітон: два шари стьобаного трикотажу з тонким шаром синтепону.</li><li>Застібка: липучка.</li><li>Шапочка в комплекті.</li><li>Гріє, не перегріваючи.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> утеплений кокон зручний восени й узимку.</p>]]></description_ua>
 <price>654</price>
 <price_old>654</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/83891851243959_%2Bfa61f9f770.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-kapitone-molochna-3-6-mis-74518836449393_%2B2e9496a85d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-kapitone-molochna-3-6-mis-44382891655045_%2B34283fecdb.jpg</picture>
@@ -159418,6 +159418,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">97% бавовна, 3% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="10238" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3282451-1ff6u</article>
+<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
+<price>342</price>
+<price_old>342</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/39/40140586519926_%2B062d25caac.jpg</picture>
+<picture>https://letimo.com.ua/content/images/39/89367999397059_%2B3d0cb29eeb.jpg</picture>
+<param name="Колір">чорний</param>
+<param name="Розмір">46см</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="10239" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -159686,6 +159703,40 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/5/42962334677391_%2Bdaa8f6644e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/5/97389410226202_%2Bb2f2d62da5.jpg</picture>
 <param name="Колір">світло-сірий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10256" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3282451-h3xfz</article>
+<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
+<price>342</price>
+<price_old>342</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/7/74626251331184_%2B0e9e5717ff.jpg</picture>
+<picture>https://letimo.com.ua/content/images/7/96645755822747_%2B2d76f845bc.jpg</picture>
+<param name="Колір">кавовий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="10258" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3282451-rv8b1</article>
+<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
+<price>342</price>
+<price_old>342</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/9/81864294822517_%2Bf77ddac441.jpg</picture>
+<picture>https://letimo.com.ua/content/images/9/89336459082426_%2Bdae8fc81e9.jpg</picture>
+<param name="Колір">бежевий</param>
 <param name="Розмір">46см</param>
 <param name="Склад">97% бавовна, 3% еластан</param>
 <param name="страна-производитель">Україна</param>
@@ -173243,6 +173294,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="11515" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3333451-gzdxy</article>
+<name_ua><![CDATA[Одношарова в'язана шапка «Саймон»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Одношарова в'язана шапка  Саймон </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова шапочка з м'якої бавовняної пряжі, нічого зайвого</li><li>В'язка в рубчик вирізняється своєю еластичістю</li><li>Одношарова + з відворотом</li><li>Відворот не закріплений, завдяки чому висоту (глибину) шапки можна регулювати за зручність</li><li>Підійде дітям від 3-х років, а також підліткам та дорослим</li><li>Чудовий варіант для family look</li><li>UNISEX</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 50% бавовна, 50% ПАН</li><li>Розміри (обхват голови): 54 58 см, Універсальний</li><li>Кольори: Корал, Cлива, Червоний, Гірчиця, -0741 Світло-жовтий, М'ята, Салатовий, Блакитний, Фісташковий, Лимонний, Лаванда, Світлий хакі, А Світло-сірий, Пудра, Рожевий, Небесний, Темно-синій, Світла пудра, Бордовий, Хакі, Світло-бежевий, Світло-рожевий, Джинс, Світлий джинс, Антрацит, (857) Білий, Світло-сірий, Бежевий, CTN-86 Індиго, /02 Ментол, Темний беж, Чорний, Кава, /08 Світло-бежевий, Білий, Пастельний хакі</li></ul>]]></description_ua>
+<price>317</price>
+<price_old>317</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/16/75960323095276_%2Ba4fe6477af.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/36350139156001_%2B7fa9bee50b.jpg</picture>
+<param name="Колір">синій</param>
+<param name="Розмір">UNI</param>
+<param name="Склад">50% бавовна, 50% ПАН</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="11526" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -175708,6 +175776,23 @@ SYSTEM "shops.dtd">
 <param name="Склад">бавовна 97% , еластан 3%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="11814" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3357451-n6qi</article>
+<name_ua><![CDATA[Шапка для дівчаток «КітіКіт»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка для дівчаток  КітіКіт </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Двошарова шапка з вушками котика виготовлена з трикотажу в рубчик</li><li>Декорована маленькою блискучою прикрасою у вигляді котика</li><li>Відворот на шапці не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: бавовна 97% , еластан 3%</li><li>Розміри (обхват голови): 48 50 см, 50 52 см, 52 54 см</li><li>Кольори: Антрацит, L030 Рожевий, Таш, L135 Темний беж, L003 Молочний, L012 Світлий беж</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/15/57906416777038_%2Bc4f5a13ee2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/15/71942353396712_%2Be8a3d02e27.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">бавовна 97% , еластан 3%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="11815" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -176692,6 +176777,24 @@ SYSTEM "shops.dtd">
 <param name="Колір">комбінований</param>
 <param name="Розмір">42см</param>
 <param name="Склад">бавовна 97%, лайкра 3%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16390" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3357451</article>
+<name_ua><![CDATA[Шапка для дівчаток «КітіКіт»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Шапка для дівчаток  КітіКіт </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Двошарова шапка з вушками котика виготовлена з трикотажу в рубчик</li><li>Декорована маленькою блискучою прикрасою у вигляді котика</li><li>Відворот на шапці не пришитий, завдяки чому висоту (глибину) шапки можна регулювати за зручністю</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: бавовна 97% , еластан 3%</li><li>Розміри (обхват голови): 48 50 см, 50 52 см, 52 54 см</li><li>Кольори: Антрацит, L030 Рожевий, Таш, L135 Темний беж, L003 Молочний, L012 Світлий беж</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/41/25209093893032_%2B0225239cac.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/99668380115538_%2Bc38eeea278.jpg</picture>
+<picture>https://letimo.com.ua/content/images/41/1440x1800l80mc0/53242063161068.jpg</picture>
+<param name="Колір">рожевий</param>
+<param name="Розмір">48см</param>
+<param name="Склад">бавовна 97% , еластан 3%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="16411" available="true">
@@ -209738,6 +209841,40 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
+   <offer id="15649" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3575451</article>
+<name_ua><![CDATA[Утеплена шапка для новонароджених «Буся»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Утеплена шапка для новонароджених  Буся </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла в'язана шапочка для найменших малюків</li><li>Утеплена флісом по всій площині зсередини</li><li>Для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю голівки, підійде тим, в кого окружність 34-36 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри (обхват голови): 34 36 см, 38 40 см</li><li>Кольори: Білий, Рожевий, Світлий беж, Джинс, Світла пудра, Чорний, Молочний, Світло-сірий</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/50/1440x1800l80mc0/90012203018140.jpg</picture>
+<picture>https://letimo.com.ua/content/images/50/41275016339740_%2B42dd8a2b2f.jpg</picture>
+<param name="Колір">білий</param>
+<param name="Розмір">38см</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="15651" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3575451</article>
+<name_ua><![CDATA[Утеплена шапка для новонароджених «Буся»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Утеплена шапка для новонароджених  Буся </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла в'язана шапочка для найменших малюків</li><li>Утеплена флісом по всій площині зсередини</li><li>Для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю голівки, підійде тим, в кого окружність 34-36 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри (обхват голови): 34 36 см, 38 40 см</li><li>Кольори: Білий, Рожевий, Світлий беж, Джинс, Світла пудра, Чорний, Молочний, Світло-сірий</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/2/57865620748491_%2Bb91f216b03.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/79202858635592_%2B1b8b07e978.jpg</picture>
+<param name="Колір">молочний</param>
+<param name="Розмір">38см</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
    <offer id="15652" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -210330,6 +210467,24 @@ SYSTEM "shops.dtd">
 <param name="Колір">блакитний</param>
 <param name="Розмір">48см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16430" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3575451-1988j</article>
+<name_ua><![CDATA[Утеплена шапка для новонароджених «Буся»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Утеплена шапка для новонароджених  Буся </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Тепла в'язана шапочка для найменших малюків</li><li>Утеплена флісом по всій площині зсередини</li><li>Для малюків 0-1 міс (зверніть увагу - дітки можуть народжуватися одразу з більшою окружністю голівки, підійде тим, в кого окружність 34-36 см)</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</li><li>Розміри (обхват голови): 34 36 см, 38 40 см</li><li>Кольори: Білий, Рожевий, Світлий беж, Джинс, Світла пудра, Чорний, Молочний, Світло-сірий</li></ul>]]></description_ua>
+<price>415</price>
+<price_old>415</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/31/72495485264717_%2Bc87eee86a2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/31/34587329474374_%2B33cad5f106.jpg</picture>
+<picture>https://letimo.com.ua/content/images/31/1440x1800l80mc0/74890603096869.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">38см</param>
+<param name="Склад">основа - 52% віскоза, 26% еластан, 22% нейлон; підклад- 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="16434" available="true">
@@ -217708,6 +217863,24 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/29/49675234739202_%2Bff70af9e83.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/88764921350626_%2B9a2a14c844.jpg</picture>
 <param name="Колір">комбінований</param>
+<param name="Розмір">40см</param>
+<param name="Склад">основа - 100% нейлон; підклад - 100% поліестер (фліс)</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="16131" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3721451</article>
+<name_ua><![CDATA[Зимова шапка з помпонами «Оушен»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Зимова шапка з помпонами  Оушен </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Ніжна в'язана шапочка з пухнастої пряжі</li><li>Утеплена флісом по всій площині зсередини</li><li>Декорована милими помпончиками</li><li>Оснащена зав'язками</li><li>На холодну осінь-зиму</li><li>За віком підійде орієнтовно для діток 9-12 міс</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 100% нейлон; підклад - 100% поліестер (фліс)</li><li>Розміри (обхват голови): 40 42 см, 42 44 см, 44 46 см, 46 48 см</li><li>Кольори: Коричневий, Світлий беж, Бежевий, Світло-рожевий, Чорний, Світла пудра, Білий, Молочний</li></ul>]]></description_ua>
+<price>600</price>
+<price_old>600</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/32/88304313620210_%2B045c234108.jpg</picture>
+<picture>https://letimo.com.ua/content/images/32/88900214629060_%2B8cc71a8a78.jpg</picture>
+<picture>https://letimo.com.ua/content/images/32/88649007883194_%2B22fedbdaba.jpg</picture>
+<param name="Колір">молочний</param>
 <param name="Розмір">40см</param>
 <param name="Склад">основа - 100% нейлон; підклад - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>
