@@ -414,9 +414,12 @@ function main() {
       // 14.12.2026: «Для N товарів автоматично визначена категорія» (звіт імпорту, Prom рахує як «невірні дані») — у товару
       // немає <portal_category_id> або він не той, що в кабінеті. Ставимо категорію групи з кабінету (_data/prom-dict.json → map).
       { const g = (at.match(/group_id="([^"]+)"/) || [])[1] || "s" + (at.match(/\bid="([^"]+)"/) || [])[1]; const vcM = unx((nb.match(/<vendorCode>([\s\S]*?)<\/vendorCode>/) || [])[1]); const cc = (ADULT_CATS[g] && String(ADULT_CATS[g])) || ccat[g] || (map[vcM] ? String(map[vcM]) : null); // 17.12.2026: після «ДоРечі: окрема позиція» група змінилась — категорію беремо і за артикулом
-        if (cc) { const cur = (nb.match(/<portal_category_id>(\d+)<\/portal_category_id>/) || [])[1];
-          if (!cur) { nb = nb.replace(/\s*$/, "\n<portal_category_id>" + cc + "</portal_category_id>\n"); bump("додано portal_category_id з кабінету"); }
-          else if (cur !== cc) { nb = nb.replace(/<portal_category_id>\d+<\/portal_category_id>/, "<portal_category_id>" + cc + "</portal_category_id>"); bump("portal_category_id як у кабінеті"); } } }
+        // 24.12.2026 (Дмитро): категорію визначає сам Prom — у фід іде поточна з кабінету, нові товари без категорії; виправляємо лише явні дурниці (builder/prom-cat-guard.js)
+        let want = cc; try { const nmU = unx((nb.match(/<name_ua>([\s\S]*?)<\/name_ua>/) || [])[1]) || unx((nb.match(/<name>([\s\S]*?)<\/name>/) || [])[1]); want = require("./prom-cat-guard").forFeed((at.match(/\bid="([^"]+)"/) || [])[1], nmU); } catch (e) { console.log("prom-cat-guard: " + e.message); }
+        const cur = (nb.match(/<portal_category_id>(\d+)<\/portal_category_id>/) || [])[1];
+        if (want === "") { if (cur) { nb = nb.replace(/\s*<portal_category_id>\d+<\/portal_category_id>/g, ""); bump("новий товар: категорію визначить Prom"); } }
+        else if (want && !cur) { nb = nb.replace(/\s*$/, "\n<portal_category_id>" + want + "</portal_category_id>\n"); bump("додано portal_category_id з кабінету"); }
+        else if (want && cur !== want) { nb = nb.replace(/<portal_category_id>\d+<\/portal_category_id>/, "<portal_category_id>" + want + "</portal_category_id>"); bump("portal_category_id як у кабінеті"); } }
       nb = nb.replace(/<vendorCode>([\s\S]*?)<\/vendorCode>/, (m0, v) => { const s = unx(v); if (s.length <= 25) return m0; bump("артикул скорочено для Prom (>25)"); return "<vendorCode>" + esc(s.replace(/-/g, "").slice(0, 25)) + "</vendorCode>"; });
       // 15.12.2026 (Дмитро: «хіба всі в наявності?»): товари «(під замовлення)» (ДоРечі шиє ~5–15 роб. днів) не можна позначати
       // «Готово до відправки» (in_stock="true" = товар точно є і готовий до відправки; Prom рахує по них показник успішних замовлень).

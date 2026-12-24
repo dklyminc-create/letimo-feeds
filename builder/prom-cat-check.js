@@ -32,6 +32,7 @@ const RULES = [
   { t: "шарф/снуд", re: P + "(шарф|снуд|хомут|маніш)", ok: [36306, 32503, 36304], to: (g, n) => /жіноч|чоловіч|для жінок/.test(n) ? 32503 : 36306 },
   { t: "пінетки", re: P + "пінетк", ok: [32203], to: () => 32203 },
 ];
+const guard = require("./prom-cat-guard"); let accepted = 0;
 const clear = [], review = [], seen = new Set();
 for (const r of D.rows) {
   const [id, ext, sku, name, cat, cap] = r;
@@ -39,13 +40,16 @@ for (const r of D.rows) {
   for (const R of RULES) {
     if (!new RegExp(R.re).test(n)) continue;
     if (R.ok.includes(cat) || OK[sku]) break;
+    // 24.12.2026 (Дмитро): Prom визначає категорії сам; правимо лише явні дурниці (шапка-шолом у велошоломах тощо)
+    if (!guard.silly(name, cat)) { accepted++; break; }
     const to = R.to(G[ext] || "", n);
     const it = { id, ext, sku, name: String(name).slice(0, 90), type: R.t, cat, cap, to };
     (to ? clear : review).push(it);
     break;
   }
 }
+for (const r of D.rows) { const [id, ext, sku, name, cat, cap] = r; if (OK[sku] || clear.concat(review).some((q) => q.id === id)) continue; const s = guard.silly(name, cat); if (s) clear.push({ id, ext, sku, name: String(name).slice(0, 90), type: s.type, cat, cap, to: s.to }); }
 const out = { at: new Date().toISOString(), src: D.at, total: D.rows.length, clear, review };
 fs.writeFileSync(path.join(ROOT, "_data", "prom-cat-issues.json"), JSON.stringify(out, null, 1));
 const by = (a) => Object.entries(a.reduce((o, x) => { const k = x.type + " у «" + x.cap + "»" + (x.to ? " → " + x.to : ""); o[k] = (o[k] || 0) + 1; return o; }, {})).map(([k, v]) => k + ": " + v).join("; ");
-console.log("PCC: товарів " + D.rows.length + "; однозначних помилок " + clear.length + (clear.length ? " (" + by(clear) + ")" : "") + "; на рішення " + review.length + (review.length ? " (" + by(review) + ")" : ""));
+console.log("PCC: товарів " + D.rows.length + "; прийнято вибір Prom " + accepted + "; однозначних помилок " + clear.length + (clear.length ? " (" + by(clear) + ")" : "") + "; на рішення " + review.length + (review.length ? " (" + by(review) + ")" : ""));
