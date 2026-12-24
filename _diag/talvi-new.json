@@ -1,28 +1,32 @@
 {
- "at": "24.12.2026, 16:38:17",
+ "at": "24.12.2026, 18:37:55",
  "dry": false,
- "talvi": 8129,
+ "talvi": 8138,
  "site_offers": 16465,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
   "cards_existing": 1,
-  "skus": 1,
+  "skus": 9,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 1,
+  "sent": 9,
   "errors": [],
-  "warnings": 1,
-  "sample_log": "[{\"article\":\"TALVI-03142-107026\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6154_107026_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6154_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_6154_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]}]"
+  "warnings": 9,
+  "sample_log": "[{\"article\":\"TALVI-04138-107034\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7161_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7161_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04138-107036\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_716"
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 7,
+ "chars_todo": 7,
+ "chars_sample": [
+  "TALVI-04138-106735: Пудра, темно-сірий, молочний, світло-сірий, темний беж, білий, світлий хакі, капучино, світло-рожевий, світло-бежевий, блакитний, бежевий",
+  "TALVI-04138-106736: Пудра, темно-сірий, молочний, світло-сірий, темний беж, білий, світлий хакі, капучино, світло-рожевий, світло-бежевий, блакитний, бежевий"
+ ],
  "verify": {
-  "ok": 1,
+  "ok": 9,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -32,6 +36,6 @@
   "bad_ex": []
  },
  "cards": [
-  "Демісезонна шапка «Денді» unisex [+в наявну] — 1"
+  "Муслінова панама «Джуніор» [+в наявну] — 9"
  ]
 }
