@@ -154,6 +154,19 @@ function main() {
       du = du.replace(/<\/ul>(?![\s\S]*<\/ul>)/, () => "<li><strong>Розмір:</strong> " + cfg.size[id] + "</li></ul>"); dr = dr.replace(/<\/ul>(?![\s\S]*<\/ul>)/, () => "<li><strong>Размер:</strong> " + cfg.size[id] + "</li></ul>");
     }
     b = put(b, "name_ua", ua); b = put(b, "name", ru); b = put(b, "description_ua", du); if (dr) b = put(b, "description", dr);
+    // --- 24.12.2026: Rozetka скасувала заявку №4923070 — «параметр продубльовано з різними значеннями».
+    // Розмір і Зріст / Окружність голови — той самий розмір двома параметрами (86–92 і 86). Лишаємо один, прив'язаний до довідника, з обома межами.
+    {
+      const szp = ((b.match(/<param name="Розмір"[^>]*>([^<]*)</) || [])[1] || "").trim(); const g = dict[rzOf[get(b, "categoryId")]] || {};
+      const rng = szp.match(/^(\d{2,3})\s*[–-]\s*(\d{2,3})(?:\s*см)?(?:\s*\(.*\))?$/); const hp = b.match(/<param name="Зріст" paramid="(\d+)"[^>]*>([^<]*)<\/param>/);
+      if (rng && hp && !/,/.test(hp[2]) && g["Зріст"]) {
+        const v = [rng[1], rng[2]].map((n) => [n, g["Зріст"].vals[n]]).filter((q) => q[1]);
+        if (v.length === 2) { b = b.replace(hp[0], () => `<param name="Зріст" paramid="${hp[1]}" valueid="${v.map((q) => q[1]).join(", ")}">${v.map((q) => q[0]).join(", ")}</param>`); bump("зріст: обидві межі"); }
+      }
+      if (/<param name="Зріст">/.test(b) && szp) { // категорія без «Зросту» в довіднику: діапазон тримаємо в «Розмірі», одиночний розмір — у «Зрості»
+        const drop = rng && !cfg.height[id] ? "Зріст" : "Розмір"; b = b.replace(new RegExp('<param name="' + drop + '"[^>]*>[^<]*</param>\\s*'), ""); bump("дубль «" + drop + "» прибрано");
+      } else if (/<param name="(?:Зріст|Окружність голови)" paramid=/.test(b)) { const b1 = b.replace(/<param name="Розмір"[^>]*>[^<]*<\/param>\s*/, ""); if (b1 !== b) { b = b1; bump("дубль «Розмір» прибрано"); } }
+    }
     if (b !== body) bump("карток змінено");
     return `<offer${attrs}>${b}</offer>`;
   });
