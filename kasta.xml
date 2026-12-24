@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 00:38">
+<yml_catalog date="2026-12-25 01:09">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -17392,7 +17392,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3396" available="true">
+   <offer id="3396" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -17401,7 +17401,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків допомагає під час привчання до горщика. Це не заміна підгузка: малюк відчуває, що мокро, і швидше вчиться проситися.</p><h3>Що важливо</h3><ul><li>Чотири шари: бавовняна махра до тіла, поглинальний шар, махра на мембрані й бавовняний трикотаж зовні.</li><li>Мембрана затримує вологу   підлога й меблі лишаються сухими.</li><li>Без кнопок і липучок: дитина вчиться знімати трусики сама.</li><li>Розмір за вагою: 1   6 11 кг, 2   9 15 кг, 3   12 17 кг.</li></ul><h3>Догляд</h3><p>Прати в пральній машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть. Якщо потрібна повна сухість, краще обрати багаторазові підгузки.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/84411210730008_%2B1dd03552bc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/60910338393019_%2B16b03cb663.jpg</picture>
 <picture>https://letimo.com.ua/content/images/47/92676634670944_%2B763efff39b.jpg</picture>
