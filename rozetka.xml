@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-25 07:40">
+<yml_catalog date="2026-12-25 08:16">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -263342,7 +263342,7 @@ SYSTEM "shops.dtd">
 <picture>https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/43/1000x1000l80nn0/42266974549506.jpg</picture>
 <picture>https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/43/450x800l80nn0/94884431367499.jpg</picture>
 </offer>
-<offer id="93289268" available="false">
+<offer id="93289268" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1122</categoryId>
 <vendor>ДоРечі</vendor>
@@ -263352,7 +263352,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Молочний зимовий снуд з вовною мериноса замість шарфа. Він не розв'язується на прогулянці і надійно закриває шию.</p><p>Один розмір для дітей до 3 років. Розрахований на температуру від +5 до -20 °C. Пряжа така ж, як у молочної шапки з мериносом, тож їх зручно брати комплектом.</p><p>Догляд: лише ручне прання.</p>]]></description_ua>
 <price>460</price>
 <price_old>460</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 
 <param name="Колір">молочний</param>
 <param name="Розмір">-</param>
