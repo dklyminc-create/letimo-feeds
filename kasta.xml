@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 00:16">
+<yml_catalog date="2026-12-26 00:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -132622,7 +132622,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="7548" available="true">
+   <offer id="7548" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1173</categoryId>
 <vendor>DINOSTER</vendor>
@@ -132631,7 +132631,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Відкрийте для себе дивовижний світ динозаврів разом з командою DINOSTER! Завдяки своїм пригодам, четверо друзів долають великі випробування, щоб захистити динозаврів. Вітаємо у команді DINOSTER!</p><p>Грайте, колекціонуйте і прокачуйте гру до нового рівня! З динозавром-трансформером DINOSTER - ПУРПУРОВИЙ РАПТОР-БОТ ви зможете перенестися у дивовижний світ трансформерів і відчути себе справжнім колекціонером! Раптор-боти чи Птера-боти, а може усі? Збирайте свою унікальну колекцію дино-ботів, щоб поринути у неповторні пригоди разом з Dinoster!</p><ul> <li>Перед грою обов язково ознайомтесь з інструкцією.</li> <li>Багато етапів трансформації роблять гру більш захопливою.</li> <li>Рухомі та знімні елементи додають іграшці динамічності, тож ви можете поставити дино-бота у різні пози.</li> <li>Деталізований дизайн з напівпрозорими і кольоровими елементами точно відтворює героя з мультсеріалу.</li> <li>Зручне зберігання: складіть іграшку у початкову компактну форму і покладіть до боксу.</li> <li>Завдяки прозорим дверцятам ви завжди можете бачити, який герой схований всередині.</li> <li>Бокси можна з єднувати між собою горизонтально і вертикально завдяки особливим виступам по боках і внизу.</li> <li>На боксах є відповідний номер вашого дино-бота й емблема Dinoster.</li></ul><p>У комплект входить:</p><ul> <li>1 динозавр-трансформер;</li> <li>1 бокс для зберігання іграшки;</li> <li>інструкція.</li></ul><p>Зберіть усіх дино-ботів Dinoster!</p><p>Шукайте нові серії про пригоди Dinoster українською мовою на Youtube.</p><p>Рекомендовано для дітей від 5 років.</p>]]></description_ua>
 <price>730</price>
 <price_old>730</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/49/40416095032355_%2Bb8e22e5011.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/32998853703290_%2B32dcd54112.jpg</picture>
 <picture>https://letimo.com.ua/content/images/49/55458283043989_%2B9668c0823f.jpg</picture>
@@ -159724,23 +159724,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">97% бавовна, 3% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="10258" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3282451-rv8b1</article>
-<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
-<price>342</price>
-<price_old>342</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/9/81864294822517_%2Bf77ddac441.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/89336459082426_%2Bdae8fc81e9.jpg</picture>
-<param name="Колір">бежевий</param>
-<param name="Розмір">46см</param>
-<param name="Склад">97% бавовна, 3% еластан</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="10259" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -159975,23 +159958,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/23/99054830464270_%2B24249f668b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/43069658763235_%2B3b5e66a4f2.jpg</picture>
 <param name="Колір">сірий</param>
-<param name="Розмір">50-54</param>
-<param name="Склад">97% бавовна, 3% еластан</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="10274" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3282451-rv8b1</article>
-<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
-<price>342</price>
-<price_old>342</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/25/39720794047844_%2Bb4e56fcf65.jpg</picture>
-<picture>https://letimo.com.ua/content/images/25/41672735826609_%2B1d7b5bd113.jpg</picture>
-<param name="Колір">бежевий</param>
 <param name="Розмір">50-54</param>
 <param name="Склад">97% бавовна, 3% еластан</param>
 <param name="страна-производитель">Україна</param>
@@ -162343,6 +162309,40 @@ SYSTEM "shops.dtd">
 <param name="Колір">білий</param>
 <param name="Розмір">54см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="17028" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3282451-rv8b1</article>
+<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
+<price>342</price>
+<price_old>342</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/29/92747584741662_%2B3ff8282938.jpg</picture>
+<picture>https://letimo.com.ua/content/images/29/46478706208462_%2Ba4a4939a6f.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">46см</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
+<param name="страна-производитель">Україна</param>
+</offer>
+   <offer id="17031" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>1128</categoryId>
+<vendor>Talvi</vendor>
+<article>LT3282451-rv8b1</article>
+<name_ua><![CDATA[Базова шапка в рубчик «Бейз»]]></name_ua>
+<description_ua><![CDATA[<p><strong>Базова шапка в рубчик  Бейз </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Базова, однотонна шапка виготовлена з високоякісної бавовни в рубчик</li><li>Декорована фірмовою нашивкою talvi</li><li>Двошарова</li><li>Для діток 1-2 рочки</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: 97% бавовна, 3% еластан</li><li>Розміри (обхват голови): 46 48 см, 50 52 см, 52 54 см, 54 56 см</li><li>Кольори: -1746 Корал, L168 Чорний, L165 Темно-синій, Світлий беж, -1419 Персик, Помаранчевий, -4250 Індиго, L073 Блакитний, -1763 Червоний, Гірчиця, L064 Лаванда, L036 Світло-рожевий, L002 Білий, -0110 Світлий хакі, KZ050 Джинс, -0116 М'ята, L035 Малина, Світло-сірий меланж, Сірий меланж, Мокко, KT077 Сірий, Темний беж, Персик, KZ0414 Оливковий, L080 Індиго, Гірчичний, Темна фріза, KZ050 Сірий, Чорний, Бежевий, L110 Зелений, L046 Помаранчевий, L003 Молочний, Темна пудра, Сірий, -4034 Темний джинс, L030 Рожевий</li></ul>]]></description_ua>
+<price>342</price>
+<price_old>342</price_old>
+<stock_quantity>2</stock_quantity>
+<picture>https://letimo.com.ua/content/images/32/34213668794111_%2Bed6660d572.jpg</picture>
+<picture>https://letimo.com.ua/content/images/32/67722789570102_%2B14876c0c56.jpg</picture>
+<param name="Колір">бежевий</param>
+<param name="Розмір">50-54</param>
+<param name="Склад">97% бавовна, 3% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="10515" available="true">
