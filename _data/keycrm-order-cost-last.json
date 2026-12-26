@@ -1,29 +1,67 @@
 {
  "mode": "live",
- "at": "2026-12-26T15:38:34.243Z",
+ "at": "2026-12-26T18:38:17.198Z",
  "resolved": [
   {
-   "order": 441,
-   "sku": "LT1719451",
-   "name": "Колекційна фігурка Pop Top Lucky Emma - Свято дня народження",
-   "price": 697,
-   "cost": 369.6,
-   "art": "MJ-000028",
-   "why": "Kiddisvit дроп"
+   "order": 444,
+   "sku": "TALVI-02403-84674",
+   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
+   "price": 270,
+   "cost": 45,
+   "art": "TALVI-02403-84674",
+   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
+  },
+  {
+   "order": 443,
+   "sku": "TALVI-02403-84674",
+   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
+   "price": 270,
+   "cost": 45,
+   "art": "TALVI-02403-84674",
+   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
+  },
+  {
+   "order": 442,
+   "sku": "TALVI-02403-84674",
+   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
+   "price": 270,
+   "cost": 45,
+   "art": "TALVI-02403-84674",
+   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
   }
  ],
  "unresolved": [],
  "write": [
   {
-   "order": 441,
+   "order": 444,
    "status": 202,
    "okItems": true,
    "okTotal": true,
    "okCost": true,
-   "before_total": 697,
-   "after_total": 697,
+   "before_total": 270,
+   "after_total": 270,
+   "err": ""
+  },
+  {
+   "order": 443,
+   "status": 202,
+   "okItems": true,
+   "okTotal": true,
+   "okCost": true,
+   "before_total": 270,
+   "after_total": 270,
+   "err": ""
+  },
+  {
+   "order": 442,
+   "status": 202,
+   "okItems": true,
+   "okTotal": true,
+   "okCost": true,
+   "before_total": 270,
+   "after_total": 270,
    "err": ""
   }
  ],
- "orders_to_update": 1
+ "orders_to_update": 3
 }
