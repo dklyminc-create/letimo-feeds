@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26 16:10">
+<yml_catalog date="2026-12-26 16:40">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -42435,7 +42435,7 @@
 <param name="Сезон" paramcode="2295" valuecode="77e9f945d07e0156186bbc3bfb392a2a,c66f6045e0a38e52f7672d3e8e959bba,34599b6fc5a568ddbc6f1f0386aa00e3,de6d5cc818b5178c70e98676a7225c34">весна,літо,осінь,зима</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59474de517e96">для хлопчиків,для дівчаток</param>
 </offer>
-<offer id="2127311649" available="true">
+<offer id="2127311649" available="false">
 <price>495</price>
 <category code="2428">Штани дитячі</category>
 <attribute_set code="2428">Штани дитячі</attribute_set>
@@ -307934,39 +307934,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-</offer>
-<offer id="TALVI-04840-101051" available="true">
-<price>780</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитячий шолом утеплений з тедді «Лапатик» Talvi, темний беж, 46–48 см</name>
-<name lang="ru">Детский шлем утепленный из тедди "Лапатик" Talvi, темный беж, 46-48 см</name>
-<picture>https://letimo.com.ua/content/images/38/62246087278460_+293a35a0aa.jpg</picture>
-<picture>https://letimo.com.ua/content/images/38/74688627132477_+5c90107d4a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/38/41169172152281_+6352a23a5f.jpg</picture>
-<description lang="ua">&lt;p&gt;Утеплений шолом  Лапатик  від Talvi   м'який пухнастий капор з тканини тедді з милими вушками ведмежати. Зсередини   теплий фліс, тож голівка й шийка дитини захищені від вітру в холодну осінь і взимку.&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Верх:&lt;/strong&gt; тедді   20% віскоза, 80% поліестер&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Підкладка:&lt;/strong&gt; 100% поліестер (фліс)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; на ґудзики під підборіддям&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Декор:&lt;/strong&gt; вушка&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Сезон:&lt;/strong&gt; зима, демісезон&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Для кого:&lt;/strong&gt; унісекс   для дівчинки і хлопчика&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Порада щодо розміру:&lt;/strong&gt; шолом великомірить   за посадкою він відповідає розміру на крок меншому, ніж зазначено. Перед замовленням виміряйте обхват голови дитини.&lt;/p&gt; &lt;p&gt;Український виробник Talvi. Товар у наявності в бутику LETIMO у Володимирі (вул. Роксолани, 3)   доставка Новою Поштою по всій Україні або самовивіз.&lt;/p&gt;</description>
-<description lang="ru"><![CDATA[<p>Утепленный шлем Лопатик от Talvi мягкий пушистый копор из ткани тедди с милыми ушками медвежонка. Изнутри теплый флис, поэтому головка и горлышко ребенка защищены от ветра в холодную осень и зимой.</p><ul><li> <strong>Верх:</strong> тедди 20% вискоза, 80% полиэстер</li><li> <strong>Подкладка:</strong> 100% полиэстер (флис)</li><li> <strong>Застежка:</strong> на пуговицы под подбородком</li><li> <strong>Декор:</strong> ушки</li><li> <strong>Сезон:</strong> зима, демисезон</li><li> <strong>Для кого:</strong> унисекс для девочки и мальчика</li></ul><p> <strong>Совет по размеру:</strong> шлем крупномерит по посадке он соответствует размеру на шаг меньше, чем указано. Перед заказом измерьте обхват головы ребенка.</p><p> Украинский изготовитель Talvi. Товар в наличии в бутике LETIMO во Владимире (ул. Роксоланы, 3) доставка Новой почтой по всей Украине или самовывоз.</p>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Лапатик]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - 20% віскоза, 80% поліестер, низ - 100% поліестер (фліс)</param>
-<param name="Вид" paramcode="51" valuecode="dvtux1vbuggitmif">шапка-шолом</param>
-<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de512e74,59474de5123ea">поліестер,віскоза,фліс</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="596687299a834">темний беж</param>
-<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
 </offer>
 <offer id="TALVI-04784-100601" available="true">
 <price>780</price>
