@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 18:10">
+<yml_catalog date="2026-12-26 18:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -81273,7 +81273,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4630" available="true">
+   <offer id="4630" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1110</categoryId>
 <vendor>MagBaby</vendor>
@@ -81282,7 +81282,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Утеплений комплект у пологовий &laquo;Cozy&raquo; із сорочечкою &mdash; м&#39;який теплий комплект на перші дні після народження.</p>    <h3>Що важливо</h3>    <ul>   <li>Склад: 100% бавовна.</li>   <li>Сорочечка не вдягається через голову.</li>   <li>Легкий доступ до пупкової ранки &mdash; тканина її не торкається.</li>   <li>Розрахований на перші дні малюка.</li>  </ul>    <h3>Догляд</h3>    <p>Прати при 30&ndash;40 &deg;C, сушити природним способом.</p>    <p><strong>Порада LETIMO:</strong> покладіть комплект у сумку в пологовий.</p>  ]]></description_ua>
 <price>1074</price>
 <price_old>1074</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/47065903831918_%2Be3532c6dfb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/59332265700725_%2Be04025523c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/85406166966473_%2B662f776f41.jpg</picture>
@@ -174642,7 +174642,7 @@ SYSTEM "shops.dtd">
 <price>400</price>
 <price_old>400</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/97526280985325.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/97526280985325_%2B3890275f5a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/69629413267570_%2Bb06b987c01.jpg</picture>
 <param name="Колір">світло-рожевий</param>
 <param name="Розмір">48см</param>
@@ -174762,7 +174762,7 @@ SYSTEM "shops.dtd">
 <price_old>460</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/36800578126161_%2B037569d698.jpg</picture>
-<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/89931119561969.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/89931119561969_%2Bd17186be76.jpg</picture>
 <param name="Колір">чорний</param>
 <param name="Розмір">50-54</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>

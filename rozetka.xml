@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 18:10">
+<yml_catalog date="2026-12-26 18:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -104955,7 +104955,7 @@ SYSTEM "shops.dtd">
 <param name="Кількість предметів">5</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4630" available="true">
+   <offer id="4630" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1110</categoryId>
 <vendor>MagBaby</vendor>
@@ -104966,7 +104966,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Утепленный комплект в родильный Cozy с распашонкой — мягкий теплый комплект на первые дни после рождения.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Распашонка не одевается через голову.</li><li> Легкий доступ к пупочной ранке – ткань ее не касается.</li><li> Рассчитан на первые дни малыша.</li></ul><h3> Уход</h3><p> Стирать при 30–40 °C, сушить естественным способом.</p><p> <strong>Совет:</strong> положите комплект в сумку в родильный.</p>]]></description>
 <price>1077</price>
 <price_old>1077</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/31/47065903831918_%2Be3532c6dfb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/59332265700725_%2Be04025523c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/31/85406166966473_%2B662f776f41.jpg</picture>
@@ -205899,7 +205899,7 @@ SYSTEM "shops.dtd">
 <price>436</price>
 <price_old>436</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/97526280985325.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/97526280985325_%2B3890275f5a.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
 <param name="Розмір">48–52 см</param>
 <param name="Склад">50% віскоза, 22% нейлон, 28% ПБТНа осінь-весну</param>
