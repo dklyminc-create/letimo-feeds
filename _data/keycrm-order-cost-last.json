@@ -1,27 +1,9 @@
 {
  "mode": "live",
- "at": "2026-12-26T18:38:17.198Z",
+ "at": "2026-12-26T19:08:08.470Z",
  "resolved": [
   {
-   "order": 444,
-   "sku": "TALVI-02403-84674",
-   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
-   "price": 270,
-   "cost": 45,
-   "art": "TALVI-02403-84674",
-   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
-  },
-  {
-   "order": 443,
-   "sku": "TALVI-02403-84674",
-   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
-   "price": 270,
-   "cost": 45,
-   "art": "TALVI-02403-84674",
-   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
-  },
-  {
-   "order": 442,
+   "order": 445,
    "sku": "TALVI-02403-84674",
    "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
    "price": 270,
@@ -33,27 +15,7 @@
  "unresolved": [],
  "write": [
   {
-   "order": 444,
-   "status": 202,
-   "okItems": true,
-   "okTotal": true,
-   "okCost": true,
-   "before_total": 270,
-   "after_total": 270,
-   "err": ""
-  },
-  {
-   "order": 443,
-   "status": 202,
-   "okItems": true,
-   "okTotal": true,
-   "okCost": true,
-   "before_total": 270,
-   "after_total": 270,
-   "err": ""
-  },
-  {
-   "order": 442,
+   "order": 445,
    "status": 202,
    "okItems": true,
    "okTotal": true,
@@ -63,5 +25,5 @@
    "err": ""
   }
  ],
- "orders_to_update": 3
+ "orders_to_update": 1
 }
