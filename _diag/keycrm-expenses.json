@@ -1,5 +1,5 @@
 {
- "at": "26.12.2026, 17:46:04",
+ "at": "26.12.2026, 22:12:36",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 258,
+ "orders": 262,
  "groups": {
   "1": 1,
   "2": 2,
@@ -65,35 +65,16 @@
   },
   "exact": 25
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 440,
-   "src": 6,
-   "amount": 101.2,
-   "desc": "Комісія Kasta · авто",
-   "total": 460
-  },
-  {
-   "op": "add",
-   "order": 438,
-   "src": 6,
-   "amount": 0.6,
-   "desc": "Комісія Kasta 100.6 − бонус Kasta 100 (Kasta його компенсує) · авто",
-   "total": 492
-  }
- ],
- "plan_by": {
-  "add:kasta": 2
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 2,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 2,
+  "added": 0,
   "canceled": 0,
-  "ok": 158
+  "ok": 160
  }
 }
