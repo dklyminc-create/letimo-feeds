@@ -1,29 +1,49 @@
 {
  "mode": "live",
- "at": "2026-12-26T19:08:08.470Z",
+ "at": "2026-12-26T22:07:47.876Z",
  "resolved": [
   {
-   "order": 445,
-   "sku": "TALVI-02403-84674",
-   "name": "Хутряна шапка «Вушанка», молочний, 54–58 см",
-   "price": 270,
-   "cost": 45,
-   "art": "TALVI-02403-84674",
-   "why": "каталог KeyCRM (TV-VUSHANKA-MOL-5458)"
+   "order": 447,
+   "sku": "LT83344795",
+   "name": "Рукавички з вовною мериноса Чорні",
+   "price": 359,
+   "cost": 230,
+   "art": "DR-2061",
+   "why": "сайт 460 ÷ 2"
+  },
+  {
+   "order": 446,
+   "sku": "2429461866",
+   "name": "Дитячі флісові рукавиці Diego, Чорні 2",
+   "price": 346,
+   "cost": 183,
+   "art": "2429461866",
+   "why": "MagBaby кабінет"
   }
  ],
  "unresolved": [],
  "write": [
   {
-   "order": 445,
+   "order": 447,
    "status": 202,
    "okItems": true,
    "okTotal": true,
    "okCost": true,
-   "before_total": 270,
-   "after_total": 270,
+   "before_total": 359,
+   "after_total": 359,
+   "err": ""
+  },
+  {
+   "order": 446,
+   "status": 202,
+   "okItems": true,
+   "okTotal": true,
+   "okCost": true,
+   "before_total": 346,
+   "after_total": 346,
    "err": ""
   }
  ],
- "orders_to_update": 1
+ "site_export": 16503,
+ "orders_to_update": 2
 }
