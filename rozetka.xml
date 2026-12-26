@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 14:14">
+<yml_catalog date="2026-12-26 14:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -92131,7 +92131,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Вафельне полотно</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4091" available="true">
+   <offer id="4091" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -92142,7 +92142,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Муфта-перчатки для коляски в цвете Nikola черные тепло для рук родителей на зимних прогулках.</p><h3> Что важно</h3><ul><li> Раздельные перчатки подходят к коляскам с раздельными ручками.</li><li> Теплые внутри.</li><li> Крепятся на ручки коляски.</li><li> Впоследствии можно носить как обычные перчатки.</li></ul><h3> Уход</h3><p> Деликатная стирка при 30 °C.</p><p> <strong>Совет:</strong> практичный подарок молодым родителям на зиму.</p>]]></description>
 <price>969</price>
 <price_old>969</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/52564618601994_%2B184bbc8b19.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/89641762682209_%2B84bea9c834.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/88259958146815_%2Ba6c56424ca.jpg</picture>

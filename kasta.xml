@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 14:14">
+<yml_catalog date="2026-12-26 14:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -71246,7 +71246,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Вафля - 100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4091" available="true">
+   <offer id="4091" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -71255,7 +71255,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муфта-рукавиці для коляски в кольорі  Nikola чорні    тепло для рук батьків на зимових прогулянках.</p><h3>Що важливо</h3><ul><li>Роздільні рукавиці   підходять до колясок із роздільними ручками.</li><li>Теплі всередині.</li><li>Кріпляться на ручки коляски.</li><li>Згодом можна носити як звичайні рукавиці.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30  C.</p><p><strong>Порада LETIMO:</strong> практичний подарунок молодим батькам на зиму.</p>]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/42/52564618601994_%2B184bbc8b19.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/89641762682209_%2B84bea9c834.jpg</picture>
 <picture>https://letimo.com.ua/content/images/42/88259958146815_%2Ba6c56424ca.jpg</picture>
@@ -172185,7 +172185,7 @@ SYSTEM "shops.dtd">
 <price_old>317</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/18268985708685_%2Bbb6837a570.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/62002067382988_%2Befbeb3b982.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/1440x1800l80mc0/62002067382988.jpg</picture>
 <param name="Колір">синій</param>
 <param name="Розмір">46см</param>
 <param name="Склад">97% бавовна, 3% еластан</param>
