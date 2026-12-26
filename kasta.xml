@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 16:15">
+<yml_catalog date="2026-12-26 16:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -28824,7 +28824,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">70% бавовна 30% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1869" available="true">
+   <offer id="1869" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11471</categoryId>
 <vendor>MagBaby</vendor>
@@ -28833,7 +28833,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Штани-банани  Lilian    літні штани з двонитки, які тримають форму.</p><h3>Що важливо</h3><ul><li>Склад: 70% бавовна, 30% поліестер.</li><li>Двонитка з дрібною петлею всередині.</li><li>Широка зручна гумка на талії.</li><li>У серії є худі й шорти  Lilian .</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30  C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> штани легко поєднати з футболками й худі.</p>]]></description_ua>
 <price>594</price>
 <price_old>594</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/90483626214442_%2B40e81514ca.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/shtany-lilian-chorni-86-12-18-mes.-uniseks-69595193749139_%2Bbe163ecd30.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/shtany-lilian-chorni-86-12-18-mes.-uniseks-50531146412383_%2Bef60ea2e76.jpg</picture>
@@ -215503,24 +215503,6 @@ SYSTEM "shops.dtd">
 <picture>https://letimo.com.ua/content/images/33/75636992103150_%2B9c4056ec28.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/14139812732392_%2Bb00a28a2ee.jpg</picture>
 <param name="Колір">комбінований</param>
-<param name="Розмір">46см</param>
-<param name="Склад">верх - 20% віскоза, 80% поліестер, низ - 100% поліестер (фліс)</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="16687" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3665451-rv8b1</article>
-<name_ua><![CDATA[Шолом утеплений з тедді «Лапатик» з вушками]]></name_ua>
-<description_ua><![CDATA[<p>Утеплений шолом  Лапатик  від Talvi   м'який пухнастий капор з тканини тедді з милими вушками ведмежати. Зсередини   теплий фліс, тож голівка й шийка дитини захищені від вітру в холодну осінь і взимку.</p> <ul> <li><strong>Верх:</strong> тедді   20% віскоза, 80% поліестер</li> <li><strong>Підкладка:</strong> 100% поліестер (фліс)</li> <li><strong>Застібка:</strong> на ґудзики під підборіддям</li> <li><strong>Декор:</strong> вушка</li> <li><strong>Сезон:</strong> зима, демісезон</li> <li><strong>Для кого:</strong> унісекс   для дівчинки і хлопчика</li> </ul> <p><strong>Порада щодо розміру:</strong> шолом великомірить   за посадкою він відповідає розміру на крок меншому, ніж зазначено. Перед замовленням виміряйте обхват голови дитини.</p> <p>Український виробник Talvi. Товар у наявності в бутику LETIMO у Володимирі (вул. Роксолани, 3)   доставка Новою Поштою по всій Україні або самовивіз.</p>]]></description_ua>
-<price>780</price>
-<price_old>780</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/38/62246087278460_%2B293a35a0aa.jpg</picture>
-<picture>https://letimo.com.ua/content/images/38/74688627132477_%2B5c90107d4a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/38/41169172152281_%2B6352a23a5f.jpg</picture>
-<param name="Колір">бежевий</param>
 <param name="Розмір">46см</param>
 <param name="Склад">верх - 20% віскоза, 80% поліестер, низ - 100% поліестер (фліс)</param>
 <param name="страна-производитель">Україна</param>

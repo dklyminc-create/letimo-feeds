@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 16:15">
+<yml_catalog date="2026-12-26 16:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -37265,7 +37265,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1014021">80</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 </offer>
-   <offer id="1869" available="true">
+   <offer id="1869" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1147</categoryId>
 <vendor>MagBaby</vendor>
@@ -37276,7 +37276,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Брюки-бананы Lilian летние брюки с двуниткой, которые держат форму.</p><h3> Что важно</h3><ul><li> Состав: 70% хлопок, 30% полиэстер.</li><li> Двунитка с мелкой петлей внутри.</li><li> Широкая удобная резинка на талии.</li><li> В серии есть худые и шорты Lilian.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> штаны легко соединить с футболками и тощие.</p>]]></description>
 <price>594</price>
 <price_old>594</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/90483626214442_%2B40e81514ca.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/shtany-lilian-chorni-86-12-18-mes.-uniseks-69595193749139_%2Bbe163ecd30.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/shtany-lilian-chorni-86-12-18-mes.-uniseks-50531146412383_%2Bef60ea2e76.jpg</picture>
@@ -252254,26 +252254,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/36886678691984_%2B100371597b.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1094473">Пудровий</param>
-<param name="Розмір">46–48 см</param>
-<param name="Склад">верх - 20% віскоза, 80% поліестер, низ - 100% поліестер (фліс)</param>
-<param name="Окружність голови" paramid="232291" valueid="3518635, 3518647">46, 48</param>
-<param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416552">1.5 року</param>
-</offer>
-   <offer id="16687" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3665451-rv8b1</article>
-<name><![CDATA[Шлем утепленный из тедди «Лапатик» с ушками Talvi бежевый 46–48 см]]></name>
-<name_ua><![CDATA[Шолом утеплений з тедді «Лапатик» з вушками Talvi бежевий 46–48 см]]></name_ua>
-<description_ua><![CDATA[<p>Утеплений шолом  Лапатик  від Talvi   м'який пухнастий капор з тканини тедді з милими вушками ведмежати. Зсередини   теплий фліс, тож голівка й шийка дитини захищені від вітру в холодну осінь і взимку.</p> <ul> <li><strong>Верх:</strong> тедді   20% віскоза, 80% поліестер</li> <li><strong>Підкладка:</strong> 100% поліестер (фліс)</li> <li><strong>Застібка:</strong> на ґудзики під підборіддям</li> <li><strong>Декор:</strong> вушка</li> <li><strong>Сезон:</strong> зима, демісезон</li> <li><strong>Для кого:</strong> унісекс   для дівчинки і хлопчика</li> </ul> <p><strong>Порада щодо розміру:</strong> шолом великомірить   за посадкою він відповідає розміру на крок меншому, ніж зазначено. Перед замовленням виміряйте обхват голови дитини.</p> ]]></description_ua>
-<description><![CDATA[<p>Утепленный шлем Лопатик от Talvi мягкий пушистый копор из ткани тедди с милыми ушками медвежонка. Изнутри теплый флис, поэтому головка и горлышко ребенка защищены от ветра в холодную осень и зимой.</p><ul><li> <strong>Верх:</strong> тедди 20% вискоза, 80% полиэстер</li><li> <strong>Подкладка:</strong> 100% полиэстер (флис)</li><li> <strong>Застежка:</strong> на пуговицы под подбородком</li><li> <strong>Декор:</strong> ушки</li><li> <strong>Сезон:</strong> зима, демисезон</li><li> <strong>Для кого:</strong> унисекс для девочки и мальчика</li></ul><p> <strong>Совет по размеру:</strong> шлем крупномерит по посадке он соответствует размеру на шаг меньше, чем указано. Перед заказом измерьте обхват головы ребенка.</p>]]></description>
-<price>780</price>
-<price_old>780</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/38/62246087278460_%2B293a35a0aa.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
 <param name="Розмір">46–48 см</param>
 <param name="Склад">верх - 20% віскоза, 80% поліестер, низ - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518635, 3518647">46, 48</param>
