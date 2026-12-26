@@ -1,5 +1,5 @@
 {
- "at": "26.12.2026, 10:48:09",
+ "at": "26.12.2026, 17:46:04",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 255,
+ "orders": 258,
  "groups": {
   "1": 1,
   "2": 2,
@@ -34,11 +34,11 @@
   "21": 4
  },
  "kasta_sample": {
-  "order": 431,
-  "kasta": "S5ZX855",
-  "total": 283,
-  "comm": 69.74,
-  "bonus": 34
+  "order": 440,
+  "kasta": "S5ZZDSM",
+  "total": 460,
+  "comm": 101.2,
+  "bonus": 0
  },
  "epi_sample": {
   "order": 417,
@@ -59,21 +59,40 @@
   }
  },
  "kasta": {
-  "n": 2,
+  "n": 4,
   "api": {
-   "200": 4
+   "200": 6
   },
   "exact": 25
  },
- "plan_sample": [],
- "plan_by": {},
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 440,
+   "src": 6,
+   "amount": 101.2,
+   "desc": "Комісія Kasta · авто",
+   "total": 460
+  },
+  {
+   "op": "add",
+   "order": 438,
+   "src": 6,
+   "amount": 0.6,
+   "desc": "Комісія Kasta 100.6 − бонус Kasta 100 (Kasta його компенсує) · авто",
+   "total": 492
+  }
+ ],
+ "plan_by": {
+  "add:kasta": 2
+ },
  "verify": {
-  "ok": 0,
+  "ok": 2,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 0,
+  "added": 2,
   "canceled": 0,
   "ok": 158
  }
