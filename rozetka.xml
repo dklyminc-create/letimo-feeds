@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-26 07:11">
+<yml_catalog date="2026-12-26 07:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -252410,7 +252410,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013664">92</param>
 <param name="Стать" paramid="144168" valueid="1355336">Для дівчаток</param>
 </offer>
-   <offer id="15984" available="true">
+   <offer id="15984" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1148</categoryId>
 <vendor>Без бренду</vendor>
@@ -252421,7 +252421,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Праздничный образ с утра под елкой до ужина с семьей.</strong></p><p> Новогодняя детская пижама-костюм: рубашка на пуговицах с отложным воротничком и брюки с ярким праздничным принтом елки, леденцы, веточки падуба, елочные шарики, шапки Санты и снежинки. Рукава и брюки украшены белым плюшевым мехом, как у костюма Санты.</p><h2> Что в комплекте</h2><ul><li> <strong>Рубашка</strong> на пуговицах с отложным воротничком.</li><li> <strong>Брюки</strong> с белыми плюшевыми манжетами.</li><li> <strong>Шапка Санты</strong> с белым меховым отворотом и помпоном.</li><li> <strong>Тапочки</strong> с тем же принтом.</li></ul><h2> Почему его выбирают</h2><ul><li> <strong>Готовый образ</strong> для новогодних фото, утра в садике и встречи с Николаем ничего не нужно докупать.</li><li> <strong>Мягкая ткань</strong> , приятная к телу.</li><li> <strong>Унисекс</strong> подходит и мальчикам, и девочкам; можно одеть братика и сестренку одинаково.</li><li> <strong>Подарок</strong> , который ребенок сразу захочет надеть.</li></ul><p> <strong>Размеры:</strong> 9 мес. Цвет красный.</p>]]></description>
 <price>655</price>
 <price_old>655</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/800x1000l80nn0/16184898865866.png</picture>
 <param name="Колір">червоний</param>
 <param name="Зріст">74</param>
