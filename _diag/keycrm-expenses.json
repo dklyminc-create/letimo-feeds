@@ -1,5 +1,5 @@
 {
- "at": "27.12.2026, 08:00:14",
+ "at": "27.12.2026, 15:38:19",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -41,21 +41,21 @@
   "bonus": 101
  },
  "epi_sample": {
-  "order": 417,
-  "uuid": "5f63ee85-e40a-404c-9577-7687ab84a043",
+  "order": 429,
+  "uuid": "3479c42c-f7d5-483d-a8e3-3cd507893bab",
   "http": 200,
-  "body": "{\"orderId\":\"5f63ee85-e40a-404c-9577-7687ab84a043\",\"orderNumber\":\"59701559\",\"orderTotal\":1590,\"orderCommissionTotal\":\"222.60\",\"accountType\":\"main\",\"orderItems\":[{\"productId\":\"39586590\",\"externalId\":\"I3603R-A-BLACK-27\",\"title\":\"Дутики дитячі зимові Apawwa I3603R-A р. 27 Black (I3603R-A-BLACK-27)\",\"price\":\"1590\",\"quantity\":\"1\",\"subtotal\":\"1590\",\"ratio\":1,\"commissionRate\":\"14\",\"commissionSubtotal\":\"222.60\",\"category\":\"Чоботи дитячі\"}]}"
+  "body": "{\"orderId\":\"3479c42c-f7d5-483d-a8e3-3cd507893bab\",\"orderNumber\":\"59744577\",\"orderTotal\":839,\"orderCommissionTotal\":\"125.85\",\"accountType\":\"main\",\"orderItems\":[{\"productId\":\"40403593\",\"externalId\":\"00558\",\"title\":\"Дитячий ігровий набір Littlest Pet Shop Шоу талантів (00558)\",\"price\":\"839\",\"quantity\":\"1\",\"subtotal\":\"839\",\"ratio\":1,\"commissionRate\":\"15\",\"commissionSubtotal\":\"125.85\",\"category\":\"Дитячі ігрові фігурки\"}]}"
  },
  "prom": {
   "without": 2,
   "fromCabinet": 121
  },
  "epi": {
-  "invoice": 9,
+  "invoice": 12,
   "rate15": 0,
-  "waiting": 5,
+  "waiting": 0,
   "api": {
-   "200": 9
+   "200": 12
   }
  },
  "kasta": {
@@ -65,15 +65,42 @@
   },
   "exact": 25
  },
- "plan_sample": [],
- "plan_by": {},
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 429,
+   "src": 7,
+   "amount": 125.85,
+   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
+   "total": 839
+  },
+  {
+   "op": "add",
+   "order": 159,
+   "src": 7,
+   "amount": 198.8,
+   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
+   "total": 1420
+  },
+  {
+   "op": "add",
+   "order": 158,
+   "src": 7,
+   "amount": 190.4,
+   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
+   "total": 1360
+  }
+ ],
+ "plan_by": {
+  "add:epi": 3
+ },
  "verify": {
-  "ok": 0,
+  "ok": 3,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 0,
+  "added": 3,
   "canceled": 0,
   "ok": 161
  }
