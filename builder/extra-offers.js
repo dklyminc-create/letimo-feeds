@@ -7,7 +7,7 @@ const ROOT = path.join(__dirname, ".."), GZ = path.join(ROOT, "prom.xml.gz"), XM
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "extra-offers.json"), "utf8")).tr5;
 const IMG = "https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-";
 const PICS = ["main", "stack", "comfort", "grey-front", "grey-back", "black-front", "pink-front", "mint-front", "navy-front", "size"];
-const ROWS = [["S", "67–73", "45–55"], ["M", "73–80", "56–60"], ["L", "80–87", "61–75"], ["XL", "87–93", "76–85"], ["XXL", "93–100", "86–95"]];
+const ROWS = [["S", "67–73", "45–55"], ["M", "73–80", "56–60"], ["L", "80–87", "61–75"], ["XL", "87–93", "76–85"], ["XXL (2XL)", "93–100", "86–95"]];
 const table = (a, b, c) => `<table><thead><tr><th>${a}</th><th>${b}</th><th>${c}</th></tr></thead><tbody>${ROWS.map((r) => "<tr>" + r.map((x) => `<td>${x}</td>`).join("") + "</tr>").join("")}</tbody></table>`;
 const UA = `<p><strong>Набір жіночих трусиків із натуральної бавовни, 5 штук.</strong> Бавовняні сліпи в рубчик на кожен день: 95 % бавовни, щоб тіло дихало, і 5 % еластану, щоб тканина тягнулася та тримала форму.</p>
 <h3>Чому їх зручно носити</h3><ul><li><strong>Натуральна бавовна 95 %:</strong> м’яка до тіла, пропускає повітря.</li><li><strong>Тканина в рубчик</strong> добре тягнеться й сідає по фігурі.</li><li><strong>Середня посадка</strong> і класичний крій сліп.</li><li><strong>М’яка резинка</strong> на талії та окантовка по ніжці.</li><li><strong>5 базових кольорів:</strong> чорний, темно-синій, сірий, м’ятний, рожевий.</li></ul>
