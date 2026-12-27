@@ -1,5 +1,5 @@
 {
- "at": "27.12.2026, 15:38:19",
+ "at": "27.12.2026, 20:57:29",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 264,
+ "orders": 267,
  "groups": {
   "1": 1,
   "2": 2,
@@ -34,11 +34,11 @@
   "21": 4
  },
  "kasta_sample": {
-  "order": 447,
-  "kasta": "S5ZZPD8",
-  "total": 359,
-  "comm": 101.2,
-  "bonus": 101
+  "order": 451,
+  "kasta": "S6005Z2",
+  "total": 394,
+  "comm": 105.6,
+  "bonus": 86
  },
  "epi_sample": {
   "order": 429,
@@ -59,49 +59,41 @@
   }
  },
  "kasta": {
-  "n": 5,
+  "n": 7,
   "api": {
-   "200": 7
+   "200": 9
   },
   "exact": 25
  },
  "plan_sample": [
   {
    "op": "add",
-   "order": 429,
-   "src": 7,
-   "amount": 125.85,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 839
+   "order": 451,
+   "src": 6,
+   "amount": 19.6,
+   "desc": "Комісія Kasta 105.6 − бонус Kasta 86 (Kasta його компенсує) · авто",
+   "total": 394
   },
   {
    "op": "add",
-   "order": 159,
-   "src": 7,
-   "amount": 198.8,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 1420
-  },
-  {
-   "op": "add",
-   "order": 158,
-   "src": 7,
-   "amount": 190.4,
-   "desc": "Комісія Епіцентр (з рахунку Епіцентру) · авто",
-   "total": 1360
+   "order": 449,
+   "src": 6,
+   "amount": 66.25,
+   "desc": "Комісія Kasta · авто",
+   "total": 366
   }
  ],
  "plan_by": {
-  "add:epi": 3
+  "add:kasta": 2
  },
  "verify": {
-  "ok": 3,
+  "ok": 2,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 3,
+  "added": 2,
   "canceled": 0,
-  "ok": 161
+  "ok": 164
  }
 }
