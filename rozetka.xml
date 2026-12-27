@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-27 18:15">
+<yml_catalog date="2026-12-27 18:45">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -114635,7 +114635,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="5058" available="true">
+   <offer id="5058" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1133</categoryId>
 <vendor>MagBaby</vendor>
@@ -114646,7 +114646,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Секционная тарелка «Simply» на присоске – посуда из пищевого силикона для первых самостоятельных приемов пищи.</p><h3> Что важно</h3><ul><li> Мягкий пищевой силикон.</li><li> Несколько секций.</li><li> Присоска.</li><li> Для самостоятельного питания.</li></ul><h3> Уход</h3><p> Перед первым использованием и после каждого промывайте теплой водой с мягким средством, сушите на воздухе.</p><p> <strong>Совет:</strong> присоска держит посуду на столе, поэтому еды на полу меньше.</p>]]></description>
 <price>566</price>
 <price_old>566</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/9/12018903245181_%2B6e3f904321.jpg</picture>
 <picture>https://letimo.com.ua/content/images/9/33751843776677_%2Baae4cc4840.jpg</picture>
 <picture>https://letimo.com.ua/content/images/9/98155067231086_%2Bd5fcd2b66f.jpg</picture>
@@ -210052,26 +210052,6 @@ SYSTEM "shops.dtd">
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
-   <offer id="12134" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3380451</article>
-<name><![CDATA[Демисезонная шапка «Пиксельный воин» Talvi черный 50–52 см]]></name>
-<name_ua><![CDATA[Демісезонна шапка «Піксельний воїн» Talvi чорний 50–52 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Демісезонна шапка  Піксельний воїн </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонна в'язана шапка для хлопчиків</li><li>Декорована вишивкою в стилі популярної гри "ROBLOX"</li><li>Шапка всередині підшита бавовняним підкладом</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% віскоза, 22% нейлон, 28% ПБТ; підклад - 95% бавовна, 5% еластан</li><li>Розміри (обхват голови): 50 52 см, 52 54 см</li><li>Кольори: Чорний, Зелений, Темний беж, (1044) Коричневий, Сірий, Джинс, Сірий меланж</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Демисезонная шапка Пиксельный воин</strong> украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Демисезонная вязаная шапка для мальчиков</li><li> Декорированная вышивкой в стиле популярной игры &quot;ROBLOX&quot;</li><li> Шапка внутри подшита хлопковым подкладом</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основание – 50% вискоза, 22% нейлон, 28% ПБТ; подклад – 95% хлопок, 5% эластан</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Черный, Зеленый, Темный беж, (1044) Коричневый, Серый, Джинс, Серый меланж</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>520</price>
-<price_old>520</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/35/96616492010913_%2Bdb205ea154.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008470">Чорний</param>
-<param name="Розмір">50–52 см</param>
-<param name="Склад">основа - 50% віскоза, 22% нейлон, 28% ПБТ; підклад - 95% бавовна, 5% еластан</param>
-<param name="Окружність голови" paramid="232291" valueid="3518659, 3518671">50, 52</param>
-<param name="Сезон" paramid="49575" valueid="3117423">Демісезонний</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416568">3 роки</param>
-</offer>
    <offer id="12135" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
@@ -210226,26 +210206,6 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/81288906084206_%2Bb5248b4aee.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
-<param name="Розмір">52–54 см</param>
-<param name="Склад">основа - 50% віскоза, 22% нейлон, 28% ПБТ; підклад - 95% бавовна, 5% еластан</param>
-<param name="Окружність голови" paramid="232291" valueid="3518671, 3518683">52, 54</param>
-<param name="Сезон" paramid="49575" valueid="3117423">Демісезонний</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416584">5 років</param>
-</offer>
-   <offer id="12144" available="true">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3380451-x647d</article>
-<name><![CDATA[Демисезонная шапка «Пиксельный воин» Talvi коричневый 52–54 см]]></name>
-<name_ua><![CDATA[Демісезонна шапка «Піксельний воїн» Talvi коричневий 52–54 см]]></name_ua>
-<description_ua><![CDATA[<p><strong>Демісезонна шапка  Піксельний воїн </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>Демісезонна в'язана шапка для хлопчиків</li><li>Декорована вишивкою в стилі популярної гри "ROBLOX"</li><li>Шапка всередині підшита бавовняним підкладом</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: основа - 50% віскоза, 22% нейлон, 28% ПБТ; підклад - 95% бавовна, 5% еластан</li><li>Розміри (обхват голови): 50 52 см, 52 54 см</li><li>Кольори: Чорний, Зелений, Темний беж, (1044) Коричневий, Сірий, Джинс, Сірий меланж</li></ul>]]></description_ua>
-<description><![CDATA[<p><strong>Демисезонная шапка Пиксельный воин</strong> украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Демисезонная вязаная шапка для мальчиков</li><li> Декорированная вышивкой в стиле популярной игры &quot;ROBLOX&quot;</li><li> Шапка внутри подшита хлопковым подкладом</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основание – 50% вискоза, 22% нейлон, 28% ПБТ; подклад – 95% хлопок, 5% эластан</li><li> Размеры (обхват головы): 50 52 см, 52 54 см</li><li> Цвета: Черный, Зеленый, Темный беж, (1044) Коричневый, Серый, Джинс, Серый меланж</li></ul><h3> Как выбрать размер</h3><p> Измерьте обхват головы ребенка сантиметровой лентой по линии над бровями и над ушами. Выберите размер, в диапазон которого попадает мерка; если мерка на грани берите больший размер. Сомневаетесь напишите нам, подскажем.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками.</p>]]></description>
-<price>520</price>
-<price_old>520</price_old>
-<stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/45/91667125025351_%2Bc3a8f12a0d.jpg</picture>
-<param name="Колір" paramid="131559" valueid="1008435">Коричневий</param>
 <param name="Розмір">52–54 см</param>
 <param name="Склад">основа - 50% віскоза, 22% нейлон, 28% ПБТ; підклад - 95% бавовна, 5% еластан</param>
 <param name="Окружність голови" paramid="232291" valueid="3518671, 3518683">52, 54</param>
