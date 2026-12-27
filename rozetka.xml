@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-27 16:15">
+<yml_catalog date="2026-12-27 16:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -22299,7 +22299,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3394" available="true">
+   <offer id="3394" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -22310,7 +22310,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков помогает при приучении к горшку. Это не замена подгузника: малыш чувствует, что мокро, и побыстрее учится проситься.</p><h3> Что важно</h3><ul><li> Четыре слоя: хлопчатобумажная махра к телу, поглотительный слой, махра на мембране и хлопковый трикотаж снаружи.</li><li> Мембрана задерживает влажный пол и мебель остается сухой.</li><li> Без кнопок и липучек: ребенок учится снимать трусики сам.</li><li> Размер по весу: 1611 кг, 2915 кг, 31217 кг.</li></ul><h3> Уход</h3><p> Стирать в стиральной машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно, иначе подтекают трусики. Если требуется полная сухость, лучше выбрать многоразовые подгузники.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/45/99448533600946_%2B6edb250930.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/73210802947084_%2Bdef2308621.jpg</picture>
 <picture>https://letimo.com.ua/content/images/45/14845065254274_%2B3bfebcfe63.jpg</picture>
@@ -63158,7 +63158,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132095">68</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 </offer>
-   <offer id="2970" available="true">
+   <offer id="2970" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1127</categoryId>
 <vendor>MagBaby</vendor>
@@ -63169,7 +63169,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Растущий набор боу, брюки, слюнявчик и шапочка в одном цвете для новорожденных и малышей, которые начинают ползать.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок.</li><li> Боди с двумя рядами кнопок на размер больше, например 62, превращается в 68.</li><li> Брюки с открытой стопой, из них не вылезают ножки.</li><li> Набор в одном тоне.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> благодаря двум рядам кнопок набор носится дольше обычного комплекта.</p>]]></description>
 <price>1066</price>
 <price_old>1066</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/80139245139205_%2Bf5b732f919.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/zrostaiuchyi-nabir-growing-linyvets-74-6-9-mis.-27647325787221_%2Bb0f706f55d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/zrostaiuchyi-nabir-growing-linyvets-74-6-9-mis.-72812302785776_%2B9342471a2e.jpg</picture>
@@ -73132,7 +73132,7 @@ SYSTEM "shops.dtd">
 <param name="Вид виробу">Трусики</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="3400" available="true">
+   <offer id="3400" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1100</categoryId>
 <vendor>MagBaby</vendor>
@@ -73143,7 +73143,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Набор тренировочных трусиков Kamil помощник во время приучения к горшку.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок снаружи и к телу.</li><li> Четыре слоя с мембраной внутри.</li><li> Малыш чувствует влагу и быстрее учится проситься.</li><li> Без кнопок легко снять самостоятельно.</li></ul><h3> Уход</h3><p> Стирать в машине с обильным полосканием.</p><p> <strong>Совет:</strong> резинки на ножках должны сидеть плотно.</p>]]></description>
 <price>633</price>
 <price_old>633</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/1/83998037161600_%2B4dd7b52ba8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/90930052533957_%2Bb61b2f69d3.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/22168510906361_%2Bc55309d331.jpg</picture>
@@ -144503,7 +144503,7 @@ SYSTEM "shops.dtd">
 <categoryId>1174</categoryId>
 <vendor>Bburago</vendor>
 <article>LT2151451</article>
-<name><![CDATA[Автомодель – Alfa Romeo Spider 1966 (1:32) Bburago (6663)]]></name>
+<name><![CDATA[Модель автомобиля – Alfa Romeo Spider 1966 (1:32) Bburago (6663)]]></name>
 <name_ua><![CDATA[Автомодель – Alfa Romeo Spider 1966 (1:32) Bburago (6663)]]></name_ua>
 <description_ua><![CDATA[<p>Автомодель ALFA ROMEO SPIDER 1966 Bburago серії 'Street Fire' стане відмінним подарунком як для маленького автолюбителя, так і дорослого шанувальника автомобілів світового автопрому.</p><p>Ігрова цінність моделі в тому, що вона має високий рівень деталізації, що забезпечує максимальну схожість з оригіналом.</p><p>Автомодель ALFA ROMEO SPIDER 1966 Bburago має:</p><ul> <li>металевий корпус;</li> <li>двері, що відкриваються;</li> <li>дзеркала заднього виду;</li> <li>реалістичні фари;</li> <li>гумові шини, як у справжнього автомобіля.</li></ul><p>Моделі автомобілів Bburago допоможуть розвинути у дитини:</p><ul> <li>сприйняття простору;</li> <li>світогляд;</li> <li>вміння грати і колекціонувати.</li></ul><p>Масштаб   1:32.</p><p>Колір: червоний.</p><p>Рекомендовано для дітей віком від 3 років.</p>]]></description_ua>
 <description><![CDATA[<p>Автомодель ALFA ROMEO SPIDER 1966 года Bburago серии &#39;Street Fire&#39; станет отличным подарком как для маленького автолюбителя, так и взрослого поклонника автомобилей мирового автопрома.</p><p> Игровая ценность модели в том, что она имеет высокий уровень детализации, что обеспечивает максимальное сходство с оригиналом.</p><p> Автомодель ALFA ROMEO SPIDER 1966 Bburago</p><ul><li> металлический корпус;</li><li> открывающаяся дверь;</li><li> зеркала заднего вида;</li><li> реалистичные фары;</li><li> резиновые шины, как у настоящего автомобиля.</li></ul><p> Модели автомобилей Bburago помогут развить у ребенка:</p><ul><li> восприятие пространства;</li><li> мировоззрение;</li><li> умение играть и коллекционировать.</li></ul><p> Масштаб 1:32.</p><p> Цвет: красный.</p><p> Рекомендовано для детей от 3 лет.</p>]]></description>
@@ -247656,7 +247656,7 @@ SYSTEM "shops.dtd">
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT3639451-1ynmi</article>
-<name><![CDATA[Накидка для кормления с чехлом сумочкой, Цветы на синем. MagBaby (2616)]]></name>
+<name><![CDATA[Накидка для кормления с сумочкой чехлом MagBaby комбинированный (2616)]]></name>
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2616)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
@@ -247676,7 +247676,7 @@ SYSTEM "shops.dtd">
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT3640451-ytf1j</article>
-<name><![CDATA[Накидка для кормления с чехлом сумочкой, Цветы на сером MagBaby (2617)]]></name>
+<name><![CDATA[Накидка для кормления с сумочкой чехлом MagBaby комбинированный (2617)]]></name>
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2617)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
