@@ -158,6 +158,16 @@ function main() {
     nb = nb.replace(/\s*$/, "\n" + ins + "\n");
     return `<offer${attrs}>${nb}</offer>`;
   });
+  // 28.12.2026 (Дмитро «так»): дорослим моделям Talvi не передаємо «Дитячий вік» — через нього Rozetka ставить їх у дитячі категорії
+  try {
+    const { offerAudience } = require("./talvi-audience"); const adultIds = JSON.parse(fs.readFileSync(require("path").join(__dirname, "..", "_data", "prom-adult-now.json"), "utf8"));
+    let n = 0;
+    x = x.replace(/<offer\b([^>]*)>[\s\S]*?<\/offer>/g, (o, at) => {
+      const r = offerAudience(o); if (!r || !(r.a === "adult" || adultIds[(at.match(/\bid="([^"]+)"/) || [])[1]])) return o;
+      const y = o.replace(/[ \t]*<param name="Дитячий вік"[^>]*>[\s\S]*?<\/param>\r?\n?/g, ""); if (y !== o) n++; return y;
+    });
+    console.log("RZE дорослі Talvi без «Дитячий вік»: " + n);
+  } catch (e) { console.log("RZE дорослі Talvi: " + e.message); }
   console.log("RZE товарів змінено: " + changed + " | " + JSON.stringify(stat));
   if (!DRY) fs.writeFileSync(RZ, x);
 }
