@@ -49,6 +49,7 @@ ${[P("Міжнародний розмір", it.prom), P("Тип трусів", "
 }
 function add(x) {
   const s = stock(), its = D.items.filter((i) => s[i.sku] !== undefined);
+  const FIRST = ["L", "M", "S", "XL", "XXL"]; its.sort((p, q) => FIRST.indexOf(p.size) - FIRST.indexOf(q.size)); // 28.12.2026 (Дмитро): Prom бере основним перший офер групи — у пошуку має бути середній розмір, а не S
   x = x.replace(/<offer id="99000\d+"[\s\S]*?<\/offer>\s*/g, "").replace(/\s*<category id="99351">[^<]*<\/category>/g, "");
   if (!its.length) { console.log("EXTRA: артикулів TR5 немає в залишках KeyCRM — не додаю"); return x; }
   console.log("EXTRA: додано " + its.length + " оферів: " + its.map((i) => i.sku + "=" + s[i.sku]).join(", "));

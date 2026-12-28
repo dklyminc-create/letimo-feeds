@@ -133,7 +133,7 @@ function onePerGroup(ids, cur) {
     if (old !== mini) { fs.writeFileSync(MINI_FILE, mini); console.log("PNI: prom-new.xml — " + picked.length + " оферів (нових " + st.pending.length + ", груп " + groups.size + ")"); }
     let served = null;
     try { const r = await fetch(MINI_URL + "?t=" + Date.now(), { cache: "no-store" }); if (r.ok) served = await r.text(); } catch (e) { console.log("PNI: не вдалося прочитати опублікований міні-файл: " + e.message); }
-    const ready = served && picked.every((o) => served.includes(o)); // 28.12.2026: опублікований файл має збігатися з поточним, а не лише містити ті самі id
+    const ready = served && served.includes(picked.join("\n")); // 28.12.2026: опублікований файл має збігатися з поточним, разом із порядком оферів (перший у групі = основний)
     const busy = last && !last.final && ageMin(last.t) < 180;
     if (!ready) console.log("PNI: опублікований prom-new.xml ще не той — чекаю наступного запуску");
     else if (busy) console.log("PNI: наш імпорт " + last.id + " ще йде — чекаю");
