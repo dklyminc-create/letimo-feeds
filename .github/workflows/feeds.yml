@@ -75,6 +75,10 @@ jobs:
         continue-on-error: true
         run: node builder/extra-offers.js
 
+      - name: Rozetka — жіночі трусики (товар лише для маркетплейсів)
+        continue-on-error: true
+        run: node builder/extra-offers-mp.js rozetka
+
       - name: Фото з сайту для товарів у наявності без фото (Rozetka не продає без фото)
         continue-on-error: true
         run: node builder/pic-fill.js

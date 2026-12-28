@@ -63,6 +63,10 @@ jobs:
       - name: Набори карток Епіцентру (09.12.2026 — картки, які Епіцентр тримає в іншому наборі, ніж фід)
         run: node builder/epi-card-overrides.js
 
+      - name: Жіночі трусики (товар лише для маркетплейсів)
+        continue-on-error: true
+        run: node builder/extra-offers-mp.js epicentr
+
       - name: Фото для карток без фото (ДоРечі — з сайту, 16.12.2026)
         continue-on-error: true
         env:

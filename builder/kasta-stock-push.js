@@ -34,6 +34,9 @@ function feedState() {
   return Object.keys(m).length > 1000 ? m : null;
 }
 
+// 28.12.2026: трусики TR5 — картка створена вручну в кабінеті Kasta (SKU без префікса), у kasta.xml їх немає
+function extras() { try { const e = require("./extra-offers-mp"), s = e.stock(); return e.items.filter((i) => s[i.sku] !== undefined).map((i) => ({ unique_sku_id: i.id, stock: s[i.sku] })); } catch (e) { console.log("Kasta TR5: " + e.message); return []; } }
+
 async function post(items) {
   for (let a = 0; a < 4; a++) {
     const r = await fetch(API + "/products/update-stock/id", { method: "POST", headers: H(), body: JSON.stringify({ items }) });
@@ -70,6 +73,8 @@ async function post(items) {
   }
   if (MODE !== "live") { console.log("Kasta API: невідомий режим " + MODE); return; }
 
+  const ex = extras(); // шлемо щоразу: 5 рядків, а картка може ще бути на модерації
+  if (ex.length) { const r = await post(ex); console.log("Kasta TR5: HTTP " + r.status + " " + JSON.stringify(r.j).slice(0, 300) + " ← " + ex.map((i) => i.unique_sku_id + "=" + i.stock).join(", ")); }
   const prev = readJson(STATE, null);
   if (!prev || !prev.sent) {
     fs.writeFileSync(STATE, JSON.stringify({ sent: cur, t: Date.now() }));
