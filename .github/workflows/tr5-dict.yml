@@ -20,6 +20,5 @@ jobs:
           ROZETKA_LOGIN: ${{ secrets.ROZETKA_LOGIN }}
           ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
           EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
+          PROM_API_TOKEN: ${{ secrets.PROM_API_TOKEN }}
         run: node builder/tr5-dict.js
-      - uses: actions/upload-artifact@v4
-        with: { name: tr5-dict, path: _diag/tr5-dict.json }
