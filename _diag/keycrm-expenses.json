@@ -1,5 +1,5 @@
 {
- "at": "28.12.2026, 04:56:45",
+ "at": "28.12.2026, 11:09:50",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,8 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 267,
+ "orders": 268,
+ "kasta_exact_added": 28,
  "groups": {
   "1": 1,
   "2": 2,
@@ -61,20 +62,77 @@
  "kasta": {
   "n": 7,
   "api": {
-   "200": 9
+   "200": 8
   },
-  "exact": 25
+  "exact": 29
  },
- "plan_sample": [],
- "plan_by": {},
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 412,
+   "src": 6,
+   "amount": 33.97,
+   "desc": "Kasta: комісія і доставка 105 + переказ 8.97 − бонус Kasta 80 (з кабінету Kasta) · авто",
+   "total": 390
+  },
+  {
+   "op": "add",
+   "order": 411,
+   "src": 6,
+   "amount": 36.48,
+   "desc": "Kasta: комісія і доставка 125.28 + переказ 11.2 − бонус Kasta 100 (з кабінету Kasta) · авто",
+   "total": 487
+  },
+  {
+   "op": "cancel",
+   "order": 411,
+   "expense": 669,
+   "amount": 0.28,
+   "desc": "Комісія Kasta 100.28 − бонус Kasta 100 (Kasta його компенсує) · авто"
+  },
+  {
+   "op": "add",
+   "order": 406,
+   "src": 6,
+   "amount": 26.39,
+   "desc": "Kasta: комісія і доставка 98.86 + переказ 6.53 − бонус Kasta 79 (з кабінету Kasta) · авто",
+   "total": 284
+  },
+  {
+   "op": "cancel",
+   "order": 406,
+   "expense": 660,
+   "amount": 0.86,
+   "desc": "Комісія Kasta 79.86 − бонус Kasta 79 (Kasta його компенсує) · авто"
+  },
+  {
+   "op": "add",
+   "order": 383,
+   "src": 6,
+   "amount": 259.18,
+   "desc": "Kasta: комісія і доставка 237.42 + переказ 21.76 (з кабінету Kasta) · авто",
+   "total": 1319
+  },
+  {
+   "op": "cancel",
+   "order": 383,
+   "expense": 454,
+   "amount": 237.42,
+   "desc": "Комісія Kasta · авто"
+  }
+ ],
+ "plan_by": {
+  "add:kasta": 4,
+  "cancel:?": 3
+ },
  "verify": {
-  "ok": 0,
+  "ok": 4,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 0,
-  "canceled": 0,
-  "ok": 166
+  "added": 4,
+  "canceled": 3,
+  "ok": 163
  }
 }
