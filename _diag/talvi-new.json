@@ -1,28 +1,31 @@
 {
- "at": "28.12.2026, 14:37:53",
+ "at": "28.12.2026, 16:53:42",
  "dry": false,
  "talvi": 8134,
  "site_offers": 16503,
  "presence_changes": 0,
  "plan": {
   "cards_new": 0,
-  "cards_existing": 1,
-  "skus": 10,
+  "cards_existing": 0,
+  "skus": 0,
   "waiting_no_stock": 0,
   "no_photo": 0
  },
  "pending": [],
  "no_photo": [],
  "import": {
-  "sent": 10,
+  "sent": 0,
   "errors": [],
-  "warnings": 10,
-  "sample_log": "[{\"article\":\"TALVI-04748-100311\",\"info\":[{\"code\":0,\"message\":\"Товар добавлен\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7766_100311_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7766_0_image-1000x1000.jpg' успешно загружено.\"},{\"code\":22,\"message\":\"Изображение 'https://talvi-ukraine.com/image/cache/catalog/product_7766_1_image-1000x1000.jpg' успешно загружено.\"},{\"code\":28,\"message\":\"Галерея \\\"images\\\" очищена от старых изображений\"}]},{\"article\":\"TALVI-04748-100"
+  "warnings": 0
  },
- "chars_fixed": 0,
- "chars_todo": 0,
+ "chars_fixed": 10,
+ "chars_todo": 10,
+ "chars_sample": [
+  "TALVI-04748-100311: Джинс, білий, кава, світла пудра, світлий хакі, молочний, світло-сірий, світло-рожевий, блакитний, світлий жовтий",
+  "TALVI-04748-100312: Джинс, білий, кава, світла пудра, світлий хакі, молочний, світло-сірий, світло-рожевий, блакитний, світлий жовтий"
+ ],
  "verify": {
-  "ok": 10,
+  "ok": 0,
   "missing": 0,
   "bad": 0,
   "no_sklad": 0,
@@ -31,7 +34,5 @@
   "missing_ex": [],
   "bad_ex": []
  },
- "cards": [
-  "Демісезонна шапка-ковпачок «Жоравка» [+в наявну] — 10"
- ]
+ "cards": []
 }
