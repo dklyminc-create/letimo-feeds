@@ -19,3 +19,4 @@ const ua = (t) => (t || []).find((x) => x.languageCode === "ua") || {};
     for (const a of s.attributes || []) { const d = (e.a[a.code] = { n: ua(a.translations).title, t: a.type, r: !!a.isRequired, s: !!a.isSystem, o: {} }); if (/select/.test(a.type) && a.code !== "brand" && a.code !== "country_of_origin") { let q = 1, m = 1; do { const j = await J(`${A}/v2/pim/attribute-sets/${s.code}/attributes/${encodeURIComponent(a.code)}/options?page=${q}`, EH); if (j._err) break; m = j.pages || 1; (j.items || []).forEach((x) => { d.o[String(ua(x.translations).value || "").replace(/&#039;/g, "'")] = x.code; }); q++; } while (q <= m && q <= 20); } } }
   fs.mkdirSync("_diag", { recursive: true }); fs.writeFileSync("_diag/tr5-dict.json", JSON.stringify(out));
 })();
+// v2: результат — артефакт запуску

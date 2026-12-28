@@ -5,7 +5,7 @@ on:
     paths: ['builder/tr5-dict.js']
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   d:
     runs-on: ubuntu-latest
@@ -21,7 +21,5 @@ jobs:
           ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
           EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
         run: node builder/tr5-dict.js
-      - run: |
-          git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
-          git add _diag/tr5-dict.json; git commit -m "diag: tr5-dict" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && exit 0; sleep $((i*5)); done
+      - uses: actions/upload-artifact@v4
+        with: { name: tr5-dict, path: _diag/tr5-dict.json }
