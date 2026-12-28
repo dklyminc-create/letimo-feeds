@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 13:10">
+<yml_catalog date="2026-12-28 13:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -12818,7 +12818,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1060" available="false">
+   <offer id="1060" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -12827,7 +12827,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Тренувальні трусики — помічник під час привчання до горщика, не заміна підгузка.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари: махра, поглинальний шар, махра на мембрані, трикотаж.</li><li>Мембрана затримує вологу.</li><li>Без кнопок — дитина вчиться знімати їх сама.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть.</p>]]></description_ua>
 <price>359</price>
 <price_old>359</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/83055238407568_%2B03ad5e2d8a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/trenuvalni-trusy-zhovta-zirochka-na-blakytnomu-3-12-17-kh.-15109294701034_%2Bbe3b2441e4.jpg</picture>
 <param name="Колір">комбінований</param>
@@ -15675,7 +15675,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1646" available="false">
+   <offer id="1646" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -15684,14 +15684,14 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків допомагає під час привчання до горщика. Це не заміна підгузка: малюк відчуває, що мокро, і швидше вчиться проситися.</p><h3>Що важливо</h3><ul><li>Чотири шари: бавовняна махра до тіла, поглинальний шар, махра на мембрані й бавовняний трикотаж зовні.</li><li>Мембрана затримує вологу — підлога й меблі лишаються сухими.</li><li>Без кнопок і липучок: дитина вчиться знімати трусики сама.</li><li>Розмір за вагою: 1 — 6–11 кг, 2 — 9–15 кг, 3 — 12–17 кг.</li></ul><h3>Догляд</h3><p>Прати в пральній машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть. Якщо потрібна повна сухість, краще обрати багаторазові підгузки.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/47/82714024763684_%2Bbc8c8feec8.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">80см</param>
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1647" available="false">
+   <offer id="1647" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -15700,7 +15700,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків допомагає під час привчання до горщика. Це не заміна підгузка: малюк відчуває, що мокро, і швидше вчиться проситися.</p><h3>Що важливо</h3><ul><li>Чотири шари: бавовняна махра до тіла, поглинальний шар, махра на мембрані й бавовняний трикотаж зовні.</li><li>Мембрана затримує вологу — підлога й меблі лишаються сухими.</li><li>Без кнопок і липучок: дитина вчиться знімати трусики сама.</li><li>Розмір за вагою: 1 — 6–11 кг, 2 — 9–15 кг, 3 — 12–17 кг.</li></ul><h3>Догляд</h3><p>Прати в пральній машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть. Якщо потрібна повна сухість, краще обрати багаторазові підгузки.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/48/48789039258092_%2B23dd297515.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">92см</param>
@@ -17336,7 +17336,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3393" available="false">
+   <offer id="3393" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -17345,7 +17345,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків допомагає під час привчання до горщика. Це не заміна підгузка: малюк відчуває, що мокро, і швидше вчиться проситися.</p><h3>Що важливо</h3><ul><li>Чотири шари: бавовняна махра до тіла, поглинальний шар, махра на мембрані й бавовняний трикотаж зовні.</li><li>Мембрана затримує вологу — підлога й меблі лишаються сухими.</li><li>Без кнопок і липучок: дитина вчиться знімати трусики сама.</li><li>Розмір за вагою: 1 — 6–11 кг, 2 — 9–15 кг, 3 — 12–17 кг.</li></ul><h3>Догляд</h3><p>Прати в пральній машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть. Якщо потрібна повна сухість, краще обрати багаторазові підгузки.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/90453281624249_%2Bef2966ccfb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/53224664582460_%2B41b521c38e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/44/24810411854365_%2B2ca605d2ab.jpg</picture>
@@ -18824,7 +18824,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Мікровельвет; підкладка: Інтерлочний трикотаж; утеплювач: Силіконізований синтепон</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1277" available="true">
+   <offer id="1277" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -18833,7 +18833,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Демісезонний комбінезон  Wally  з мікровельвету — теплий осінній комбінезон із вушками.</p><h3>Що важливо</h3><ul><li>Мікровельвет зовні.</li><li>Натуральна підкладка — інтерлок.</li><li>Блискавка по довжині.</li><li>Капюшон із вушками.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30 °C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> під комбінезон вдягайте бавовняний чоловічок.</p>]]></description_ua>
 <price>2628</price>
 <price_old>2628</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/28/61249360159576_%2B0edfe2536e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/demisezonnyi-kombinezon-wally-pisochnyi-74-6-9-mis-87910716965300_%2B419e96ea70.jpg</picture>
 <picture>https://letimo.com.ua/content/images/28/demisezonnyi-kombinezon-wally-pisochnyi-74-6-9-mis-48531767217678_%2B1cdb9144fd.jpg</picture>
@@ -55005,7 +55005,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Муслін</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3271" available="false">
+   <offer id="3271" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -55014,7 +55014,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муслінова шапка на зав'язках — найлегша шапочка для малюка на теплу погоду.</p><h3>Що важливо</h3><ul><li>Тканина — муслін: тонкий, дихає, швидко сохне.</li><li>Зав'язки фіксують шапочку на голові.</li><li>Підходить для прогулянок улітку і вдома після купання.</li></ul><h3>Догляд</h3><p>Прати при 30 °C, прасувати не обов'язково — легка  жатість  природна для мусліну.</p><p><strong>Порада LETIMO:</strong> муслін з кожним пранням стає м'якшим.</p>]]></description_ua>
 <price>267</price>
 <price_old>267</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/22/83120874897235_%2B124fb9c51c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/muslinova-shapka-molochna-62-0-3-mis.-22753333383002_%2B530fe08841.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/muslinova-shapka-molochna-62-0-3-mis.-66945167973432_%2B9505606dd6.jpg</picture>
@@ -57912,7 +57912,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5493" available="false">
+   <offer id="5493" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57921,7 +57921,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок — легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/44/94962667709698_%2B781fb894ad.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">92см</param>
@@ -57944,7 +57944,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5495" available="false">
+   <offer id="5495" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -57953,7 +57953,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків  Kamil    помічник під час привчання до горщика.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна зовні й до тіла.</li><li>Чотири шари з мембраною всередині.</li><li>Малюк відчуває вологу й швидше вчиться проситися.</li><li>Без кнопок — легко зняти самостійно.</li></ul><h3>Догляд</h3><p>Прати в машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно.</p>]]></description_ua>
 <price>604</price>
 <price_old>604</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/46/50057698493350_%2B55cb7fe289.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">80см</param>
@@ -75606,7 +75606,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4357" available="false">
+   <offer id="4357" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -75615,7 +75615,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна жилетка &laquo;Tino&raquo; &mdash; додатковий шар тепла, коли вдома прохолодно.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;яке штучне хутро.</li>   <li>Гріє спинку й груди, не перегріваючи.</li>   <li>Вдягається поверх трикотажного чоловічка.</li>   <li>Підходить для дому й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> жилетка зручна в міжсезоння, коли ще не ввімкнули опалення.</p>  ]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/56388221898380_%2Bd846203421.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/khutriana-zhyletka-tino-korychneva-68-3-6-mis.-32296321636224_%2Bcf36d3e14c.jpg</picture>
 <param name="Колір">коричневий</param>
@@ -75657,7 +75657,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4360" available="false">
+   <offer id="4360" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -75666,7 +75666,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна жилетка &laquo;Tino&raquo; &mdash; додатковий шар тепла, коли вдома прохолодно.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;яке штучне хутро.</li>   <li>Гріє спинку й груди, не перегріваючи.</li>   <li>Вдягається поверх трикотажного чоловічка.</li>   <li>Підходить для дому й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> жилетка зручна в міжсезоння, коли ще не ввімкнули опалення.</p>  ]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/64008959235374_%2B6eb993fdac.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/khutriana-zhyletka-tino-korychneva-86-12-18-mis.-89624880444022_%2Bcbbe89ee08.jpg</picture>
 <param name="Колір">коричневий</param>
@@ -75674,7 +75674,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4361" available="false">
+   <offer id="4361" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -75683,7 +75683,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна жилетка &laquo;Tino&raquo; &mdash; додатковий шар тепла, коли вдома прохолодно.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;яке штучне хутро.</li>   <li>Гріє спинку й груди, не перегріваючи.</li>   <li>Вдягається поверх трикотажного чоловічка.</li>   <li>Підходить для дому й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> жилетка зручна в міжсезоння, коли ще не ввімкнули опалення.</p>  ]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/36064856230622_%2B5a0939fbc0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/khutriana-zhyletka-tino-korychneva-92-18-24-mis.-12100601300240_%2B6ae54e2211.jpg</picture>
 <param name="Колір">коричневий</param>
@@ -75708,7 +75708,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4363" available="false">
+   <offer id="4363" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -75717,7 +75717,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна жилетка &laquo;Tino&raquo; &mdash; додатковий шар тепла, коли вдома прохолодно.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;яке штучне хутро.</li>   <li>Гріє спинку й груди, не перегріваючи.</li>   <li>Вдягається поверх трикотажного чоловічка.</li>   <li>Підходить для дому й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> жилетка зручна в міжсезоння, коли ще не ввімкнули опалення.</p>  ]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/20335833169367_%2B15dabb118b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/khutriana-zhyletka-tino-molochna-68-3-6-mis.-84387783727648_%2Bc2f27aed9f.jpg</picture>
 <param name="Колір">молочний</param>
@@ -75725,7 +75725,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4364" available="false">
+   <offer id="4364" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -75734,7 +75734,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна жилетка &laquo;Tino&raquo; &mdash; додатковий шар тепла, коли вдома прохолодно.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;яке штучне хутро.</li>   <li>Гріє спинку й груди, не перегріваючи.</li>   <li>Вдягається поверх трикотажного чоловічка.</li>   <li>Підходить для дому й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> жилетка зручна в міжсезоння, коли ще не ввімкнули опалення.</p>  ]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/15/30673406686466_%2B5815036f46.jpg</picture>
 <picture>https://letimo.com.ua/content/images/15/khutriana-zhyletka-tino-molochna-74-6-9-mis.-81731869401266_%2B58d02fb2bd.jpg</picture>
 <param name="Колір">молочний</param>
@@ -75742,7 +75742,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Штучне хутро: 100% поліестер; підкладка: Стрейтч-кулірний трикотаж: 95% бавовна, 5% еластан</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4365" available="false">
+   <offer id="4365" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -75751,7 +75751,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряна жилетка &laquo;Tino&raquo; &mdash; додатковий шар тепла, коли вдома прохолодно.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;яке штучне хутро.</li>   <li>Гріє спинку й груди, не перегріваючи.</li>   <li>Вдягається поверх трикотажного чоловічка.</li>   <li>Підходить для дому й прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> жилетка зручна в міжсезоння, коли ще не ввімкнули опалення.</p>  ]]></description_ua>
 <price>948</price>
 <price_old>948</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/16/42863103458924_%2B969b813729.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/khutriana-zhyletka-tino-molochna-80-9-12-mis.-71279879345849_%2Bd969094085.jpg</picture>
 <param name="Колір">молочний</param>
@@ -202708,7 +202708,7 @@ SYSTEM "shops.dtd">
 <price_old>480</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/55710879785902_%2B79b2c61425.jpg</picture>
-<picture>https://letimo.com.ua/content/images/26/76925859726671_%2B781ee3d64b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/1440x1800l80mc0/76925859726671.jpg</picture>
 <param name="Колір">світло-сірий</param>
 <param name="Розмір">46см</param>
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
@@ -224442,7 +224442,7 @@ SYSTEM "shops.dtd">
 <picture>https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/16/667x1000l80nn0/68188875218524.jpg</picture>
 <picture>https://cdn.horoshop.ua/19765d356c674214affac052314b5592/content/images/16/1000x1000l80nn0/13676021249821.jpg</picture>
 </offer>
-<offer id="97413263" available="true">
+<offer id="97413263" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>ДоРечі</vendor>
@@ -224451,7 +224451,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Яскрава демісезонна парка з принтом «Комікси» для весни та осені. Підходить для погоди від +5 до +25 °C. У лінійці розміри від 74 до 92 см.</p><p>Мембранна тканина 5 000 мм / 5 000 г/м² не пропускає дощ і вітер, Hollowsoft 100 зберігає тепло. Бавовняна підкладка на тулубі та атласна в рукавах.</p><p>Розмір обирайте за зростом, із запасом близько 6 см. Догляд: делікатне прання при 30 °C рідким засобом для мембранних тканин, без відбілювачів і кондиціонерів; не сушити на батареї.</p>]]></description_ua>
 <price>1400</price>
 <price_old>1400</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 
 <param name="Розмір">74см</param>
 <param name="Країна виробник">Україна</param>
