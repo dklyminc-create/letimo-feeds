@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 17:16">
+<yml_catalog date="2026-12-28 17:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -17400,7 +17400,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1013055">74</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416520">9 місяців</param>
 </offer>
-   <offer id="1102" available="true">
+   <offer id="1102" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -17411,7 +17411,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Мужчина Wings с шапочкой в молочном цвете классический комплект для крещения или выписки.</p><h3> Что важно</h3><ul><li> Интерлок из натурального хлопка: гладкий снаружи и внутри.</li><li> Вышивка и 3D-крылья из экокожи.</li><li> Кнопки без никеля.</li><li> Подходит к пледу из той же серии.</li></ul><h3> Уход</h3><p> Стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> для выписки обычно выбирают размер 56 или 62.</p>]]></description>
 <price>930</price>
 <price_old>930</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/3/95850933916258_%2B70dc62eec6.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/cholovichok-z-shapochkoiu-wings-molochnyi-56-0-1-mis-lito-molochnyi-47054947801479_%2B3240779b8c.jpg</picture>
 <picture>https://letimo.com.ua/content/images/3/cholovichok-z-shapochkoiu-wings-molochnyi-56-0-1-mis-lito-molochnyi-53348334254508_%2B375d9e49f7.jpg</picture>
