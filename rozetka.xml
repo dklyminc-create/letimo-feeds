@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 21:11">
+<yml_catalog date="2026-12-28 21:16">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -173575,7 +173575,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="8610" available="true">
 <currencyId>UAH</currencyId>
@@ -186556,7 +186555,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">вовна 50%, акрил 50%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9851" available="true">
 <currencyId>UAH</currencyId>
@@ -186718,7 +186716,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">фіолетовий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9862" available="true">
 <currencyId>UAH</currencyId>
@@ -186736,7 +186733,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">жовтий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9863" available="true">
 <currencyId>UAH</currencyId>
@@ -186754,7 +186750,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">малиновий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9864" available="true">
 <currencyId>UAH</currencyId>
@@ -186772,7 +186767,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008757">Хакі</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9865" available="true">
 <currencyId>UAH</currencyId>
@@ -186790,7 +186784,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">помаранчевий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9866" available="true">
 <currencyId>UAH</currencyId>
@@ -186808,7 +186801,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008701">Гірчичний</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9867" available="true">
 <currencyId>UAH</currencyId>
@@ -186826,7 +186818,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">зелений</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9868" available="true">
 <currencyId>UAH</currencyId>
@@ -186844,7 +186835,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008176">Білий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9869" available="true">
 <currencyId>UAH</currencyId>
@@ -186862,7 +186852,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1094473">Пудровий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9870" available="true">
 <currencyId>UAH</currencyId>
@@ -186880,7 +186869,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9871" available="true">
 <currencyId>UAH</currencyId>
@@ -186898,7 +186886,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1094473">Пудровий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9873" available="true">
 <currencyId>UAH</currencyId>
@@ -186916,7 +186903,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9874" available="true">
 <currencyId>UAH</currencyId>
@@ -186934,7 +186920,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9875" available="true">
 <currencyId>UAH</currencyId>
@@ -186952,7 +186937,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008435">Коричневий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9876" available="true">
 <currencyId>UAH</currencyId>
@@ -186970,7 +186954,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1094473">Пудровий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9878" available="true">
 <currencyId>UAH</currencyId>
@@ -186988,7 +186971,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008407">Сірий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9879" available="true">
 <currencyId>UAH</currencyId>
@@ -187006,7 +186988,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9880" available="true">
 <currencyId>UAH</currencyId>
@@ -187024,7 +187005,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008470">Чорний</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9882" available="true">
 <currencyId>UAH</currencyId>
@@ -187042,7 +187022,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008190">Синій</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9883" available="true">
 <currencyId>UAH</currencyId>
@@ -187060,7 +187039,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9884" available="true">
 <currencyId>UAH</currencyId>
@@ -187078,7 +187056,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1009149">Кавовий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9886" available="true">
 <currencyId>UAH</currencyId>
@@ -187096,7 +187073,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008148">Бежевий</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9887" available="true">
 <currencyId>UAH</currencyId>
@@ -187114,7 +187090,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008246">М'ятний</param>
 <param name="Розмір">54–56 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="9888" available="true">
 <currencyId>UAH</currencyId>
@@ -194641,7 +194616,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="10647" available="true">
 <currencyId>UAH</currencyId>
@@ -194660,7 +194634,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="10648" available="true">
 <currencyId>UAH</currencyId>
@@ -194679,7 +194652,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% акрил</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    
@@ -202158,7 +202130,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">100% поліестер</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11289" available="true">
 <currencyId>UAH</currencyId>
@@ -202177,7 +202148,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">100% поліестер</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11291" available="true">
 <currencyId>UAH</currencyId>
@@ -204582,7 +204552,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11527" available="true">
 <currencyId>UAH</currencyId>
@@ -204601,7 +204570,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11528" available="true">
 <currencyId>UAH</currencyId>
@@ -204620,7 +204588,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11529" available="true">
 <currencyId>UAH</currencyId>
@@ -204639,7 +204606,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    <offer id="11531" available="true">
@@ -204659,7 +204625,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11532" available="true">
 <currencyId>UAH</currencyId>
@@ -204678,7 +204643,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11533" available="true">
 <currencyId>UAH</currencyId>
@@ -204697,7 +204661,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    
@@ -204718,7 +204681,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11537" available="true">
 <currencyId>UAH</currencyId>
@@ -204737,7 +204699,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11538" available="true">
 <currencyId>UAH</currencyId>
@@ -204756,7 +204717,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11539" available="true">
 <currencyId>UAH</currencyId>
@@ -204775,7 +204735,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">50% бавовна, 50% ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11543" available="true">
 <currencyId>UAH</currencyId>
@@ -207677,7 +207636,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="11885" available="true">
 <currencyId>UAH</currencyId>
@@ -212325,7 +212283,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="12307" available="true">
 <currencyId>UAH</currencyId>
@@ -212344,7 +212301,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="12310" available="true">
 <currencyId>UAH</currencyId>
@@ -212363,7 +212319,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="12315" available="true">
 <currencyId>UAH</currencyId>
@@ -213252,7 +213207,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="12405" available="true">
 <currencyId>UAH</currencyId>
@@ -220368,7 +220322,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13270" available="true">
 <currencyId>UAH</currencyId>
@@ -220387,7 +220340,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13271" available="true">
 <currencyId>UAH</currencyId>
@@ -220406,7 +220358,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    
@@ -220427,7 +220378,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13275" available="true">
 <currencyId>UAH</currencyId>
@@ -220446,7 +220396,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13276" available="true">
 <currencyId>UAH</currencyId>
@@ -220465,7 +220414,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13277" available="true">
 <currencyId>UAH</currencyId>
@@ -220483,7 +220431,6 @@ SYSTEM "shops.dtd">
 <param name="Колір" paramid="131559" valueid="1008435">Коричневий</param>
 <param name="Склад">52% віскоза, 26% еластан, 22% нейлон</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13283" available="true">
 <currencyId>UAH</currencyId>
@@ -220520,7 +220467,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13294" available="true">
 <currencyId>UAH</currencyId>
@@ -220539,7 +220485,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13295" available="true">
 <currencyId>UAH</currencyId>
@@ -220558,7 +220503,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13296" available="true">
 <currencyId>UAH</currencyId>
@@ -220577,7 +220521,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13297" available="true">
 <currencyId>UAH</currencyId>
@@ -220596,7 +220539,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–58 см</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="13327" available="true">
 <currencyId>UAH</currencyId>
@@ -220616,7 +220558,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">основа - 50% акрил, 28% ПБТ, 22% нейлон, підклад - 100% поліестер (фліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518671">52</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416584">5 років</param>
 </offer>
    
    <offer id="13341" available="true">
@@ -228659,7 +228600,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">бавовна 97%, лайкра 3%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14061" available="true">
 <currencyId>UAH</currencyId>
@@ -228678,7 +228618,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">бавовна 97%, лайкра 3%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14062" available="true">
 <currencyId>UAH</currencyId>
@@ -228697,7 +228636,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">бавовна 97%, лайкра 3%</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14066" available="true">
 <currencyId>UAH</currencyId>
@@ -228716,7 +228654,6 @@ SYSTEM "shops.dtd">
 <param name="Розмір">54–56 см</param>
 <param name="Склад">верх - 50%-вовна, 50%-ПАН</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14071" available="true">
 <currencyId>UAH</currencyId>
@@ -229901,7 +229838,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14204" available="true">
 <currencyId>UAH</currencyId>
@@ -229921,7 +229857,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    
@@ -229944,7 +229879,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14211" available="true">
 <currencyId>UAH</currencyId>
@@ -229964,7 +229898,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14213" available="true">
 <currencyId>UAH</currencyId>
@@ -229984,7 +229917,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    <offer id="14214" available="true">
 <currencyId>UAH</currencyId>
@@ -230004,7 +229936,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    <offer id="14216" available="true">
@@ -230025,7 +229956,6 @@ SYSTEM "shops.dtd">
 <param name="Склад">Основа - 50% вовна, 50% акрил; підклад - 100% поліестер (термофліс)</param>
 <param name="Окружність голови" paramid="232291" valueid="3518683">54</param>
 <param name="Сезон" paramid="49575" valueid="106090">Зимовий</param>
-<param name="Дитячий вік" paramid="151000" valueid="1416608">8 років</param>
 </offer>
    
    
