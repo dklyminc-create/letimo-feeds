@@ -79,7 +79,7 @@ async function rzToken() {
   const aliasTargets = new Set(Object.values(ALIAS));
   const ids = (X, vc) => { const s = new Set(); const si = site.byVc[vc]; if (X.byVc[vc]) s.add(X.byVc[vc].id); if (si) s.add(si.id); s.add(drId(vc)); s.add(vc); return [...s]; };
   const pick = (map, list) => { for (const i of list) if (map[i]) return [i, map[i]]; return [null, null]; };
-  const rows = [], over = [], sum = { P: {}, R: {}, K: {}, E: {} }, tally = (m, k) => (m[k] = (m[k] || 0) + 1);
+  const rows = [], all = [], over = [], sum = { P: {}, R: {}, K: {}, E: {} }, tally = (m, k) => (m[k] = (m[k] || 0) + 1);
   Object.keys(stock).forEach((k) => {
     if (aliasTargets.has(k)) return;
     if (/^\d{6,}$/.test(k) && stock["MB-" + k] !== undefined) return;
@@ -103,7 +103,7 @@ async function rzToken() {
     // Епіцентр — тільки фід
     const [ei, e] = pick(F.E.byId, ids(F.E, vc));
     r.E = !e ? "нема у фіді" : e.av !== "true" ? "у фіді не в наявності" : "у фіді ок";
-    if (q > 0) { ["P", "R", "K", "E"].forEach((x) => tally(sum[x], r[x].replace(/ \(.*$/, "").replace(/ \d+$/, ""))); if (["P", "R", "K"].some((x) => r[x] !== "ок") || r.E !== "у фіді ок") rows.push(r); }
+    if (q > 0) { all.push(r); ["P", "R", "K", "E"].forEach((x) => tally(sum[x], r[x].replace(/ \(.*$/, "").replace(/ \d+$/, ""))); if (["P", "R", "K"].some((x) => r[x] !== "ок") || r.E !== "у фіді ок") rows.push(r); }
     else {
       const o = [];
       if (p && p.st === "on_display" && p.pr === "available") o.push("Prom к-сть " + p.q);
@@ -113,7 +113,7 @@ async function rzToken() {
     }
   });
   const inStock = Object.keys(stock).filter((k) => stock[k] > 0 && !aliasTargets.has(k)).length;
-  const out = { at: new Date().toISOString(), inStock, sum, problems: rows.length, oversell: over.length, err, rows, over };
+  const out = { at: new Date().toISOString(), inStock, sum, problems: rows.length, oversell: over.length, err, rows, over, all };
   fs.mkdirSync(path.join(ROOT, "_diag"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "_diag", "own-live-audit.json"), JSON.stringify(out, null, 1));
   console.log("OWNAUDIT в_наявності_KeyCRM=" + inStock + " проблем=" + rows.length + " ризик_перепродажу=" + over.length);
