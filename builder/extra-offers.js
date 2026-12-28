@@ -27,7 +27,7 @@ const P = (n, v) => `<param name="${n}">${v}</param>`;
 function stock() { const m = {}; if (!fs.existsSync(YML)) return m; for (const o of fs.readFileSync(YML, "utf8").matchAll(/<vendorCode>([^<]+)<\/vendorCode><quantity_in_stock>(\d+)/g)) m[o[1]] = +o[2]; return m; }
 function offer(it, q) {
   const on = q > 0;
-  return `<offer id="${it.id}" group_id="${D.group}" available="${on}" in_stock="${on}">
+  return `<offer id="${it.promId}" group_id="${D.promGroup}" available="${on}" in_stock="${on}">
     <price>${D.price}</price>
     <currencyId>UAH</currencyId>
     <categoryId>99351</categoryId>
