@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 12:15">
+<yml_catalog date="2026-12-28 12:46">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -117612,7 +117612,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="2883690512" available="true">
+<offer id="2883690512" available="false">
 <price>400</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -160021,7 +160021,7 @@
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">26</param>
 </offer>
-<offer id="15905A" available="true">
+<offer id="15905A" available="false">
 <price>1916</price>
 <category code="858">Дитяче ліплення</category>
 <attribute_set code="858">Дитяче ліплення</attribute_set>
@@ -163501,6 +163501,34 @@
 <param name="Колір виробника" paramcode="78" valuecode="lcjfhn4e">помаранчевий</param>
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-02512-88725" available="true">
+<price>400</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Манішка в'язана з віскози «Іззі», рожевий, універсальний розмір</name>
+<name lang="ru">Монишка вязаная из вискозы «Иззи», розовый, универсальный.</name>
+<picture>https://letimo.com.ua/content/images/47/76341965945201_+f3fd4c98f2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/67898043356641_+8864e8fc5d.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка в'язана з віскози  Іззі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Монишка вязана из вискозы Иззи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li><li> Горловина эластичная</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Вискоза 52%, эластан 26%, нейлон 22%</li><li> Размеры: Универсальный</li><li> Цвета: Оранжевый, Светлый хаки, Темно-синий, Темно-серый, Белый, Молочный, Голубой, Черный, Бежевый, Лавандовый, Джинс, Серый, Светлый беж, Светло-серый, Темная пудра, Горчичный, Пудра, Зеленый, Светло- Светлый желтый, Бордовый, Хаки, Светлая пудра, Розовый, Малиновый, Капучино.</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Іззі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
 </offer>
 <offer id="TALVI-04568-98839" available="true">
 <price>520</price>
@@ -212420,6 +212448,38 @@
 <param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
 <param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
 <param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="596687299a86c">світлий беж</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+</offer>
+<offer id="TALVI-04668-99648" available="true">
+<price>437</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Дитяча базова в'язана шапка «Ені», світлий беж, 50–52 см</name>
+<name lang="ru">Детская базовая вязаная шапка «Эни», светлый беж, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/46/13220036522696_+23aa51946b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/46/22649384863028_+08a81ffc0f.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Базова в'язана шапка  Ені &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;В'язана стильна шапка для малюків, виготовлена з пряжі преміальної якості&lt;/li&gt;&lt;li&gt;Однотонна, базова, підійде під під який образ&lt;/li&gt;&lt;li&gt;Щільна одношарова в'язка + відворот&lt;/li&gt;&lt;li&gt;Відворот закріплений&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 52% віскоза, 26% еластан, 22% нейлон&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Базовая вязаная шапка Эни</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Вязаная стильная шапка для малышей, изготовленная из пряжи премиального качества</li><li> Однотонная, базовая, подойдет под какой образ</li><li> Плотная однослойная вязка + отворот</li><li> Отворот закреплен</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 52% вискоза, 26% эластан, 22% нейлон.</li><li> Размеры (обхват головы): 46–48 см, 50–52 см</li><li> Цвета: Розовый, Малиновый, Лавандовый, Черный, Светло-серый, Пудра, Серый, Бежевый, Светлый хаки, Оранжевый, Кофе, Темно-синий, Светлая пудра, Коричневый, Джинс, Молочный, Светлый беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Ені]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">52% віскоза, 26% еластан, 22% нейлон</param>
+<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de5130ad,59474de512e74,59474de511b68">еластан,віскоза,нейлон</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
 <param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
 <param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
 <param name="Колір виробника" paramcode="78" valuecode="596687299a86c">світлий беж</param>
@@ -287144,6 +287204,38 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
+<offer id="TALVI-04947-101961" available="true">
+<price>480</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Дитячий в'язаний шолом на флісі «Маура», світло-сірий меланж, 46–48 см</name>
+<name lang="ru">Детский вязаный шлем на флисе «Маура», светло-серый меланж, 46–48 см</name>
+<picture>https://letimo.com.ua/content/images/26/55710879785902_+79b2c61425.jpg</picture>
+<picture>https://letimo.com.ua/content/images/26/76925859726671_+781ee3d64b.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язаний шолом на флісі  Маура &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий шолом для діток на флісі&lt;/li&gt;&lt;li&gt;Завдяки своєму квадратному крою при одяганні на голову стоврюється ефект милих вушок&lt;/li&gt;&lt;li&gt;Однотонний, базовий&lt;/li&gt;&lt;li&gt;Оснащений додатково резиночкою в зоні шиї для надійного захисту від вітру та холода, а також зручного вдягання&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 9-12 міс&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Вязаный шлем на флисе Маура</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Милый шлем для детей на флисе</li><li> Благодаря своему квадратному крою при одевании на голову создается эффект милых ушек.</li><li> Однотонный, базовый</li><li> Оснащен дополнительно резиночкой в ​​зоне шеи для надежной защиты от ветра и холода, а также удобного одевания.</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 50% шерсть, 50% акрил; подклад – 100% полиэстер (флис)</li><li> Возраст: 9-12 мес</li><li> Размеры (обхват головы): 44–46 см, 46–48 см, 48–50 см, 50–52 см</li><li> Цвета: Темно-синий, Коричневый, Белый, Оранжевый, Персик, Черный, Пудра, Молочный, Светло-серый меланж, Светло-бежевый меланж, Светло-серый, Кофейный, Малина</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Маура]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="dvtux1vbuggitmif">шапка-шолом</param>
+<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">46–48 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="7e02ea9f55dfa7f3a905104f9b38b33e,d5415a225696bbeaf1765616466c94ab,6f9dca4d7c901c7201775bd6da4f25b0">46,47,48</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="59521b6cc8b32">світло-сірий меланж</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+</offer>
 <offer id="TALVI-04947-101962" available="true">
 <price>480</price>
 <category code="3795">Шапки</category>
@@ -287463,6 +287555,38 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+</offer>
+<offer id="TALVI-04930-101852" available="true">
+<price>480</price>
+<category code="3795">Шапки</category>
+<attribute_set code="3795">Шапки</attribute_set>
+<name lang="ua">Дитячий в'язаний шолом на флісі «Маура», коричневий, 50–52 см</name>
+<name lang="ru">Детский вязаный шлем на флисе «Маура», коричневый, 50–52 см</name>
+<picture>https://letimo.com.ua/content/images/48/61894124483211_+6ea1808b4e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/48/45763835276053_+1103000eba.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язаний шолом на флісі  Маура &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Милий шолом для діток на флісі&lt;/li&gt;&lt;li&gt;Завдяки своєму квадратному крою при одяганні на голову стоврюється ефект милих вушок&lt;/li&gt;&lt;li&gt;Однотонний, базовий&lt;/li&gt;&lt;li&gt;Оснащений додатково резиночкою в зоні шиї для надійного захисту від вітру та холода, а також зручного вдягання&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)&lt;/li&gt;&lt;li&gt;Вік: 9-12 міс&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Вязаный шлем на флисе Маура</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Милый шлем для детей на флисе</li><li> Благодаря своему квадратному крою при одевании на голову создается эффект милых ушек.</li><li> Однотонный, базовый</li><li> Оснащен дополнительно резиночкой в ​​зоне шеи для надежной защиты от ветра и холода, а также удобного одевания.</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: основа – 50% шерсть, 50% акрил; подклад – 100% полиэстер (флис)</li><li> Возраст: 9-12 мес</li><li> Размеры (обхват головы): 44–46 см, 46–48 см, 48–50 см, 50–52 см</li><li> Цвета: Темно-синий, Коричневый, Белый, Оранжевый, Персик, Черный, Пудра, Молочный, Светло-серый меланж, Светло-бежевый меланж, Светло-серый, Кофейный, Малина</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Маура]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">основа - 50% вовна, 50% акрил; підклад - 100% поліестер (фліс)</param>
+<param name="Вид" paramcode="51" valuecode="dvtux1vbuggitmif">шапка-шолом</param>
+<param name="Матеріал" paramcode="52" valuecode="gaslt0maz3oaouua,59474de5123ea,59474de5129e0">поліестер,фліс,вовна</param>
+<param lang="ua" paramcode="7286" name="Розмір виробника">50–52 см</param>
+<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
+<param name="Обхват голови" paramcode="4771" valuecode="3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">50,51,52</param>
+<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
+<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 </offer>
 <offer id="TALVI-04930-101841" available="true">
 <price>480</price>
@@ -304460,7 +304584,7 @@
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
 <name lang="ua">Дитячий ромпер утеплений без капюшона з відкритою ніжкою LETIMO, бежевий, 86 см (12-18 міс)</name>
 <name lang="ru">Детский ромпер утепленный без капюшона с открытой ножкой LETIMO, бежевый, 86 см (12-18 мес)</name>
-<picture>https://letimo.com.ua/content/images/16/1440x1800l80mc0/93394848590286.jpg</picture>
+<picture>https://letimo.com.ua/content/images/16/93394848590286_+3b74f499c7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/67012243493632_+cf2a676dff.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/66848625324837_+c87f1a96a7.jpg</picture>
 <picture>https://letimo.com.ua/content/images/16/38595149895943_+34fa708999.jpg</picture>
@@ -305037,7 +305161,7 @@
 <name lang="ua">Ромпер флісовий для дівчинки з вушками на капюшоні LETIMO, рожевий, 62 см (0-3 міс)</name>
 <name lang="ru">Ромпер флисовый для девочки с ушками на капюшоне LETIMO, розовый, 62 см (0-3 мес)</name>
 <picture>https://letimo.com.ua/content/images/30/18525326453067_+f175d8c1ee.jpg</picture>
-<picture>https://letimo.com.ua/content/images/30/1440x1800l80mc0/13547571146661.jpg</picture>
+<picture>https://letimo.com.ua/content/images/30/13547571146661_+683a00814d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/99722056451625_+ff8382dba9.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/12207179630616_+a001ba24f0.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/54529019166271_+19c9e39954.jpg</picture>
@@ -305823,7 +305947,7 @@
 <attribute_set code="6871">Чоловічки дитячі</attribute_set>
 <name lang="ua">Ромпер флісовий для дівчинки з кишенями LETIMO, рожевий, 92 см (1,5-2 роки)</name>
 <name lang="ru">Ромпер флисовый для девочки с карманами LETIMO, розовый, 92 см (1,5-2 года)</name>
-<picture>https://letimo.com.ua/content/images/1/1440x1800l80mc0/46543975022014.jpg</picture>
+<picture>https://letimo.com.ua/content/images/1/46543975022014_+7a978fadfd.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/88107037065504_+1d63f3b4eb.png</picture>
 <picture>https://letimo.com.ua/content/images/1/56322469414646_+affb5955a1.jpg</picture>
 <picture>https://letimo.com.ua/content/images/1/39586059281689_+8c6f226f63.jpg</picture>
