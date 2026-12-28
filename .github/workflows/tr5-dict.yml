@@ -1,0 +1,27 @@
+name: "Трусики: довідники Rozetka і Епіцентру (лише читання)"
+on:
+  push:
+    branches: [main]
+    paths: ['builder/tr5-dict.js']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - env:
+          ROZETKA_API_TOKEN: ${{ secrets.ROZETKA_API_TOKEN }}
+          ROZETKA_LOGIN: ${{ secrets.ROZETKA_LOGIN }}
+          ROZETKA_PASSWORD: ${{ secrets.ROZETKA_PASSWORD }}
+          EPICENTR_TOKEN: ${{ secrets.EPICENTR_TOKEN }}
+        run: node builder/tr5-dict.js
+      - run: |
+          git config user.name "letimo-feeds-bot"; git config user.email "feeds-bot@users.noreply.github.com"
+          git add _diag/tr5-dict.json; git commit -m "diag: tr5-dict" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && exit 0; sleep $((i*5)); done
