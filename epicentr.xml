@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 14:16">
+<yml_catalog date="2026-12-28 14:46">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -4075,7 +4075,7 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de511c70">бавовна</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="1521175220" available="false">
+<offer id="1521175220" available="true">
 <price>3285</price>
 <category code="9092">Комбінезони дитячі</category>
 <attribute_set code="9092">Комбінезони дитячі</attribute_set>
@@ -10970,7 +10970,7 @@
 <param name="Матеріал" paramcode="52" valuecode="59474de511c70,gaslt0maz3oaouua">бавовна,поліестер</param>
 <param name="Візерунок" paramcode="2075" valuecode="7b1efea9db4ebf0af8e4e6031d2116ca">без візерунка (однотонний)</param>
 </offer>
-<offer id="2055930918" available="true">
+<offer id="2055930918" available="false">
 <price>1490</price>
 <category code="9092">Комбінезони дитячі</category>
 <attribute_set code="9092">Комбінезони дитячі</attribute_set>
@@ -148790,6 +148790,33 @@
 <param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
 <param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
+<offer id="6063172" available="true">
+<price>654</price>
+<category code="6469">Головоломки</category>
+<attribute_set code="6469">Головоломки</attribute_set>
+<name lang="ua">Головоломка в дорогу Rubik's - Кольоринки</name>
+<picture>https://letimo.com.ua/content/images/36/90992306920997_+ae3e8747f0.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/69067718374570_+13b66baa39.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/38946027694986_+4ae417051b.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/28463473952673_+8532917c66.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/12482233442639_+ec50be7e60.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/11301666460031_+27e3ed7c89.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/52604493921912_+4e1d0abf9a.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/86267213245976_+321da6ee5f.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/36176945373421_+4a6c144e85.jpg</picture>
+<picture>https://letimo.com.ua/content/images/36/84190514649354_+a0526c5d8b.jpg</picture>
+<description lang="ua">&lt;p&gt;Киньте виклик своїй логіці! Влаштуйте захоплююче змагання на швидкість з головоломкою в дорогу КОЛЬОРИНКИ від Rubik's.&lt;/p&gt;&lt;p&gt;Особливості гри:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Принцип головоломки ідентичний грі п'ятнашки - фішки потрібно рухати по полю, але не можна брати в руки і перекладати.&lt;/li&gt;&lt;li&gt;Версія для дороги - проведи час у дорозі весело та з користю!&lt;/li&gt;&lt;li&gt;У 'Кольоринки' можна грати як в поодинці, так і влаштувати змагання між двома гравцями - для цього спеціально передбачено два ігрових поля і рамка з віконцем для швидкого визначення переможця.&lt;/li&gt;&lt;li&gt;На початку гри потрібно витягнути картку із завданням.&lt;/li&gt;&lt;li&gt;Мета гри — першим зібрати в центрі свого ігрового поля малюнок із 9 фішок, аналогічний малюнку, який випав на картці із завданням.&lt;/li&gt;&lt;li&gt;Перший гравець, який зібрав малюнок вірно і опустив рамку, стає переможцем.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;У комплект входить:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ігрове поле;&lt;/li&gt;&lt;li&gt;48 різнокольорових фішок;&lt;/li&gt;&lt;li&gt;25 карток із завданнями;&lt;/li&gt;&lt;li&gt;інструкція.&lt;/li&gt;&lt;/ul&gt;</description>
+<vendor code="564d958425bb46ae88e0fcc0f6851b2f">Rubik's</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">120</param>
+<param name="Глибина" paramcode="length">110</param>
+<param name="Ширина" paramcode="width">30</param>
+<param name="Вага" paramcode="weight">50</param>
+<param name="Тип" paramcode="50" valuecode="g3ti6gswjibbowmf">кубик рубік</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512fee">полімер</param>
+</offer>
 <offer id="6064596" available="true">
 <price>534</price>
 <category code="6469">Головоломки</category>
@@ -151758,29 +151785,6 @@
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">9</param>
 </offer>
-<offer id="DIS-1037" available="false">
-<price>2754</price>
-<category code="771">Інтерактивні іграшки</category>
-<attribute_set code="771">Інтерактивні іграшки</attribute_set>
-<name lang="ua">Інтерактивна м'яка іграшка Puppetronic by Real FX Palm серії Disney- Стіч</name>
-<picture>https://letimo.com.ua/content/images/2/13052148203050_+d31a009534.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/71489335402131_+dae6bbc019.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/55895538830240_+53edba02ec.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/64127430215259_+e9d4c37526.jpg</picture>
-<picture>https://letimo.com.ua/content/images/2/45917958027421_+0aa91f1e2f.jpg</picture>
-<description lang="ua">&lt;p&gt;Пориньте у світ пригод разом з інтерактивною м якою іграшкою PUPPETRONIC BY REAL FX Palm — Стічем! Улюблений інопланетянин із всесвіту Disney  оживає  у вашій руці завдяки рухам, звукам і реакціям під час гри.&lt;/p&gt;&lt;p&gt;Керуйте Стічем однією рукою та оживляйте персонажа з кожним рухом! Іграшка поєднує технологію аніматроніки та принцип лялькового театру, створюючи відчуття мультяшної взаємодії — ніби Стіч щойно зійшов з екрана.&lt;/p&gt;&lt;p&gt;Під час гри Стіч реагує на дії рухами, звуками та емоціями, створюючи відчуття живої взаємодії. Торкніться його, змінюйте дії та відкривайте нові реакції — кожна гра буде іншою! А компактний формат Palm дозволяє зручно тримати Стіча в руці та брати його з собою — грайтеся будь-де!&lt;/p&gt;&lt;p&gt;Стіч також підтримує взаємодію з персонажем Янгол цієї ж серії. Об єднайте героїв разом і спостерігайте, як вони реагують один на одного звуками та мультяшними емоціями! Іграшка Янгол продається окремо.&lt;/p&gt;&lt;p&gt;Особливості:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;поєднуйте різні звуки та рухи, щоб створити понад 40 унікальних поведінкових реакцій персонажа;&lt;/li&gt;&lt;li&gt;кліпає очима та змінює вираз мордочки;&lt;/li&gt;&lt;li&gt;відкриває рот і  розмовляє ;&lt;/li&gt;&lt;li&gt;рухає головою, реагуючи на дії під час гри;&lt;/li&gt;&lt;li&gt;реагує на дотики до голови;&lt;/li&gt;&lt;li&gt;демонструє різні емоції та настрої;&lt;/li&gt;&lt;li&gt;взаємодіє з іграшкою Янгол цієї ж серії.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Висота іграшки: 21 см.&lt;/p&gt;&lt;p&gt;Живлення: 3 батарейки типу AAA (не входять до комплекту).&lt;/p&gt;&lt;p&gt;До комплекту входить:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;1 інтерактивна іграшка;&lt;/li&gt;&lt;li&gt;інструкція.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендовано для дітей віком від 6 років.&lt;/p&gt;</description>
-<vendor code="3bbc5a021a044a20a0dd14081348aa6a">REAL FX</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">270</param>
-<param name="Глибина" paramcode="length">200</param>
-<param name="Ширина" paramcode="width">130</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Колір виробника" paramcode="78" valuecode="hbrprb2v">різнокольоровий</param>
-<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-</offer>
 <offer id="248637" available="true">
 <price>2034</price>
 <category code="773">Ляльки</category>
@@ -152368,33 +152372,6 @@
 <param name="Матеріал" paramcode="2481" valuecode="mqtrnryz">полімерні матеріали</param>
 <param name="Вік дитини" paramcode="2289" valuecode="b49d80b6a23e7f40412c632c5bc1110a">від 6 місяців</param>
 <param name="Вид" paramcode="11848" valuecode="0638459965e9d8caa4b0f755ee19828a">розвиваючі</param>
-</offer>
-<offer id="5104" available="false">
-<price>1134</price>
-<category code="779">Дитячі ігрові фігурки</category>
-<attribute_set code="779">Дитячі ігрові фігурки</attribute_set>
-<name lang="ua">Ігрова Фігурка Funko Pop! - Грут, Що Танцює</name>
-<picture>https://letimo.com.ua/content/images/7/92278818238299_+225e09abc2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/15557004553812_+817cf2bb04.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/20914841343997_+fc79771859.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/69853201465826_+968e4c22ae.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/83302507601900_+631525eb75.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/37658348327817_+e0e8b8315a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/7/71604567709105_+689eaee70e.jpg</picture>
-<description lang="ua">&lt;p&gt;Вінілова ігрова фігурка з тремтячою головою FUNKO POP! — ГРУТ, ЩО ТАНЦЮЄ стане чудовим подарунком для тих, хто любить фільм  Вартові Галактики  від всесвіту Marvel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Голова фігурки прикріплена таким чином, що при русі вона кумедно трясеться.&lt;/li&gt;&lt;li&gt;Дизайн виконаний в японському аніме-стилі  тібі  - персонажі з маленьким тулубом і великою головою.&lt;/li&gt;&lt;li&gt;Висока деталізація забезпечує максимальну схожість з героєм і дозволяє зробити ігровий процес більш захоплюючим!&lt;/li&gt;&lt;li&gt;Колекційна фігурка сподобається як дітям, так і дорослим.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Ігрова фігурка FUNKO POP! сприяє розвитку уяви, вмінню грати та емоційному розвитку.&lt;/p&gt;&lt;p&gt;Розмір фігурки близько 9,6 см (в залежності від аксесуарів).&lt;/p&gt;&lt;p&gt;Створіть власну колекцію FUNKO POP!&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей від 3 років.&lt;/p&gt;</description>
-<vendor code="ikmcdpytmmctnlkt">Funko</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">160</param>
-<param name="Глибина" paramcode="length">110</param>
-<param name="Ширина" paramcode="width">90</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Висота" paramcode="110">9.6</param>
-<param name="Вік дитини" paramcode="2289" valuecode="52e20c5cf8c826d1d7acce55f4e9afc5">від 3 років</param>
-<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
-<param name="Тип" paramcode="11927" valuecode="02d302ad8540d4355679ccf82b29b082">герої мультфільмів і кіно</param>
-<param name="Призначення" paramcode="4342" valuecode="4e78e54e2c8e361c283313eaa629ea8d">колекційні</param>
 </offer>
 <offer id="83621" available="true">
 <price>630</price>
@@ -153225,35 +153202,6 @@
 <param name="Тип" paramcode="11867" valuecode="9fc17560b3b374036ba64cb4651eb86a">ляльки</param>
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">27</param>
-</offer>
-<offer id="10003-1102" available="false">
-<price>4736</price>
-<category code="784">Радіокеровані іграшки</category>
-<attribute_set code="784">Радіокеровані іграшки</attribute_set>
-<name lang="ua">Автомобіль KS Drive на р/к - Beast Runner (2.4 GHz, акум. 7.4 V, зелений)</name>
-<picture>https://letimo.com.ua/content/images/44/35960082434571_+d918a14ef9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/97746682594190_+9e3de71b0f.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/88941863795985_+e9854805c2.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/42475676109462_+243ce33e1d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/66558872159241_+7c8af6703a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/23979141591189_+3da93139a8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/95880559908385_+7feecded77.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/84860927052606_+fa1629cf30.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/90393946164040_+b57107aa6b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/44/38099682361366_+e94c107184.jpg</picture>
-<description lang="ua">&lt;p&gt;На старт, увага, руш! Автомобіль KS DRIVE на р/к — BEAST RUNNER створений для драйвових перегонів і крутих маневрів. Стильний зелений дизайн, яскраве підсвічування та реалістичні звуки роблять кожен заїзд ще більш видовищними. Випробовуйте трасу самостійно або змагайтеся разом з друзями! Для цього обирайте також Автомобіль KS DRIVE на р/к — BEAST RUNNER у бузковому кольорі.&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Металевий корпус витримує удари, падіння та активні заїзди.&lt;/li&gt; &lt;li&gt;Гумові шини забезпечують надійне зчеплення з асфальтом, плиткою, цементним покриттям і навіть м'яким ґрунтом.&lt;/li&gt; &lt;li&gt;Світлові прожектори на даху машинки роблять кожен заїзд ще ефектнішим.&lt;/li&gt; &lt;li&gt;Реалістичні звукові ефекти створюють атмосферу справжніх перегонів.&lt;/li&gt; &lt;li&gt;Звукові та світлові ефекти можна увімкнути/вимкнути за бажанням.&lt;/li&gt; &lt;li&gt;Надійна підвіска забезпечує стійкість і плавний хід на нерівностях.&lt;/li&gt; &lt;li&gt;Деталізований дизайн дарує ще більше задоволення від гри!&lt;/li&gt; &lt;li&gt;Авто може рухатися вперед, назад, повертати праворуч і ліворуч.&lt;/li&gt; &lt;li&gt;Ознайомтесь з інструкцією, щоб дізнатись більше.&lt;/li&gt; &lt;li&gt;Живлення машинки: 1 акумулятор і USB-кабель.&lt;/li&gt; &lt;li&gt;Живлення пульта керування: 2 батарейки типу АА (не входять у комплект).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Модель відповідає  Технічному регламенту обмеження використання деяких небезпечних речовин в електричному та електронному обладнанні (затвердженому Постановою Кабінету Міністрів України від 10 березня 2017р.,  139) .&lt;/p&gt;&lt;p&gt;Під дію вищевказаного Технічного регламенту потрапляють іграшки, і вони також відповідають європейській Директиві RoHS (англ. Restriction of Hazardous Substances), що обмежує вміст шкідливих речовин. Ці іграшки є більш безпечними для дітей та довкілля.&lt;/p&gt;&lt;p&gt;У комплект входить:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;1 модель автомобіля на р/к;&lt;/li&gt; &lt;li&gt;пульт;&lt;/li&gt; &lt;li&gt;USB-кабель;&lt;/li&gt; &lt;li&gt;акумулятор;&lt;/li&gt; &lt;li&gt;інструкція.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендаційний вік: від 8 років.&lt;/p&gt;</description>
-<vendor code="63fd5bf364414bd8938cc90fb21dadc4">KS Drive</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">290</param>
-<param name="Глибина" paramcode="length">480</param>
-<param name="Ширина" paramcode="width">290</param>
-<param name="Вага" paramcode="weight">700</param>
-<param name="Вид моделі" paramcode="11949" valuecode="858f18c80565e7e7b0d1ef14c3a37aef">автомобілі</param>
-<param name="Тип керування" paramcode="11979" valuecode="bfdf9796b4d23362d5b983cf96db2712">радіокерування</param>
-<param name="Вік дитини" paramcode="2289" valuecode="1686ee243823e5970deb530733dbed5c">від 8 років</param>
-<param name="Колір виробника" paramcode="78" valuecode="kd4hovsb">зелений</param>
 </offer>
 <offer id="84955" available="true">
 <price>1134</price>
@@ -160021,34 +159969,6 @@
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">26</param>
 </offer>
-<offer id="15905A" available="false">
-<price>1916</price>
-<category code="858">Дитяче ліплення</category>
-<attribute_set code="858">Дитяче ліплення</attribute_set>
-<name lang="ua">Ігровий набір зі слаймами Slime Mart серії Shopping Basket – Бургер</name>
-<picture>https://letimo.com.ua/content/images/19/36913376782547_+53bafd8d31.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/83984645321147_+bbb1ebe989.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/36316101400497_+63a8ec56e0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/22842077340382_+61790cf4e9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/20239442470488_+0e6f585dc9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/79335735038712_+080e72fecc.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/19556196680959_+94a7ceed3e.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/27905950625478_+7aa72a9c95.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/37985172968199_+de0040ea82.jpg</picture>
-<picture>https://letimo.com.ua/content/images/19/78422595966067_+95300c419f.jpg</picture>
-<description lang="ua">&lt;p&gt;Поринь у світ творчої фантазії разом з SLIME MART — БУРГЕР! Цей ігровий набір подарує справжнє задоволення всім, хто любить експериментувати та створювати іграшкові страви власноруч.&lt;/p&gt;&lt;p&gt;ПРИГОТУЙ — ЗАМІКСУЙ! Інноваційні мікси слаймів, з яких можна створити кулінарні шедеври! Після створення своєї  страви  перемішай все — і отримаєш мегаслайм з мегадивовижно приємною текстурою! Це — ідеальний мікс гри та релаксації!&lt;/p&gt;&lt;p&gt;УЛЬТРА-РЕАЛІСТИЧНІ СТРАВИ: все виглядає так по-справжньому, до дрібниць — складно повірити! Слідуй  рецепту -інструкції або міксуй інгредієнти на власний смак, як справжній шеф!&lt;/p&gt;&lt;p&gt;ІНТЕРАКТИВНА КУЛІНАРНА РОЗВАГА ДЛЯ БУДЬ-ЯКОГО ВІКУ! Неважливо, ти маленький слайм-сквіш-шеф-кухар, або веселий кідалт, що досліджує нові антистрес-текстури: міксуй, складай шарами, декоруй, змішуй, стискай і розтягуй, ділись своїми витворами з друзями. Кожен набір — це нова творчо-кулінарна пригода!&lt;/p&gt;&lt;p&gt;Особливості набору:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;Створи іграшковий бургер з різних видів слайму — від  тіста  до  кетчупу  та  майонезу .&lt;/li&gt; &lt;li&gt;Використовуй форму, щоб надати виробу реалістичної форми.&lt;/li&gt; &lt;li&gt;Прикрашай декоративними порошками для ще більш ефектного вигляду.&lt;/li&gt; &lt;li&gt;Усе необхідне для творчої гри вже в наборі!&lt;/li&gt; &lt;li&gt;Безпечна текстура та приємний на дотик матеріал роблять гру захопливою та цікавою.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;До набору входить:&lt;/p&gt;&lt;ul&gt; &lt;li&gt;2 декоративні порошки для слайму,&lt;/li&gt; &lt;li&gt;1 верхня форма для бургера,&lt;/li&gt; &lt;li&gt;слайм-тісто,&lt;/li&gt; &lt;li&gt;слайм-сир,&lt;/li&gt; &lt;li&gt;слайм-кетчуп,&lt;/li&gt; &lt;li&gt;слайм-м ясо,&lt;/li&gt; &lt;li&gt;слайм-майонез,&lt;/li&gt; &lt;li&gt;пензлик,&lt;/li&gt; &lt;li&gt;активатор для слайму,&lt;/li&gt; &lt;li&gt;скатертина,&lt;/li&gt; &lt;li&gt;інструкція.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Гра з наборами SLIME MART розвиває уяву та творчі здібності створювати власні  іграшкові страви  у веселій формі.&lt;/p&gt;&lt;p&gt;Рекомендовано для дітей віком від 6 до 99 років.&lt;/p&gt;</description>
-<vendor code="52a9dd0c6f2545a0a63700f4de41938a">Slime Mart</vendor>
-<country_of_origin code="chn">Китай</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">180</param>
-<param name="Глибина" paramcode="length">240</param>
-<param name="Ширина" paramcode="width">140</param>
-<param name="Вага" paramcode="weight">250</param>
-<param name="Колір виробника" paramcode="78" valuecode="hbrprb2v">різнокольоровий</param>
-<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
-<param name="Вид" paramcode="2492" valuecode="3vxw2tn0ei6a67cp">слайми</param>
-</offer>
 <offer id="90712" available="true">
 <price>1134</price>
 <category code="779">Дитячі ігрові фігурки</category>
@@ -163502,6 +163422,146 @@
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
+<offer id="TALVI-02512-87214" available="true">
+<price>400</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Манішка в'язана з віскози «Іззі», темно-синій, універсальний розмір</name>
+<name lang="ru">Монишка вязаная из вискозы «Иззи», темно-синий, универсальный.</name>
+<picture>https://letimo.com.ua/content/images/22/99113267544718_+f01385d250.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/55585612543591_+64d8f3d50d.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка в'язана з віскози  Іззі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Монишка вязана из вискозы Иззи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li><li> Горловина эластичная</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Вискоза 52%, эластан 26%, нейлон 22%</li><li> Размеры: Универсальный</li><li> Цвета: Оранжевый, Светлый хаки, Темно-синий, Темно-серый, Белый, Молочный, Голубой, Черный, Бежевый, Лавандовый, Джинс, Серый, Светлый беж, Светло-серый, Темная пудра, Горчичный, Пудра, Зеленый, Светло- Светлый желтый, Бордовый, Хаки, Светлая пудра, Розовый, Малиновый, Капучино.</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Іззі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="a3974c8c5fb2f5b9d525b4859de8d5a0">темно-синій</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517f3e">для хлопчиків</param>
+</offer>
+<offer id="TALVI-02512-88672" available="true">
+<price>400</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Манішка в'язана з віскози «Іззі», молочний, універсальний розмір</name>
+<name lang="ru">Монишка вязаная из вискозы «Иззи», молочный, универсальный.</name>
+<picture>https://letimo.com.ua/content/images/25/81588077450585_+bf8d19c9f3.jpg</picture>
+<picture>https://letimo.com.ua/content/images/25/16360360809282_+98395d766b.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка в'язана з віскози  Іззі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Монишка вязана из вискозы Иззи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li><li> Горловина эластичная</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Вискоза 52%, эластан 26%, нейлон 22%</li><li> Размеры: Универсальный</li><li> Цвета: Оранжевый, Светлый хаки, Темно-синий, Темно-серый, Белый, Молочный, Голубой, Черный, Бежевый, Лавандовый, Джинс, Серый, Светлый беж, Светло-серый, Темная пудра, Горчичный, Пудра, Зеленый, Светло- Светлый желтый, Бордовый, Хаки, Светлая пудра, Розовый, Малиновый, Капучино.</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Іззі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="m1ibfybx">молочний</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-02512-89187" available="true">
+<price>400</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Манішка в'язана з віскози «Іззі», чорний, універсальний розмір</name>
+<name lang="ru">Монишка вязаная из вискозы «Иззи», черный, универсальный.</name>
+<picture>https://letimo.com.ua/content/images/27/62379494839793_+90a0d67063.jpg</picture>
+<picture>https://letimo.com.ua/content/images/27/97419074809448_+88e2bcb8e3.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка в'язана з віскози  Іззі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Монишка вязана из вискозы Иззи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li><li> Горловина эластичная</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Вискоза 52%, эластан 26%, нейлон 22%</li><li> Размеры: Универсальный</li><li> Цвета: Оранжевый, Светлый хаки, Темно-синий, Темно-серый, Белый, Молочный, Голубой, Черный, Бежевый, Лавандовый, Джинс, Серый, Светлый беж, Светло-серый, Темная пудра, Горчичный, Пудра, Зеленый, Светло- Светлый желтый, Бордовый, Хаки, Светлая пудра, Розовый, Малиновый, Капучино.</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Іззі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="ff8cwdpi">чорний</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-02512-83110" available="true">
+<price>400</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Манішка в'язана з віскози «Іззі», сірий, універсальний розмір</name>
+<name lang="ru">Монишка вязаная из вискозы «Иззи», серый, универсальный размер</name>
+<picture>https://letimo.com.ua/content/images/31/72766619948975_+a7a3639c44.jpg</picture>
+<picture>https://letimo.com.ua/content/images/31/87372105149173_+ad9d05b0a7.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка в'язана з віскози  Іззі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Монишка вязана из вискозы Иззи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li><li> Горловина эластичная</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Вискоза 52%, эластан 26%, нейлон 22%</li><li> Размеры: Универсальный</li><li> Цвета: Оранжевый, Светлый хаки, Темно-синий, Темно-серый, Белый, Молочный, Голубой, Черный, Бежевый, Лавандовый, Джинс, Серый, Светлый беж, Светло-серый, Темная пудра, Горчичный, Пудра, Зеленый, Светло- Светлый желтый, Бордовый, Хаки, Светлая пудра, Розовый, Малиновый, Капучино.</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Іззі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
+<offer id="TALVI-02512-88693" available="true">
+<price>400</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">Манішка в'язана з віскози «Іззі», коричневий, універсальний розмір</name>
+<name lang="ru">Монишка вязаная из вискозы «Иззи», коричневый, универсальный.</name>
+<picture>https://letimo.com.ua/content/images/42/97186712425757_+7f88c5a9ff.jpg</picture>
+<picture>https://letimo.com.ua/content/images/42/82129671462381_+5f9e8c891d.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;Манішка в'язана з віскози  Іззі &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: віскоза 52%, еластан 26%, нейлон 22%&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Монишка вязана из вискозы Иззи</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li><li> Горловина эластичная</li><li> UNISEX</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Вискоза 52%, эластан 26%, нейлон 22%</li><li> Размеры: Универсальный</li><li> Цвета: Оранжевый, Светлый хаки, Темно-синий, Темно-серый, Белый, Молочный, Голубой, Черный, Бежевый, Лавандовый, Джинс, Серый, Светлый беж, Светло-серый, Темная пудра, Горчичный, Пудра, Зеленый, Светло- Светлый желтый, Бордовый, Хаки, Светлая пудра, Розовый, Малиновый, Капучино.</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Іззі]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">віскоза 52%, еластан 26%, нейлон 22%</param>
+<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="zbjmtjbl">коричневий</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
+</offer>
 <offer id="TALVI-02512-88725" available="true">
 <price>400</price>
 <category code="2418">Шарфи і снуди дитячі</category>
@@ -165965,6 +166025,34 @@
 <param name="Колір виробника" paramcode="78" valuecode="nlmlmqnr">рожевий</param>
 <param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59474de517e96">для дівчаток</param>
+</offer>
+<offer id="TALVI-04551-98641" available="true">
+<price>440</price>
+<category code="2418">Шарфи і снуди дитячі</category>
+<attribute_set code="2418">Шарфи і снуди дитячі</attribute_set>
+<name lang="ua">В'язана манішка «Юта» унісекс, темний беж, універсальний розмір</name>
+<name lang="ru">Вязаная манишка «Юта» унисекс, темный беж, универсальный размер</name>
+<picture>https://letimo.com.ua/content/images/21/90868986598491_+837bb51e04.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/66695319590740_+c6e6e8a0a7.jpg</picture>
+<description lang="ua">&lt;p&gt;&lt;strong&gt;В'язана манішка  Юта  unisex&lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Одношарова м'якенька манішка&lt;/li&gt;&lt;li&gt;Подовжена, закриває не лише шию, а й грудну клітину&lt;/li&gt;&lt;li&gt;Горловина еластична&lt;/li&gt;&lt;li&gt;UNISEX&lt;/li&gt;&lt;li&gt;За розміром підійде діткам від 3-х років, підліткам, та дорослим&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: 50% віскоза, 22% нейлон, 28% ПБТ&lt;/li&gt;&lt;li&gt;Розміри: Універсальний&lt;/li&gt;&lt;/ul&gt;</description>
+<description lang="ru"><![CDATA[<p><strong>Вязаная манишка Юта</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Однослойная мягкая манишка</li><li> Удлиненная, закрывающая не только шею, но и грудную клетку</li><li> Горловина эластичная</li><li> UNISEX</li><li> По размеру подойдет деткам от 3-х лет, подросткам и взрослым.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: 50% вискоза, 22% нейлон, 28% ПБТ</li><li> Размеры: Универсальный</li><li> Цвета: Темный беж, Светлый хаки, Белый, Джинс, Черный, (1044) Коричневый, Серый меланж, Молочный, Светло-розовый, Пудра, Коричневый, Светлый беж</li></ul>]]></description>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Юта]]></param>
+<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">20</param>
+<param name="Глибина" paramcode="length">120</param>
+<param name="Ширина" paramcode="width">100</param>
+<param name="Вага" paramcode="weight">50</param>
+<param lang="ua" paramcode="5123" name="Склад тканини">50% віскоза, 22% нейлон, 28% ПБТНа осінь-зиму-весну</param>
+<param name="Базовий колір" paramcode="12097" valuecode="09a334800e7d6ccc7d54827f16cf4df2">бежевий</param>
+<param name="Вид" paramcode="51" valuecode="7605de52577c595cca63e90605f81848">манишка</param>
+<param name="Матеріал" paramcode="52" valuecode="59474de512e74">віскоза</param>
+<param name="Розмір" paramcode="2293" valuecode="kjz9ox5mxb3c8z0y">one size</param>
+<param name="Колір виробника" paramcode="78" valuecode="596687299a834">темний беж</param>
+<param name="Сезон" paramcode="2295" valuecode="a8dc185a699b1f70201a1b88422c63b8,34599b6fc5a568ddbc6f1f0386aa00e3">демісезон,осінь</param>
+<param name="Стать" paramcode="2469" valuecode="59474de517e96,59474de517f3e">для дівчаток,для хлопчиків</param>
 </offer>
 <offer id="TALVI-04551-98649" available="true">
 <price>440</price>
@@ -262191,38 +262279,6 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
 </offer>
-<offer id="TALVI-00931-95818" available="true">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитяча тоненька базова шапка «Мерін», сірий меланж, 48–52 см</name>
-<name lang="ru">Детская тоненькая базовая шапка «Мерин», серый меланж, 48–52 см.</name>
-<picture>https://letimo.com.ua/content/images/6/29101543310641_+1ae8e54455.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/30631175410657_+dff7c17b33.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька базова шапка  Мерін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Наші базові шапочки Мерін виготовлені з м'якої, приємної тканини, яка має чудові експлуатаційні характеристики. Головні убори виконані в мінімалістичному стилі та мають подовжену форму. Подвійний трикотаж. Склад: 97%-бавовна, 3%-лайкра.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Тоненькая базовая шапка Мэрин</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Наши базовые шапочки Мэрин изготовлены из мягкой, приятной ткани, которая имеет отличные эксплуатационные характеристики. Головные уборы выполнены в минималистическом стиле и имеют удлиненную форму. Двойной трикотаж. Состав: 97%-хлопок, 3%-лайкра.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Размеры (обхват головы): 48–52 см, 52–54 см, 54–58 см</li><li> Цвета: Темная пудра, L035 Малина, L114 Ментол, L003 Молочный, L073 Голубой, Коралл, -3620 Лаванда, L002 Белый, Original 9 Салатовый, L168 Черный, Розовый, Кофе, Фриза, Крем, Мокко, Серый, Серый L155 Светлый джинс, L030 Розовый, L036 Светло-розовый, L152 Серый, L135 Темный беж, Джинс, L160 Индиго, L132 Хаки, L163 Темно-синий</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Мерін]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">97%-бавовна, 3%-лайкра.</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">48–52 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="6f9dca4d7c901c7201775bd6da4f25b0,e3cb223ced9811f5a8c801ad63152433,3a6fc1ea654ebc767cd91107e9fff0d2,66518687cd666689e972c3956ea517cb,165265fa2aa3dc3452f60691af1a1dba">48,49,50,51,52</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="aramgeky5274o4sc">сірий меланж</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
 <offer id="TALVI-03097-84909" available="true">
 <price>400</price>
 <category code="3795">Шапки</category>
@@ -262286,38 +262342,6 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-</offer>
-<offer id="TALVI-03097-103425" available="true">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитяча тоненька базова шапка «Мерін», світлий джинс, 52–54 см</name>
-<name lang="ru">Детская тоненькая базовая шапка «Мерин», светлый джинс, 52–54 см.</name>
-<picture>https://letimo.com.ua/content/images/11/15382257880903_+cef5c25eb0.jpg</picture>
-<picture>https://letimo.com.ua/content/images/11/37950226326586_+bd0ee03311.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька базова шапка  Мерін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Наші базові шапочки Мерін виготовлені з м'якої, приємної тканини, яка має чудові експлуатаційні характеристики. Головні убори виконані в мінімалістичному стилі та мають подовжену форму. Подвійний трикотаж. Склад: 97%-бавовна, 3%-лайкра.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Тоненькая базовая шапка Мэрин</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Наши базовые шапочки Мэрин изготовлены из мягкой, приятной ткани, которая имеет отличные эксплуатационные характеристики. Головные уборы выполнены в минималистическом стиле и имеют удлиненную форму. Двойной трикотаж. Состав: 97%-хлопок, 3%-лайкра.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Размеры (обхват головы): 48–52 см, 52–54 см, 54–58 см</li><li> Цвета: Темная пудра, L035 Малина, L114 Ментол, L003 Молочный, L073 Голубой, Коралл, -3620 Лаванда, L002 Белый, Original 9 Салатовый, L168 Черный, Розовый, Кофе, Фриза, Крем, Мокко, Серый, Серый L155 Светлый джинс, L030 Розовый, L036 Светло-розовый, L152 Серый, L135 Темный беж, Джинс, L160 Индиго, L132 Хаки, L163 Темно-синий</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Мерін]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">97%-бавовна, 3%-лайкра.</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="592042665d223">світлий джинс</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
 </offer>
 <offer id="TALVI-03097-84897" available="true">
 <price>400</price>
@@ -262479,38 +262503,6 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="TALVI-03097-90891" available="true">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитяча тоненька базова шапка «Мерін», сірий меланж, 52–54 см</name>
-<name lang="ru">Детская тоненькая базовая шапка «Мерин», серый меланж, 52–54 см.</name>
-<picture>https://letimo.com.ua/content/images/17/47450182286352_+1370c3062a.jpg</picture>
-<picture>https://letimo.com.ua/content/images/17/42018251803779_+e35fc27f61.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька базова шапка  Мерін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Наші базові шапочки Мерін виготовлені з м'якої, приємної тканини, яка має чудові експлуатаційні характеристики. Головні убори виконані в мінімалістичному стилі та мають подовжену форму. Подвійний трикотаж. Склад: 97%-бавовна, 3%-лайкра.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Тоненькая базовая шапка Мэрин</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Наши базовые шапочки Мэрин изготовлены из мягкой, приятной ткани, которая имеет отличные эксплуатационные характеристики. Головные уборы выполнены в минималистическом стиле и имеют удлиненную форму. Двойной трикотаж. Состав: 97%-хлопок, 3%-лайкра.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Размеры (обхват головы): 48–52 см, 52–54 см, 54–58 см</li><li> Цвета: Темная пудра, L035 Малина, L114 Ментол, L003 Молочный, L073 Голубой, Коралл, -3620 Лаванда, L002 Белый, Original 9 Салатовый, L168 Черный, Розовый, Кофе, Фриза, Крем, Мокко, Серый, Серый L155 Светлый джинс, L030 Розовый, L036 Светло-розовый, L152 Серый, L135 Темный беж, Джинс, L160 Индиго, L132 Хаки, L163 Темно-синий</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Мерін]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">97%-бавовна, 3%-лайкра.</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">52–54 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="165265fa2aa3dc3452f60691af1a1dba,68fde8cd86aa91e492c88c7191d116ad,3599f5af0d14c425a7e7b75ee0c2cff4">52,53,54</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="aramgeky5274o4sc">сірий меланж</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
 <offer id="TALVI-00436-84982" available="true">
 <price>400</price>
 <category code="3795">Шапки</category>
@@ -262670,70 +262662,6 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
-</offer>
-<offer id="TALVI-00436-92277" available="true">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Тоненька базова шапка «Мерін», сірий меланж, 54–58 см</name>
-<name lang="ru">Тоненькая базовая шапка «Мерин», серый меланж, 54–58 см.</name>
-<picture>https://letimo.com.ua/content/images/29/74502295174164_+dcd3d8d7bb.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/45609820498387_+6d340a5f07.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька базова шапка  Мерін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Наші базові шапочки Мерін виготовлені з м'якої, приємної тканини, яка має чудові експлуатаційні характеристики. Головні убори виконані в мінімалістичному стилі та мають подовжену форму. Подвійний трикотаж. Склад: 97%-бавовна, 3%-лайкра.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Тоненькая базовая шапка Мэрин</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Наши базовые шапочки Мэрин изготовлены из мягкой, приятной ткани, которая имеет отличные эксплуатационные характеристики. Головные уборы выполнены в минималистическом стиле и имеют удлиненную форму. Двойной трикотаж. Состав: 97%-хлопок, 3%-лайкра.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Размеры (обхват головы): 48–52 см, 52–54 см, 54–58 см</li><li> Цвета: Темная пудра, L035 Малина, L114 Ментол, L003 Молочный, L073 Голубой, Коралл, -3620 Лаванда, L002 Белый, Original 9 Салатовый, L168 Черный, Розовый, Кофе, Фриза, Крем, Мокко, Серый, Серый L155 Светлый джинс, L030 Розовый, L036 Светло-розовый, L152 Серый, L135 Темный беж, Джинс, L160 Индиго, L132 Хаки, L163 Темно-синий</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Мерін]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">97%-бавовна, 3%-лайкра.</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">54–58 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b,2dc21f90f9c86ac522d3f3f7b2530f34,2641af6b591685138fc49920adf57cca">54,55,56,57,58</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="aramgeky5274o4sc">сірий меланж</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
-<offer id="TALVI-00436-104454" available="true">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Тоненька базова шапка «Мерін», мокко, 54–58 см</name>
-<name lang="ru">Тоненькая базовая шапка «Мерин», мокко, 54–58 см.</name>
-<picture>https://letimo.com.ua/content/images/32/82051892508941_+7bee6b679d.jpg</picture>
-<picture>https://letimo.com.ua/content/images/32/33990015360555_+dc135bcba8.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Тоненька базова шапка  Мерін &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Наші базові шапочки Мерін виготовлені з м'якої, приємної тканини, яка має чудові експлуатаційні характеристики. Головні убори виконані в мінімалістичному стилі та мають подовжену форму. Подвійний трикотаж. Склад: 97%-бавовна, 3%-лайкра.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Тоненькая базовая шапка Мэрин</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Наши базовые шапочки Мэрин изготовлены из мягкой, приятной ткани, которая имеет отличные эксплуатационные характеристики. Головные уборы выполнены в минималистическом стиле и имеют удлиненную форму. Двойной трикотаж. Состав: 97%-хлопок, 3%-лайкра.</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Размеры (обхват головы): 48–52 см, 52–54 см, 54–58 см</li><li> Цвета: Темная пудра, L035 Малина, L114 Ментол, L003 Молочный, L073 Голубой, Коралл, -3620 Лаванда, L002 Белый, Original 9 Салатовый, L168 Черный, Розовый, Кофе, Фриза, Крем, Мокко, Серый, Серый L155 Светлый джинс, L030 Розовый, L036 Светло-розовый, L152 Серый, L135 Темный беж, Джинс, L160 Индиго, L132 Хаки, L163 Темно-синий</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Мерін]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">97%-бавовна, 3%-лайкра.</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de5121ec">бавовна,еластан,трикотаж</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">54–58 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="3599f5af0d14c425a7e7b75ee0c2cff4,5932fd2c06032cafad30957c8cec637b,7a6334f4905f67bafd74d64eea8ba83b,2dc21f90f9c86ac522d3f3f7b2530f34,2641af6b591685138fc49920adf57cca">54,55,56,57,58</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="dbmsjb9hl3vsvafm">мокко</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="2e96b43de658554c4bcc7b6edae777c2">коричневий</param>
 </offer>
 <offer id="TALVI-03312-83991" available="true">
 <price>400</price>
