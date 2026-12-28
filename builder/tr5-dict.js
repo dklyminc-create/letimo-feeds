@@ -1,14 +1,13 @@
 "use strict";
-// 28.12.2026: стан карток трусиків TR5 на Rozetka, Епіцентрі, Prom (лише читання), результат — у журналі
-const S = (o, n) => JSON.stringify(o).slice(0, n || 500), IDS = ["9900011", "9900012", "9900013", "9900014", "9900015"], sl = (ms) => new Promise((r) => setTimeout(r, ms));
-async function g(u, H) { try { const r = await fetch(u, { headers: H }); const t = await r.text(); let j; try { j = JSON.parse(t); } catch (e) { j = { raw: t.slice(0, 120) }; } return { s: r.status, j }; } catch (e) { return { s: 0, j: { e: e.message } }; } }
-(async () => {
-  let tok = process.env.ROZETKA_API_TOKEN;
-  if (!tok) { const r = await fetch("https://api-seller.rozetka.com.ua/sites", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ username: process.env.ROZETKA_LOGIN, password: Buffer.from(process.env.ROZETKA_PASSWORD || "").toString("base64") }) }); tok = ((await r.json()).content || {}).access_token; }
-  const RH = { Authorization: "Bearer " + tok, "Content-Language": "uk", Accept: "application/json" };
-  for (const id of IDS) { const r = await g("https://api-seller.rozetka.com.ua/goods/all?price_offer_id=" + id, RH); const c = r.j.content || {}, it = (c.items || c.goods || []).find((x) => String(x.price_offer_id) === id); console.log("CK RZ " + id + " " + r.s + " " + (it ? S(Object.fromEntries(Object.entries(it).filter(([k, v]) => !/desc|photo|image|picture|param|detail/i.test(k) && v !== null && typeof v !== "object")), 1100) + " ST " + S(Object.fromEntries(Object.entries(it).filter(([k, v]) => /status|error|moder|reason|block/i.test(k) && v)), 600) : "немає; " + S(c._meta || r.j, 200))); await sl(400); }
-  const EH = { Authorization: "Bearer " + process.env.EPICENTR_TOKEN, Accept: "application/json" }, A = "https://merchant-api.epicentrm.com.ua";
-  for (const p of ["/v2/pim/products?filter%5Bskus%5D%5B%5D=9900011", "/v2/pim/products?filter%5Bsku%5D=9900011", "/v3/oms/products?sku=9900011", "/v1/offers?sku=9900011", "/v1/offers/9900011", "/v1/products?sku=9900011"]) { const r = await g(A + p, EH); console.log("CK EPI " + p + " " + r.s + " " + S(r.j, 700)); await sl(400); }
-  const r = await g("https://my.prom.ua/api/v1/products/3335894706", { Authorization: "Bearer " + process.env.PROM_API_TOKEN }); const p = r.j.product || {}; console.log("CK PROM " + r.s + " " + S({ st: p.status, pr: p.presence, price: p.price, q: p.quantity_in_stock, sell: p.selling_type, mod: p.date_modified }));
+// 28.12.2026: Talvi на Kasta — у яких категоріях стоять картки (лише читання)
+const fs = require("fs"); const sl = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => { const K = { Authorization: process.env.KASTA_API_TOKEN || "", Accept: "application/json" }; const F = {};
+  for (const o of fs.readFileSync("kasta.xml", "utf8").matchAll(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g)) { if (!/<vendor>(?:<!\[CDATA\[)?\s*Talvi/i.test(o[2])) continue; const id = (o[1].match(/\bid="([^"]+)"/) || [])[1]; F[id.replace(/^rzid_/, "")] = [((o[2].match(/<name_ua>(?:<!\[CDATA\[)?([^<\]]+)/) || o[2].match(/<name>(?:<!\[CDATA\[)?([^<\]]+)/) || [])[1] || ""), (o[2].match(/<categoryId>([^<]+)/) || [])[1]]; }
+  console.log("CK файл Talvi " + Object.keys(F).length);
+  let cur = null, n = 0, t = 0; const seen = new Set(), C = {}; let shown = 0;
+  for (let g = 0; g < 400; g++) { let r, j; for (let a = 0; a < 5; a++) { r = await fetch("https://hub.kasta.ua/api/products/list" + (cur ? "?cursor=" + cur : ""), { headers: K }); if (r.status === 200) break; await sl(4000 * (a + 1)); } if (r.status !== 200) { console.log("CK HTTP " + r.status); break; } j = await r.json(); const a = j.items || []; let fresh = 0;
+    for (const p of a) { const id = String(p.unique_sku_id).replace(/^rzid_/, ""); if (seen.has(id)) continue; seen.add(id); fresh++; n++; if (!F[id]) continue; t++; if (shown++ < 2) console.log("CK зразок " + JSON.stringify(p).slice(0, 1800));
+      const k = JSON.stringify([p.kind || p.kind_name || p.category || p.category_name || "", p.affiliation || p.affiliation_name || p.gender || ""]); (C[k] = C[k] || []).push(id + "|" + F[id][0] + "|" + p.status); }
+    if (!fresh || !j.cursor || j.cursor === cur) break; cur = j.cursor; await sl(200); }
+  console.log("CK кабінет " + n + ", Talvi " + t); for (const [k, v] of Object.entries(C).sort((a, b) => b[1].length - a[1].length)) console.log("CK кат " + v.length + " " + k + " " + v.slice(0, 2).join(" ; ").slice(0, 250));
 })();
-// перевірка 16:50
