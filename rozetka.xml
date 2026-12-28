@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 07:40">
+<yml_catalog date="2026-12-28 07:48">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -76,6 +76,7 @@ SYSTEM "shops.dtd">
 <category id="990106" parentId="1157" rz_id="4636255">Піжами для хлопчиків</category>
 <category id="990107" parentId="1157" rz_id="4636735">Піжами для дівчаток</category>
 <category id="990108" parentId="1157" rz_id="4635631">Пісочники для малюків</category>
+<category id="99351" rz_id="2336822">Жіночі трусики</category>
 </categories>
   <offers>
    <offer id="513" available="true">
@@ -263682,6 +263683,171 @@ SYSTEM "shops.dtd">
 <param name="Дитячий вік" paramid="151000" valueid="1416456">1 місяць</param>
 </offer>
 
+<offer id="9900011" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>99351</categoryId>
+<vendor>Без бренду</vendor>
+<article>TR5</article>
+<name><![CDATA[Набор женских трусов слипы из хлопка в рубчик TR5 5 шт разноцветный S]]></name>
+<name_ua><![CDATA[Набір жіночих трусів сліпи з бавовни в рубчик TR5 5 шт різнобарвний S]]></name_ua>
+<description_ua><![CDATA[<p>Набір жіночих трусиків із натуральної бавовни, 5 штук. Бавовняні сліпи в рубчик на кожен день: 95 % бавовни, щоб тіло дихало, і 5 % еластану, щоб тканина тягнулася та тримала форму.</p><h3>Чому їх зручно носити</h3><ul><li>Натуральна бавовна 95 %: м’яка до тіла, пропускає повітря.</li><li>Тканина в рубчик добре тягнеться й сідає по фігурі.</li><li>Середня посадка і класичний крій сліп.</li><li>М’яка резинка на талії та окантовка по ніжці.</li><li>Зручно й вагітним: пояс лягає під животиком і не тисне на нього.</li></ul><h3>Що в наборі</h3><p>5 трусиків одного розміру, по одному кожного кольору: чорні, темно-сині, сірі, м’ятні, рожеві. Набір запакований у зіп-пакет.</p><h3>Розмірна сітка</h3><ul><li>S: талія 62–66 см, стегна 86–92 см</li><li>M: талія 66–71 см, стегна 92–97 см</li><li>L: талія 71–78 см, стегна 97–105 см</li><li>XL: талія 78–82 см, стегна 105–109 см</li><li>2XL: талія 82–86 см, стегна 109–114 см</li></ul><p>Міряйте стегна по найширшій точці. Між двома розмірами обирайте більший.</p><h3>Склад і догляд</h3><p>95 % бавовна, 5 % еластан. Прання при 30 °C зі схожими кольорами, без відбілювача.</p>]]></description_ua>
+<description><![CDATA[<p>Набор женских трусов из натурального хлопка, 5 штук. Хлопковые слипы в рубчик на каждый день: 95 % хлопка, чтобы тело дышало, и 5 % эластана, чтобы ткань тянулась и держала форму.</p><h3>Почему их удобно носить</h3><ul><li>Натуральный хлопок 95 %: мягкий к телу, пропускает воздух.</li><li>Ткань в рубчик хорошо тянется и садится по фигуре.</li><li>Средняя посадка и классический крой слип.</li><li>Мягкая резинка на талии и окантовка по ножке.</li><li>Удобно и беременным: пояс ложится под животиком и не давит на него.</li></ul><h3>Что в наборе</h3><p>5 трусов одного размера, по одним каждого цвета: черные, темно-синие, серые, мятные, розовые. Набор упакован в зип-пакет.</p><h3>Размерная сетка</h3><ul><li>S: талия 62–66 см, бедра 86–92 см</li><li>M: талия 66–71 см, бедра 92–97 см</li><li>L: талия 71–78 см, бедра 97–105 см</li><li>XL: талия 78–82 см, бедра 105–109 см</li><li>2XL: талия 82–86 см, бедра 109–114 см</li></ul><p>Измеряйте бедра по самой широкой точке. Между двумя размерами выбирайте больший.</p><h3>Состав и уход</h3><p>95 % хлопок, 5 % эластан. Стирка при 30 °C с похожими цветами, без отбеливателя.</p>]]></description>
+<price>549</price>
+<stock_quantity>4</stock_quantity>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-stack.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-back.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-black-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-pink-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-mint-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-navy-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-preg-side.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
+<param name="Розмір" paramid="131496" valueid="1003885">S</param>
+<param name="Тип" paramid="144072" valueid="1353272">Сліпи</param>
+<param name="Посадка" paramid="60402" valueid="184167">Середня</param>
+<param name="Матеріал" paramid="131573" valueid="1011004">Бавовна</param>
+<param name="Модель" paramid="141720" valueid="4593306">В рубчик</param>
+<param name="Особливості" paramid="136297" valueid="4268500">Набір</param>
+<param name="Принт" paramid="249703" valueid="4140128">Однотонний</param>
+<param name="Теги" paramid="216134" valueid="4145473">Набір жіночих трусів</param>
+<param name="Кількість в упаковці" paramid="92802" valueid="577119">5</param>
+<param name="Склад" paramid="131615">95% бавовна, 5% еластан</param>
+<param name="Країна-виробник товару" paramid="98900" valueid="544331">Китай</param>
+<barcode>2001228000016</barcode>
+</offer>
+<offer id="9900012" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>99351</categoryId>
+<vendor>Без бренду</vendor>
+<article>TR5</article>
+<name><![CDATA[Набор женских трусов слипы из хлопка в рубчик TR5 5 шт разноцветный M]]></name>
+<name_ua><![CDATA[Набір жіночих трусів сліпи з бавовни в рубчик TR5 5 шт різнобарвний M]]></name_ua>
+<description_ua><![CDATA[<p>Набір жіночих трусиків із натуральної бавовни, 5 штук. Бавовняні сліпи в рубчик на кожен день: 95 % бавовни, щоб тіло дихало, і 5 % еластану, щоб тканина тягнулася та тримала форму.</p><h3>Чому їх зручно носити</h3><ul><li>Натуральна бавовна 95 %: м’яка до тіла, пропускає повітря.</li><li>Тканина в рубчик добре тягнеться й сідає по фігурі.</li><li>Середня посадка і класичний крій сліп.</li><li>М’яка резинка на талії та окантовка по ніжці.</li><li>Зручно й вагітним: пояс лягає під животиком і не тисне на нього.</li></ul><h3>Що в наборі</h3><p>5 трусиків одного розміру, по одному кожного кольору: чорні, темно-сині, сірі, м’ятні, рожеві. Набір запакований у зіп-пакет.</p><h3>Розмірна сітка</h3><ul><li>S: талія 62–66 см, стегна 86–92 см</li><li>M: талія 66–71 см, стегна 92–97 см</li><li>L: талія 71–78 см, стегна 97–105 см</li><li>XL: талія 78–82 см, стегна 105–109 см</li><li>2XL: талія 82–86 см, стегна 109–114 см</li></ul><p>Міряйте стегна по найширшій точці. Між двома розмірами обирайте більший.</p><h3>Склад і догляд</h3><p>95 % бавовна, 5 % еластан. Прання при 30 °C зі схожими кольорами, без відбілювача.</p>]]></description_ua>
+<description><![CDATA[<p>Набор женских трусов из натурального хлопка, 5 штук. Хлопковые слипы в рубчик на каждый день: 95 % хлопка, чтобы тело дышало, и 5 % эластана, чтобы ткань тянулась и держала форму.</p><h3>Почему их удобно носить</h3><ul><li>Натуральный хлопок 95 %: мягкий к телу, пропускает воздух.</li><li>Ткань в рубчик хорошо тянется и садится по фигуре.</li><li>Средняя посадка и классический крой слип.</li><li>Мягкая резинка на талии и окантовка по ножке.</li><li>Удобно и беременным: пояс ложится под животиком и не давит на него.</li></ul><h3>Что в наборе</h3><p>5 трусов одного размера, по одним каждого цвета: черные, темно-синие, серые, мятные, розовые. Набор упакован в зип-пакет.</p><h3>Размерная сетка</h3><ul><li>S: талия 62–66 см, бедра 86–92 см</li><li>M: талия 66–71 см, бедра 92–97 см</li><li>L: талия 71–78 см, бедра 97–105 см</li><li>XL: талия 78–82 см, бедра 105–109 см</li><li>2XL: талия 82–86 см, бедра 109–114 см</li></ul><p>Измеряйте бедра по самой широкой точке. Между двумя размерами выбирайте больший.</p><h3>Состав и уход</h3><p>95 % хлопок, 5 % эластан. Стирка при 30 °C с похожими цветами, без отбеливателя.</p>]]></description>
+<price>549</price>
+<stock_quantity>8</stock_quantity>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-stack.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-back.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-black-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-pink-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-mint-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-navy-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-preg-side.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
+<param name="Розмір" paramid="131496" valueid="1003941">M</param>
+<param name="Тип" paramid="144072" valueid="1353272">Сліпи</param>
+<param name="Посадка" paramid="60402" valueid="184167">Середня</param>
+<param name="Матеріал" paramid="131573" valueid="1011004">Бавовна</param>
+<param name="Модель" paramid="141720" valueid="4593306">В рубчик</param>
+<param name="Особливості" paramid="136297" valueid="4268500">Набір</param>
+<param name="Принт" paramid="249703" valueid="4140128">Однотонний</param>
+<param name="Теги" paramid="216134" valueid="4145473">Набір жіночих трусів</param>
+<param name="Кількість в упаковці" paramid="92802" valueid="577119">5</param>
+<param name="Склад" paramid="131615">95% бавовна, 5% еластан</param>
+<param name="Країна-виробник товару" paramid="98900" valueid="544331">Китай</param>
+<barcode>2001228000023</barcode>
+</offer>
+<offer id="9900013" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>99351</categoryId>
+<vendor>Без бренду</vendor>
+<article>TR5</article>
+<name><![CDATA[Набор женских трусов слипы из хлопка в рубчик TR5 5 шт разноцветный L]]></name>
+<name_ua><![CDATA[Набір жіночих трусів сліпи з бавовни в рубчик TR5 5 шт різнобарвний L]]></name_ua>
+<description_ua><![CDATA[<p>Набір жіночих трусиків із натуральної бавовни, 5 штук. Бавовняні сліпи в рубчик на кожен день: 95 % бавовни, щоб тіло дихало, і 5 % еластану, щоб тканина тягнулася та тримала форму.</p><h3>Чому їх зручно носити</h3><ul><li>Натуральна бавовна 95 %: м’яка до тіла, пропускає повітря.</li><li>Тканина в рубчик добре тягнеться й сідає по фігурі.</li><li>Середня посадка і класичний крій сліп.</li><li>М’яка резинка на талії та окантовка по ніжці.</li><li>Зручно й вагітним: пояс лягає під животиком і не тисне на нього.</li></ul><h3>Що в наборі</h3><p>5 трусиків одного розміру, по одному кожного кольору: чорні, темно-сині, сірі, м’ятні, рожеві. Набір запакований у зіп-пакет.</p><h3>Розмірна сітка</h3><ul><li>S: талія 62–66 см, стегна 86–92 см</li><li>M: талія 66–71 см, стегна 92–97 см</li><li>L: талія 71–78 см, стегна 97–105 см</li><li>XL: талія 78–82 см, стегна 105–109 см</li><li>2XL: талія 82–86 см, стегна 109–114 см</li></ul><p>Міряйте стегна по найширшій точці. Між двома розмірами обирайте більший.</p><h3>Склад і догляд</h3><p>95 % бавовна, 5 % еластан. Прання при 30 °C зі схожими кольорами, без відбілювача.</p>]]></description_ua>
+<description><![CDATA[<p>Набор женских трусов из натурального хлопка, 5 штук. Хлопковые слипы в рубчик на каждый день: 95 % хлопка, чтобы тело дышало, и 5 % эластана, чтобы ткань тянулась и держала форму.</p><h3>Почему их удобно носить</h3><ul><li>Натуральный хлопок 95 %: мягкий к телу, пропускает воздух.</li><li>Ткань в рубчик хорошо тянется и садится по фигуре.</li><li>Средняя посадка и классический крой слип.</li><li>Мягкая резинка на талии и окантовка по ножке.</li><li>Удобно и беременным: пояс ложится под животиком и не давит на него.</li></ul><h3>Что в наборе</h3><p>5 трусов одного размера, по одним каждого цвета: черные, темно-синие, серые, мятные, розовые. Набор упакован в зип-пакет.</p><h3>Размерная сетка</h3><ul><li>S: талия 62–66 см, бедра 86–92 см</li><li>M: талия 66–71 см, бедра 92–97 см</li><li>L: талия 71–78 см, бедра 97–105 см</li><li>XL: талия 78–82 см, бедра 105–109 см</li><li>2XL: талия 82–86 см, бедра 109–114 см</li></ul><p>Измеряйте бедра по самой широкой точке. Между двумя размерами выбирайте больший.</p><h3>Состав и уход</h3><p>95 % хлопок, 5 % эластан. Стирка при 30 °C с похожими цветами, без отбеливателя.</p>]]></description>
+<price>549</price>
+<stock_quantity>8</stock_quantity>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-stack.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-back.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-black-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-pink-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-mint-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-navy-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-preg-side.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
+<param name="Розмір" paramid="131496" valueid="1003976">L</param>
+<param name="Тип" paramid="144072" valueid="1353272">Сліпи</param>
+<param name="Посадка" paramid="60402" valueid="184167">Середня</param>
+<param name="Матеріал" paramid="131573" valueid="1011004">Бавовна</param>
+<param name="Модель" paramid="141720" valueid="4593306">В рубчик</param>
+<param name="Особливості" paramid="136297" valueid="4268500">Набір</param>
+<param name="Принт" paramid="249703" valueid="4140128">Однотонний</param>
+<param name="Теги" paramid="216134" valueid="4145473">Набір жіночих трусів</param>
+<param name="Кількість в упаковці" paramid="92802" valueid="577119">5</param>
+<param name="Склад" paramid="131615">95% бавовна, 5% еластан</param>
+<param name="Країна-виробник товару" paramid="98900" valueid="544331">Китай</param>
+<barcode>2001228000030</barcode>
+</offer>
+<offer id="9900014" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>99351</categoryId>
+<vendor>Без бренду</vendor>
+<article>TR5</article>
+<name><![CDATA[Набор женских трусов слипы из хлопка в рубчик TR5 5 шт разноцветный XL]]></name>
+<name_ua><![CDATA[Набір жіночих трусів сліпи з бавовни в рубчик TR5 5 шт різнобарвний XL]]></name_ua>
+<description_ua><![CDATA[<p>Набір жіночих трусиків із натуральної бавовни, 5 штук. Бавовняні сліпи в рубчик на кожен день: 95 % бавовни, щоб тіло дихало, і 5 % еластану, щоб тканина тягнулася та тримала форму.</p><h3>Чому їх зручно носити</h3><ul><li>Натуральна бавовна 95 %: м’яка до тіла, пропускає повітря.</li><li>Тканина в рубчик добре тягнеться й сідає по фігурі.</li><li>Середня посадка і класичний крій сліп.</li><li>М’яка резинка на талії та окантовка по ніжці.</li><li>Зручно й вагітним: пояс лягає під животиком і не тисне на нього.</li></ul><h3>Що в наборі</h3><p>5 трусиків одного розміру, по одному кожного кольору: чорні, темно-сині, сірі, м’ятні, рожеві. Набір запакований у зіп-пакет.</p><h3>Розмірна сітка</h3><ul><li>S: талія 62–66 см, стегна 86–92 см</li><li>M: талія 66–71 см, стегна 92–97 см</li><li>L: талія 71–78 см, стегна 97–105 см</li><li>XL: талія 78–82 см, стегна 105–109 см</li><li>2XL: талія 82–86 см, стегна 109–114 см</li></ul><p>Міряйте стегна по найширшій точці. Між двома розмірами обирайте більший.</p><h3>Склад і догляд</h3><p>95 % бавовна, 5 % еластан. Прання при 30 °C зі схожими кольорами, без відбілювача.</p>]]></description_ua>
+<description><![CDATA[<p>Набор женских трусов из натурального хлопка, 5 штук. Хлопковые слипы в рубчик на каждый день: 95 % хлопка, чтобы тело дышало, и 5 % эластана, чтобы ткань тянулась и держала форму.</p><h3>Почему их удобно носить</h3><ul><li>Натуральный хлопок 95 %: мягкий к телу, пропускает воздух.</li><li>Ткань в рубчик хорошо тянется и садится по фигуре.</li><li>Средняя посадка и классический крой слип.</li><li>Мягкая резинка на талии и окантовка по ножке.</li><li>Удобно и беременным: пояс ложится под животиком и не давит на него.</li></ul><h3>Что в наборе</h3><p>5 трусов одного размера, по одним каждого цвета: черные, темно-синие, серые, мятные, розовые. Набор упакован в зип-пакет.</p><h3>Размерная сетка</h3><ul><li>S: талия 62–66 см, бедра 86–92 см</li><li>M: талия 66–71 см, бедра 92–97 см</li><li>L: талия 71–78 см, бедра 97–105 см</li><li>XL: талия 78–82 см, бедра 105–109 см</li><li>2XL: талия 82–86 см, бедра 109–114 см</li></ul><p>Измеряйте бедра по самой широкой точке. Между двумя размерами выбирайте больший.</p><h3>Состав и уход</h3><p>95 % хлопок, 5 % эластан. Стирка при 30 °C с похожими цветами, без отбеливателя.</p>]]></description>
+<price>549</price>
+<stock_quantity>6</stock_quantity>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-stack.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-back.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-black-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-pink-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-mint-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-navy-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-preg-side.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
+<param name="Розмір" paramid="131496" valueid="1004039">XL</param>
+<param name="Тип" paramid="144072" valueid="1353272">Сліпи</param>
+<param name="Посадка" paramid="60402" valueid="184167">Середня</param>
+<param name="Матеріал" paramid="131573" valueid="1011004">Бавовна</param>
+<param name="Модель" paramid="141720" valueid="4593306">В рубчик</param>
+<param name="Особливості" paramid="136297" valueid="4268500">Набір</param>
+<param name="Принт" paramid="249703" valueid="4140128">Однотонний</param>
+<param name="Теги" paramid="216134" valueid="4145473">Набір жіночих трусів</param>
+<param name="Кількість в упаковці" paramid="92802" valueid="577119">5</param>
+<param name="Склад" paramid="131615">95% бавовна, 5% еластан</param>
+<param name="Країна-виробник товару" paramid="98900" valueid="544331">Китай</param>
+<barcode>2001228000047</barcode>
+</offer>
+<offer id="9900015" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>99351</categoryId>
+<vendor>Без бренду</vendor>
+<article>TR5</article>
+<name><![CDATA[Набор женских трусов слипы из хлопка в рубчик TR5 5 шт разноцветный 2XL]]></name>
+<name_ua><![CDATA[Набір жіночих трусів сліпи з бавовни в рубчик TR5 5 шт різнобарвний 2XL]]></name_ua>
+<description_ua><![CDATA[<p>Набір жіночих трусиків із натуральної бавовни, 5 штук. Бавовняні сліпи в рубчик на кожен день: 95 % бавовни, щоб тіло дихало, і 5 % еластану, щоб тканина тягнулася та тримала форму.</p><h3>Чому їх зручно носити</h3><ul><li>Натуральна бавовна 95 %: м’яка до тіла, пропускає повітря.</li><li>Тканина в рубчик добре тягнеться й сідає по фігурі.</li><li>Середня посадка і класичний крій сліп.</li><li>М’яка резинка на талії та окантовка по ніжці.</li><li>Зручно й вагітним: пояс лягає під животиком і не тисне на нього.</li></ul><h3>Що в наборі</h3><p>5 трусиків одного розміру, по одному кожного кольору: чорні, темно-сині, сірі, м’ятні, рожеві. Набір запакований у зіп-пакет.</p><h3>Розмірна сітка</h3><ul><li>S: талія 62–66 см, стегна 86–92 см</li><li>M: талія 66–71 см, стегна 92–97 см</li><li>L: талія 71–78 см, стегна 97–105 см</li><li>XL: талія 78–82 см, стегна 105–109 см</li><li>2XL: талія 82–86 см, стегна 109–114 см</li></ul><p>Міряйте стегна по найширшій точці. Між двома розмірами обирайте більший.</p><h3>Склад і догляд</h3><p>95 % бавовна, 5 % еластан. Прання при 30 °C зі схожими кольорами, без відбілювача.</p>]]></description_ua>
+<description><![CDATA[<p>Набор женских трусов из натурального хлопка, 5 штук. Хлопковые слипы в рубчик на каждый день: 95 % хлопка, чтобы тело дышало, и 5 % эластана, чтобы ткань тянулась и держала форму.</p><h3>Почему их удобно носить</h3><ul><li>Натуральный хлопок 95 %: мягкий к телу, пропускает воздух.</li><li>Ткань в рубчик хорошо тянется и садится по фигуре.</li><li>Средняя посадка и классический крой слип.</li><li>Мягкая резинка на талии и окантовка по ножке.</li><li>Удобно и беременным: пояс ложится под животиком и не давит на него.</li></ul><h3>Что в наборе</h3><p>5 трусов одного размера, по одним каждого цвета: черные, темно-синие, серые, мятные, розовые. Набор упакован в зип-пакет.</p><h3>Размерная сетка</h3><ul><li>S: талия 62–66 см, бедра 86–92 см</li><li>M: талия 66–71 см, бедра 92–97 см</li><li>L: талия 71–78 см, бедра 97–105 см</li><li>XL: талия 78–82 см, бедра 105–109 см</li><li>2XL: талия 82–86 см, бедра 109–114 см</li></ul><p>Измеряйте бедра по самой широкой точке. Между двумя размерами выбирайте больший.</p><h3>Состав и уход</h3><p>95 % хлопок, 5 % эластан. Стирка при 30 °C с похожими цветами, без отбеливателя.</p>]]></description>
+<price>549</price>
+<stock_quantity>4</stock_quantity>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-stack.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-grey-back.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-black-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-pink-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-mint-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-navy-front.jpg</picture>
+<picture>https://dklyminc-create.github.io/letimo-feeds/img/women/tr5-preg-side.jpg</picture>
+<param name="Колір" paramid="131559" valueid="1008519">Різнобарвний</param>
+<param name="Розмір" paramid="131496" valueid="3015783">2XL</param>
+<param name="Тип" paramid="144072" valueid="1353272">Сліпи</param>
+<param name="Посадка" paramid="60402" valueid="184167">Середня</param>
+<param name="Матеріал" paramid="131573" valueid="1011004">Бавовна</param>
+<param name="Модель" paramid="141720" valueid="4593306">В рубчик</param>
+<param name="Особливості" paramid="136297" valueid="4268500">Набір</param>
+<param name="Принт" paramid="249703" valueid="4140128">Однотонний</param>
+<param name="Теги" paramid="216134" valueid="4145473">Набір жіночих трусів</param>
+<param name="Кількість в упаковці" paramid="92802" valueid="577119">5</param>
+<param name="Склад" paramid="131615">95% бавовна, 5% еластан</param>
+<param name="Країна-виробник товару" paramid="98900" valueid="544331">Китай</param>
+<barcode>2001228000054</barcode>
+</offer>
 </offers>
  </shop>
 </yml_catalog>
