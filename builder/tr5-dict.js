@@ -11,4 +11,4 @@ async function g(u, H) { try { const r = await fetch(u, { headers: H }); const t
   for (const p of ["/v2/pim/products?filter%5Bskus%5D%5B%5D=9900011", "/v2/pim/products?filter%5Bsku%5D=9900011", "/v3/oms/products?sku=9900011", "/v1/offers?sku=9900011", "/v1/offers/9900011", "/v1/products?sku=9900011"]) { const r = await g(A + p, EH); console.log("CK EPI " + p + " " + r.s + " " + S(r.j, 700)); await sl(400); }
   const r = await g("https://my.prom.ua/api/v1/products/3335894706", { Authorization: "Bearer " + process.env.PROM_API_TOKEN }); const p = r.j.product || {}; console.log("CK PROM " + r.s + " " + S({ st: p.status, pr: p.presence, price: p.price, q: p.quantity_in_stock, sell: p.selling_type, mod: p.date_modified }));
 })();
-// перевірка 15:05
+// перевірка 16:50
