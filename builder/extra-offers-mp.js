@@ -1,6 +1,6 @@
 "use strict";
 // 28.12.2026 (Дмитро: «Розетка Каста епіцентр і все решту»): жіночі трусики TR5 (набір 5 шт) для rozetka.xml і epicentr.xml.
-// Коди фільтрів — з офіційних довідників (Rozetka 2336822 «Жіночі трусики», Епіцентр 7210 «Жіночі труси»), зняті 28.12.2026.
+// Коди фільтрів — з офіційних довідників (Rozetka 2336822 «Жіночі трусики», Епіцентр 8960 «Труси» (7210 «Жіночі труси» закрито: deleted)), зняті 28.12.2026.
 // Kasta: картку створено вручну в кабінеті, залишок шле kasta-stock-push.js. У kasta.xml НЕ додаємо (був би дубль).
 // Запуск: node builder/extra-offers-mp.js rozetka | epicentr. Ідемпотентно; артикула немає в KeyCRM — офер не додає.
 const fs = require("fs"), path = require("path");
@@ -45,14 +45,14 @@ ${pics(["stack", "grey-front", "grey-back", "black-front", "pink-front", "mint-f
 </offer>`;
 const EP = {
   S: ["a5bdeb4a3d16a6ac2240a6b2fd65c52d", "591f86e855ecd", "S"], M: ["e234302d0c0117c5260f3d3ec7487823", "591f86e855b1a", "M"], L: ["707797a812d27f9ffe5b420a0e32a923", "591f86e85570d", "L"],
-  XL: ["64105efc9d26cbf30ff3c9aaef88ea61", "591f86e856379", "XL"], "2XL": ["08cbbcff3108715bb98b2857fdc790d4", "591f86e856b4e", "XXL"],
+  XL: ["64105efc9d26cbf30ff3c9aaef88ea61", "591f86e856379", "XL"], "2XL": ["08cbbcff3108715bb98b2857fdc790d4", "9ab946550af494a1ca0d960b42a43081", "2XL"],
 };
 const xe = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const pe = (n, c, v, t) => `<param name="${n}" paramcode="${c}"${v ? ` valuecode="${v}"` : ""}>${t}</param>`;
 const ep = (i, q) => { const s = sz(i), e = EP[s]; return `<offer id="${i.id}" available="${q > 0}">
 <price>${PR.epicentr}</price>
-<category code="7210">Жіночі труси</category>
-<attribute_set code="7210">Жіночі труси</attribute_set>
+<category code="8960">Труси</category>
+<attribute_set code="8960">Труси</attribute_set>
 <name lang="ua">Набір жіночих трусів сліпи з натуральної бавовни в рубчик, 5 шт, розмір ${s}</name>
 <name lang="ru">Набор женских трусов слипы из натурального хлопка в рубчик, 5 шт, размер ${s}</name>
 ${pics(["stack", "grey-front", "grey-back", "size2", "comfort", "preg", "black-front", "pink-front", "mint-front", "navy-front"])}
@@ -62,13 +62,15 @@ ${pics(["stack", "grey-front", "grey-back", "size2", "comfort", "preg", "black-f
 <vendor code="755b97b05db04c338a1d7eeaaca523ad">No name</vendor>
 <country_of_origin code="chn">Китай</country_of_origin>
 ${[pe("Міра виміру", "measure", "measure_pcs", "шт."), pe("Мінімальна кратність товару", "ratio", "", "1"), pe("Висота", "height", "", "40"), pe("Глибина", "length", "", "250"), pe("Ширина", "width", "", "200"), pe("Вага", "weight", "", "250"),
-    pe("Вид", "51", "59474de50c34e", "труси"), pe("Тип", "50", "59474de509e2f,dac76c657f6d7e59d19f22266eea7ce0", "сліп,набір"),
-    pe("Розмір", "5575", e[0], s), pe("Розмір (міжнародний)", "8076", e[1], e[2]), `<param lang="ua" paramcode="7286" name="Розмір виробника">${s}</param>`,
-    pe("Базовий колір", "12097", "5e9692ab552d40c07b097adea08524ac", "різнокольоровий"), pe("Колір виробника", "78", "ff8cwdpi,roiaf3xb,gsyiryzw,yy1ake56ui0sqzfu,nlmlmqnr", "чорний,синій,сірий,м'ятний,рожевий"),
-    pe("Матеріал", "52", "59474de511c70,59474de5130ad", "бавовна,еластан"), pe("Тип тканини", "1653", "9280f127e7598d3485ec0168eb4602e4,5f3ee67c9871ab2d633b2ca67554a705", "бавовна,еластан"),
-    `<param lang="ua" paramcode="5123" name="Склад тканини">95% бавовна, 5% еластан</param>`, pe("Особливість", "10899", "11a5765aeae58d1a61ef299e317b3965", "комфортна посадка"),
-    pe("Стиль", "1625", "2ef9a003a15c0036703042a0ad74d5b2", "повсякденний"), pe("Візерунок", "2075", "7b1efea9db4ebf0af8e4e6031d2116ca", "без візерунка (однотонний)"), pe("Стать", "2469", "591f86e853d83", "жіночі"),
-    `<param lang="ua" paramcode="6021" name="Комплектація">5 трусиків: чорні, темно-сині, сірі, м’ятні, рожеві</param>`, pe("Штрих-код", "barcodes", "", i.ean)].join("\n")}
+    pe("Вид", "9673", "d6e09100919cd4693cee5f870a52ced4,9d7e603d054cb6e495155a6f58ae83fd", "сліпи,набір"), pe("Стать", "2469", "591f86e853d83", "жіночі"),
+    pe("Розмір", "5575", e[0], s), pe("Розмір (міжнародний)", "8076", e[1], e[2]),
+    pe("Базовий колір", "12097", "5e9692ab552d40c07b097adea08524ac", "різнокольоровий"), pe("Колір виробника", "78", "hbrprb2v", "різнокольоровий"),
+    pe("Матеріал", "52", "59474de511c70,59474de5130ad", "бавовна,еластан"), `<param lang="ua" paramcode="5123" name="Склад тканини">95% бавовна, 5% еластан</param>`,
+    pe("Візерунок", "2075", "7b1efea9db4ebf0af8e4e6031d2116ca", "без візерунка (однотонний)"), pe("Дизайн", "4826", "6ede9ff8c2ed7abee1b4daf6b4f21e73", "однотонний"),
+    pe("Призначення", "9672", "ac3fc3475953e0916e91b242e41abe3e", "повсякденний"), pe("Особливості", "4411", "0338b23fb6253c92f4d042a79f93f51c", "комфортна посадка"),
+    pe("Сезон", "11252", "032a76f006958eeeb24fec6826029f99,ff673d4b42cdfca74196a1b2022a8493,0fc7634024565ea1ef37a8bb952c83a9,72cfa1c447bdd8a88091400a7d9a2c41", "літо,зима,осінь,весна"),
+    pe("Популярні запити", "7165", "25e72da2c13150f6a65dbf1ce4ecfe52", "для вагітних"), pe("Обмін та повернення", "14195", "2252d7a7d020a80f0a9db58a4db477b5", "поверненню не підлягає"),
+    pe("Штрих-код", "barcodes", "", i.ean)].join("\n")}
 </offer>`; };
 function add(f, mk, cat) {
   const p = path.join(ROOT, f); if (!fs.existsSync(p)) return;
