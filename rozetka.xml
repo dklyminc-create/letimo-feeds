@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 21:16">
+<yml_catalog date="2026-12-29 21:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -9655,7 +9655,7 @@ SYSTEM "shops.dtd">
 <param name="Непромокаєма">Ні</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="2125" available="true">
+   <offer id="2125" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -9666,7 +9666,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Безразмерная пеленка Каспер на молнии пеленка-кокон, которая растет вместе с малышом: низ завязывается подвижным узелком.</p><h3> Что важно</h3><ul><li> Застежка: молния.</li><li> Узелок внизу передвигается по мере роста не нужно покупать коконы разных размеров.</li><li> В комплекте шапочка.</li><li> Удобно для сна первых месяцев.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> кокон помогает малышу спокойнее спать в первые недели; следите, чтобы ножки могли свободно изгибаться.</p>]]></description>
 <price>960</price>
 <price_old>960</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/78016182580983_%2B5c27fa2d7b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/32559448967165_%2B3495687e37.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/bezrozmirna-peliushka-na-blyskavtsi-z-shapochkoiu-kasper-syza-52323273452593_%2B1f9cef9635.jpg</picture>

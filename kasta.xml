@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 21:16">
+<yml_catalog date="2026-12-29 21:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -7365,7 +7365,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Інтерлочний трикотаж: 100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2125" available="true">
+   <offer id="2125" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -7374,7 +7374,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Безрозмірна пелюшка  Каспер  на блискавці — пелюшка-кокон, яка  росте  разом із малюком: низ зав'язується рухомим вузликом.</p><h3>Що важливо</h3><ul><li>Застібка: блискавка.</li><li>Вузлик унизу пересувається в міру росту — не треба купувати кокони різних розмірів.</li><li>У комплекті шапочка.</li><li>Зручно для сну перших місяців.</li></ul><h3>Догляд</h3><p>Прати при 30–40 °C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> кокон допомагає малюку спокійніше спати в перші тижні; стежте, щоб ніжки могли вільно згинатися.</p>]]></description_ua>
 <price>936</price>
 <price_old>936</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/78016182580983_%2B5c27fa2d7b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/32559448967165_%2B3495687e37.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/bezrozmirna-peliushka-na-blyskavtsi-z-shapochkoiu-kasper-syza-52323273452593_%2B1f9cef9635.jpg</picture>
