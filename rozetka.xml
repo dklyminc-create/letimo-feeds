@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 15:38">
+<yml_catalog date="2026-12-29 16:04">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -132649,7 +132649,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595672</barcode>
 <param name="Зріст" paramid="131587" valueid="1013055, 1014021">74, 80</param>
 </offer>
-<offer id="986125" available="false">
+<offer id="986125" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -132703,7 +132703,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595498</barcode>
 <param name="Зріст" paramid="131587" valueid="1014021, 1013818">80, 86</param>
 </offer>
-<offer id="986126" available="false">
+<offer id="986126" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -132757,7 +132757,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583600</barcode>
 <param name="Зріст" paramid="131587" valueid="1013818, 1013664">86, 92</param>
 </offer>
-<offer id="986127" available="false">
+<offer id="986127" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -132811,7 +132811,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000576596</barcode>
 <param name="Зріст" paramid="131587" valueid="1013664, 1013216">92, 98</param>
 </offer>
-<offer id="986128" available="false">
+<offer id="986128" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -132865,7 +132865,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583785</barcode>
 <param name="Зріст" paramid="131587" valueid="1013216, 1013685">98, 104</param>
 </offer>
-<offer id="986129" available="false">
+<offer id="986129" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -132919,7 +132919,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000594958</barcode>
 <param name="Зріст" paramid="131587" valueid="1013685, 1013363">104, 110</param>
 </offer>
-<offer id="986130" available="false">
+<offer id="986130" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -132969,7 +132969,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595733</barcode>
 <param name="Зріст" paramid="131587" valueid="1013055, 1014021">74, 80</param>
 </offer>
-<offer id="986131" available="false">
+<offer id="986131" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133015,7 +133015,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595559</barcode>
 <param name="Зріст" paramid="131587" valueid="1014021, 1013818">80, 86</param>
 </offer>
-<offer id="986132" available="false">
+<offer id="986132" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133061,7 +133061,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583662</barcode>
 <param name="Зріст" paramid="131587" valueid="1013818, 1013664">86, 92</param>
 </offer>
-<offer id="986133" available="false">
+<offer id="986133" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133107,7 +133107,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000576541</barcode>
 <param name="Зріст" paramid="131587" valueid="1013664, 1013216">92, 98</param>
 </offer>
-<offer id="986134" available="false">
+<offer id="986134" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133153,7 +133153,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583846</barcode>
 <param name="Зріст" paramid="131587" valueid="1013216, 1013685">98, 104</param>
 </offer>
-<offer id="986135" available="false">
+<offer id="986135" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133199,7 +133199,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595016</barcode>
 <param name="Зріст" paramid="131587" valueid="1013685, 1013363">104, 110</param>
 </offer>
-<offer id="986136" available="false">
+<offer id="986136" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133210,7 +133210,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Вязаный свитер Talvi «Монно» – уютная база для прохладной поры. Объемная вязка в рубчике, невысокий воротник-стойка и свободный крой с приспущенной линией плеча – малышу удобно двигаться и играть.</p><ul><li> объемная вязка в рубчике;</li><li> воротник-стойка, манжеты и низ на резинке;</li><li> свободный крой;</li><li> цвета: молочный, кофейный, коричневый, темно-бежевый, светло-бежевый;</li><li> размеры: 74/80 – 110/116 (наличие размеров зависит от цвета);</li><li> производитель: Talvi, Украина.</li></ul><h3> Как выбрать размер</h3><p> Размер детской одежды равен росту ребенка в сантиметрах: например, 86 92 ростом от 86 до 92 см. Если ребенок между размерами или быстро растет берите больший.</p><h3> Часто задаваемые вопросы</h3><p> <strong>Как подобрать размер?</strong><br> Ориентируйтесь на рост ребенка, а не только на возраст: размер на бирке – это рост в сантиметрах.</p><p> <strong>Что делать, если размер не подошел?</strong><br> Обменяем или вернем деньги в течение 14 дней, если вещь без следов использования, с бирками и упаковкой.</p>]]></description>
 <price>850</price>
 <price_old>850</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <picture>https://letimo.com.ua/content/images/37/svetryk-viazanyi-talvi-monno-kavovyi-104-110-16597858373283_%2Bf9c2a7ca13.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/svetryk-viazanyi-talvi-monno-kavovyi-104-110-99031561418898_%2Ba17f209bbc.jpg</picture>
 <picture>https://letimo.com.ua/content/images/37/svetryk-viazanyi-talvi-monno-kavovyi-104-110-20946840573437_%2Bef721cceba.jpg</picture>
@@ -133248,7 +133248,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595603</barcode>
 <param name="Зріст" paramid="131587" valueid="1014021, 1013818">80, 86</param>
 </offer>
-<offer id="986137" available="false">
+<offer id="986137" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133300,7 +133300,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583716</barcode>
 <param name="Зріст" paramid="131587" valueid="1013818, 1013664">86, 92</param>
 </offer>
-<offer id="986138" available="false">
+<offer id="986138" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133352,7 +133352,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000576565</barcode>
 <param name="Зріст" paramid="131587" valueid="1013664, 1013216">92, 98</param>
 </offer>
-<offer id="986139" available="false">
+<offer id="986139" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133404,7 +133404,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583891</barcode>
 <param name="Зріст" paramid="131587" valueid="1013216, 1013685">98, 104</param>
 </offer>
-<offer id="986140" available="false">
+<offer id="986140" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133456,7 +133456,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595061</barcode>
 <param name="Зріст" paramid="131587" valueid="1013685, 1013363">104, 110</param>
 </offer>
-<offer id="986141" available="false">
+<offer id="986141" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133507,7 +133507,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595825</barcode>
 <param name="Зріст" paramid="131587" valueid="1013055, 1014021">74, 80</param>
 </offer>
-<offer id="986142" available="false">
+<offer id="986142" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133557,7 +133557,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595641</barcode>
 <param name="Зріст" paramid="131587" valueid="1014021, 1013818">80, 86</param>
 </offer>
-<offer id="986143" available="false">
+<offer id="986143" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133607,7 +133607,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583754</barcode>
 <param name="Зріст" paramid="131587" valueid="1013818, 1013664">86, 92</param>
 </offer>
-<offer id="986144" available="false">
+<offer id="986144" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133657,7 +133657,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000576558</barcode>
 <param name="Зріст" paramid="131587" valueid="1013664, 1013216">92, 98</param>
 </offer>
-<offer id="986145" available="false">
+<offer id="986145" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133707,7 +133707,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000583938</barcode>
 <param name="Зріст" paramid="131587" valueid="1013216, 1013685">98, 104</param>
 </offer>
-<offer id="986146" available="false">
+<offer id="986146" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -133758,7 +133758,7 @@ SYSTEM "shops.dtd">
 <barcode>2000000595146</barcode>
 <param name="Зріст" paramid="131587" valueid="1013363, 1013636">110, 116</param>
 </offer>
-<offer id="986147" available="false">
+<offer id="986147" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>990105</categoryId>
 <vendor>Talvi</vendor>
@@ -166292,7 +166292,7 @@ SYSTEM "shops.dtd">
 <price>423</price>
 <price_old>423</price_old>
 <stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/47/76341965945201_%2Bf3fd4c98f2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/1440x1800l80mc0/76341965945201.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1273336">Рожевий</param>
 <param name="Розмір">Універсальний</param>
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
@@ -212996,7 +212996,7 @@ SYSTEM "shops.dtd">
 <price>300</price>
 <price_old>300</price_old>
 <stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/47/84549092492756_%2B0884b7753e.jpg</picture>
+<picture>https://letimo.com.ua/content/images/47/1440x1800l80mc0/84549092492756.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1009149">Кавовий</param>
 <param name="Розмір">42–44 см</param>
 <param name="Склад">бавовна 97%, лайкра 3%</param>
@@ -256930,7 +256930,7 @@ SYSTEM "shops.dtd">
 <price>880</price>
 <price_old>880</price_old>
 <stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/33/1440x1800l80mc0/47946695599562.jpg</picture>
+<picture>https://letimo.com.ua/content/images/33/47946695599562_%2B6f4bc9412b.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1010395">Молочний</param>
 <param name="Розмір">44–46 см</param>
 <param name="Склад">основа - 100% нейлон; підклад - 100% поліестер (фліс)</param>
