@@ -1,34 +1,8 @@
 {
- "at": "29.12.2026, 16:01:01",
+ "at": "29.12.2026, 16:38:04",
  "dry": false,
- "talvi": 8134,
+ "talvi": 8136,
  "site_offers": 16533,
- "presence_changes": 516,
- "plan": {
-  "cards_new": 0,
-  "cards_existing": 0,
-  "skus": 0,
-  "waiting_no_stock": 0,
-  "no_photo": 0
- },
- "pending": [],
- "no_photo": [],
- "import": {
-  "sent": 0,
-  "errors": [],
-  "warnings": 0
- },
- "chars_fixed": 0,
- "chars_todo": 0,
- "verify": {
-  "ok": 0,
-  "missing": 0,
-  "bad": 0,
-  "no_sklad": 0,
-  "kolr_mismatch": 0,
-  "unverified": 0,
-  "missing_ex": [],
-  "bad_ex": []
- },
- "cards": []
+ "presence_changes": 0,
+ "stop": "Horoshop не віддав наявні картки (HTTP_ERROR {\"code\":429,\"message\":\"You hour requests limit has been exceeded. Retry after 1310 seconds\"}) — нічого не змінюю, спробую наступного разу"
 }
