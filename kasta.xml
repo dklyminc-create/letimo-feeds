@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 11:10">
+<yml_catalog date="2026-12-29 11:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -53611,7 +53611,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Муслін</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3185" available="true">
+   <offer id="3185" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -53620,7 +53620,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Мусліновий ромпер  Letty  з довгим рукавом — для літа й спеки.</p><h3>Що важливо</h3><ul><li>100% бавовна, муслін.</li><li>Довгий рукав захищає від сонця.</li><li>Запах і зав'язки-бантики.</li><li>Кнопки між ніжками.</li></ul><h3>Догляд</h3><p>Прати при 30 °C, прасувати не обов'язково.</p><p><strong>Порада LETIMO:</strong> муслін швидко сохне і дихає.</p>]]></description_ua>
 <price>1038</price>
 <price_old>1038</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/13343842021548_%2Be34951c0cb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/muslinovyi-romper-letty-molochnyi-74-6-9-mis.-88870284990737_%2B638b5f4164.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/muslinovyi-romper-letty-molochnyi-74-6-9-mis.-60932774210550_%2Baea01a0011.jpg</picture>
@@ -176729,7 +176729,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/12/65205207251796_%2Bb8c712e05e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/45957104041141_%2B463d1c1fd8.jpg</picture>
-<picture>https://letimo.com.ua/content/images/12/41596568172682_%2Bf33d836e66.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/1440x1800l80mc0/41596568172682.jpg</picture>
 <param name="Колір">фіолетовий</param>
 <param name="Розмір">44см</param>
 <param name="Склад">97% бавовна, 3% еластан</param>
@@ -177012,7 +177012,7 @@ SYSTEM "shops.dtd">
 <price>439</price>
 <price_old>439</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/35/60852504152187_%2B4ec60ea060.jpg</picture>
+<picture>https://letimo.com.ua/content/images/35/1440x1800l80mc0/60852504152187.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/74366673295934_%2B32f78c7e72.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/94971044228653_%2Bd45eeb66c0.jpg</picture>
 <param name="Колір">комбінований</param>
@@ -222031,7 +222031,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/5/97818539648844_%2B7a167c1844.jpg</picture>
 <picture>https://letimo.com.ua/content/images/5/82343446004911_%2B8ab4c3ae8c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/5/79791538272057_%2B73d16a0115.jpg</picture>
+<picture>https://letimo.com.ua/content/images/5/1440x1800l80mc0/79791538272057.jpg</picture>
 <param name="Колір">помаранчевий</param>
 <param name="Розмір">40см</param>
 <param name="Склад">верх - вовна 50%, акрил 50%, низ - фліс</param>
@@ -222245,7 +222245,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/5/51305262142919_%2B80cf962a9d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/5/30457186886492_%2B3d8b1a181c.jpg</picture>
-<picture>https://letimo.com.ua/content/images/5/76551582051265_%2B2e55883007.jpg</picture>
+<picture>https://letimo.com.ua/content/images/5/1440x1800l80mc0/76551582051265.jpg</picture>
 <param name="Колір">сірий</param>
 <param name="Розмір">116см</param>
 <param name="Склад">95% поліестер, 5% спандекс</param>
@@ -222262,7 +222262,7 @@ SYSTEM "shops.dtd">
 <price_old>1050</price_old>
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/6/80211269676074_%2B51288565f7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/6/19640776862453_%2B126a7ec460.jpg</picture>
+<picture>https://letimo.com.ua/content/images/6/1440x1800l80mc0/19640776862453.jpg</picture>
 <picture>https://letimo.com.ua/content/images/6/77875756484529_%2Bb51f88f2e5.jpg</picture>
 <param name="Колір">темно-синій</param>
 <param name="Розмір">116см</param>
@@ -222369,7 +222369,7 @@ SYSTEM "shops.dtd">
 <price>790</price>
 <price_old>790</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/12/70831722983248_%2B35dca8c8d2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/1440x1800l80mc0/70831722983248.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/50302256264526_%2B8944d499e8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/12/23705057633263_%2B89bc775df7.jpg</picture>
 <param name="Колір">комбінований</param>
@@ -222407,7 +222407,7 @@ SYSTEM "shops.dtd">
 <stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/14/34305757983476_%2Bc495fa40a2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/14/82122874416257_%2Be8cfa23b13.jpg</picture>
-<picture>https://letimo.com.ua/content/images/14/40005655287772_%2B5a0302cafc.jpg</picture>
+<picture>https://letimo.com.ua/content/images/14/1440x1800l80mc0/40005655287772.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">92см</param>
 <param name="Склад">95% поліестер, 5% спандекс</param>
@@ -222513,7 +222513,7 @@ SYSTEM "shops.dtd">
 <price>790</price>
 <price_old>790</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/22/93440147496126_%2B54f6e68233.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/93440147496126.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/61367494428368_%2B8f16d7d424.jpg</picture>
 <picture>https://letimo.com.ua/content/images/22/30082284907999_%2B210cd12696.jpg</picture>
 <param name="Колір">комбінований</param>

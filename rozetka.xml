@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 11:10">
+<yml_catalog date="2026-12-29 11:44">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -68721,7 +68721,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132095">68</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416496">6 місяців</param>
 </offer>
-   <offer id="3185" available="true">
+   <offer id="3185" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1163</categoryId>
 <vendor>MagBaby</vendor>
@@ -68732,7 +68732,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Муслиновый ромпер Letty с длинным рукавом для лета и зноя.</p><h3> Что важно</h3><ul><li> 100% хлопок, муслин.</li><li> Длинный рукав защищает от солнца.</li><li> Запах и завязки-бантики.</li><li> Кнопки между ножками.</li></ul><h3> Уход</h3><p> Стирать при 30 C, гладить не обязательно.</p><p> <strong>Совет:</strong> Муслин быстро сохнет и дышит.</p>]]></description>
 <price>1045</price>
 <price_old>1045</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/36/13343842021548_%2Be34951c0cb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/muslinovyi-romper-letty-molochnyi-74-6-9-mis.-88870284990737_%2B638b5f4164.jpg</picture>
 <picture>https://letimo.com.ua/content/images/36/muslinovyi-romper-letty-molochnyi-74-6-9-mis.-60932774210550_%2Baea01a0011.jpg</picture>
@@ -208429,7 +208429,7 @@ SYSTEM "shops.dtd">
 <price>448</price>
 <price_old>448</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/35/60852504152187_%2B4ec60ea060.jpg</picture>
+<picture>https://letimo.com.ua/content/images/35/1440x1800l80mc0/60852504152187.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1009149">Кавовий</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
 <param name="Окружність голови" paramid="232291" valueid="3518587, 3518599">38, 40</param>
@@ -259674,7 +259674,7 @@ SYSTEM "shops.dtd">
 <price>790</price>
 <price_old>790</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/12/70831722983248_%2B35dca8c8d2.jpg</picture>
+<picture>https://letimo.com.ua/content/images/12/1440x1800l80mc0/70831722983248.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1010416">Кремовий</param>
 <param name="Склад">95% поліестер, 5% спандекс</param>
 <param name="Зріст" paramid="131587" valueid="1013818, 1013664">86, 92</param>
@@ -259818,7 +259818,7 @@ SYSTEM "shops.dtd">
 <price>790</price>
 <price_old>790</price_old>
 <stock_quantity>2</stock_quantity>
-<picture>https://letimo.com.ua/content/images/22/93440147496126_%2B54f6e68233.jpg</picture>
+<picture>https://letimo.com.ua/content/images/22/1440x1800l80mc0/93440147496126.jpg</picture>
 <param name="Колір" paramid="131559" valueid="1010458">Малиновий</param>
 <param name="Склад">95% поліестер, 5% спандекс</param>
 <param name="Зріст" paramid="131587" valueid="1013216, 1013685">98, 104</param>
