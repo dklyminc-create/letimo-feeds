@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 22:16">
+<yml_catalog date="2026-12-29 22:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -2667,7 +2667,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">G-Loft</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="675" available="true">
+   <offer id="675" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -2676,7 +2676,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Хутряний комбінезон &laquo;Teddy&raquo; у кольорі &laquo;молочний&raquo; &mdash; теплий зимовий комбінезон-ведмежатко.</p>    <h3>Що важливо</h3>    <ul>   <li>Штучне хутро зовні.</li>   <li>Флісова підкладка.</li>   <li>Утеплювач G-Loft.</li>   <li>Для морозних прогулянок.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C, сушити розправленим.</p>    <p><strong>Порада LETIMO:</strong> під комбінезон вдягайте бавовняний чоловічок і фліс у сильний мороз.</p>  ]]></description_ua>
 <price>3942</price>
 <price_old>3942</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/87734871455116_%2B53b2db8c49.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/khutrianyi-kombinezon-teddy-molochnyi-62-0-3-mis-68569980839149_%2B8d10b046e2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/khutrianyi-kombinezon-teddy-molochnyi-62-0-3-mis-56630786555738_%2Bd34916f6d5.jpg</picture>
