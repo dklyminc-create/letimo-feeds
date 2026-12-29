@@ -176,7 +176,7 @@ function baselineOn() {
   const cab = cabR.cab;
 
   let COST_SEED = {}; try { COST_SEED = JSON.parse(fs.readFileSync(path.join(ROOT, '_data', 'mb-cost-seed.json'), 'utf8')); } catch (e) {}
-  let held = 0; const items = {}; let mapped = 0, inStock = 0, rrpFeed = 0, rrp15 = 0;
+  let held = 0; const miss = {}; const items = {}; let mapped = 0, inStock = 0, rrpFeed = 0, rrp15 = 0;
   const ids = {}; Object.keys(off15).forEach(k => { ids[k] = 1; }); Object.keys(feed.m).forEach(k => { ids[k] = 1; });
   Object.keys(ids).forEach(id => {
     const o = off15[id];
@@ -188,7 +188,10 @@ function baselineOn() {
     // 29.12.2026 (Дмитро): закупку пам'ятаємо й тоді, коли залишок 0; якщо сторінку кабінету так і не прочитали — лишаємо попередній залишок
     const was = (prev && prev.items && prev.items[id]) || null, inCab = !!(o && o.art && (o.art in cab));
     const buy = o && o.art && cabR.cabPr[o.art] > 0 ? cabR.cabPr[o.art] : (was && Number(was[2]) > 0 ? Number(was[2]) : (Number(COST_SEED[id]) || 0));
-    const hold = !inCab && cabR.gaps > 0 && was && was[1] > 0; if (hold) held++;
+    // 29.12.2026: ~44 артикули щогодини зникають із кабінету зовсім (не «0», а немає рядка) і повертаються з тим самим залишком —
+    // тримаємо попередню кількість до 3 годин; рядок із 0 обнуляється одразу
+    const since = !inCab && was && was[1] > 0 ? ((prev.miss || {})[id] || new Date().toISOString()) : null;
+    const hold = !!since && Date.now() - Date.parse(since) < 3 * 3600000; if (hold) { held++; miss[id] = since; }
     if (rrp > 0) items[id] = [Math.round(rrp * 100) / 100, hold ? was[1] : q, buy];
   });
   const nItems = Object.keys(items).length, nCab = Object.keys(cab).length;
@@ -203,7 +206,7 @@ function baselineOn() {
   if (offList.length > MB_MAX_OFF) return alert('за раз знялося б з наявності ' + offList.length + ' товарів MagBaby (більше ' + MB_MAX_OFF + ')');
 
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
-  fs.writeFileSync(OUT, JSON.stringify({ v: 2, t: new Date().toISOString(), stats, items }));
+  fs.writeFileSync(OUT, JSON.stringify({ v: 2, t: new Date().toISOString(), stats, miss, items }));
   try { fs.unlinkSync(ALERT); } catch (e) {}
   output('alert', '0');
   log('MagBaby: mb-stock.json оновлено — ' + nItems + ' товарів, у наявності ' + inStock);
