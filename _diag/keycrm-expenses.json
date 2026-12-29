@@ -1,6 +1,6 @@
 {
- "at": "29.12.2026, 11:41:48",
- "dry": true,
+ "at": "29.12.2026, 11:43:32",
+ "dry": false,
  "since": "2026-10-01",
  "errors": [],
  "sources": {
@@ -96,6 +96,11 @@
  "plan_by": {
   "add:prom": 2,
   "add:kasta": 1
+ },
+ "verify": {
+  "ok": 2,
+  "bad": 0,
+  "bad_ex": []
  },
  "summary": {
   "added": 3,
