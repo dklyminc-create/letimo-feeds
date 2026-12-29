@@ -1,30 +1,29 @@
 {
  "mode": "live",
- "at": "2026-12-28T17:38:37.791Z",
+ "at": "2026-12-29T09:08:16.310Z",
  "resolved": [
   {
-   "order": 460,
-   "sku": "LT3542451",
-   "name": "В'язаний жіночий бактус «Моллі»",
-   "price": 351,
-   "cost": 160,
-   "art": "TALVI-02456-86255",
-   "why": "сайт 320 ÷ 2"
+   "order": 462,
+   "sku": "LT3670451",
+   "name": "Новорічна піжама дитяча з шапкою Санти і тапочками",
+   "price": 821,
+   "cost": 547.38,
+   "art": "PJ-59793-3",
+   "why": "каталог KeyCRM (PJ-59793-3)"
   }
  ],
  "unresolved": [],
  "write": [
   {
-   "order": 460,
+   "order": 462,
    "status": 202,
    "okItems": true,
    "okTotal": true,
    "okCost": true,
-   "before_total": 351,
-   "after_total": 351,
+   "before_total": 821,
+   "after_total": 821,
    "err": ""
   }
  ],
- "site_export": 16503,
  "orders_to_update": 1
 }
