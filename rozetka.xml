@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-29 20:45">
+<yml_catalog date="2026-12-29 21:16">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -112877,7 +112877,7 @@ SYSTEM "shops.dtd">
 <param name="Кількість в наборі">1</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4975" available="true">
+   <offer id="4975" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -112888,7 +112888,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Евро пеленка Honey на липучках пеленка-кокон для спокойного сна первых недель.</p><h3> Что важно</h3><ul><li> Застежка: липучки пеленания почти одним движением.</li><li> Ажурный трикотаж трансферли легок и дышит.</li><li> Шапочка в комплекте.</li><li> Малыш может двигать ручками и ножками внутри.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> кокон помогает уменьшить рефлекс содрогания во сне.</p>]]></description>
 <price>698</price>
 <price_old>698</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/48732149808021_%2B2deb6f5e20.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/yevro-peliushka-na-lypuchkakh-z-shapochkoiu-honey-vershkova-0-3-mis.-47737020216574_%2Bc2065d7873.png</picture>
 <param name="Колір">кремовий</param>
