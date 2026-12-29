@@ -1,5 +1,5 @@
 {
- "at": "29.12.2026, 11:40:14",
+ "at": "29.12.2026, 11:41:48",
  "dry": true,
  "since": "2026-10-01",
  "errors": [],
@@ -48,6 +48,7 @@
  },
  "prom": {
   "without": 2,
+  "pay": 1,
   "ship": 1,
   "fromCabinet": 121
  },
@@ -71,6 +72,14 @@
    "op": "add",
    "order": 463,
    "src": 4,
+   "amount": 14.21,
+   "desc": "Пром-оплата 1,7 % · авто",
+   "total": 836
+  },
+  {
+   "op": "add",
+   "order": 463,
+   "src": 4,
    "amount": 30,
    "desc": "Дешева доставка Prom (частка продавця) · авто",
    "total": 836
@@ -85,11 +94,11 @@
   }
  ],
  "plan_by": {
-  "add:prom": 1,
+  "add:prom": 2,
   "add:kasta": 1
  },
  "summary": {
-  "added": 2,
+  "added": 3,
   "canceled": 0,
   "ok": 167
  }
