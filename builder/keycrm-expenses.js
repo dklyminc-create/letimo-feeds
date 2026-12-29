@@ -81,6 +81,10 @@ async function epiInvoice(uuid) {
   const sid = (re) => (sources.find((s) => re.test(String(s.driver || "") + " " + String(s.name || ""))) || {}).id;
   const S = { prom: sid(/promua|prom/i), kasta: sid(/kasta/i), epi: sid(/epicentr|епіцентр/i) };
   log.sources = S;
+  const pm = await kc("GET", "/order/payment-method?limit=50"); const payName = {};
+  ((pm.body && pm.body.data) || []).forEach((x) => { payName[x.id] = String(x.name || "") + " " + String(x.alias || ""); });
+  if (!Object.keys(payName).length) log.errors.push("не прочитав способи оплати KeyCRM: HTTP " + pm.status);
+  if (DRY) console.log("PM " + JSON.stringify(payName));
   const st = await kc("GET", "/order/status?limit=50");
   const stat = {}; ((st.body && st.body.data) || []).forEach((x) => { stat[x.id] = { name: x.name, group: x.group_id }; });
   const cancelGroup = (Object.values(stat).find((x) => /скасов/i.test(x.name)) || {}).group || 6;
@@ -181,7 +185,7 @@ async function epiInvoice(uuid) {
     }
     // Prom: еквайринг Пром-оплати 1,7 % (виплата на рахунок ФОП) і частка продавця за «Дешеву доставку» (10 грн від 200, 30 грн від 700)
     if (!cancelled && o.source_id === S.prom && String(o.created_at || "") >= PROM_X_SINCE) {
-      const paid = (o.payments || []).filter((x) => x.status === "paid" && /evopay|пром-?оплата|prom-?pay/i.test([x.payment_method, x.description, (x.payment_method_info || {}).name].map((v) => (v && typeof v === "object" ? v.name : v) || "").join(" "))).reduce((q, x) => q + Number(x.amount || 0), 0);
+      const paid = (o.payments || []).filter((x) => x.status === "paid" && /evopay|пром-?оплата|prom-?pay/i.test(payName[x.payment_method_id] || "")).reduce((q, x) => q + Number(x.amount || 0), 0);
       if (paid > 0) { want.push({ key: "Пром-оплата 1,7 %", amount: r2(paid * 0.017) }); prom.pay = (prom.pay || 0) + 1; }
       if (/деш[её]вая доставка|дешева доставка/i.test(String(o.manager_comment || ""))) {
         const g = Number(o.grand_total) || 0, d = g >= 700 ? 30 : g >= 200 ? 10 : 0;
