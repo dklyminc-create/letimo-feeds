@@ -2,7 +2,7 @@
 // 29.12.2026 (Дмитро): відпустка постачальника — сайт letimo.com.ua. Дроп Talvi і ДоРечі, якого немає на нашому складі, → «Немає в наявності».
 // Kiddisvit на сайті веде builder/kd-sync.js (там теж враховано паузу).
 // Скрипт Google (залишки Talvi) шле на сайт зміни постачальника і може щось увімкнути — тому перевіряємо щогодини повторно:
-//   повна перевірка — раз на 3 год, між ними — лише ті артикули Talvi, де в постачальника змінилась кількість, + увесь ДоРечі.
+//   знімаємо одразу все, що могло бути ввімкнено; далі — де змінилась кількість у постачальника, і перевірка по колу (10 хв за запуск).
 // Після відпустки: Talvi — повертаємо те, що самі зняли (_data/site-supplier-pause.json → off) і що є в постачальника;
 // ДоРечі повертає builder/site-drop-presence.js (за фідом Prom).
 const fs = require("fs"), path = require("path"); const P = require("./supplier-pause");
@@ -17,7 +17,7 @@ const pres = (p) => { const v = p && p.presence; if (v == null) return ""; if (t
 async function live(arts) { const m = new Map(); for (let i = 0; i < arts.length; i += 100) { const j = await hs("catalog/export", { token: await tok(), expr: { article: arts.slice(i, i + 100) }, limit: 500 }); if (j.status === "OK") (j.response.products || []).forEach((p) => p.article && m.set(String(p.article).trim(), pres(p))); else if (j.status !== "EMPTY") throw new Error("export " + j.status + " " + JSON.stringify(j.response || {}).slice(0, 150)); } return m; }
 async function put(arts, v) { let ok = 0; const er = []; for (let i = 0; i < arts.length; i += 100) { const p = arts.slice(i, i + 100); const j = await hs("catalog/import", { token: await tok(), products: p.map((a) => ({ article: a, presence: v })) }); if (j.status === "OK" || j.status === "WARNING") ok += p.length; else er.push(j.status + " " + JSON.stringify(j.response || {}).slice(0, 150)); } return { ok, er }; }
 (async () => {
-  const s = J(ST, { off: {}, q: {}, full: 0 }), on = ["talvi", "dorechi"].filter(P.active), back = ["talvi"].filter((k) => !P.active(k) && Object.values(s.off).includes(k));
+  const s = J(ST, { off: {}, done: null, cur: 0 }), on = ["talvi", "dorechi"].filter(P.active), back = ["talvi"].filter((k) => !P.active(k) && Object.values(s.off).includes(k));
   if (!on.length && !back.length) { console.log("Сайт/відпустка: немає що робити"); return; }
   const O = P.own(); if (!O) throw new Error("немає залишків KeyCRM");
   const sheet = {}; const rows = J(path.join(D, "sheets", "1ZAh8By5KHTX_YDADrLq9kYtFds8yiW_1GLaPp1TAT3I.json"), {})["Talvi_залишки"] || []; rows.slice(1).forEach((r) => { sheet[String(r[0])] = Number(r[7]) || 0; });
@@ -25,24 +25,27 @@ async function put(arts, v) { let ok = 0; const er = []; for (let i = 0; i < art
   if (on.length) {
     const r = await fetch(SRC, { headers: { "Accept-Encoding": "identity" } }); if (!r.ok) throw new Error("експорт сайту " + r.status);
     const x = await r.text(); if (!/<\/yml_catalog>\s*$/.test(x)) throw new Error("експорт сайту неповний");
-    const sup = new Map(); (x.match(/<offer\b[\s\S]*?<\/offer>/g) || []).forEach((o) => { const a = P.val(o, "vendorCode"), k = P.supplier(P.val(o, "vendor"), a, ""); if (a && on.includes(k) && !((O.get(P.norm(a)) || 0) > 0)) sup.set(a, k); });
+    const sup = new Map(), snap = new Set(); (x.match(/<offer\b[\s\S]*?<\/offer>/g) || []).forEach((o) => { const a = P.val(o, "vendorCode"), k = P.supplier(P.val(o, "vendor"), a, ""); if (a && on.includes(k) && !((O.get(P.norm(a)) || 0) > 0)) { sup.set(a, k); if (/^<offer\b[^>]*available="true"/.test(o)) snap.add(a); } });
     Object.keys(J(path.join(D, "talvi-new-skus.json"), { skus: {} }).skus || {}).forEach((a) => { if (on.includes("talvi") && !sup.has(a) && !((O.get(P.norm(a)) || 0) > 0)) sup.set(a, "talvi"); });
-    const full = Date.now() - (s.full || 0) > 3 * 3600e3;
-    const chk = [...sup.keys()].filter((a) => full || sup.get(a) === "dorechi" || s.q[a] !== sheet[a]);
-    const cur = await live(chk), bad = [...cur].filter(([a, v]) => v !== OUT).map((e) => e[0]);
-    const cnt = {}; bad.forEach((a) => { const k = sup.get(a) + " «" + cur.get(a) + "»"; cnt[k] = (cnt[k] || 0) + 1; });
-    console.log("Сайт/відпустка: " + (full ? "повна" : "коротка") + " перевірка, артикулів " + chk.length + ", знайдено " + cur.size + ", зняти " + bad.length + " " + JSON.stringify(cnt));
-    if (DRY) return;
-    const w = await put(bad, OUT); bad.forEach((a) => { if (cur.get(a) === IN) s.off[a] = sup.get(a); });
-    const again = bad.length ? await live(bad) : new Map(), left = [...again].filter(([a, v]) => v !== OUT);
-    console.log("Сайт/відпустка: записано " + w.ok + ", перевірка після запису — ще ввімкнено " + left.length + (w.er.length ? "; помилки " + w.er.slice(0, 3).join(" | ") : ""));
-    if (full && !w.er.length) s.full = Date.now(); if (!w.er.length && !left.length) sup.forEach((k, a) => { if (k === "talvi") s.q[a] = sheet[a]; });
-    if (w.er.length || left.length) process.exitCode = 1;
+    // Horoshop читає ~200 карток/хв, тому спершу знімаємо (запис швидкий), потім перевіряємо частинами по колу.
+    const may = (a) => snap.has(a) || sheet[a] > 0; // могло бути ввімкнено
+    const todo = [...sup.keys()].filter((a) => (s.done && s.done[a] === undefined || !s.done ? may(a) : s.done[a] !== (sheet[a] || 0) && sheet[a] > 0));
+    const n = {}; todo.forEach((a) => { n[sup.get(a)] = (n[sup.get(a)] || 0) + 1; });
+    console.log("Сайт/відпустка: дропу на сайті " + sup.size + ", зняти " + todo.length + " " + JSON.stringify(n)); if (DRY) return;
+    s.done = s.done || {}; let er = [];
+    for (let i = 0; i < todo.length; i += 100) { const p = todo.slice(i, i + 100), w = await put(p, OUT); if (w.er.length) { er = er.concat(w.er); continue; } p.forEach((a) => { s.done[a] = sheet[a] || 0; s.off[a] = sup.get(a); }); }
+    fs.writeFileSync(ST, JSON.stringify(s));
+    console.log("Сайт/відпустка: записано " + (todo.length - er.length * 100 > 0 ? todo.length - er.length * 100 : 0) + (er.length ? "; помилки " + er.slice(0, 3).join(" | ") : ""));
+    const all = [...sup.keys()].filter((a) => sup.get(a) === "dorechi").concat([...sup.keys()].filter((a) => sup.get(a) === "talvi" && may(a)).sort()), t0 = Date.now(); let c = s.cur || 0, seen = 0; const bad = []; if (c >= all.length) c = 0;
+    while (Date.now() - t0 < 10 * 60e3 && seen < all.length) { const p = all.slice(c, c + 100), m = await live(p); m.forEach((v, a) => { if (v !== OUT) bad.push(a); }); seen += p.length; c += 100; if (c >= all.length) c = 0; }
+    s.cur = c; console.log("Сайт/відпустка: перевірено " + seen + " з " + all.length + ", ще ввімкнено " + bad.length + " " + bad.slice(0, 10).join(", "));
+    if (bad.length) { const w = await put(bad, OUT); bad.forEach((a) => { s.off[a] = sup.get(a); }); er = er.concat(w.er); }
+    if (er.length) process.exitCode = 1;
   }
   if (back.length) {
     const arts = Object.keys(s.off).filter((a) => s.off[a] === "talvi"), up = arts.filter((a) => sheet[a] > 0 || (O.get(P.norm(a)) || 0) > 0);
     console.log("Сайт/відпустка: Talvi повернувся — знімали " + arts.length + ", є в постачальника " + up.length);
-    if (!DRY) { const w = await put(up, IN); if (w.er.length) { console.log(w.er.slice(0, 3).join(" | ")); process.exitCode = 1; } else { arts.forEach((a) => delete s.off[a]); s.q = {}; s.full = 0; } }
+    if (!DRY) { const w = await put(up, IN); if (w.er.length) { console.log(w.er.slice(0, 3).join(" | ")); process.exitCode = 1; } else { arts.forEach((a) => delete s.off[a]); s.done = null; s.cur = 0; } }
   }
   if (!DRY) fs.writeFileSync(ST, JSON.stringify(s));
 })().catch((e) => { console.log("Сайт/відпустка: помилка — " + e.message); process.exitCode = 1; });
