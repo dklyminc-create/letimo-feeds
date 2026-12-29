@@ -1,0 +1,44 @@
+name: Сайт — відпустка постачальника (дроп «немає в наявності»)
+on:
+  push:
+    branches: [main]
+    paths: ['_data/supplier-pause.json', '_diag/site-supplier-pause.run']
+  schedule:
+    - cron: '20 * * * *'
+  workflow_run:
+    workflows: ['Сайт — новинки Talvi (автоматично)']
+    types: [completed]
+  workflow_dispatch: {}
+concurrency:
+  group: site-supplier-pause
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Залишки з KeyCRM
+        env:
+          KEYCRM_API_KEY: ${{ secrets.KEYCRM_API_KEY }}
+        run: node builder/keycrm-stock.js
+      - name: Сайт
+        env:
+          HS_LOGIN: ${{ secrets.HS_LOGIN }}
+          HS_PASSWORD: ${{ secrets.HS_PASSWORD }}
+        run: node --max-old-space-size=4096 builder/site-supplier-pause.js
+      - name: Зберегти стан
+        if: always()
+        run: |
+          git config user.name "letimo-feeds-bot"
+          git config user.email "feeds-bot@users.noreply.github.com"
+          for f in _data/site-supplier-pause.json _data/keycrm-skus.json; do if [ -f "$f" ]; then git add -- "$f"; fi; done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "actions: site supplier pause"
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -X theirs || { git rebase --abort; git pull --no-rebase -X ours; }; sleep $((i*5)); done
+          exit 1

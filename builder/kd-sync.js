@@ -25,6 +25,7 @@ const KTOKEN = String(process.env.KDS_TOKEN || "").trim();
 const LOGIN = String(process.env.HS_LOGIN || "").trim();
 const PASS = String(process.env.HS_PASSWORD || "");
 const liveFile = path.join(DATA, "kd-sync-live.txt");
+const PAUSE = require("./supplier-pause").active("kiddisvit");
 const LIVE = String(process.env.KD_SYNC_LIVE || "") === "1" || (fs.existsSync(liveFile) && fs.readFileSync(liveFile, "utf8").trim() === "1");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -157,9 +158,9 @@ function presText(p) {
     const u = { article: a }, was = {};
     if (Q[a] !== undefined) {
       const q = Q[a];
-      const wp = q > 0 ? IN : OUT;
+      const wp = q > 0 && !PAUSE ? IN : OUT; // 29.12.2026: відпустка Kiddisvit
       if (c.pres !== wp) { u.presence = wp; was.pres = c.pres; if (wp === OUT) toOff++; else toOn++; }
-      if (hasQty && c.qty !== q) { u.quantity = q; was.qty = c.qty; qtyCh++; }
+      if (hasQty && c.qty !== (PAUSE ? 0 : q)) { u.quantity = PAUSE ? 0 : q; was.qty = c.qty; qtyCh++; }
       if (P[a]) {
         const np = sitePrice(P[a][0], P[a][1]);
         if (Math.abs(c.price - np) >= 1) { u.price = np; was.price = c.price; priceCh++; }
@@ -174,7 +175,7 @@ function presText(p) {
     " (ціна " + priceCh + ", вимкнути " + toOff + ", увімкнути " + toOn + ", кількість " + qtyCh + (hasQty ? "" : " — поля кількості в API немає") + ")");
   upd.slice(0, 12).forEach((x) => console.log("  " + x.u.article + ": " + JSON.stringify(x.was) + " → " + JSON.stringify(Object.assign({}, x.u, { article: undefined }))));
 
-  if (toOff > MAX_OFF) { console.log("ЗАПОБІЖНИК: «Немає в наявності» мало б стати " + toOff + " іграшок (> " + MAX_OFF + ") — нічого не змінюю"); process.exitCode = 1; return; }
+  if (toOff > MAX_OFF && !PAUSE) { console.log("ЗАПОБІЖНИК: «Немає в наявності» мало б стати " + toOff + " іграшок (> " + MAX_OFF + ") — нічого не змінюю"); process.exitCode = 1; return; }
   if (!LIVE) { console.log("Пробний режим (kd-sync-live.txt ≠ 1) — на сайт нічого не записано"); return; }
   if (!upd.length) return;
 

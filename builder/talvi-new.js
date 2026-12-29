@@ -22,6 +22,7 @@ const SKIP = path.join(ROOT, "_data", "talvi-new-skip.json");
 const HIST = path.join(ROOT, "_data", "talvi-new-log.json");
 const DIAG = path.join(ROOT, "_diag", "talvi-new.json");
 const LOGIN = String(process.env.HS_LOGIN || "").trim(), PASS = String(process.env.HS_PASSWORD || "");
+const PAUSE = require("./supplier-pause").active("talvi"); // 29.12.2026: відпустка Talvi
 const DRY = process.env.DRY === "1";
 const TEST = Number(process.env.TEST || 0);
 const MAX = Number(process.env.MAX || 1500);
@@ -176,7 +177,7 @@ async function imgOk(u) {
   const presUpd = [];
   rows.forEach((r) => {
     const st = state.skus[r.sku]; if (!st) return;
-    const want = r.q > 0 ? "В наявності" : "Немає в наявності";
+    const want = r.q > 0 && !PAUSE ? "В наявності" : "Немає в наявності";
     if (st.p !== want) presUpd.push({ article: r.sku, presence: want });
   });
   log.presence_changes = presUpd.length;
@@ -244,7 +245,7 @@ async function imgOk(u) {
       prods.push({
         article: r.sku, parent_article: parentArt, title: { ua: texts.title },
         mod_title: { ua: texts.title + ", " + col.toLowerCase() + ", " + sz }, parent: { id: catId },
-        price: Math.round(r.drop * 2), currency: "UAH", presence: r.q > 0 ? "В наявності" : "Немає в наявності", display_in_showcase: 1,
+        price: Math.round(r.drop * 2), currency: "UAH", presence: r.q > 0 && !PAUSE ? "В наявності" : "Немає в наявності", display_in_showcase: 1,
         description: { ua: texts.description }, h1_title: { ua: texts.h1 }, seo_title: { ua: texts.seot }, seo_description: { ua: texts.seod },
         color: col, rozmir: sz, brand: "Talvi", condition: "Новий", export_to_marketplace: MP,
         characteristics: Object.assign({ kolr: { ua: col }, kranaVirobnik: { ua: "Україна" } }, texts.sklad ? { sklad: { ua: texts.sklad } } : {}),

@@ -62,7 +62,10 @@ async function getPage(page) {
   // 10.12.2026: список артикулів власного складу (є в KeyCRM) — для Apps Script drPresenceSync(): ці артикули ДоРечі
   // синхронізація постачальника не чіпає (їх наявність веде KeyCRM → builder/site-own-presence.js). Пишемо лише при зміні.
   const SKUS = path.join(__dirname, "..", "_data", "keycrm-skus.json");
-  const skus = JSON.stringify({ own: [...stock.keys()].sort() });
+  // 29.12.2026: поки ДоРечі у відпустці, їхні артикули теж у списку «не чіпати» — інакше скрипт Google щогодини повертав би їх у наявність на сайті
+  const keep = new Set(stock.keys());
+  try { if (require("./supplier-pause").active("dorechi")) require("zlib").gunzipSync(fs.readFileSync(path.join(__dirname, "..", "prom.xml.gz"))).toString("utf8").replace(/<vendorCode>(?:<!\[CDATA\[)?\s*(DR-[^<\]\s]+)/g, (a, k) => { keep.add(k); return a; }); } catch (e) { console.log("Відпустка ДоРечі, список: " + e.message); }
+  const skus = JSON.stringify({ own: [...keep].sort() });
   let prevSkus = ""; try { prevSkus = fs.readFileSync(SKUS, "utf8"); } catch (e) {}
   if (prevSkus !== skus) fs.writeFileSync(SKUS, skus);
   const sum = [...stock.values()].reduce((a, b) => a + b, 0);
