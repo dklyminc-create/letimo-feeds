@@ -1,6 +1,6 @@
 {
- "at": "29.12.2026, 06:43:12",
- "dry": false,
+ "at": "29.12.2026, 11:40:14",
+ "dry": true,
  "since": "2026-10-01",
  "errors": [],
  "sources": {
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 269,
+ "orders": 271,
  "groups": {
   "1": 1,
   "2": 2,
@@ -34,11 +34,11 @@
   "21": 4
  },
  "kasta_sample": {
-  "order": 451,
-  "kasta": "S6005Z2",
-  "total": 394,
-  "comm": 105.6,
-  "bonus": 86
+  "order": 462,
+  "kasta": "S601553",
+  "total": 821,
+  "comm": 161.74,
+  "bonus": 0
  },
  "epi_sample": {
   "order": 429,
@@ -48,6 +48,7 @@
  },
  "prom": {
   "without": 2,
+  "ship": 1,
   "fromCabinet": 121
  },
  "epi": {
@@ -65,15 +66,30 @@
   },
   "exact": 29
  },
- "plan_sample": [],
- "plan_by": {},
- "verify": {
-  "ok": 0,
-  "bad": 0,
-  "bad_ex": []
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 463,
+   "src": 4,
+   "amount": 30,
+   "desc": "Дешева доставка Prom (частка продавця) · авто",
+   "total": 836
+  },
+  {
+   "op": "add",
+   "order": 462,
+   "src": 6,
+   "amount": 161.74,
+   "desc": "Комісія Kasta · авто",
+   "total": 821
+  }
+ ],
+ "plan_by": {
+  "add:prom": 1,
+  "add:kasta": 1
  },
  "summary": {
-  "added": 0,
+  "added": 2,
   "canceled": 0,
   "ok": 167
  }
