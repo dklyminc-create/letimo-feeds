@@ -160,7 +160,7 @@ function presText(p) {
       const q = Q[a];
       const wp = q > 0 && !PAUSE ? IN : OUT; // 29.12.2026: відпустка Kiddisvit
       if (c.pres !== wp) { u.presence = wp; was.pres = c.pres; if (wp === OUT) toOff++; else toOn++; }
-      if (hasQty && c.qty !== (PAUSE ? 0 : q)) { u.quantity = PAUSE ? 0 : q; was.qty = c.qty; qtyCh++; }
+      if (hasQty && !PAUSE && c.qty !== q) { u.quantity = q; was.qty = c.qty; qtyCh++; }
       if (P[a]) {
         const np = sitePrice(P[a][0], P[a][1]);
         if (Math.abs(c.price - np) >= 1) { u.price = np; was.price = c.price; priceCh++; }
