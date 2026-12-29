@@ -1,5 +1,5 @@
 {
- "at": "29.12.2026, 11:43:32",
+ "at": "29.12.2026, 15:42:38",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 271,
+ "orders": 272,
  "groups": {
   "1": 1,
   "2": 2,
@@ -67,44 +67,16 @@
   },
   "exact": 29
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 463,
-   "src": 4,
-   "amount": 14.21,
-   "desc": "Пром-оплата 1,7 % · авто",
-   "total": 836
-  },
-  {
-   "op": "add",
-   "order": 463,
-   "src": 4,
-   "amount": 30,
-   "desc": "Дешева доставка Prom (частка продавця) · авто",
-   "total": 836
-  },
-  {
-   "op": "add",
-   "order": 462,
-   "src": 6,
-   "amount": 161.74,
-   "desc": "Комісія Kasta · авто",
-   "total": 821
-  }
- ],
- "plan_by": {
-  "add:prom": 2,
-  "add:kasta": 1
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 2,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 3,
+  "added": 0,
   "canceled": 0,
-  "ok": 167
+  "ok": 170
  }
 }
