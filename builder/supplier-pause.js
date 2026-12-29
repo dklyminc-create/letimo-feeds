@@ -35,7 +35,7 @@ function fix(name, xml) {
   const epi = /^epicentr/i.test(name), I = epi ? null : ids(); if (epi && !KD) KD = J("kd-prices.json", { q: {} }).q || {};
   const st = {};
   const out = xml.replace(/<offer\b([^>]*)>([\s\S]*?)<\/offer>/g, (o, at, b) => {
-    const id = (at.match(/\bid="([^"]+)"/) || [])[1] || "", art = val(b, "vendorCode") || (epi ? id : I[id]) || "";
+    const id = (at.match(/\bid="([^"]+)"/) || [])[1] || "", art = val(b, "vendorCode") || (epi ? id : I[id] || I[id.replace(/^98/, "")]) || ""; // «98…» — картки-двійники Rozetka («Монно»)
     let s = supplier(val(b, "vendor"), art, epi ? "" : val(b, "categoryId")); if (!s && epi && KD[id] !== undefined) s = "kiddisvit";
     if (!s || !on.includes(s)) return o;
     const S = st[s] = st[s] || { off: 0, own: 0, was0: 0, noArt: 0 }; if (!art) S.noArt++;
