@@ -87,10 +87,18 @@ async function login() {
 /* ---------- кабінет: артикул → кількість ---------- */
 async function readCabinet() {
   await login();
-  const cab = {}, cabPr = {}; let empty = 0, pages = 0, relogin = 0;
+  const cab = {}, cabPr = {}; let empty = 0, pages = 0, relogin = 0, reread = 0, gaps = 0;
   for (let p = 0; p < 400; p++) {
     let t = (await reqRetry(BASE + '/client/product/list/?avail=-1&page=' + p)).text;
     if (isLogin(t)) { if (++relogin > 2) throw new Error('кабінет розлогінює під час читання'); await login(); p--; continue; }
+    // 29.12.2026: кабінет час від часу віддає порожню сторінку посеред списку (38 товарів «зникали» на годину) — перечитуємо, перш ніж вірити
+    const fresh = (h) => [...((h.match(/<table\b[\s\S]*?<\/table>/i) || [''])[0]).matchAll(/data-keycol="articul">([\s\S]*?)<\/td>/g)].some((m) => { const x = strip(m[1]); return x && !(x in cab); });
+    if (!empty) for (let a = 1; a <= 3 && !fresh(t); a++) {
+      await new Promise((r) => setTimeout(r, 4000 * a));
+      const t2 = (await reqRetry(BASE + '/client/product/list/?avail=-1&page=' + p)).text;
+      if (!isLogin(t2)) t = t2;
+      if (fresh(t)) { reread++; log('MagBaby: сторінка ' + p + ' спершу порожня, прочитана з повтору ' + a); }
+    }
     pages++;
     const tb = (t.match(/<table\b[\s\S]*?<\/table>/i) || [''])[0];
     let added = 0;
@@ -103,9 +111,9 @@ async function readCabinet() {
       cab[art] = isNaN(q) ? 0 : Math.max(0, Math.floor(q));
       if (pr > 0) cabPr[art] = pr;
     });
-    if (!added) { if (++empty >= 2) break; } else empty = 0;
+    if (!added) { if (++empty >= 2) break; } else { if (empty) gaps++; empty = 0; } // порожня сторінка посеред списку = пропуск
   }
-  return { cab, cabPr, pages };
+  return { cab, cabPr, pages, reread, gaps };
 }
 
 /* ---------- РРЦ ---------- */
@@ -167,7 +175,8 @@ function baselineOn() {
   if (feed.err) log('MagBaby: ' + feed.err + ' — РРЦ лише з 15.xml');
   const cab = cabR.cab;
 
-  const items = {}; let mapped = 0, inStock = 0, rrpFeed = 0, rrp15 = 0;
+  let COST_SEED = {}; try { COST_SEED = JSON.parse(fs.readFileSync(path.join(ROOT, '_data', 'mb-cost-seed.json'), 'utf8')); } catch (e) {}
+  let held = 0; const items = {}; let mapped = 0, inStock = 0, rrpFeed = 0, rrp15 = 0;
   const ids = {}; Object.keys(off15).forEach(k => { ids[k] = 1; }); Object.keys(feed.m).forEach(k => { ids[k] = 1; });
   Object.keys(ids).forEach(id => {
     const o = off15[id];
@@ -176,12 +185,16 @@ function baselineOn() {
     const q = o && o.art && (o.art in cab) ? cab[o.art] : 0;
     if (o && o.art && (o.art in cab)) mapped++;
     if (q > 0) inStock++;
-    if (rrp > 0) items[id] = [Math.round(rrp * 100) / 100, q, o && o.art && cabR.cabPr[o.art] > 0 ? cabR.cabPr[o.art] : 0];
+    // 29.12.2026 (Дмитро): закупку пам'ятаємо й тоді, коли залишок 0; якщо сторінку кабінету так і не прочитали — лишаємо попередній залишок
+    const was = (prev && prev.items && prev.items[id]) || null, inCab = !!(o && o.art && (o.art in cab));
+    const buy = o && o.art && cabR.cabPr[o.art] > 0 ? cabR.cabPr[o.art] : (was && Number(was[2]) > 0 ? Number(was[2]) : (Number(COST_SEED[id]) || 0));
+    const hold = !inCab && cabR.gaps > 0 && was && was[1] > 0; if (hold) held++;
+    if (rrp > 0) items[id] = [Math.round(rrp * 100) / 100, hold ? was[1] : q, buy];
   });
   const nItems = Object.keys(items).length, nCab = Object.keys(cab).length;
   const base = baselineOn();
   const offList = Object.keys(base.s).filter(k => !(items[k] && items[k][1] > 0));
-  const stats = { items: nItems, cabinet: nCab, cabinetPages: cabR.pages, mapped, inStock, rrpFromFeed: rrpFeed, rrpFrom15: rrp15, feedErr: feed.err || '', off: offList.length, baseline: base.from, sec: Math.round((Date.now() - t0) / 1000) };
+  const stats = { items: nItems, cabinet: nCab, cabinetPages: cabR.pages, reread: cabR.reread, gaps: cabR.gaps, held, mapped, inStock, rrpFromFeed: rrpFeed, rrpFrom15: rrp15, feedErr: feed.err || '', off: offList.length, baseline: base.from, sec: Math.round((Date.now() - t0) / 1000) };
   log('MagBaby: ' + JSON.stringify(stats));
   log('MagBaby: знімається з наявності ' + offList.length + ' (приклади: ' + offList.slice(0, 15).join(', ') + ')');
 

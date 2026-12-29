@@ -21,6 +21,8 @@ const KASTA_CONTRACT = process.env.KASTA_CONTRACT || "89de7060-8584-48d5-a7cd-ea
 const EPI_RATE = 0.15;
 const TYPE = Number(process.env.EXPENSE_TYPE_ID || 8);
 const TAG = " · авто";
+const PROM_X = /^(Пром-оплата|Дешева доставка Prom)/; // 29.12.2026 (Дмитро): додаткові витрати Prom для замовлень від 29.12.2026
+const PROM_X_SINCE = "2026-12-29";
 const ROOT = path.join(__dirname, "..");
 const OUT = path.join(ROOT, "_diag", "keycrm-expenses.json");
 const CACHE = path.join(ROOT, "_data", "keycrm-expenses-cache.json"); // Prom-замовлення, де комісії немає (щоб не питати щоразу)
@@ -89,7 +91,7 @@ async function epiInvoice(uuid) {
   // замовлення трьох джерел від SINCE
   const orders = [];
   for (let p = 1; p <= 60; p++) {
-    const r = await kc("GET", "/order?limit=50&page=" + p + "&include=expenses&sort=-id");
+    const r = await kc("GET", "/order?limit=50&page=" + p + "&include=expenses,payments&sort=-id");
     const d = (r.body && r.body.data) || [];
     if (r.status !== 200) { log.errors.push("KeyCRM /order HTTP " + r.status); return finish(); }
     let older = false;
@@ -127,7 +129,7 @@ async function epiInvoice(uuid) {
       if (o.source_id === S.prom) {
         const pc = promFile[String(o.source_uuid)];
         if (pc && !pc.refunded && pc.c > 0) { want.push({ key: "Комісія Prom", amount: r2(pc.c) }); prom.fromCabinet = (prom.fromCabinet || 0) + 1; }
-        else if (mine.length) want.push(...mine.map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
+        else if (mine.some((e) => !PROM_X.test(String(e.description)))) want.push(...mine.filter((e) => !PROM_X.test(String(e.description))).map((e) => ({ key: String(e.description).slice(0, -TAG.length), amount: r2(e.amount) })));
         else prom.without++;
       } else if (o.source_id === S.epi) {
         if (grp === 4 || grp === 5) {
@@ -176,6 +178,16 @@ async function epiInvoice(uuid) {
           await sleep(300);
         }
       }
+    }
+    // Prom: еквайринг Пром-оплати 1,7 % (виплата на рахунок ФОП) і частка продавця за «Дешеву доставку» (10 грн від 200, 30 грн від 700)
+    if (!cancelled && o.source_id === S.prom && String(o.created_at || "") >= PROM_X_SINCE) {
+      const paid = (o.payments || []).filter((x) => x.status === "paid" && /evopay|пром-?оплата|prom-?pay/i.test([x.payment_method, x.description, (x.payment_method_info || {}).name].map((v) => (v && typeof v === "object" ? v.name : v) || "").join(" "))).reduce((q, x) => q + Number(x.amount || 0), 0);
+      if (paid > 0) { want.push({ key: "Пром-оплата 1,7 %", amount: r2(paid * 0.017) }); prom.pay = (prom.pay || 0) + 1; }
+      if (/деш[её]вая доставка|дешева доставка/i.test(String(o.manager_comment || ""))) {
+        const g = Number(o.grand_total) || 0, d = g >= 700 ? 30 : g >= 200 ? 10 : 0;
+        if (d) { want.push({ key: "Дешева доставка Prom (частка продавця)", amount: d }); prom.ship = (prom.ship || 0) + 1; }
+      }
+      if (DRY) console.log("PX #" + o.id + " сума " + o.grand_total + " | оплати " + JSON.stringify((o.payments || []).map((x) => [x.payment_method, x.payment_method_id, x.description, x.amount, x.status])) + " | дешева доставка: " + /деш[её]в/i.test(String(o.manager_comment || "")));
     }
     // звірка: зайве своє — скасувати, бракує — додати
     const keep = new Set();
