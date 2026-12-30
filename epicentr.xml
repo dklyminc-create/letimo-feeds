@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 10:16">
+<yml_catalog date="2026-12-30 10:46">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -12038,7 +12038,7 @@
 <param name="Кількість в упаковці" paramcode="2437">1</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="2285082731" available="false">
+<offer id="2285082731" available="true">
 <price>806</price>
 <category code="760">Пелюшки дитячі</category>
 <attribute_set code="760">Пелюшки дитячі</attribute_set>
@@ -236033,70 +236033,6 @@
 <param name="Стать" paramcode="2469" valuecode="59474de517e96,59518e603789c">для дівчаток,дитячі</param>
 <param name="Базовий колір" paramcode="12097" valuecode="57d9544692d9901c663d9372664e0288">фіолетовий</param>
 </offer>
-<offer id="TALVI-02341-85415" available="false">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Шапка демісезонна для дівчинки «Олівер», світло-рожевий, 36–38 см</name>
-<name lang="ru">Демисезонная шапка для девочки «Оливер», светло-розовый, 36–38 см.</name>
-<picture>https://letimo.com.ua/content/images/29/84806883684958_+17fb41bb7b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/90157864602402_+b53d99f887.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Олівер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'яка шапочка для найменших із преміальної пряжі&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Демисезонная шапка Оливер</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкая шапочка для самых маленьких из премиальной пряжи</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – вискоза-52%, эластан-26%, нейлон-22%, низ – хлопок-100%</li><li> Размеры (обхват головы): 36–38 см, 40–42 см</li><li> Цвета: Светло-розовый, Светло-серый, Белый, Голубой, Джинс, Светлая пудра, Серый, Светлый беж</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олівер]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de512e74">бавовна,еластан,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">36–38 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="1916a91f2d32dec635b87795c96bff2f,a486d846b188167339d8947fcbeb874e,07dc617fb586a7e8ff8e764118c6208d">36,37,38</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="b599060b4e53a1c756485836a337b06d">світло-рожевий</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517e96,59518e603789c">для дівчаток,дитячі</param>
-<param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-</offer>
-<offer id="TALVI-02341-85419" available="false">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитяча шапка демісезонна «Олівер», світло-сірий, 36–38 см</name>
-<name lang="ru">Детская демисезонная шапка «Оливер», светло-серый, 36–38 см.</name>
-<picture>https://letimo.com.ua/content/images/30/96671793480393_+35fb585ba9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/30/55377195839015_+bd2e70e753.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Олівер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'яка шапочка для найменших із преміальної пряжі&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Демисезонная шапка Оливер</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкая шапочка для самых маленьких из премиальной пряжи</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – вискоза-52%, эластан-26%, нейлон-22%, низ – хлопок-100%</li><li> Размеры (обхват головы): 36–38 см, 40–42 см</li><li> Цвета: Светло-розовый, Светло-серый, Белый, Голубой, Джинс, Светлая пудра, Серый, Светлый беж</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олівер]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de512e74">бавовна,еластан,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">36–38 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="1916a91f2d32dec635b87795c96bff2f,a486d846b188167339d8947fcbeb874e,07dc617fb586a7e8ff8e764118c6208d">36,37,38</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="695">світло-сірий</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
 <offer id="TALVI-02341-85425" available="false">
 <price>400</price>
 <category code="3795">Шапки</category>
@@ -236160,70 +236096,6 @@
 <param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="af5820f4d82201e791b5ec6b99869faf">рожевий</param>
-</offer>
-<offer id="TALVI-02341-84265" available="false">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитяча шапка демісезонна «Олівер», сірий, 36–38 см</name>
-<name lang="ru">Детская демисезонная шапка «Оливер», серый, 36–38 см</name>
-<picture>https://letimo.com.ua/content/images/35/48977204389225_+e2fc4c6b05.jpg</picture>
-<picture>https://letimo.com.ua/content/images/35/55660760294008_+9232aa0e3b.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Олівер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'яка шапочка для найменших із преміальної пряжі&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Демисезонная шапка Оливер</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкая шапочка для самых маленьких из премиальной пряжи</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – вискоза-52%, эластан-26%, нейлон-22%, низ – хлопок-100%</li><li> Размеры (обхват головы): 36–38 см, 40–42 см</li><li> Цвета: Светло-розовый, Светло-серый, Белый, Голубой, Джинс, Светлая пудра, Серый, Светлый беж</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олівер]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de512e74">бавовна,еластан,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">36–38 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="1916a91f2d32dec635b87795c96bff2f,a486d846b188167339d8947fcbeb874e,07dc617fb586a7e8ff8e764118c6208d">36,37,38</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="gsyiryzw">сірий</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
-<offer id="TALVI-02341-85424" available="false">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Шапка демісезонна для хлопчика «Олівер», блакитний, 36–38 см</name>
-<name lang="ru">Демисезонная шапка для мальчика «Оливер», голубой, 36–38 см</name>
-<picture>https://letimo.com.ua/content/images/36/50107104567029_+3bc2b03bec.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/83488539592861_+401017a43c.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Олівер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'яка шапочка для найменших із преміальної пряжі&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Демисезонная шапка Оливер</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкая шапочка для самых маленьких из премиальной пряжи</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – вискоза-52%, эластан-26%, нейлон-22%, низ – хлопок-100%</li><li> Размеры (обхват головы): 36–38 см, 40–42 см</li><li> Цвета: Светло-розовый, Светло-серый, Белый, Голубой, Джинс, Светлая пудра, Серый, Светлый беж</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олівер]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de512e74">бавовна,еластан,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">36–38 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="1916a91f2d32dec635b87795c96bff2f,a486d846b188167339d8947fcbeb874e,07dc617fb586a7e8ff8e764118c6208d">36,37,38</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="u2rqrf0q">блакитний</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59474de517f3e,59518e603789c">для хлопчиків,дитячі</param>
-<param name="Базовий колір" paramcode="12097" valuecode="1bb311a4e0544d0fd17fe471fa81299c">блакитний</param>
 </offer>
 <offer id="TALVI-02340-84040" available="false">
 <price>400</price>
@@ -239664,39 +239536,6 @@
 <param name="Сезон" paramcode="2465" valuecode="59474de517dca,591f86e85354d">зима,осінь</param>
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="59474de51f852">сірий</param>
-</offer>
-<offer id="TALVI-02340-106948" available="false">
-<price>400</price>
-<category code="3795">Шапки</category>
-<attribute_set code="3795">Шапки</attribute_set>
-<name lang="ua">Дитяча шапка демісезонна «Олівер», білий, 40–42 см</name>
-<name lang="ru">Детская демисезонная шапка «Оливер», белый, 40–42 см</name>
-<picture>https://letimo.com.ua/content/images/9/84094240741829_+672bd7afaa.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/52343730516532_+e8c9c73230.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/92697323285750_+97f243c064.jpg</picture>
-<description lang="ua">&lt;p&gt;&lt;strong&gt;Шапка демісезонна  Олівер &lt;/strong&gt; від українського бренду Talvi.&lt;/p&gt;&lt;h3&gt;Що важливо&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;М'яка шапочка для найменших із преміальної пряжі&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Характеристики&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Бренд: Talvi (Україна)&lt;/li&gt;&lt;li&gt;Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%&lt;/li&gt;&lt;/ul&gt;</description>
-<description lang="ru"><![CDATA[<p><strong>Демисезонная шапка Оливер</strong> от украинского бренда Talvi.</p><h3> Что важно</h3><ul><li> Мягкая шапочка для самых маленьких из премиальной пряжи</li></ul><h3> Характеристики</h3><ul><li> Бренд: Talvi (Украина)</li><li> Состав: верх – вискоза-52%, эластан-26%, нейлон-22%, низ – хлопок-100%</li><li> Размеры (обхват головы): 36–38 см, 40–42 см</li><li> Цвета: Светло-розовый, Светло-серый, Белый, Голубой, Джинс, Светлая пудра, Серый, Светлый беж</li></ul>]]></description>
-<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Олівер]]></param>
-<vendor code="ee151abe25104667a4651ca80c043d22">Talvi</vendor>
-<country_of_origin code="ukr">Україна</country_of_origin>
-<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
-<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-<param name="Висота" paramcode="height">20</param>
-<param name="Глибина" paramcode="length">120</param>
-<param name="Ширина" paramcode="width">100</param>
-<param name="Вага" paramcode="weight">50</param>
-<param lang="ua" paramcode="5123" name="Склад тканини">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="Вид" paramcode="51" valuecode="59474de50c415">шапка</param>
-<param name="Матеріал" paramcode="52" valuecode="59474de511c70,59474de5130ad,59474de512e74">бавовна,еластан,віскоза</param>
-<param lang="ua" paramcode="7286" name="Розмір виробника">40–42 см</param>
-<param name="Країна реєстрації бренду" paramcode="404" valuecode="ukr">україна</param>
-<param name="Обхват голови" paramcode="4771" valuecode="1fbe64642f71dba5997e79517225ff4d,8664e56212c1f56f40df46b8f6f6315c,f548aecb30f22613bff2ca9dbcf7977e">40,41,42</param>
-<param name="Розмір (міжнародний)" paramcode="8076" valuecode="5b5797b6e5a0cdaad78441522633bb36">one size</param>
-<param name="Призначення" paramcode="4777" valuecode="9271b0eb67b36b88a53bf10711d07720">для повсякденного використання</param>
-<param name="Колір виробника" paramcode="78" valuecode="ophru6z8">білий</param>
-<param name="Сезон" paramcode="2465" valuecode="591f86e853062,591f86e85354d">весна,осінь</param>
-<param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
-<param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
 <offer id="TALVI-02315-81237" available="false">
 <price>400</price>
