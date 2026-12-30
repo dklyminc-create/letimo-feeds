@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 14:41">
+<yml_catalog date="2026-12-30 15:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -98148,7 +98148,7 @@ SYSTEM "shops.dtd">
 <param name="Матеріал підкладки">Фліс</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="4369" available="true">
+   <offer id="4369" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1088</categoryId>
 <vendor>MagBaby</vendor>
@@ -98159,7 +98159,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Перчатки Mitten зимние варежки, которые не промокают и не продувают.</p><h3> Что важно</h3><ul><li> Плащевая ткань на мембране снаружи.</li><li> Внутри полар-флис.</li><li> Утеплитель силиконизированный синтепон.</li><li> Подходят для снежных игр.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в щекотливом режиме.</p><p> <strong>Совет:</strong> возьмите запасную пару на длительные зимние прогулки.</p>]]></description>
 <price>862</price>
 <price_old>862</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/20/38056187225766_%2B1bd9d62f0d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/rukavytsi-mitten-chorni-1-2-roky-45162596972680_%2B0841ca3786.jpg</picture>
 <picture>https://letimo.com.ua/content/images/20/rukavytsi-mitten-chorni-1-2-roky-45241197576115_%2B156eaaffb7.jpg</picture>
@@ -247491,7 +247491,7 @@ SYSTEM "shops.dtd">
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT3639451-1ynmi</article>
-<name><![CDATA[Накидка для кормления с сумочкой чехлом MagBaby комбинированный (2616)]]></name>
+<name><![CDATA[Накидка для кормления с чехлом сумочкой, Цветы на синем. MagBaby (2616)]]></name>
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2616)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
@@ -247511,7 +247511,7 @@ SYSTEM "shops.dtd">
 <categoryId>1095</categoryId>
 <vendor>MagBaby</vendor>
 <article>LT3640451-ytf1j</article>
-<name><![CDATA[Накидка для кормления с сумочкой чехлом MagBaby комбинированный (2617)]]></name>
+<name><![CDATA[Накидка для кормления с чехлом сумочкой, Цветы на сером MagBaby (2617)]]></name>
 <name_ua><![CDATA[Накидка для годування із сумочкою чохлом MagBaby комбінований (2617)]]></name_ua>
 <description_ua><![CDATA[<p>Накидка для годування з сумочкою-чохлом   накидка, яка дає змогу спокійно годувати груддю на вулиці чи в людному місці.</p><h3>Що важливо</h3><ul><li>Легка тканина, крізь яку малюк дихає.</li><li>Чохол-сумочка   зручно носити з собою.</li><li>Займає мало місця.</li><li>Можна використовувати як легке покривальце.</li></ul><h3>Догляд</h3><p>Прати при 30 40  C, сушити природним способом.</p><p><strong>Порада:</strong> накидка   практичний подарунок молодій мамі.</p>]]></description_ua>
 <description><![CDATA[<p>Накидка для кормления с сумочкой-чехлом накидка, позволяющая спокойно кормить грудью на улице или в людном месте.</p><h3> Что важно</h3><ul><li> Легкая ткань, сквозь которую малыш дышит.</li><li> Чехол-сумочка удобно носить с собой.</li><li> Занимает мало места.</li><li> Можно использовать как легкое покрывало.</li></ul><h3> Уход</h3><p> Стирать при 30 40 C, сушить естественным способом.</p><p> <strong>Совет:</strong> накидка практичный подарок молодой маме.</p>]]></description>
@@ -252095,7 +252095,7 @@ SYSTEM "shops.dtd">
 <param name="Колір">червоний</param>
 <param name="Зріст">104</param>
 </offer>
-   <offer id="15988" available="true">
+   <offer id="15988" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1148</categoryId>
 <vendor>Без бренду</vendor>
@@ -252106,7 +252106,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p><strong>Праздничный образ с утра под елкой до ужина с семьей.</strong></p><p> Новогодняя детская пижама-костюм: рубашка на пуговицах с отложным воротничком и брюки с ярким праздничным принтом елки, леденцы, веточки падуба, елочные шарики, шапки Санты и снежинки. Рукава и брюки украшены белым плюшевым мехом, как у костюма Санты.</p><h2> Что в комплекте</h2><ul><li> <strong>Рубашка</strong> на пуговицах с отложным воротничком.</li><li> <strong>Брюки</strong> с белыми плюшевыми манжетами.</li><li> <strong>Шапка Санты</strong> с белым меховым отворотом и помпоном.</li><li> <strong>Тапочки</strong> с тем же принтом.</li></ul><h2> Почему его выбирают</h2><ul><li> <strong>Готовый образ</strong> для новогодних фото, утра в садике и встречи с Николаем ничего не нужно докупать.</li><li> <strong>Мягкая ткань</strong> , приятная к телу.</li><li> <strong>Унисекс</strong> подходит и мальчикам, и девочкам; можно одеть братика и сестренку одинаково.</li><li> <strong>Подарок</strong> , который ребенок сразу захочет надеть.</li></ul><p> <strong>Размеры:</strong> 5 лет. Цвет красный.</p>]]></description>
 <price>711</price>
 <price_old>711</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/39/800x1000l80nn0/83503430902970.png</picture>
 <param name="Колір">червоний</param>
 <param name="Зріст">110</param>
