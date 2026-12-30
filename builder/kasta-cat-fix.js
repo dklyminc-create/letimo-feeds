@@ -12,6 +12,7 @@ function fix(name, xml) {
   xml = xml.replace(/<offer id="([^"]+)"[\s\S]*?<\/offer>\s*/g, (o, id) => {
     const v = ((o.match(/<vendor>(?:<!\[CDATA\[)?\s*([^<\]]*)/) || [])[1] || "").trim().toLowerCase();
     if (sk.has(id) || sv.has(v)) { k++; return ""; }
+    const ar = (c.art || {})[id]; if (ar) o = o.replace(/<article>[^<]*<\/article>/, "<article>" + ar + "</article>");
     const n = (c.size || {})[id]; if (!n) return o; z++; return o.replace(/(<param name="Розмір"[^>]*>)[^<]*(<\/param>)/, (a, b, e) => b + n + e);
   });
   console.log("kasta-cat-fix: розмірів " + z + ", пропущено " + k);
