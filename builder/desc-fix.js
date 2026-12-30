@@ -10,9 +10,14 @@ const RE_LI_ESC = new RegExp('&lt;li&gt;\\s*&lt;p&gt;\\s*' + LEN + ':\\s*154 м�
 const RE_P = new RegExp('<p>\\s*' + LEN + ':\\s*154 мм\\.?\\s*</p>', 'g');
 const RE_RANGE = /(?<![\d,.])1 1,5(\s?см)/g;
 
+// 3) 30.12.2026: у Horoshop опис один на всі кольори моделі, тому шоколадні ромпер (16013–16016) і костюм (16004–16007) LETIMO
+//    мали в описі «Колір: … бежевий». Міняємо лише в цих оферах; Rozetka далі ставить свій колір (rz-hidden-fix.js).
+const CHOCO = /<offer\b[^>]*\bid="(?:1601[3-6]|1600[4-7]|LETIMO-0(?:7[5-8]|8[7-9]|90))"[^>]*>[\s\S]*?<\/offer>/g;
+
 exports.fix = function (t) {
   if (typeof t !== 'string' || t.indexOf('<offer') < 0) return t;
   if (t.indexOf('154 мм') >= 0) t = t.replace(RE_LI, '').replace(RE_LI_ESC, '').replace(RE_P, '');
   if (t.indexOf('1 1,5') >= 0) t = t.replace(RE_RANGE, '1–1,5$1');
+  t = t.replace(CHOCO, (o) => o.replace(/(?:карамельно|пісочно|песочно)-бежев(ий|ый)/g, 'шоколадн$1'));
   return t;
 };
