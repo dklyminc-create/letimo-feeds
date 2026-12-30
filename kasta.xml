@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 13:55">
+<yml_catalog date="2026-12-30 14:16">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -1076,7 +1076,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">70% бавовна, 30% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="578" available="false">
+   <offer id="578" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -1085,7 +1085,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муфта-рукавиці для коляски в кольорі &laquo;слонова кістка&raquo; &mdash; тепло для рук батьків на зимових прогулянках.</p>    <h3>Що важливо</h3>    <ul>   <li>Роздільні рукавиці &mdash; підходять і до прогулянкових колясок із роздільними ручками.</li>   <li>Теплі всередині.</li>   <li>Кріпляться на ручки коляски.</li>   <li>Згодом можна носити як звичайні рукавиці.</li>  </ul>    <h3>Догляд</h3>    <p>Делікатне прання при 30 &deg;C.</p>    <p><strong>Порада LETIMO:</strong> практичний подарунок молодим батькам на зиму.</p>  ]]></description_ua>
 <price>828</price>
 <price_old>828</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/82315454699335_%2B8e8695927a.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Плащівка; підкладка: Фліс; утеплювач: Силіконізований синтепон</param>
@@ -12995,7 +12995,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1070" available="false">
+   <offer id="1070" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -13004,7 +13004,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Муфта-рукавиці для коляски в кольорі  сірий на чорному флісі    тепло для рук батьків на зимових прогулянках.</p><h3>Що важливо</h3><ul><li>Роздільні рукавиці — підходять до колясок із роздільними ручками.</li><li>Теплі всередині.</li><li>Кріпляться на ручки коляски.</li><li>Згодом можна носити як звичайні рукавиці.</li></ul><h3>Догляд</h3><p>Делікатне прання при 30 °C.</p><p><strong>Порада LETIMO:</strong> практичний подарунок молодим батькам на зиму.</p>]]></description_ua>
 <price>828</price>
 <price_old>828</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/97190668753772_%2Baa5b752507.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Плащівка; підкладка: Фліс; утеплювач: Силіконізований синтепон</param>
@@ -77702,7 +77702,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% Бавовна - Кашкорсе</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="4460" available="true">
+   <offer id="4460" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -77711,7 +77711,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Гольф  Dario  у кольорі  слонова кістка    мінімалістичний гольф із м'якого кашкорсе з об'ємним рубчиком.</p><h3>Що важливо</h3><ul><li>Склад: 100% бавовна, кашкорсе.</li><li>Подовжений рукав з отвором під великий палець — ручки в теплі.</li><li>Декоративні зовнішні шви.</li><li>Делікатно облягає тіло.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30 °C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> світлий гольф гарно виглядає на святкових фото.</p>]]></description_ua>
 <price>556</price>
 <price_old>556</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/33257187959638_%2B6927afaf52.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/holf-dario-slonova-kistka-116-5-6-roky-46907920325550_%2Bf06a8751bb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/holf-dario-slonova-kistka-116-5-6-roky-28601664500552_%2B9634d693d1.jpg</picture>

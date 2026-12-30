@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 13:56">
+<yml_catalog date="2026-12-30 14:16">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -1363,7 +1363,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1014021">80</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416544">1 рік</param>
 </offer>
-   <offer id="578" available="false">
+   <offer id="578" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -1374,7 +1374,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Муфта-перчатки для коляски в цвете «слоновая кость» – тепло для рук родителей на зимних прогулках.</p><h3> Что важно</h3><ul><li> Раздельные перчатки - подходят и к прогулочным коляскам с раздельными ручками.</li><li> Теплые внутри.</li><li> Крепятся на ручки коляски.</li><li> Впоследствии можно носить как обычные перчатки.</li></ul><h3> Уход</h3><p> Деликатная стирка при 30 °C.</p><p> <strong>Совет:</strong> практичный подарок молодым родителям на зиму.</p>]]></description>
 <price>867</price>
 <price_old>867</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/82315454699335_%2B8e8695927a.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Плащівка; підкладка: Фліс; утеплювач: Силіконізований синтепон</param>
@@ -16784,7 +16784,7 @@ SYSTEM "shops.dtd">
 <param name="Тип тканини">Хлопок</param>
 <param name="Країна-виробник товару">Україна</param>
 </offer>
-   <offer id="1070" available="false">
+   <offer id="1070" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1140</categoryId>
 <vendor>MagBaby</vendor>
@@ -16795,7 +16795,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Муфта-перчатки для коляски в сером цвете на черном флисе тепло для рук родителей на зимних прогулках.</p><h3> Что важно</h3><ul><li> Раздельные перчатки подходят к коляскам с раздельными ручками.</li><li> Теплые внутри.</li><li> Крепятся на ручки коляски.</li><li> Впоследствии можно носить как обычные перчатки.</li></ul><h3> Уход</h3><p> Деликатная стирка при 30 °C.</p><p> <strong>Совет:</strong> практичный подарок молодым родителям на зиму.</p>]]></description>
 <price>867</price>
 <price_old>867</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/97190668753772_%2Baa5b752507.jpg</picture>
 <param name="Розмір">-</param>
 <param name="Склад">Плащівка; підкладка: Фліс; утеплювач: Силіконізований синтепон</param>
@@ -100604,7 +100604,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Вид тканини" paramid="243458" valueid="3858898">Бавовна</param>
 </offer>
-   <offer id="4460" available="true">
+   <offer id="4460" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1150</categoryId>
 <vendor>MagBaby</vendor>
@@ -100615,7 +100615,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Гольф Dario в цвете слоновая кость минималистичный гольф из мягкого кашкорса с объемным рубчиком.</p><h3> Что важно</h3><ul><li> Состав: 100% хлопок, кашкорс.</li><li> Удлиненный рукав с отверстием под большой палец ручки в тепле.</li><li> Декоративные наружные швы.</li><li> Деликатно облегает тело.</li></ul><h3> Уход</h3><p> Стирать наизнанку при 30 C, сушить естественным способом.</p><p> <strong>Совет:</strong> светлый гольф хорошо смотрится на праздничных фото.</p>]]></description>
 <price>617</price>
 <price_old>617</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/11/33257187959638_%2B6927afaf52.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/holf-dario-slonova-kistka-116-5-6-roky-46907920325550_%2Bf06a8751bb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/11/holf-dario-slonova-kistka-116-5-6-roky-28601664500552_%2B9634d693d1.jpg</picture>
