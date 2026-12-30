@@ -23,9 +23,17 @@ function fix(xml, cfg) {
     let s = S(A.filter((o) => o.av)); if (!s.length) s = S(A); if (s.length < 2) continue; // лишився один розмір — назва з ним і правдива
     plan[g] = s.join(", ");
   }
+  // 30.12.2026 (проба, Дмитро: «давай давай»): у списку Prom видно лише два рядки назви, тож у групах cfg.front розміри йдуть одразу
+  // після виду виробу: «Ромпер 74–92 см дитячий флісовий з кишенями LETIMO, сірий». Три й більше розмірів поспіль — діапазон, пропуски видно.
+  const FRONT = new Set(C.front || []), LAD = [50, 56, 62, 68, 74, 80, 86, 92, 98, 104, 110, 116, 122, 128];
+  const short = (p) => { const r = []; for (const x of p.split(", ").map(Number)) { const l = r[r.length - 1], i = LAD.indexOf(x); if (l && i > 0 && LAD[i - 1] === l[l.length - 1]) l.push(x); else r.push([x]); }
+    return r.map((l) => (l.length > 2 ? l[0] + "–" + l[l.length - 1] : l.join(", "))).join(", "); };
+  const front = (t, p) => { const m = t.match(/^(?:(Дитяч|Детск)(\S+)\s+)?(\S+)\s+([\s\S]*)$/); if (!m) return null;
+    return m[3][0].toUpperCase() + m[3].slice(1) + " " + short(p) + " см " + (m[1] ? m[1].toLowerCase() + m[2] + " " : "") + m[4]; };
   let n = 0;
   const out = xml.replace(re, (w, a, b) => { const p = plan[gid(a)]; if (!p) return w; n++;
-    const put = (x, t, word) => x.replace(new RegExp("<" + t + ">[\\s\\S]*?</" + t + ">"), (m) => "<" + t + "><![CDATA[" + un(m.replace(/^<[^>]+>|<\/[^>]+>$/g, "")).replace(TAIL, "") + ", " + word + " " + p + "]]></" + t + ">");
+    const ttl = (t, word) => (FRONT.has(gid(a)) && front(t, p)) || t + ", " + word + " " + p;
+    const put = (x, t, word) => x.replace(new RegExp("<" + t + ">[\\s\\S]*?</" + t + ">"), (m) => "<" + t + "><![CDATA[" + ttl(un(m.replace(/^<[^>]+>|<\/[^>]+>$/g, "")).replace(TAIL, ""), word) + "]]></" + t + ">");
     return "<offer" + a + ">" + put(put(b, "name_ua", "розміри"), "name", "размеры") + "</offer>"; });
   console.log("PSR: розміри в назві — груп " + Object.keys(plan).length + ", різновидів " + n);
   return out;
