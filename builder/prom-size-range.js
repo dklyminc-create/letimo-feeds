@@ -27,7 +27,7 @@ function fix(xml, cfg) {
   // після виду виробу: «Ромпер 74–92 см дитячий флісовий з кишенями LETIMO, сірий». Три й більше розмірів поспіль — діапазон, пропуски видно.
   const FRONT = new Set(C.front || []), LAD = [50, 56, 62, 68, 74, 80, 86, 92, 98, 104, 110, 116, 122, 128];
   const short = (p) => { const r = []; for (const x of p.split(", ").map(Number)) { const l = r[r.length - 1], i = LAD.indexOf(x); if (l && i > 0 && LAD[i - 1] === l[l.length - 1]) l.push(x); else r.push([x]); }
-    return r.map((l) => (l.length > 2 ? l[0] + "–" + l[l.length - 1] : l.join(", "))).join(", "); };
+    return r.map((l) => (l.length > 2 ? l[0] + "-" + l[l.length - 1] /* саме дефіс: довге тире Prom з назви викидає */ : l.join(", "))).join(", "); };
   const front = (t, p) => { const m = t.match(/^(?:(Дитяч|Детск)(\S+)\s+)?(\S+)\s+([\s\S]*)$/); if (!m) return null;
     return m[3][0].toUpperCase() + m[3].slice(1) + " " + short(p) + " см " + (m[1] ? m[1].toLowerCase() + m[2] + " " : "") + m[4]; };
   let n = 0;
