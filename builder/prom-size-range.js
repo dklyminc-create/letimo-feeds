@@ -14,14 +14,16 @@ function fix(xml, cfg) {
   const gid = (a) => (a.match(/\bgroup_id="([^"]+)"/) || [])[1];
   const on = (g, b) => g && (G.has(g) || V.has(tag(b, "vendor")));
   for (const m of xml.matchAll(re)) { const g = gid(m[1]); if (!on(g, m[2])) continue;
-    (L[g] = L[g] || []).push({ av: /\bavailable="true"/.test(m[1]), ua: tag(m[2], "name_ua"), ru: tag(m[2], "name") }); }
-  const plan = {};
+    (L[g] = L[g] || []).push({ id: (m[1].match(/\bid="([^"]+)"/) || [])[1], av: /\bavailable="true"/.test(m[1]), ua: tag(m[2], "name_ua"), ru: tag(m[2], "name") }); }
+  // 30.12.2026 (Дмитро: «щось багато дублів» → «так»): усі розміри — лише в назві ГОЛОВНОЇ картки групи (перша у файлі = основна в кабінеті,
+  // її Prom показує першою; якщо її немає в наявності — перша наявна). Решта різновидів лишають свій розмір, щоб у видачі не виглядали дублями.
+  const plan = {}, head = {};
   for (const [g, A] of Object.entries(L)) {
     // у групі мають відрізнятися лише розміри: якщо назви без розміру різні (два кольори) — не чіпаємо, щоб не змішати наявність кольорів
     if (A.some((o) => !TAIL.test(o.ua) || !TAIL.test(o.ru)) || new Set(A.map((o) => o.ua.replace(TAIL, ""))).size > 1) { console.log("PSR: група " + g + " пропущена (різні назви або немає розміру)"); continue; }
     const S = (l) => [...new Set(l.map((o) => +o.ua.match(TAIL)[1]))].sort((a, b) => a - b);
     let s = S(A.filter((o) => o.av)); if (!s.length) s = S(A); if (s.length < 2) continue; // лишився один розмір — назва з ним і правдива
-    plan[g] = s.join(", ");
+    plan[g] = s.join(", "); head[g] = (A.find((o) => o.av) || A[0]).id;
   }
   // 30.12.2026 (проба, Дмитро: «давай давай»): у списку Prom видно лише два рядки назви, тож у групах cfg.front розміри йдуть одразу
   // після виду виробу: «Ромпер 74–92 см дитячий флісовий з кишенями LETIMO, сірий». Три й більше розмірів поспіль — діапазон, пропуски видно.
@@ -31,9 +33,9 @@ function fix(xml, cfg) {
   const front = (t, p) => { const m = t.match(/^(?:(Дитяч|Детск)(\S+)\s+)?(\S+)\s+([\s\S]*)$/); if (!m) return null;
     return m[3][0].toUpperCase() + m[3].slice(1) + " " + short(p) + " см " + (m[1] ? m[1].toLowerCase() + m[2] + " " : "") + m[4]; };
   let n = 0;
-  const out = xml.replace(re, (w, a, b) => { const p = plan[gid(a)]; if (!p) return w; n++;
-    const ttl = (t, word) => (FRONT.has(gid(a)) && front(t, p)) || t + ", " + word + " " + p;
-    const put = (x, t, word) => x.replace(new RegExp("<" + t + ">[\\s\\S]*?</" + t + ">"), (m) => "<" + t + "><![CDATA[" + ttl(un(m.replace(/^<[^>]+>|<\/[^>]+>$/g, "")).replace(TAIL, ""), word) + "]]></" + t + ">");
+  const out = xml.replace(re, (w, a, b) => { const p = plan[gid(a)]; if (!p || (a.match(/\bid="([^"]+)"/) || [])[1] !== head[gid(a)]) return w; n++;
+    const ttl = (t, word) => ((C.front_all || FRONT.has(gid(a))) && front(t, p)) || t + ", " + word + " " + p;
+    const put = (x, t, word) => x.replace(new RegExp("<" + t + ">[\\s\\S]*?</" + t + ">"), (m) => "<" + t + "><![CDATA[" + ttl(un(m.replace(/^<[^>]+>|<\/[^>]+>$/g, "")).replace(TAIL, ""), word).replace(/\.$/, "") + "]]></" + t + ">");
     return "<offer" + a + ">" + put(put(b, "name_ua", "розміри"), "name", "размеры") + "</offer>"; });
   console.log("PSR: розміри в назві — груп " + Object.keys(plan).length + ", різновидів " + n);
   return out;
