@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 10:11">
+<yml_catalog date="2026-12-30 10:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -7365,7 +7365,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Інтерлочний трикотаж: 100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2125" available="false">
+   <offer id="2125" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -7374,7 +7374,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Безрозмірна пелюшка  Каспер  на блискавці — пелюшка-кокон, яка  росте  разом із малюком: низ зав'язується рухомим вузликом.</p><h3>Що важливо</h3><ul><li>Застібка: блискавка.</li><li>Вузлик унизу пересувається в міру росту — не треба купувати кокони різних розмірів.</li><li>У комплекті шапочка.</li><li>Зручно для сну перших місяців.</li></ul><h3>Догляд</h3><p>Прати при 30–40 °C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> кокон допомагає малюку спокійніше спати в перші тижні; стежте, щоб ніжки могли вільно згинатися.</p>]]></description_ua>
 <price>936</price>
 <price_old>936</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/26/78016182580983_%2B5c27fa2d7b.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/32559448967165_%2B3495687e37.jpg</picture>
 <picture>https://letimo.com.ua/content/images/26/bezrozmirna-peliushka-na-blyskavtsi-z-shapochkoiu-kasper-syza-52323273452593_%2B1f9cef9635.jpg</picture>
@@ -174880,46 +174880,12 @@ SYSTEM "shops.dtd">
 <param name="Склад">віскоза 52%, еластан 26%, нейлон 22%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="11778" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
-<price>317</price>
-<price_old>317</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/29/84806883684958_%2B17fb41bb7b.jpg</picture>
-<picture>https://letimo.com.ua/content/images/29/90157864602402_%2Bb53d99f887.jpg</picture>
-<param name="Колір">світло-рожевий</param>
-<param name="Розмір">36см</param>
-<param name="Склад">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="11779" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
-<price>317</price>
-<price_old>317</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/30/96671793480393_%2B35fb585ba9.jpg</picture>
-<picture>https://letimo.com.ua/content/images/30/55377195839015_%2Bbd2e70e753.jpg</picture>
-<param name="Колір">світло-сірий</param>
-<param name="Розмір">36см</param>
-<param name="Склад">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="11782" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451-gzdxy</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -174936,7 +174902,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451-ms2nx</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -174948,46 +174914,12 @@ SYSTEM "shops.dtd">
 <param name="Склад">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="11784" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
-<price>317</price>
-<price_old>317</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/35/48977204389225_%2Be2fc4c6b05.jpg</picture>
-<picture>https://letimo.com.ua/content/images/35/55660760294008_%2B9232aa0e3b.jpg</picture>
-<param name="Колір">сірий</param>
-<param name="Розмір">36см</param>
-<param name="Склад">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="11785" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
-<price>317</price>
-<price_old>317</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/36/50107104567029_%2B3bc2b03bec.jpg</picture>
-<picture>https://letimo.com.ua/content/images/36/83488539592861_%2B401017a43c.jpg</picture>
-<param name="Колір">блакитний</param>
-<param name="Розмір">36см</param>
-<param name="Склад">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
-<param name="страна-производитель">Україна</param>
-</offer>
    <offer id="11787" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -175004,7 +174936,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -175021,7 +174953,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -175038,7 +174970,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451-ms2nx</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -175055,7 +174987,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451-gzdxy</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -175072,7 +175004,7 @@ SYSTEM "shops.dtd">
 <categoryId>1128</categoryId>
 <vendor>Talvi</vendor>
 <article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
+<name_ua><![CDATA[Шапка демісезонна «Олівер»]]></name_ua>
 <description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
 <price>317</price>
 <price_old>317</price_old>
@@ -176811,24 +176743,6 @@ SYSTEM "shops.dtd">
 <param name="Колір">сірий</param>
 <param name="Розмір">38см</param>
 <param name="Склад">95% бавовна, 5% еластан</param>
-<param name="страна-производитель">Україна</param>
-</offer>
-   <offer id="17008" available="false">
-<currencyId>UAH</currencyId>
-<categoryId>1128</categoryId>
-<vendor>Talvi</vendor>
-<article>LT3353451</article>
-<name_ua><![CDATA[Шапка демісезонна для дівчинки «Олівер»]]></name_ua>
-<description_ua><![CDATA[<p><strong>Шапка демісезонна  Олівер </strong> від українського бренду Talvi.</p><h3>Що важливо</h3><ul><li>М'яка шапочка для найменших із преміальної пряжі</li></ul><h3>Характеристики</h3><ul><li>Бренд: Talvi (Україна)</li><li>Склад: верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</li><li>Розміри (обхват голови): 36–38 см, 40–42 см</li><li>Кольори: Світло-рожевий, Світло-сірий, Білий, Блакитний, Джинс, Світла пудра, Сірий, Світлий беж</li></ul>]]></description_ua>
-<price>317</price>
-<price_old>317</price_old>
-<stock_quantity>0</stock_quantity>
-<picture>https://letimo.com.ua/content/images/9/84094240741829_%2B672bd7afaa.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/52343730516532_%2Be8c9c73230.jpg</picture>
-<picture>https://letimo.com.ua/content/images/9/92697323285750_%2B97f243c064.jpg</picture>
-<param name="Колір">білий</param>
-<param name="Розмір">40см</param>
-<param name="Склад">верх - віскоза-52%, еластан-26%, нейлон-22%, низ - бавовна-100%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
    <offer id="11918" available="false">
