@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-30 15:10">
+<yml_catalog date="2026-12-30 15:46">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -39532,7 +39532,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Триниточний трикотаж з петлею - 70% бавовна, 30% поліестер</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2474" available="true">
+   <offer id="2474" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1109</categoryId>
 <vendor>MagBaby</vendor>
@@ -39541,7 +39541,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Костюм  Shelby  з тринитки — теплий роздільний комплект від осені до весни.</p><h3>Що важливо</h3><ul><li>Тринитка гріє в прохолодну пору.</li><li>Кофту й штани можна носити окремо.</li><li>Кишені та ґудзики.</li><li>Пастельна гама кольорів.</li></ul><h3>Догляд</h3><p>Прати навиворіт при 30 °C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> костюм вдягають поверх боді чи чоловічка.</p>]]></description_ua>
 <price>1068</price>
 <price_old>1068</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/25/97562435648686_%2B409f411122.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/kostium-shelby-korychnevyi-zihzah-86-12-18-mis.-55734001654752_%2B76c3747b1e.jpg</picture>
 <picture>https://letimo.com.ua/content/images/25/kostium-shelby-korychnevyi-zihzah-86-12-18-mis.-31643064879766_%2B8b2b8d3007.jpg</picture>
