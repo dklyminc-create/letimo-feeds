@@ -70,6 +70,12 @@ function onePerGroup(ids, cur) {
     st.log.unshift(kyiv() + " нові офери у Prom-фіді: " + fresh.length + " (" + fresh.slice(0, 8).join(",") + (fresh.length > 8 ? ",…" : "") + ")");
     console.log("PNI: " + st.log[0]);
   }
+  // 30.12.2026: разова черга — перегрупування чи нові назви відправляємо міні-файлом (група цілком), а не повним імпортом на години. Кожен key виконується один раз.
+  try { for (const q of JSON.parse(fs.readFileSync(path.join(ROOT, "_data", "prom-mini-queue.json"), "utf8")).queue || []) {
+    if (!q.key || (st.qdone || []).includes(q.key)) continue;
+    st.pending = [...new Set([...st.pending, ...q.ids.map(String)])]; (st.qdone = st.qdone || []).push(q.key);
+    st.log.unshift(kyiv() + " черга: " + q.key + " (" + q.ids.length + ")"); console.log("PNI: " + st.log[0]);
+  } } catch (e) { console.log("PNI: черга — " + e.message); }
   st.pending = st.pending.filter((id) => cur.has(id)); // прибрані з фіду — не чекаємо
   st.known = [...new Set([...st.known, ...cur.keys()])].sort(); // усі колись бачені: товар, що випав і повернувся, не запускає імпорт
 

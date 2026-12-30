@@ -439,6 +439,7 @@ function main() {
       const base = L.filter((w) => map[vc(w)] != null); if (base.length !== 1 || base[0] === L[0]) continue;
       out = out.replace(base[0], ""); out = out.replace(L[0], base[0] + "\n" + L[0]); moved++; }
     bump("основний товар кабінету першим у групі", moved); }
+  try { out = require("./prom-size-range").fix(out); } catch (e) { console.log("prom-size-range: " + e.message); } // 30.12.2026: усі розміри групи в назві
   console.log("PCE офферів змінено: " + changed + " з " + offers.length + " | " + JSON.stringify(stat));
   if (!DRY) fs.writeFileSync(GZ, zlib.gzipSync(Buffer.from(out, "utf8"), { level: 9 }));
 }
