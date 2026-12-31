@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:50:48.332Z",
+ "at": "2026-12-31T06:50:42.976Z",
  "from": "2026-12-13",
  "sources": [
   [
@@ -37,11 +37,47 @@
  ],
  "orders": [
   {
+   "id": 470,
+   "created": "2026-12-30T15:08:48.000000Z",
+   "source": 1,
+   "total": 735,
+   "status": "completed",
+   "utm": "",
+   "items": "CB-003 ×1 441; CB-001 ×1 294"
+  },
+  {
+   "id": 469,
+   "created": "2026-12-30T14:03:44.000000Z",
+   "source": 1,
+   "total": 700,
+   "status": "completed",
+   "utm": "",
+   "items": "TALVI-04209-95924 ×1 700"
+  },
+  {
+   "id": 468,
+   "created": "2026-12-30T12:50:41.000000Z",
+   "source": 1,
+   "total": 600,
+   "status": "completed",
+   "utm": "",
+   "items": "PJ-59721-5 ×1 600"
+  },
+  {
+   "id": 467,
+   "created": "2026-12-30T11:54:37.000000Z",
+   "source": 1,
+   "total": 3500,
+   "status": "completed",
+   "utm": "",
+   "items": "DR-2118-80 ×1 3000; DR-1908-15 ×1 500"
+  },
+  {
    "id": 466,
    "created": "2026-12-29T19:34:21.000000Z",
    "source": 6,
    "total": 306,
-   "status": "new",
+   "status": "Доставляється",
    "utm": "",
    "items": "LT3650451 ×1 306"
   },
@@ -50,7 +86,7 @@
    "created": "2026-12-29T14:15:29.000000Z",
    "source": 2,
    "total": 826,
-   "status": "Доставляється",
+   "status": "completed",
    "utm": "ig/paid/120250180464110648",
    "items": "LETIMO-069 ×1 391; LETIMO-070 ×1 435"
   },
@@ -59,7 +95,7 @@
    "created": "2026-12-29T12:05:14.000000Z",
    "source": 4,
    "total": 711,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "",
    "items": "PJ-59721-4 ×1 711"
   },
@@ -68,7 +104,7 @@
    "created": "2026-12-29T09:08:30.000000Z",
    "source": 4,
    "total": 836,
-   "status": "Доставляється",
+   "status": "Чекає у відділенні",
    "utm": "",
    "items": "2742009416 ×1 836"
   },
@@ -77,7 +113,7 @@
    "created": "2026-12-29T08:42:52.000000Z",
    "source": 6,
    "total": 821,
-   "status": "Доставляється",
+   "status": "completed",
    "utm": "",
    "items": "LT3670451 ×1 821"
   },
@@ -104,7 +140,7 @@
    "created": "2026-12-28T13:26:19.000000Z",
    "source": 5,
    "total": 520,
-   "status": "Доставляється",
+   "status": "Чекає у відділенні",
    "utm": "",
    "items": "LT3578451 ×1 520"
   },
@@ -113,7 +149,7 @@
    "created": "2026-12-28T10:30:31.000000Z",
    "source": 2,
    "total": 1419,
-   "status": "Доставляється",
+   "status": "Чекає у відділенні",
    "utm": "fb/paid/120250180464110648",
    "items": "LETIMO-040 ×1 769; TV-05293-TPUDRA-5052 ×1 650"
   },
@@ -131,7 +167,7 @@
    "created": "2026-12-28T08:57:39.000000Z",
    "source": 4,
    "total": 460,
-   "status": "Чекає у відділенні",
+   "status": "Повертається",
    "utm": "google_pmax/cpc/Pmax_cpa_363_aksessuary_detskie_265945592",
    "items": "TALVI-02579-88995 ×1 460"
   },
@@ -185,7 +221,7 @@
    "created": "2026-12-27T14:10:26.000000Z",
    "source": 4,
    "total": 202,
-   "status": "Доставляється",
+   "status": "completed",
    "utm": "",
    "items": "TALVI-02170-81828 ×1 202"
   },
@@ -194,7 +230,7 @@
    "created": "2026-12-27T13:49:10.000000Z",
    "source": 6,
    "total": 366,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "",
    "items": "LT3536451 ×1 366"
   },
@@ -212,7 +248,7 @@
    "created": "2026-12-26T21:48:20.000000Z",
    "source": 6,
    "total": 359,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "",
    "items": "LT83344795 ×1 359"
   },
@@ -266,7 +302,7 @@
    "created": "2026-12-26T15:10:25.000000Z",
    "source": 5,
    "total": 697,
-   "status": "Доставляється",
+   "status": "completed",
    "utm": "",
    "items": "LT1719451 ×1 697"
   },
@@ -275,7 +311,7 @@
    "created": "2026-12-26T15:05:17.000000Z",
    "source": 6,
    "total": 460,
-   "status": "Доставляється",
+   "status": "Чекає у відділенні",
    "utm": "",
    "items": "LT3146451 ×1 460"
   },
@@ -293,7 +329,7 @@
    "created": "2026-12-26T13:01:16.000000Z",
    "source": 6,
    "total": 492,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "",
    "items": "LT3660451 ×1 492"
   },
@@ -311,7 +347,7 @@
    "created": "2026-12-26T10:22:42.000000Z",
    "source": 4,
    "total": 460,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "google_pmax/cpc/Pmax_cpa_363_aksessuary_detskie_265945592",
    "items": "TALVI-02578-88046 ×1 460"
   },
@@ -338,7 +374,7 @@
    "created": "2026-12-26T05:05:56.000000Z",
    "source": 2,
    "total": 769,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "fb/paid/120250180464110648",
    "items": "LETIMO-036 ×1 769"
   },
@@ -392,7 +428,7 @@
    "created": "2026-12-23T20:20:22.000000Z",
    "source": 5,
    "total": 1810,
-   "status": "Чекає у відділенні",
+   "status": "Доставляється",
    "utm": "",
    "items": "LT87353897 ×1 1810"
   },
