@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-31 12:44">
+<yml_catalog date="2026-12-31 13:15">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -3333,7 +3333,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132087">62</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="672" available="true">
+   <offer id="672" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -3344,7 +3344,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Меховой комбинезон Teddy в цвете коричневый теплый зимний комбинезон-медвежонок.</p><h3> Что важно</h3><ul><li> Искусственный мех снаружи.</li><li> Флисовая подкладка.</li><li> Утеплитель G-Loft.</li><li> Для морозных прогулок.</li></ul><h3> Уход</h3><p> Нежная стирка при 30 C, сушить расправленной.</p><p> <strong>Совет:</strong> под комбинезон надевайте хлопковый человечек и флис в сильный мороз.</p>]]></description>
 <price>3942</price>
 <price_old>3942</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/23/54212463667708_%2B66a948c5fb.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/khutrianyi-kombinezon-teddy-korychnevyi-68-3-6-mis-12053677112399_%2B841ad4ee20.jpg</picture>
 <picture>https://letimo.com.ua/content/images/23/khutrianyi-kombinezon-teddy-korychnevyi-68-3-6-mis-93476373986388_%2B4e6a432a76.jpg</picture>
