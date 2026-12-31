@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-31 08:40">
+<yml_catalog date="2026-12-31 09:14">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -88455,7 +88455,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">Харчовий силікон, нержавіюча сталь</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5029" available="true">
+   <offer id="5029" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1133</categoryId>
 <vendor>MagBaby</vendor>
@@ -88464,7 +88464,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Поїльник  Simply  з трубочкою — посуд із харчового силікону для перших самостійних прийомів їжі.</p><h3>Що важливо</h3><ul><li>Харчовий силікон.</li><li>Ручки для маленьких долоньок.</li><li>М'яка трубочка.</li><li>Для дому й дороги.</li></ul><h3>Догляд</h3><p>Перед першим використанням і після кожного промивайте теплою водою з м'яким засобом, сушіть на повітрі.</p><p><strong>Порада LETIMO:</strong> присоска тримає посуд на столі, тож їжі на підлозі менше.</p>]]></description_ua>
 <price>508</price>
 <price_old>508</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/30/24390551302307_%2Bd443705602.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/44927201602429_%2Bbd36d4b54a.jpg</picture>
 <picture>https://letimo.com.ua/content/images/30/38505273556022_%2Bb436e8a113.jpg</picture>
