@@ -1,5 +1,5 @@
 {
- "at": "01.01.2027, 00:43:06",
+ "at": "01.01.2027, 05:51:33",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -67,36 +67,16 @@
   },
   "exact": 29
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 472,
-   "src": 4,
-   "amount": 23.68,
-   "desc": "Пром-оплата 1,7 % · авто",
-   "total": 1393
-  },
-  {
-   "op": "add",
-   "order": 471,
-   "src": 6,
-   "amount": 73.7,
-   "desc": "Комісія Kasta · авто",
-   "total": 413
-  }
- ],
- "plan_by": {
-  "add:prom": 1,
-  "add:kasta": 1
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 2,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 2,
+  "added": 0,
   "canceled": 0,
-  "ok": 171
+  "ok": 173
  }
 }
