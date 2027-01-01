@@ -1,5 +1,5 @@
 {
- "at": "01.01.2027, 14:57:40",
+ "at": "01.01.2027, 22:55:35",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -9,7 +9,7 @@
   "epi": 7
  },
  "expense_type": "dictionaries.expense_types.marketplace_fee",
- "orders": 275,
+ "orders": 276,
  "groups": {
   "1": 1,
   "2": 2,
@@ -48,8 +48,8 @@
  },
  "prom": {
   "without": 2,
+  "ship": 2,
   "pay": 2,
-  "ship": 1,
   "fromCabinet": 121
  },
  "epi": {
@@ -67,15 +67,26 @@
   },
   "exact": 29
  },
- "plan_sample": [],
- "plan_by": {},
+ "plan_sample": [
+  {
+   "op": "add",
+   "order": 473,
+   "src": 4,
+   "amount": 10,
+   "desc": "Дешева доставка Prom (частка продавця) · авто",
+   "total": 560
+  }
+ ],
+ "plan_by": {
+  "add:prom": 1
+ },
  "verify": {
-  "ok": 0,
+  "ok": 1,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 0,
+  "added": 1,
   "canceled": 0,
   "ok": 173
  }
