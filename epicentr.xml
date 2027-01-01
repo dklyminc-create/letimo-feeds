@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-01 09:47">
+<yml_catalog date="2027-01-01 10:10">
 <offers>
 <offer id="1076013175" available="true">
 <price>810</price>
@@ -743,7 +743,7 @@
 <param name="Стать" paramcode="2469" valuecode="59518e603789c,c1d4ea0359dbad82a0910641f07e4dfd">дитячі,унісекс</param>
 <param name="Базовий колір" paramcode="12097" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
 </offer>
-<offer id="1076015107" available="true">
+<offer id="1076015107" available="false">
 <price>466</price>
 <category code="3795">Шапки</category>
 <attribute_set code="3795">Шапки</attribute_set>
@@ -151751,6 +151751,29 @@
 <param name="Тип" paramcode="11867" valuecode="cad149c5e8d7fe01420368f5e05b64aa">лялькові набори</param>
 <param name="Вік дитини" paramcode="2289" valuecode="915834e0c05c35bc1c2c519aada74d49">від 4 років</param>
 <param name="Висота" paramcode="110">9</param>
+</offer>
+<offer id="DIS-1037" available="false">
+<price>2754</price>
+<category code="771">Інтерактивні іграшки</category>
+<attribute_set code="771">Інтерактивні іграшки</attribute_set>
+<name lang="ua">Інтерактивна м'яка іграшка Puppetronic by Real FX Palm серії Disney- Стіч</name>
+<picture>https://letimo.com.ua/content/images/2/13052148203050_+d31a009534.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/71489335402131_+dae6bbc019.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/55895538830240_+53edba02ec.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/64127430215259_+e9d4c37526.jpg</picture>
+<picture>https://letimo.com.ua/content/images/2/45917958027421_+0aa91f1e2f.jpg</picture>
+<description lang="ua">&lt;p&gt;Пориньте у світ пригод разом з інтерактивною м якою іграшкою PUPPETRONIC BY REAL FX Palm — Стічем! Улюблений інопланетянин із всесвіту Disney  оживає  у вашій руці завдяки рухам, звукам і реакціям під час гри.&lt;/p&gt;&lt;p&gt;Керуйте Стічем однією рукою та оживляйте персонажа з кожним рухом! Іграшка поєднує технологію аніматроніки та принцип лялькового театру, створюючи відчуття мультяшної взаємодії — ніби Стіч щойно зійшов з екрана.&lt;/p&gt;&lt;p&gt;Під час гри Стіч реагує на дії рухами, звуками та емоціями, створюючи відчуття живої взаємодії. Торкніться його, змінюйте дії та відкривайте нові реакції — кожна гра буде іншою! А компактний формат Palm дозволяє зручно тримати Стіча в руці та брати його з собою — грайтеся будь-де!&lt;/p&gt;&lt;p&gt;Стіч також підтримує взаємодію з персонажем Янгол цієї ж серії. Об єднайте героїв разом і спостерігайте, як вони реагують один на одного звуками та мультяшними емоціями! Іграшка Янгол продається окремо.&lt;/p&gt;&lt;p&gt;Особливості:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;поєднуйте різні звуки та рухи, щоб створити понад 40 унікальних поведінкових реакцій персонажа;&lt;/li&gt;&lt;li&gt;кліпає очима та змінює вираз мордочки;&lt;/li&gt;&lt;li&gt;відкриває рот і  розмовляє ;&lt;/li&gt;&lt;li&gt;рухає головою, реагуючи на дії під час гри;&lt;/li&gt;&lt;li&gt;реагує на дотики до голови;&lt;/li&gt;&lt;li&gt;демонструє різні емоції та настрої;&lt;/li&gt;&lt;li&gt;взаємодіє з іграшкою Янгол цієї ж серії.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Висота іграшки: 21 см.&lt;/p&gt;&lt;p&gt;Живлення: 3 батарейки типу AAA (не входять до комплекту).&lt;/p&gt;&lt;p&gt;До комплекту входить:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;1 інтерактивна іграшка;&lt;/li&gt;&lt;li&gt;інструкція.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Рекомендовано для дітей віком від 6 років.&lt;/p&gt;</description>
+<vendor code="3bbc5a021a044a20a0dd14081348aa6a">REAL FX</vendor>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+<param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+<param name="Висота" paramcode="height">270</param>
+<param name="Глибина" paramcode="length">200</param>
+<param name="Ширина" paramcode="width">130</param>
+<param name="Вага" paramcode="weight">250</param>
+<param name="Колір виробника" paramcode="78" valuecode="hbrprb2v">різнокольоровий</param>
+<param name="Вік дитини" paramcode="2289" valuecode="c1fbafd557b84af51d74e149caf0a4a9">від 6 років</param>
+<param name="Стать дитини" paramcode="2292" valuecode="14f680f34f14a2c6cfbbe17be5110b8d">унісекс</param>
 </offer>
 <offer id="248637" available="false">
 <price>2034</price>
