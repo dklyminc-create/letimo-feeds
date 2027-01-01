@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-01 14:45">
+<yml_catalog date="2027-01-01 15:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -13865,7 +13865,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% бавовна</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1123" available="true">
+   <offer id="1123" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>11001</categoryId>
 <vendor>MagBaby</vendor>
@@ -13874,7 +13874,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Набір тренувальних трусиків допомагає під час привчання до горщика. Це не заміна підгузка: малюк відчуває, що мокро, і швидше вчиться проситися.</p><h3>Що важливо</h3><ul><li>Чотири шари: бавовняна махра до тіла, поглинальний шар, махра на мембрані й бавовняний трикотаж зовні.</li><li>Мембрана затримує вологу — підлога й меблі лишаються сухими.</li><li>Без кнопок і липучок: дитина вчиться знімати трусики сама.</li><li>Розмір за вагою: 1 — 6–11 кг, 2 — 9–15 кг, 3 — 12–17 кг.</li></ul><h3>Догляд</h3><p>Прати в пральній машині з рясним полосканням.</p><p><strong>Порада LETIMO:</strong> гумки на ніжках мають сидіти щільно, інакше трусики підтікатимуть. Якщо потрібна повна сухість, краще обрати багаторазові підгузки.</p>]]></description_ua>
 <price>571</price>
 <price_old>571</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/24/16186966377548_%2Bc4e982bbf7.jpg</picture>
 <param name="Колір">комбінований</param>
 <param name="Розмір">80см</param>
@@ -19816,7 +19816,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="1337" available="true">
+   <offer id="1337" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1105</categoryId>
 <vendor>MagBaby</vendor>
@@ -19825,7 +19825,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Євро пелюшка  Капітон  молочна на липучці — тепла пелюшка-кокон із капітону для прохолодної пори.</p><h3>Що важливо</h3><ul><li>Капітон: два шари стьобаного трикотажу з тонким шаром синтепону.</li><li>Застібка: липучка.</li><li>Шапочка в комплекті.</li><li>Гріє, не перегріваючи.</li></ul><h3>Догляд</h3><p>Прати при 30–40 °C, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> утеплений кокон зручний восени й узимку.</p>]]></description_ua>
 <price>654</price>
 <price_old>654</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/38/83891851243959_%2Bfa61f9f770.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-kapitone-molochna-3-6-mis-74518836449393_%2B2e9496a85d.jpg</picture>
 <picture>https://letimo.com.ua/content/images/38/yevro-peliushka-na-lypuchtsi-z-shapochkoiu-kapitone-molochna-3-6-mis-44382891655045_%2B34283fecdb.jpg</picture>
