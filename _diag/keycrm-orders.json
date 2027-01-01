@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:50:42.976Z",
+ "at": "2027-01-01T06:50:51.936Z",
  "from": "2026-12-13",
  "sources": [
   [
@@ -36,6 +36,24 @@
   ]
  ],
  "orders": [
+  {
+   "id": 472,
+   "created": "2026-12-31T21:55:15.000000Z",
+   "source": 4,
+   "total": 1393,
+   "status": "new",
+   "utm": "",
+   "items": "2129701872 ×1 1393"
+  },
+  {
+   "id": 471,
+   "created": "2026-12-31T18:03:24.000000Z",
+   "source": 6,
+   "total": 413,
+   "status": "new",
+   "utm": "",
+   "items": "LT3650451 ×1 413"
+  },
   {
    "id": 470,
    "created": "2026-12-30T15:08:48.000000Z",
@@ -140,7 +158,7 @@
    "created": "2026-12-28T13:26:19.000000Z",
    "source": 5,
    "total": 520,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "",
    "items": "LT3578451 ×1 520"
   },
@@ -311,7 +329,7 @@
    "created": "2026-12-26T15:05:17.000000Z",
    "source": 6,
    "total": 460,
-   "status": "Чекає у відділенні",
+   "status": "completed",
    "utm": "",
    "items": "LT3146451 ×1 460"
   },
@@ -419,7 +437,7 @@
    "created": "2026-12-24T13:21:30.000000Z",
    "source": 4,
    "total": 655,
-   "status": "Чекає у відділенні",
+   "status": "Повертається",
    "utm": "google_pmax/cpc/Pmax_cpa_311_40_detskaya_odezhda_121207376",
    "items": "PJ-59790-12 ×1 655"
   },
@@ -446,7 +464,7 @@
    "created": "2026-12-23T18:48:10.000000Z",
    "source": 4,
    "total": 270,
-   "status": "Повертається",
+   "status": "canceled",
    "utm": "google_pmax/cpc/Pmax_cpa_327_golovnye_ubory_265945592",
    "items": "TALVI-02403-84674 ×1 270"
   },
