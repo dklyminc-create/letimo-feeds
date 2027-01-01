@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-01 11:41">
+<yml_catalog date="2027-01-01 12:10">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -62076,7 +62076,7 @@ SYSTEM "shops.dtd">
 <param name="Країна-виробник товару">Україна</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="2928" available="true">
+   <offer id="2928" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1128</categoryId>
 <vendor>MagBaby</vendor>
@@ -62087,7 +62087,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Шапка Bon вязаная шапочка на хлопковой подкладке.</p><h3> Что важно</h3><ul><li> Хлопковая подкладка, дышит.</li><li> Полностью закрывает ушки и лобик.</li><li> Сплошная завязка, развязываемая одним движением.</li><li> Нежная на ощупь.</li></ul><h3> Уход</h3><p> Стирать в деликатном режиме при 30 °C.</p><p> <strong>Совет:</strong> выбирайте шапку по обхвату головы.</p>]]></description>
 <price>873</price>
 <price_old>873</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/29/75867298373681_%2B987a421009.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/shapka-bon-temno-sira-42-46-6-12-mis.-30307695645896_%2Bc234f1dec8.jpg</picture>
 <picture>https://letimo.com.ua/content/images/29/shapka-bon-temno-sira-42-46-6-12-mis.-35719804478953_%2B5787ae0979.jpg</picture>
