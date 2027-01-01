@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-01 13:16">
+<yml_catalog date="2027-01-01 13:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -89134,7 +89134,7 @@ SYSTEM "shops.dtd">
 <param name="Зріст" paramid="131587" valueid="1132087">62</param>
 <param name="Дитячий вік" paramid="151000" valueid="1416472">3 місяці</param>
 </offer>
-   <offer id="3982" available="false">
+   <offer id="3982" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -89145,7 +89145,7 @@ SYSTEM "shops.dtd">
 <description><![CDATA[<p>Зимний комбинезон Marco с ушками на капюшоне.</p><h3> Что важно</h3><ul><li> Плащевая ткань, простеганная прямоугольниками.</li><li> Утеплитель лебединый биопух, внутри флиса.</li><li> Защищает от ветра и влаги.</li><li> Застежка на молнию.</li></ul><h3> Уход</h3><p> Плащевку протирайте влажной губкой; стирать при 30 C в деликатном режиме, сушить естественным способом.</p><p> <strong>Совет:</strong> под комбинезон надевайте хлопковый слой и флис.</p>]]></description>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/59985678985822_%2B00bf06b800.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/kombinezon-marco-korychnevyi-68-3-6-mis.-92822588105567_%2B9afa974577.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/kombinezon-marco-korychnevyi-68-3-6-mis.-91366499291627_%2B872d60311c.jpg</picture>

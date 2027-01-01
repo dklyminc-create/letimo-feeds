@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-01 13:16">
+<yml_catalog date="2027-01-01 13:41">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -69014,7 +69014,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">100% поліестер; підкладка: Фліс та підкладочна тканина; утеплювач: Лебяжий біопух</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="3982" available="false">
+   <offer id="3982" available="true">
 <currencyId>UAH</currencyId>
 <categoryId>1135</categoryId>
 <vendor>MagBaby</vendor>
@@ -69023,7 +69023,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимовий комбінезон  Marco  з вушками на капюшоні.</p><h3>Що важливо</h3><ul><li>Плащова тканина, простьобана прямокутниками.</li><li>Утеплювач — лебединий біопух, усередині фліс.</li><li>Захищає від вітру й вологи.</li><li>Застібка на блискавку.</li></ul><h3>Догляд</h3><p>Плащівку протирайте вологою губкою; прати при 30 °C у делікатному режимі, сушити природним способом.</p><p><strong>Порада LETIMO:</strong> під комбінезон вдягайте бавовняний шар і фліс.</p>]]></description_ua>
 <price>3582</price>
 <price_old>3582</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <picture>https://letimo.com.ua/content/images/33/59985678985822_%2B00bf06b800.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/kombinezon-marco-korychnevyi-68-3-6-mis.-92822588105567_%2B9afa974577.jpg</picture>
 <picture>https://letimo.com.ua/content/images/33/kombinezon-marco-korychnevyi-68-3-6-mis.-91366499291627_%2B872d60311c.jpg</picture>
