@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-02 15:16">
+<yml_catalog date="2027-01-02 15:40">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -90427,7 +90427,7 @@ SYSTEM "shops.dtd">
 
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="5134" available="true">
+   <offer id="5134" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1133</categoryId>
 <vendor>MagBaby</vendor>
@@ -90436,7 +90436,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Секційна тарілка &laquo;Simply&raquo; на присосці &mdash; посуд із харчового силікону для перших самостійних прийомів їжі.</p>    <h3>Що важливо</h3>    <ul>   <li>М&#39;який харчовий силікон.</li>   <li>Кілька секцій.</li>   <li>Присоска.</li>   <li>Для самостійного харчування.</li>  </ul>    <h3>Догляд</h3>    <p>Перед першим використанням і після кожного промивайте теплою водою з м&#39;яким засобом, сушіть на повітрі.</p>    <p><strong>Порада LETIMO:</strong> присоска тримає посуд на столі, тож їжі на підлозі менше.</p>  ]]></description_ua>
 <price>508</price>
 <price_old>508</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/35/99429510239192_%2Bd5e6ef4004.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/15186225385974_%2Bdfcb74b4a2.jpg</picture>
 <picture>https://letimo.com.ua/content/images/35/80433526139087_%2B2d396275d0.jpg</picture>
@@ -222026,7 +222026,7 @@ SYSTEM "shops.dtd">
 <price_old>1050</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/8/19789787537996_%2B95109a38c1.jpg</picture>
-<picture>https://letimo.com.ua/content/images/8/1440x1800l80mc0/28768544841475.jpg</picture>
+<picture>https://letimo.com.ua/content/images/8/28768544841475_%2B58e324dc72.jpg</picture>
 <picture>https://letimo.com.ua/content/images/8/23866636769729_%2Bf3be4ab3e9.jpg</picture>
 <param name="Колір">світло-бежевий</param>
 <param name="Розмір">122см</param>
@@ -222224,7 +222224,7 @@ SYSTEM "shops.dtd">
 <price_old>790</price_old>
 <stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/21/29909254817794_%2Bcf382a47e7.jpg</picture>
-<picture>https://letimo.com.ua/content/images/21/1440x1800l80mc0/75331391753304.jpg</picture>
+<picture>https://letimo.com.ua/content/images/21/75331391753304_%2B3446014478.jpg</picture>
 <picture>https://letimo.com.ua/content/images/21/74700421313517_%2B70d64305e7.jpg</picture>
 <param name="Колір">бежевий</param>
 <param name="Розмір">104см</param>
