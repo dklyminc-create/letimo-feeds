@@ -1,5 +1,5 @@
 {
- "at": "01.01.2027, 22:55:35",
+ "at": "02.01.2027, 04:02:11",
  "dry": false,
  "since": "2026-10-01",
  "errors": [],
@@ -67,27 +67,16 @@
   },
   "exact": 29
  },
- "plan_sample": [
-  {
-   "op": "add",
-   "order": 473,
-   "src": 4,
-   "amount": 10,
-   "desc": "Дешева доставка Prom (частка продавця) · авто",
-   "total": 560
-  }
- ],
- "plan_by": {
-  "add:prom": 1
- },
+ "plan_sample": [],
+ "plan_by": {},
  "verify": {
-  "ok": 1,
+  "ok": 0,
   "bad": 0,
   "bad_ex": []
  },
  "summary": {
-  "added": 1,
+  "added": 0,
   "canceled": 0,
-  "ok": 173
+  "ok": 174
  }
 }
