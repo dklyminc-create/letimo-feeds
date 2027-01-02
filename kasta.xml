@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog
 SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-02 20:10">
+<yml_catalog date="2027-01-02 20:46">
  <shop>
   <currencies><currency id="UAH" rate="1"/></currencies>
   <categories>
@@ -40342,7 +40342,7 @@ SYSTEM "shops.dtd">
 <param name="Склад">поліестер 100%</param>
 <param name="страна-производитель">Україна</param>
 </offer>
-   <offer id="2539" available="true">
+   <offer id="2539" available="false">
 <currencyId>UAH</currencyId>
 <categoryId>1091</categoryId>
 <vendor>MagBaby</vendor>
@@ -40351,7 +40351,7 @@ SYSTEM "shops.dtd">
 <description_ua><![CDATA[<p>Зимовий комбінезон  Oliver    теплий комбінезон для малюків, які вже впевнено ходять.</p><h3>Що важливо</h3><ul><li>Утеплювач — штучний пух G-Loft, спинка додатково утеплена флісом.</li><li>Рукава й штанини з плащової тканини: руки й ноги легко прослизають усередину навіть поверх кількох шарів.</li><li>Штрипки на взуття — сніг не потрапляє в чоботи.</li><li>Манжети захищають від вітру, комір із м'якого  тедді .</li></ul><h3>Догляд</h3><p>Прати при 30 °C у делікатному режимі, сушити природним способом, розправивши утеплювач.</p><p><strong>Порада LETIMO:</strong> під зимовий комбінезон вдягайте бавовняний нижній шар і флісовий чи трикотажний середній — так малюк не перегріється.</p>]]></description_ua>
 <price>4182</price>
 <price_old>4182</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <picture>https://letimo.com.ua/content/images/40/55037987347638_%2B96b5e8be09.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/zymovyi-kombinezon-oliver-zhovtyi-92-18-24-mis.-34008054793085_%2B040013116f.jpg</picture>
 <picture>https://letimo.com.ua/content/images/40/zymovyi-kombinezon-oliver-zhovtyi-92-18-24-mis.-75125725407972_%2Ba4896c4524.jpg</picture>
